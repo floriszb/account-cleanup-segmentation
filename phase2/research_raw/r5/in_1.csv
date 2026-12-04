@@ -1,0 +1,35 @@
+Id,Name,Website,BillingCountry,Revenue_USD_bn,Lyric_Industry,Lyric_Sub_Industry,Parent,Why_checked,Desk_screen_hint
+001bV000018yJ2kQAE,Arvato,arvato.com,Germany,5.88,Logistics & 3PL,Freight Forwarding & 3PL,,"unit?, shared bulk revenue",screen parent: Bertelsmann
+001bV000018xo1XQAQ,Simplot Foods,simplotfoods.com,United States,5.48,Process Manufacturing,Food & Ingredients,,unit?,screen parent: J.R. Simplot Company
+001bV000015aRBXQA2,Al Khayyat Investments (AKI),akigroup.com,AE,5.00,Retail & Distribution,Distributors,,"shared bulk revenue, round revenue",
+001bV000015YHvJQAW,7-Eleven,7-eleven.com,US,80.00,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?, round revenue",screen parent: Seven & i Holdings
+001bV000018yJ8ZQAU,Shoppers Drug Mart,shoppersdrugmart.ca,Canada,44.71,Consumer Products,Consumer Health,,"industry?, unit?, group revenue?, shared bulk revenue",screen industry: Retail & Distribution / Grocery & Food Retail; screen parent: Loblaw Companies
+001bV000017FitQQAS,Florida Power & Light,fpl.com,United States,18.26,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: NextEra Energy
+001bV000018y8z4QAA,Mylan,mylan.com,United States,15.43,Pharma & Life Sciences,Pharmaceutical & Biotech,,unit?,screen parent: Viatris
+001bV000018xv8sQAA,LIBERTY Steel Group,libertysteelgroup.com,United Kingdom,7.41,Process Manufacturing,Metals & Mining,,unit?,screen parent: GFG Alliance (Liberty Steel)
+001bV000018yJ93QAE,The Home Depot Pro,interlinebrands.com,United States,157.40,Retail & Distribution,Distributors,,"unit?, group revenue?",screen parent: The Home Depot
+001bV000017Gd7wQAC,SPIE Nucléaire,spie.com,France,11.69,Energy & Utilities,Conventional Power & Utilities,,"unit?, group revenue?",screen parent: SPIE
+001bV000015ZwENQA0,"The TJX Companies, Inc.",tjxcanada.ca,US,7.03,Retail & Distribution,Hardlines & Home Improvement,,industry?,"screen industry: Retail & Distribution / Fashion, Apparel & Footwear"
+001bV000018yJ8kQAE,TD SYNNEX North America,tdsynnex.com,US,62.51,Retail & Distribution,Distributors,,"unit?, group revenue?",screen parent: TD SYNNEX
+001bV000018yJ8HQAU,Toshiba Innovation,tabs.toshiba.com,United States,32.32,High-tech & Electronics,Electronics Manufacturing,,"unit?, group revenue?",screen parent: Toshiba
+001bV000018yJ8tQAE,Retail Business Services,retailbusinessservices.com,United States,92.72,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?",screen parent: Ahold Delhaize
+001bV000018y8zXQAQ,Airtel India,airtel.in,India,18.00,Telecommunications,Wireless/Mobile Network,,"unit?, group revenue?",screen parent: Bharti Airtel
+001bV000015YHvOQAW,Circle K,circlek.com,CA,71.86,Retail & Distribution,Hardlines & Home Improvement,,"industry?, unit?, group revenue?",screen industry: Retail & Distribution / Grocery & Food Retail; screen parent: Alimentation Couche-Tard
+001bV000017FitBQAS,Würth Deutschland,wuerth.de,Germany,22.59,Retail & Distribution,Distributors,,"unit?, group revenue?",screen parent: Wurth Group
+001bV000017FitSQAS,Asbury Automotive Group,asburyauto.com,United States,18.00,Discrete Manufacturing,Auto & Auto Suppliers,,industry?,screen industry: Retail & Distribution / Distributors
+001bV000017Gd7eQAC,Georgia Power Company,georgiapower.com,United States,12.63,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: Southern Company
+001bV000015aBgBQAU,ALDI SÜD,karriere.aldi-sued.de,DE,10.56,Retail & Distribution,Hardlines & Home Improvement,,industry?,screen industry: Retail & Distribution / Grocery & Food Retail
+001bV000018yJ4YQAU,Ambev,ambev.com.br,Brazil,10.00,Consumer Products,Food & Beverages,,"unit?, shared bulk revenue, round revenue",screen parent: AB InBev
+001bV000015ZwESQA0,Weetabix Food,weetabixfoodcompany.co.uk,GB,6.99,Consumer Products,Food & Beverages,,"unit?, shared bulk revenue",screen parent: Post Holdings
+001bV000017GdCJQA0,San Diego Gas & Electric,sdge.com,United States,5.70,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: Sempra
+001bV000017GdChQAK,Reemtsma Cigarettenfabriken GmbH,reemtsma.com,Germany,5.33,Consumer Products,Food & Beverages,,unit?,screen parent: Imperial Brands
+001bV000018yJ8NQAU,Eli Lilly Holdings,lilly.co.uk,United States,34.12,Pharma & Life Sciences,Pharmaceutical & Biotech,,unit?,screen parent: Eli Lilly
+001bV000018yJ7kQAE,Compass Group,compass-usa.com,United States,24.48,Retail & Distribution,Restaurants/QSR,,unit?,screen parent: Compass Group PLC
+001bV000015aKBcQAM,Honda,na.honda.com,US,129.88,Discrete Manufacturing,Auto & Auto Suppliers,,"unit?, group revenue?",screen parent: Honda Motor
+001bV000015YHwBQAW,LyondellBasell EMEA,lyondellbasell.com,US,30.15,Process Manufacturing,Chemicals & Materials,,"unit?, group revenue?",screen parent: LyondellBasell
+001bV000015ZwEHQA0,Japan Tobacco International,jti.com,CH,21.30,Consumer Products,Food & Beverages,,"unit?, group revenue?",screen parent: Japan Tobacco
+001bV000018y8z0QAA,Continental Tire,continentaltire.com,United States,15.09,Discrete Manufacturing,Auto & Auto Suppliers,,unit?,screen parent: Continental AG
+001bV000018yJ5MQAU,Morgan Auto Group,morganautogroup.com,United States,11.00,Retail & Distribution,Distributors,,"shared bulk revenue, round revenue",
+001bV000017G5r6QAC,YANMAR Europe,yanmar.com,Netherlands,7.27,Discrete Manufacturing,Industrial & Heavy Equipment,,unit?,screen parent: Yanmar Holdings
+001bV000018xo12QAA,Lancome Paris,lancome-usa.com,United States,5.20,Consumer Products,Home & Personal Care & Beauty,,"country?, unit?, shared bulk revenue",screen country: France; screen parent: L'Oréal
+001bV000015YHvYQAW,Unilever USA,unileverusa.com,United States,60.07,Consumer Products,Home & Personal Care & Beauty,Unilever Headquarter,group revenue?,

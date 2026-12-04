@@ -1,0 +1,35 @@
+Id,Name,Website,BillingCountry,Revenue_USD_bn,Lyric_Industry,Lyric_Sub_Industry,Parent,Why_checked,Desk_screen_hint
+001bV000018xo1gQAA,Swift Transportation,swifttrans.com,United States,5.55,Logistics & 3PL,Asset-Based Carriers,,"unit?, shared bulk revenue",screen parent: Knight-Swift Transportation
+001bV000015aRBUQA2,Beacon,gobeacon.com,US,5.23,Retail & Distribution,Distributors,,shared bulk revenue,
+001bV000018xo0mQAA,KIND,kindsnacks.com,United States,5.00,Consumer Products,Food & Beverages,,"unit?, shared bulk revenue, round revenue",screen parent: Mars
+001bV000018yJ8eQAE,Jewel-Osco,jewelosco.com,United States,56.35,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?, shared bulk revenue",screen parent: Albertsons Companies
+001bV000018yJ8BQAU,Nutricia,nutricia.com,The Netherlands,29.07,Consumer Products,Consumer Health,,"unit?, group revenue?",screen parent: Danone
+001bV000018y8zSQAQ,Decathlon France,decathlon.fr,France,17.41,Retail & Distribution,Hardlines & Home Improvement,,"unit?, group revenue?",screen parent: Decathlon
+001bV000018y8ysQAA,Bobbi Brown,bobbibrowncosmetics.com,United States,14.54,Consumer Products,Home & Personal Care & Beauty,,"unit?, group revenue?",screen parent: Estée Lauder Companies
+001bV000017GdCTQA0,Hilton Foods Ireland,hiltonfoods.com,Ireland,5.54,Consumer Products,Food & Beverages,,unit?,screen parent: Hilton Food Group
+001bV000018yJ8uQAE,Johnson & Johnson Schaffhausen,cilag.ch,Switzerland,94.94,Pharma & Life Sciences,Pharmaceutical & Biotech,Johnson & Johnson,group revenue?,
+001bV000015aNwoQAE,Red Bull NA,redbull.com,US,11.32,Consumer Products,Food & Beverages,,"unit?, group revenue?",screen parent: Red Bull
+001bV000015aKBjQAM,ALDI USA,aldi.us,US,121.10,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?",screen parent: ALDI Sud
+001bV000017FisOQAS,Saint-Gobain North America,saint-gobain-northamerica.com,United States,55.45,Retail & Distribution,Distributors,,"industry?, unit?, group revenue?",screen industry: Process Manufacturing / Cement & Building Materials; screen parent: Saint-Gobain
+001bV000018y8ybQAA,First Student,firststudentinc.com,United States,13.48,Logistics & 3PL,Asset-Based Carriers,,unit?,screen parent: FirstGroup
+001bV000017FisPQAS,Dacia,renault.com,Romania,55.38,Discrete Manufacturing,Auto & Auto Suppliers,,"unit?, group revenue?",screen parent: Renault Group
+001bV000015YHumQAG,McKesson Canada,mckesson.ca,CA,263.97,Pharma & Life Sciences,Pharmaceutical & Biotech,,"unit?, group revenue?, shared bulk revenue",screen parent: McKesson
+001bV000018yJ87QAE,Performance Foodservice,performancefoodservice.com,United States,28.49,Retail & Distribution,Food Distribution,,unit?,screen parent: Performance Food Group
+001bV000017FitHQAS,Lexus,lexus.com,United States,20.70,Discrete Manufacturing,Auto & Auto Suppliers,,"unit?, shared bulk revenue",screen parent: Toyota Motor Corporation
+001bV000015aBx1QAE,Anheuser-Busch,anheuser-busch.com,US,15.60,Consumer Products,Food & Beverages,,"unit?, shared bulk revenue",screen parent: AB InBev
+001bV000017Gd7iQAC,National Beef Packing Company LLC,nationalbeef.com,United States,12.37,Consumer Products,Food & Beverages,,unit?,screen parent: Marfrig
+001bV000018yJ4xQAE,Peugeot,peugeot.com,France,10.01,Discrete Manufacturing,Auto & Auto Suppliers,,unit?,screen parent: Stellantis
+001bV000018yJ4JQAU,Scottish Power,scottishpower.com,United Kingdom,9.36,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: Iberdrola
+001bV000018yJ3NQAU,Vons,vons.com,United States,6.25,Retail & Distribution,Grocery & Food Retail,,unit?,screen parent: Albertsons Companies
+001bV000017GdCRQA0,"Formosa Plastics Corporation, U.S.A.",fpcusa.com,United States,5.59,Process Manufacturing,Chemicals & Materials,,unit?,screen parent: Formosa Plastics Group
+001bV000015YHunQAG,RelayHealth,relayhealth.com,US,263.97,Pharma & Life Sciences,Pharmaceutical & Biotech,,"industry?, unit?, group revenue?, shared bulk revenue",screen industry: Out of ICP / Out of ICP; screen parent: McKesson
+001bV000017FisoQAC,Petroineos Ineos Lavéra,petroineos.com,France,28.35,Energy & Utilities,Oil & Gas,,"unit?, group revenue?",screen parent: INEOS
+001bV000018y8zWQAQ,El Corte Inglés,elcorteingles.es,Spain,17.93,Retail & Distribution,Distributors,,industry?,"screen industry: Retail & Distribution / Fashion, Apparel & Footwear"
+001bV000018yJ8zQAE,Data Domain,emc.com,Jordan,102.30,High-tech & Electronics,Data Center & AI Infrastructure,,"country?, unit?, group revenue?",screen country: United States; screen parent: Dell Technologies
+001bV000015aFnhQAE,Siemens Medical Solutions,siemens-healthineers.com,US,26.28,Pharma & Life Sciences,Pharmaceutical & Biotech,,"industry?, unit?, group revenue?",screen industry: Pharma & Life Sciences / Medical Devices & Supply; screen parent: Siemens Healthineers
+001bV000017FitaQAC,"Nippon Express de España, S.A.",nipponexpress.com,Spain,17.04,Logistics & 3PL,Freight Forwarding & 3PL,,"unit?, group revenue?",screen parent: NIPPON EXPRESS HOLDINGS
+001bV000018yJ5mQAE,Tongwei Solar,en.tongwei.cn,China,12.60,Energy & Utilities,Renewables,,"unit?, group revenue?, shared bulk revenue",screen parent: Tongwei Co.
+001bV000017Gd8WQAS,Midea America,midea.com,United States,9.13,Consumer Products,Consumer Electronics,,unit?,screen parent: Midea Group
+001bV000017G5rHQAS,Drax Group Canada,drax.com,Canada,7.09,Energy & Utilities,Renewables,,"unit?, group revenue?",screen parent: Drax Group
+001bV000015aKBdQAM,Honda Aircraft Company,hondajet.com,US,129.88,Discrete Manufacturing,Aerospace & Defense,,"unit?, group revenue?",screen parent: Honda Motor
+001bV000015YHwCQAW,LyondellBasell AMER,lyondellbasell.com,US,30.15,Process Manufacturing,Chemicals & Materials,,"unit?, group revenue?",screen parent: LyondellBasell

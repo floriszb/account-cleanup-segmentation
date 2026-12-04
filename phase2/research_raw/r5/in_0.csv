@@ -1,0 +1,35 @@
+Id,Name,Website,BillingCountry,Revenue_USD_bn,Lyric_Industry,Lyric_Sub_Industry,Parent,Why_checked,Desk_screen_hint
+001bV000015ZwFKQA0,Anixter International,anixter.com,US,6.15,Retail & Distribution,Distributors,,unit?,screen parent: WESCO International
+001bV000018yOwuQAE,Brenntag UK & Ireland,brenntag.co.uk,United Kingdom,5.50,Retail & Distribution,Distributors,,"unit?, shared bulk revenue",screen parent: Brenntag
+001bV000015aO05QAE,Coach,coach.com,US,5.10,Retail & Distribution,"Fashion, Apparel & Footwear",,unit?,screen parent: Tapestry
+001bV000018y5r2QAA,Amazon UAE,amazon.ae,United Arab Emirates,513.98,Retail & Distribution,E-commerce & Marketplace,,"unit?, group revenue?",screen parent: Amazon
+001bV000017FisRQAS,INEOS Aromatics,ineos.com,United States,50.00,Process Manufacturing,Chemicals & Materials,,"unit?, group revenue?, round revenue",screen parent: INEOS
+001bV000017Fit6QAC,Heidelberg Materials Deutschland,heidelbergmaterials.de,Germany,23.00,Retail & Distribution,Distributors,,"industry?, unit?, group revenue?, shared bulk revenue, round revenue",screen industry: Process Manufacturing / Cement & Building Materials; screen parent: Heidelberg Materials
+001bV000015b3gPQAQ,Leidos UK and Europe,leidos.com,UK,16.66,High-tech & Electronics,Technology & IT,,"unit?, group revenue?",screen parent: Leidos
+001bV000017Gd89QAC,Precision Castparts,precast.com,United States,10.40,Discrete Manufacturing,Aerospace & Defense,,"unit?, shared bulk revenue",screen parent: Berkshire Hathaway
+001bV000018yOwvQAE,"GE Appliances, a Haier company",geappliancesco.com,United States,5.50,Consumer Products,Home & Furnishings,,"unit?, shared bulk revenue",screen parent: Haier
+001bV000018yJ8fQAE,Shaw's,shaws.com,United States,56.35,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?, shared bulk revenue",screen parent: Albertsons Companies
+001bV000017G5r3QAC,Linamar Innovation Hub (iHub),linamar.com,Canada,7.31,Discrete Manufacturing,Industrial & Heavy Equipment,,"unit?, group revenue?",screen parent: Linamar Corporation
+001bV000017FisLQAS,Eni Energies et Services,eni.com,France,94.01,Energy & Utilities,Oil & Gas,,"unit?, group revenue?",screen parent: Eni
+001bV000017FisTQAS,Iberdrola Power,iberdrola.com,Spain,48.55,Energy & Utilities,Renewables,,"unit?, group revenue?",screen parent: Iberdrola
+001bV000015aKBmQAM,Carrefour France,carrefour.fr,FR,107.61,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?",screen parent: Carrefour
+001bV000017FisfQAC,Safran Engineering Services,safran-group.com,France,35.22,Discrete Manufacturing,Aerospace & Defense,,"unit?, group revenue?",screen parent: Safran
+001bV000017FisIQAS,King Soopers/City Market,kingsoopers.com,United States,148.65,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?, shared bulk revenue",screen parent: Kroger
+001bV000015aRBDQA2,GE Appliances,geappliances.com,US,24.50,Consumer Products,Home & Furnishings,,unit?,screen parent: Haier Smart Home
+001bV000018y8zrQAA,GFG Alliance,gfgalliance.com,United Kingdom,20.00,Process Manufacturing,Metals & Mining,,"shared bulk revenue, round revenue",
+001bV000018y8ygQAA,Food Lion,foodlion.com,United States,13.72,Retail & Distribution,Grocery & Food Retail,,unit?,screen parent: Ahold Delhaize
+001bV000018yJ5RQAU,Nippon Express,nittsu.co.jp,Japan,11.20,Logistics & 3PL,Freight Forwarding & 3PL,,unit?,screen parent: NIPPON EXPRESS HOLDINGS
+001bV000015aBgkQAE,CJ Logistics,cjlogisticsamerica.com,KR,10.00,Logistics & 3PL,Freight Forwarding & 3PL,,"shared bulk revenue, round revenue",
+001bV000017Gd8uQAC,50Hertz Transmission GmbH,50hertz.com,Germany,8.38,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: Elia Group
+001bV000015aO7aQAE,"Alexion Pharmaceuticals, Inc.",alexion.com,US,6.07,Pharma & Life Sciences,Pharmaceutical & Biotech,,unit?,screen parent: AstraZeneca
+001bV000018xo1QQAQ,York International,york.com,United States,5.43,Discrete Manufacturing,Industrial & Heavy Equipment,,"unit?, shared bulk revenue",screen parent: Johnson Controls
+001bV000015aKCAQA2,Spectrum,spectrum.com,US,55.10,Telecommunications,Wireless/Mobile Network,,"industry?, unit?, group revenue?",screen industry: Telecommunications / Wireline/Cable & Broadband; screen parent: Charter Communications
+001bV000017FisrQAC,Lafarge France,lafarge.fr,France,26.40,Retail & Distribution,Distributors,,"industry?, unit?, group revenue?",screen industry: Process Manufacturing / Cement & Building Materials; screen parent: Holcim
+001bV000018yJ5LQAU,GOCL Corporation Limited,gulfoilcorp.com,India,11.00,High-tech & Electronics,Electronics Manufacturing,,"industry?, unit?, shared bulk revenue, round revenue",screen industry: Process Manufacturing / Chemicals & Materials; screen parent: Hinduja Group
+001bV000018yJ8hQAE,SoftLayer Technologies,softlayer.com,United States,60.53,High-tech & Electronics,Data Center & AI Infrastructure,,"unit?, group revenue?",screen parent: IBM
+001bV000018yJ7jQAE,EDF Energy,edfenergy.com,United Kingdom,24.35,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: EDF
+001bV000017FitgQAC,Tokyo Electron US,tel.com,United States,16.31,High-tech & Electronics,Semiconductors,,"unit?, group revenue?",screen parent: Tokyo Electron
+001bV000017Gd7sQAC,Jumbo Amsterdam Zakelijk,jumbo.com,Netherlands,11.89,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?",screen parent: Jumbo Supermarkten
+001bV000018xv8uQAA,Chevrolet,chevrolet.com,United States,7.44,Discrete Manufacturing,Auto & Auto Suppliers,,unit?,screen parent: General Motors
+001bV000017G5rZQAS,Teijin Automotive Technologies,teijin.com,United States,6.69,Process Manufacturing,Chemicals & Materials,,"industry?, unit?",screen industry: Discrete Manufacturing / Auto & Auto Suppliers; screen parent: Teijin
+001bV000018yJ8wQAE,Hitachi Vantara,hitachivantara.com,US,99.42,High-tech & Electronics,Data Center & AI Infrastructure,,"unit?, group revenue?",screen parent: Hitachi

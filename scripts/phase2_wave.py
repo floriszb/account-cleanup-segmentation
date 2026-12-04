@@ -100,8 +100,13 @@ for f in files:
         if (r.get("is_unit") or "").strip():
             m["is_unit"] = r["is_unit"]
         if (r.get("note") or "").strip():
-            m["note"] = r["note"]  # latest round's note
+            m["note"] = ((m.get("note") or "") + " | " + r["note"]).strip(" |")  # keep every round's note
 rows = list(merged.values())
+# Never put group revenue on a unit: drop revenue where the note says the figure is a total
+for r in rows:
+    if (r.get("is_unit") or "").upper() == "Y" and re.search(r"revenue is [^;.]*\btotal\b", r.get("note") or "", re.I):
+        r["revenue_usd_bn"] = ""
+        r["note"] = (r.get("note") or "") + " [group total dropped: unit]"
 
 out, C = [], Counter()
 for r in rows:
