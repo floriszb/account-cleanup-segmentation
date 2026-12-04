@@ -171,6 +171,9 @@ for r in rows:
             if ra == "Apply" and (not yrs or max(yrs) < 2024):
                 ra, note = "Review", note + " [fiscal year missing or before 2024]"
                 C["revenue_stale_to_review"] += 1
+            if ra == "Apply" and re.search(r"segment|region|broader|overstat|proxy|upper bound|expectation|assum|includes|whole .* division|share of group", note, re.I):
+                ra, note = "Review", note + " [segment/region proxy, not the unit alone]"
+                C["revenue_proxy_to_review"] += 1
             if ra == "Apply" and re.search(APPROX, note, re.I):
                 ra, note = "Review", note + " [approximate or lower-bound figure]"
                 C["revenue_approx_to_review"] += 1
