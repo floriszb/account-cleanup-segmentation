@@ -97,8 +97,13 @@ for r in rows:
     n_ind, n_sub, n_rev = ind, sub, rev
     props = []  # (field, current, proposed, url, conf, action, note)
 
+    # the record's website points elsewhere -> identity unclear -> never Apply
+    web_mismatch = bool(re.search(r"website", note, re.I))
+    if web_mismatch:
+        C["website_identity_unclear"] += 1
+
     def act(conf):
-        if oo:
+        if oo or web_mismatch:
             return "Review"
         return {"High": "Apply"}.get(conf, "Review")
 
