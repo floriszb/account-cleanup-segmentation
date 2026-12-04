@@ -1,0 +1,427 @@
+{
+ "backup_rows": 10378,
+ "coca_cola_universe": 43,
+ "accounts_total": 10378,
+ "by_type": {
+  "Prospect": 10155,
+  "Customer": 51,
+  "Former Customer": 2,
+  "Partner": 41,
+  "Competitor": 9,
+  "Investor": 11,
+  "Other": 3,
+  "Friend": 3,
+  "Advisor": 9,
+  "(blank)": 94
+ },
+ "waves": {
+  "1": 1928,
+  "Parked": 32,
+  "3": 2491,
+  "2": 424,
+  "4": 5202,
+  "No revenue": 78
+ },
+ "wave1_in_icp": 1857,
+ "missing_all": {
+  "revenue": 197,
+  "country": 155,
+  "website": 70,
+  "lyric_industry": 148,
+  "sub_industry": 149,
+  "industry_or_sub_missing": 149
+ },
+ "missing_prospects": {
+  "revenue": 78,
+  "country": 47,
+  "website": 17,
+  "lyric_industry": 51,
+  "sub_industry": 52,
+  "industry_or_sub_missing": 52
+ },
+ "missing_prospects_excl_cc": {
+  "revenue": 78,
+  "country": 47,
+  "website": 17,
+  "lyric_industry": 51,
+  "sub_industry": 52,
+  "industry_or_sub_missing": 52
+ },
+ "invalid_pair": 0,
+ "industry_looks_wrong_candidates_w1to3": {
+  "standard Industry = Retail but Lyric Industry not Retail & Distribution": 5,
+  "name says foods/beverage, industry not CP/Process/Food Distribution/Grocery": 7,
+  "name says logistics/freight, industry not Logistics": 4,
+  "name says oil/energy/power, industry not Energy": 23,
+  "name says pharma/bio, industry not Pharma": 6
+ },
+ "same_revenue_groups": 450,
+ "same_revenue_accounts": 2331,
+ "same_revenue_related_accounts": 57,
+ "same_revenue_unrelated_accounts": 2274,
+ "same_revenue_unrelated_groups": 422,
+ "child_revenue_ge_parent": 8,
+ "country_nonstandard": 2222,
+ "country_nonstandard_values": {
+  "US": 1451,
+  "GB": 116,
+  "DE": 103,
+  "CA": 83,
+  "FR": 66,
+  "CH": 59,
+  "NL": 36,
+  "JP": 33,
+  "IN": 25,
+  "IT": 23,
+  "SE": 21,
+  "IE": 21,
+  "ES": 19,
+  "DK": 19,
+  "AU": 17,
+  "BE": 16,
+  "FI": 15,
+  "BR": 8,
+  "MX": 8,
+  "AT": 8,
+  "SA": 8,
+  "NO": 7,
+  "AE": 7,
+  "KR": 6,
+  "PT": 4
+ },
+ "region_unclassified_with_country": 0,
+ "country_vs_tld_mismatch": 66,
+ "region_distribution_prospects": {
+  "NA": 5220,
+  "EMEA": 3538,
+  "APAC": 1220,
+  "LATAM": 98,
+  "Unclassified": 47
+ },
+ "dup_domain_groups": 42,
+ "dup_domain_accounts": 84,
+ "dup_name_groups": 163,
+ "dup_name_accounts": 332,
+ "likely_child_no_parent": 267,
+ "likely_child_no_parent_5bplus": 61,
+ "geo_name_no_parent": 480,
+ "geo_name_no_parent_5bplus": 109,
+ "accounts_with_parent": 82,
+ "parent_is_child": 2,
+ "retail_prospects_under_5b": 1254,
+ "retail_prospects_under_5b_by_sub": {
+  "Fashion, Apparel & Footwear": 545,
+  "Hardlines & Home Improvement": 244,
+  "Grocery & Food Retail": 214,
+  "E-commerce & Marketplace": 170,
+  "Restaurants/QSR": 81
+ },
+ "retail_prospects_under_5b_incl_cc": 1254,
+ "retail_prospects_under_5b_by_tier": {
+  "Swordfish": 492,
+  "Plankton": 762
+ },
+ "retail_prospects_no_revenue": 1,
+ "prospects_by_tier": {
+  "Whale": 1097,
+  "Orca": 831,
+  "Swordfish": 3407,
+  "Plankton": 4710,
+  "Unclassified": 78
+ },
+ "prospects_by_industry": {
+  "Pharma & Life Sciences": 621,
+  "Discrete Manufacturing": 1938,
+  "Retail & Distribution": 2221,
+  "Energy & Utilities": 924,
+  "Consumer Products": 1447,
+  "High-tech & Electronics": 350,
+  "Process Manufacturing": 1494,
+  "Logistics & 3PL": 698,
+  "Out of ICP": 178,
+  "Telecommunications": 201,
+  "(blank)": 51
+ },
+ "prospects_by_region": {
+  "NA": 5220,
+  "EMEA": 3538,
+  "APAC": 1220,
+  "LATAM": 98,
+  "Unclassified": 47
+ },
+ "prospects_by_strategy_now": {
+  "Surround": 1857,
+  "Out of scope": 178,
+  "Replace": 2884,
+  "No focus": 1254,
+  "None": 3873,
+  "(blank)": 77
+ },
+ "prospects_tier_x_industry": {
+  "Whale": {
+   "Pharma & Life Sciences": 80,
+   "Discrete Manufacturing": 208,
+   "Retail & Distribution": 239,
+   "Energy & Utilities": 144,
+   "Consumer Products": 117,
+   "High-tech & Electronics": 46,
+   "Process Manufacturing": 117,
+   "Logistics & 3PL": 62,
+   "Out of ICP": 50,
+   "Telecommunications": 34
+  },
+  "Orca": {
+   "Retail & Distribution": 178,
+   "Energy & Utilities": 97,
+   "Process Manufacturing": 129,
+   "Consumer Products": 114,
+   "Discrete Manufacturing": 157,
+   "High-tech & Electronics": 26,
+   "Out of ICP": 21,
+   "Logistics & 3PL": 59,
+   "Pharma & Life Sciences": 36,
+   "Telecommunications": 14
+  },
+  "Swordfish": {
+   "Pharma & Life Sciences": 229,
+   "Logistics & 3PL": 254,
+   "Discrete Manufacturing": 659,
+   "Out of ICP": 31,
+   "Process Manufacturing": 539,
+   "High-tech & Electronics": 130,
+   "Consumer Products": 424,
+   "Retail & Distribution": 709,
+   "Energy & Utilities": 356,
+   "Telecommunications": 76
+  },
+  "Plankton": {
+   "Retail & Distribution": 1093,
+   "Pharma & Life Sciences": 274,
+   "Discrete Manufacturing": 909,
+   "Process Manufacturing": 709,
+   "Logistics & 3PL": 323,
+   "Consumer Products": 774,
+   "Out of ICP": 75,
+   "Telecommunications": 77,
+   "Energy & Utilities": 327,
+   "High-tech & Electronics": 148,
+   "(blank)": 1
+  },
+  "Unclassified": {
+   "Consumer Products": 18,
+   "(blank)": 50,
+   "Retail & Distribution": 2,
+   "Out of ICP": 1,
+   "Pharma & Life Sciences": 2,
+   "Discrete Manufacturing": 5
+  }
+ },
+ "prospects_tier_x_region": {
+  "Whale": {
+   "NA": 569,
+   "EMEA": 375,
+   "APAC": 137,
+   "LATAM": 16
+  },
+  "Orca": {
+   "EMEA": 306,
+   "NA": 407,
+   "LATAM": 10,
+   "APAC": 108
+  },
+  "Swordfish": {
+   "NA": 1653,
+   "EMEA": 1279,
+   "APAC": 457,
+   "LATAM": 18
+  },
+  "Plankton": {
+   "NA": 2573,
+   "EMEA": 1564,
+   "APAC": 517,
+   "LATAM": 53,
+   "Unclassified": 3
+  },
+  "Unclassified": {
+   "Unclassified": 44,
+   "EMEA": 14,
+   "NA": 18,
+   "LATAM": 1,
+   "APAC": 1
+  }
+ },
+ "baseline": {
+  "accounts": [
+   10377,
+   10378
+  ],
+  "no_revenue": [
+   196,
+   197
+  ],
+  "no_lyric_industry": [
+   152,
+   148
+  ],
+  "out_of_icp": [
+   204,
+   205
+  ],
+  "with_parent": [
+   81,
+   82
+  ],
+  "retail_prospects_under_5b": [
+   1249,
+   1254
+  ]
+ },
+ "baseline_prospects_variant": {
+  "no_revenue": 78,
+  "no_lyric_industry": 51,
+  "out_of_icp": 178,
+  "retail_prospects_under_5b_incl_no_revenue": 1255
+ },
+ "open_opp_accounts": 188,
+ "open_opp_accounts_missing_ind_or_sub": 0,
+ "open_opp_out_of_icp": [
+  "MJ Holding",
+  "Recology",
+  "Grant Thornton",
+  "Tiger Analytics"
+ ],
+ "open_opp_accounts_by_type": {
+  "Prospect": 143,
+  "Customer": 41,
+  "Partner": 2,
+  "Former Customer": 1,
+  "(blank)": 1
+ },
+ "open_opp_accounts_parked_cc": 12,
+ "h3_empty_type": 94,
+ "h3_prospect_with_closed_won": 0,
+ "h3_customer_no_active_mssa": 18,
+ "h3_customer_no_active_mssa_excl_cc": 9,
+ "h3_partner_consultancy_competitor_as_prospect": 4,
+ "h4_test_records": 4,
+ "h4_all_caps_names": 174,
+ "h4_missing_website": 70,
+ "h4_country_nonstandard": 2222,
+ "h6_inactive_owner_all": 101,
+ "h6_inactive_owner_prospect_1bplus": 86,
+ "h6_inactive_owner_by_user": {
+  "Gunther Martin": 50,
+  "Richie Estrella": 45,
+  "Richard van der Meulen": 2,
+  "Deb Kennedy": 1,
+  "Hitesh Mulani": 3
+ },
+ "h6_owned_by_left_users": 95,
+ "h6_inactive_growth_strategist": 238,
+ "h6_patrick_growth_strategist": 238,
+ "h6_customers_with_growth_strategist": 0,
+ "h7_owners_with_prospects": 21,
+ "h8_whale_orca_no_activity_no_opp": 1152,
+ "h9_target_list_values": {
+  "High Potential CPG sub 1B": 171
+ },
+ "h9_bad_list_members": 0,
+ "q3_modeling_campaign_members": 1232,
+ "q3_modeling_campaign_accounts": 231,
+ "q3_modeling_campaign_members_no_account": 0,
+ "h10_whale_orca_on_no_list": 1928,
+ "h10_whale_orca_on_no_list_nor_q3_campaign": 1780,
+ "h11_sl_rows": 440,
+ "h11_sl_accounts": 344,
+ "h11_sl_duplicate_keys": 0,
+ "h11_sl_duplicate_accounts": 0,
+ "h11_sl_no_use_case": 0,
+ "h11_sl_renewal_past_rows": 0,
+ "h11_sl_renewal_past_accounts": 0,
+ "h11_sl_with_renewal_date": 0,
+ "h11_sl_by_competitor_accounts": {
+  "SAP": 121,
+  "Blue Yonder": 31,
+  "Coupa (formerly LLamasoft)": 25,
+  "Oracle": 24,
+  "Kinaxis": 24,
+  "Internal Build / Self Build / Excel": 23,
+  "o9 Solutions": 20,
+  "Anaplan": 17,
+  "RELEX": 13,
+  "Infor": 11,
+  "In-House Built": 11,
+  "SAP APO": 10,
+  "OMP": 9,
+  "SAP Ariba": 9,
+  "Logility": 8
+ },
+ "h11_accounts_with_modeling_tool_row": 32,
+ "h11_sl_by_type": {
+  "Prospect": 384,
+  "Customer": 49,
+  "Former Customer": 5,
+  "null": 2
+ },
+ "h12_accounts_with_cm": 132,
+ "h12_accounts_cm_not_in_sl": 94,
+ "h12_cm_incumbent_rows": 106,
+ "h13_open_opps": 284,
+ "h13_opp_level": {
+  "opps without competitor": 188,
+  "opps without next step": 182,
+  "opps with close date in the past": 7
+ },
+ "h13_accounts_missing": {
+  "active owner": 9,
+  "competitor on the deal": 146,
+  "next step": 137,
+  "close date in the future": 6,
+  "revenue": 11
+ },
+ "h14_open_opp_no_sc_leader": 49,
+ "h14_open_opp_no_it_contact": 69,
+ "h14_open_opp_neither": 33,
+ "h15_whale_orca_zero_contacts_all_types": 697,
+ "h15_whale_orca_zero_contacts_prospects": 692,
+ "findings_rows": 8792,
+ "findings_by_action": {
+  "Parked: Coca-Cola": 43,
+  "Needs research": 245,
+  "Review": 312,
+  "Hygiene: report": 5619,
+  "Apply": 2157,
+  "Duplicate": 416
+ },
+ "findings_by_field": {
+  "Hygiene: same revenue to the dollar as unrelated companies": 2274,
+  "BillingCountry": 2157,
+  "Hygiene: Whale/Orca, no activity ever and no opportunity": 1152,
+  "Hygiene: Whale/Orca with zero contacts": 692,
+  "Hygiene: Duplicates": 416,
+  "Hygiene: Hierarchy": 350,
+  "Hygiene: Ownership": 335,
+  "ParentId": 267,
+  "Hygiene: Names": 177,
+  "AnnualRevenue": 143,
+  "Hygiene: Open opportunity missing competitor on the deal": 135,
+  "Hygiene: Open opportunity missing next step": 129,
+  "Hygiene: Account Type": 107,
+  "Hygiene: Competitor on opportunity but not in Solution Landscape": 87,
+  "Hygiene: Names and basics": 64,
+  "Hygiene: Open opp, no CIO or IT contact": 63,
+  "Lyric_Industry__c / Lyric_Sub_Industry__c": 52,
+  "Hygiene: Open opp, no supply chain leader contact": 44,
+  "Coca-Cola universe": 43,
+  "BillingCountry vs website country": 33,
+  "Industry check candidate: name says oil/energy/power, industry not Energy": 23,
+  "Hygiene: Open opportunity missing active owner": 9,
+  "Hygiene: Open opportunity missing revenue": 8,
+  "Industry check candidate: name says foods/beverage, industry not CP/Process/Food Distribution/Grocery": 7,
+  "Industry check candidate: name says pharma/bio, industry not Pharma": 6,
+  "Hygiene: Open opportunity missing close date in the future": 6,
+  "Industry check candidate: standard Industry = Retail but Lyric Industry not Retail & Distribution": 5,
+  "Industry check candidate: name says logistics/freight, industry not Logistics": 4,
+  "Hygiene: Out of ICP with an open opportunity": 4
+ }
+}
