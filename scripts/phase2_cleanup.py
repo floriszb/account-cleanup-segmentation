@@ -98,7 +98,7 @@ for f in glob.glob(os.path.join(ROOT, "phase2/research_raw/**/out_*.csv"), recur
 clay = os.path.join(ROOT, "phase2/research_raw/clay_out.csv")
 if os.path.exists(clay):
     for r in csv.DictReader(open(clay)):
-        if (r.get("garbage_flag") or "").upper() == "Y":
+        if (r.get("garbage_flag") or "").upper() == "Y" and not (r.get("garbage_reason") or "").startswith("Not from Clay"):
             junk.setdefault(r["Id"], "Clay: " + (r.get("garbage_reason") or "")[:160])
 for i, why in junk.items():
     if i not in accs or i in parked or i in done:

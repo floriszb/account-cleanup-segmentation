@@ -1,0 +1,392 @@
+Id,Name,clay_entity_id,clay_name,match,revenue_usd_bn,revenue_fy,revenue_source_url,group_only,clay_revenue_bracket,employee_count,garbage_flag,garbage_reason,raw_answer
+001bV000018y5r1QAA,Opel,11416853,Opel,exact,21.61,2018,https://www.stellantis.com/content/dam/stellantis-corporate/archives/psa/regulated-information/2018/Annual-results-Groupe-PSA-2018.pdf,N,10B-100B,6099,N,,"Revenue 21.61 USD bn FY2018 (Opel/Vauxhall, EUR 18.3bn; last separately reported); source https://www.stellantis.com/content/dam/stellantis-corporate/archives/psa/regulated-information/2018/Annual-results-Groupe-PSA-2018.pdf; Status: sold to PSA 2017 (now Stellantis brand)"
+001bV000017FisJQAS,EDF DÉMÁSZ,19995581,EDF DÉMÁSZ,exact,,,,N,200M-500M,45,Y,Clay description: became DÉMÁSZ Zrt. on 1 Mar 2017 after ownership change (sold by EDF),"not enriched (garbage, skipped to save credits)"
+001bV000015YHv4QAG,RONA,,,none,,,,N,,,N,,
+001bV000018yJ8aQAE,Pilot Flying J,1576844,Pilot Flying J,exact,46.90,2024,https://berkshirehathaway.com/2024ar/2024ar.pdf,N,10B-100B,13672,N,,Revenue: 46.90 billion USD; FY2024; source https://berkshirehathaway.com/2024ar/2024ar.pdf; Company is active. Sold/acquired by Berkshire Hathaway in 2024.
+001bV000015aKCqQAM,Bridgestone,,,none,,,,N,,,N,,
+001bV000015aNuNQAU,Core-Mark,16038030,Core-Mark International,close,16.96,2020,https://www.globenewswire.com/news-release/2021/03/01/2184001/0/en/core-mark-announces-2020-fourth-quarter-and-full-year-financial-results.html,N,1B-10B,4928,N,,Revenue 16.96 USD bn FY2020 (last standalone); source https://www.globenewswire.com/news-release/2021/03/01/2184001/0/en/core-mark-announces-2020-fourth-quarter-and-full-year-financial-results.html; Status: sold/acquired by Performance Food Group 2021
+001bV000018yJ7VQAU,Ipiranga,41456405,Ipiranga,exact,22.6,2025,https://www.ipiranga.com.br/wps/wcm/connect/2910097d-91cf-478c-af0f-2a6e55c7e088/Ipiranga+Produtos+de+Petr%C3%B3leo+S.A.+31.12.2025+(FINAL).pdf,N,1B-10B,8810,N,,Revenue 22.6 USD bn FY2025; source https://www.ipiranga.com.br/wps/wcm/connect/2910097d-91cf-478c-af0f-2a6e55c7e088/Ipiranga+Produtos+de+Petr%C3%B3leo+S.A.+31.12.2025+(FINAL).pdf; Status: defunct: false
+001bV000015aBwQQAU,The Source,27509315,The Source,exact,,,https://www.nasdaq.com/press-release/bce-reports-2024-q4-and-full-year-results-announces-2025-financial-targets-2025-02-06,Y,200M-500M,1595,Y,Clay description: The Source transitioned to Best Buy Express (Bell/Best Buy Canada partnership),"Revenue: group only: BCE Inc.; source https://www.nasdaq.com/press-release/bce-reports-2024-q4-and-full-year-results-announces-2025-financial-targets-2025-02-06; Status: renamed: true, year 2024"
+001bV000015aBwtQAE,Evonik Foams,,,none,,,,N,,,N,,
+001bV000015aBxZQAU,DISH,16275323,DISH TV,close,14.293,2024,https://sec.gov/Archives/edgar/data/1001082/000155837025002818/dish-20241231x10k.htm,N,10B-100B,12570,Y,"Clay answer: Status: merged: true, year 2023 (into EchoStar)","Revenue 14.293 USD bn FY2024; source https://sec.gov/Archives/edgar/data/1001082/000155837025002818/dish-20241231x10k.htm; Status: merged: true, year 2023 (into EchoStar)"
+001bV000018yJ5lQAE,SFR,,,none,,,,N,,,N,,
+001bV000017Gd87QAC,BlueScope North America,65289632,BlueScope North America,exact,,,,N,1B-10B,22,N,,"enrichment requested, result not yet read"
+001bV000015aBhDQAU,Carnival Cruise Line,11310875,Carnival Cruise Line,exact,,2025,https://www.sec.gov/Archives/edgar/data/1125259/000112525926000019/a2025carnivalplcannualrepo.pdf,Y,1B-10B,27305,N,,group only: Carnival Corporation & plc 26.6 bn FY2025; source https://www.sec.gov/Archives/edgar/data/1125259/000112525926000019/a2025carnivalplcannualrepo.pdf; Status: defunct: false
+001bV000018yJ4nQAE,Peapod,26401369,Peapod,exact,,,,N,25M-75M,467,Y,Clay description: Peapod brand has discontinued operations in the U.S.; size bucket 1,"not enriched (garbage, skipped to save credits)"
+001bV000018yJ4OQAU,ABF Sugar,48184646,ABF Sugar,exact,2.71,2025,https://www.abf.co.uk/content/dam/abf/corporate/Documents/investors/results-and-presentations/2025/abf-annual-results-2025-announcement.pdf,N,1B-10B,188,N,,Revenue 2.71 USD bn FY2025 (Sugar segment GBP 2.054bn); source https://www.abf.co.uk/content/dam/abf/corporate/Documents/investors/results-and-presentations/2025/abf-annual-results-2025-announcement.pdf; Status: active subsidiary of ABF
+001bV000017Gd8cQAC,RESONAC - Graphite Business Unit,17583,RESONAC - Graphite Business Unit,exact,,2025,https://www.resonac.com/sites/default/files/2026-02/e_tanshin2025q4.pdf,Y,10B-100B,300,N,,group only: Resonac Holdings Corporation ~9.0 bn FY2025; source https://www.resonac.com/sites/default/files/2026-02/e_tanshin2025q4.pdf; Status: active business unit
+001bV000015aRBNQA2,Holcim US,,,none,,,,N,,,N,,
+001bV000017G5qUQAS,Rhenus Automotive,27404271,Rhenus Automotive,exact,,2025,https://www.rhenus.group/about-rhenus/,Y,1B-10B,634,N,,group only: Rhenus Group ~8.9 bn FY2025; source https://www.rhenus.group/about-rhenus/; Status: operating
+001bV000017G5qeQAC,Nippon Paper Industries USA,,"Nippon Paper Industries Co., Ltd. (parent only)",none,,,,N,,,N,,
+001bV000017G5qzQAC,DAF Trucks NV,17380315,DAF Trucks NV,exact,,2024,https://daf.com/en/news-and-media/news-articles/global/2025/28-01-2025-paccar-achieves-strong-annual-revenues-and-net-income,Y,10B-100B,6201,N,,Revenue: group only: PACCAR Inc.; FY2024; 33.66 USD bn; source https://daf.com/en/news-and-media/news-articles/global/2025/28-01-2025-paccar-achieves-strong-annual-revenues-and-net-income; defunct: false
+001bV000015ZwEsQAK,Nutreco,20144940,Nutreco,exact,9.2,2024,https://www.seafoodsource.com/news/business-finance/skretting-names-maarten-bijl-ceo-effective-september-1,N,1B-10B,4120,N,,"Revenue: 9.2 USD bn; FY2024; source https://www.seafoodsource.com/news/business-finance/skretting-names-maarten-bijl-ceo-effective-september-1; Status: sold: true, year 2015"
+001bV000017G5rQQAS,Group Micarna,19708655,Group Micarna,exact,,2025,https://report.migros.ch/2025/app/uploads/Annual_report_2025.pdf,Y,500M-1B,1007,N,,group only: Migros Group 38.5 bn FY2025; source https://report.migros.ch/2025/app/uploads/Annual_report_2025.pdf; Status: active
+001bV000018yJ3nQAE,Pacific Power,19144763,Pacific Power,exact,,,,N,1B-10B,269,N,,"enrichment requested, result not yet read"
+001bV000017G5rkQAC,The Lubrizol Corporation,39991346,The Lubrizol Corporation,exact,6.4,2024,https://globaldata.com/company-profile/the-lubrizol-corp/,N,1B-10B,7175,N,,"Revenue: 6.4 USD bn; FY2024; source https://globaldata.com/company-profile/the-lubrizol-corp/; Status: sold: true, year 2011 (source https://www.sec.gov/Archives/edgar/data/60751/000119312511252893/d233171dex991.htm)"
+001bV000018yJ3CQAU,Zygo,15411651,Zygo,exact,,2025,https://investors.ametek.com/news-releases/news-release-details/ametek-announces-record-fourth-quarter-and-full-year-results-6,Y,200M-500M,522,N,,"group only: AMETEK, Inc. 7.4 bn FY2025; source https://investors.ametek.com/news-releases/news-release-details/ametek-announces-record-fourth-quarter-and-full-year-results-6; Status: sold/acquired by AMETEK 2014 (still operating)"
+001bV000018yJ2zQAE,Fiat Professional France,30260897,Fiat Professional,close,,2025,https://www.stellantis.com/content/dam/stellantis-corporate/investors/financial-reports/Stellantis-NV-20251231-Annual-Report.pdf,Y,1B-10B,1545,N,,group only: Stellantis N.V. ~173.5 bn FY2025; source https://www.stellantis.com/content/dam/stellantis-corporate/investors/financial-reports/Stellantis-NV-20251231-Annual-Report.pdf; Status: active Stellantis brand
+001bV000017GdCCQA0,Silgan Dispensing,35697723,Silgan Dispensing,exact,2.7,2025,https://s29.q4cdn.com/241493639/files/doc_downloads/proxy_information/2026/2025-Annual-Report-Web_BMK.pdf,N,1B-10B,3215,N,,Revenue 2.7 USD bn FY2025 (Silgan Dispensing and Specialty Closures segment); source https://s29.q4cdn.com/241493639/files/doc_downloads/proxy_information/2026/2025-Annual-Report-Web_BMK.pdf; Status: active
+001bV000018xo23QAA,Syngenta Proteo de Cultivos Ltda.,,,none,,,,N,,,N,,
+001bV000018yOx3QAE,Royal Canin Japon,,,none,,,,N,,,N,,
+001bV000018xo0yQAA,Matthews Marking Systems,929059,Matthews Marking Systems,exact,,,,N,500M-1B,146,N,,ENRICHMENT FAILED: Clay returned a prompt-audit text instead of a revenue answer (no revenue data)
+001bV000015aO8wQAE,Reebok,4776673,Reebok,exact,0.302,2024,"https://us.fashionnetwork.com/news/Reebok-international-sees-revenue-and-profits-rising-in-2024,1772799.html",N,500M-1B,4078,N,,"Revenue 0.302 USD bn FY2024; source https://us.fashionnetwork.com/news/Reebok-international-sees-revenue-and-profits-rising-in-2024,1772799.html; Status: sold 2022 to Authentic Brands Group (from adidas)"
+001bV000018y5r4QAA,Walmart Canada,6642403,Walmart Canada,exact,,2025,https://stock.walmart.com/_assets/_81906fd8150d99dd80e92168ae1aff5d/walmart/db/950/9949/annual_report/Walmart+2025+Annual+Report.pdf,Y,1B-10B,19614,N,,group only: Walmart Inc. 681.0 bn FY2025; source https://stock.walmart.com/_assets/_81906fd8150d99dd80e92168ae1aff5d/walmart/db/950/9949/annual_report/Walmart+2025+Annual+Report.pdf; Status: active
+001bV000018yJ94QAE,INEOS Koln,12564100,INEOS in Köln,close,,,,N,500M-1B,315,N,,ENRICHMENT FAILED: Clay returned a prompt-audit text instead of a revenue answer (no revenue data)
+001bV000015aKBeQAM,Fiat Chrysler Automobiles,31539676,FCA Fiat Chrysler Automobiles,exact,,,,N,10B-100B,47575,Y,"Clay description: FCA Group is now Stellantis (merged with PSA, 2021)","not enriched (garbage, skipped to save credits)"
+001bV000015aKBoQAM,ADUSA Distribution and Transportation,25837837,ADUSA Distribution,close,,,,N,1B-10B,1979,N,,ENRICHMENT FAILED: Clay returned a prompt-audit text instead of a revenue answer (no revenue data)
+001bV000015aNujQAE,Sobeys,7757667,Sobeys,exact,,2025,https://companiesmarketcap.com/empire-company/revenue/,Y,1B-10B,17881,N,,group only: Empire Company Limited 23.01 bn FY2025; source https://companiesmarketcap.com/empire-company/revenue/; Status: operating subsidiary of Empire
+001bV000017FitFQAS,Cognizant Life Sciences Manufacturing,33307721,Cognizant Life Sciences Manufacturing,exact,,2025,https://www.sec.gov/Archives/edgar/data/1058290/000105829026000008/ctsh-20251231.htm,Y,500M-1B,709,N,,group only: Cognizant Technology Solutions 21.108 bn FY2025; source https://www.sec.gov/Archives/edgar/data/1058290/000105829026000008/ctsh-20251231.htm
+001bV000015aNv8QAE,United States Steel,,,none,,,,N,,,N,,
+001bV000015aNvHQAU,Sears Home Services,25608652,Sears Home Services,exact,,,,N,500M-1B,1892,N,,ENRICHMENT FAILED: Clay returned a prompt-audit text instead of a revenue answer (no revenue data)
+001bV000015aRBFQA2,Ricoh UK,101091,Ricoh UK,exact,,2026,https://www.ricoh.com/IR/library/financial-results/fy2025/q4-report,Y,200M-500M,1803,N,,group only: Ricoh Group 16.4 bn FY2026 (FY ended Mar 2026); source https://www.ricoh.com/IR/library/financial-results/fy2025/q4-report; Status: active
+001bV000015aBwRQAU,ALLDATA,26319061,ALLDATA,exact,,2026,https://about.autozone.com/news-releases/news-release-details/autozone-4th-quarter-total-company-same-store-sales-increase-15,Y,200M-500M,647,N,,group only: AutoZone 20.3 bn FY2026; source https://about.autozone.com/news-releases/news-release-details/autozone-4th-quarter-total-company-same-store-sales-increase-15; Status: active AutoZone brand
+001bV000018y8zCQAQ,Faurecia Germany,,,none,,,,N,,,N,,
+001bV000018y8z5QAA,Centrica Business Solutions,22360262,Centrica Business Solutions,exact,,,,N,1B-10B,276,N,,ENRICHMENT FAILED: Clay returned a prompt-audit text instead of a revenue answer (no revenue data)
+001bV000015a9Z9QAI,Bridgestone,24200801,Bridgestone Americas,close,,2025,https://companiesmarketcap.com/bridgestone/revenue/,Y,10B-100B,19883,N,,group only: Bridgestone Corporation 29.61 bn FY2025; source https://companiesmarketcap.com/bridgestone/revenue/; Status: active subsidiary
+001bV000015aNvjQAE,Sleepy's,382182,"Sleepy's, The Mattress Professionals",close,1.0,2015,https://libn.com/2015/11/30/mattress-firm-says-it-will-buy-sleepys-for-780m/,N,200M-500M,643,Y,Clay answer: Status: defunct: true - sold to Mattress Firm 2016 (brand folded into Mattress Firm),Revenue ~1.0 USD bn FY2015 (last standalone figure); source https://libn.com/2015/11/30/mattress-firm-says-it-will-buy-sleepys-for-780m/; Status: defunct: true - sold to Mattress Firm 2016 (brand folded into Mattress Firm)
+001bV000015aRBHQA2,Frito-Lay,33370534,Frito-Lay,exact,24.755,2024,https://www.sec.gov/Archives/edgar/data/77476/000130817925000292/pep4354281-ars.pdf,N,1B-10B,16858,N,,Revenue 24.755 USD bn FY2024 (Frito-Lay North America division); source https://www.sec.gov/Archives/edgar/data/77476/000130817925000292/pep4354281-ars.pdf
+001bV000015aNwUQAU,Bunzl Distribution NA,36554584,Bunzl Distribution NA,exact,8.48,2025,https://www.bunzl.com/media/4kllq4hy/news-release-fy25-results.pdf,N,10B-100B,2012,N,,"Revenue ~8.48 USD bn FY2025 (Bunzl North America business area, GBP 6.28bn); source https://www.bunzl.com/media/4kllq4hy/news-release-fy25-results.pdf"
+001bV00001Cc4rBQAR,Thermo Fisher Scientific - EMEA,,,none,,,,N,,,N,,
+001bV000017Gd84QAC,Pon Equipment and Pon Power BV,25010443,Pon Equipment and Pon Power BV,exact,,,,N,1B-10B,88,Y,Clay description: transitioned into Zeppelin Holding Netherlands on 3 Nov 2025 (sold),"not enriched (garbage, skipped to save credits)"
+001bV000015aBgeQAE,Firmenich,,,none,,,,N,,,N,,
+001bV000015aBgzQAE,Roundy's Supermarkets,,,none,,,,N,,,N,,
+001bV000015aBhEQAU,Premier Nutrition,35638096,Premier Nutrition: The Good Energy People,close,,2025,https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5,Y,75M-200M,327,N,,group only: BellRing Brands 2.3166 bn FY2025; source https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5
+001bV000018yJ4oQAE,Pep Boys,6661363,Pep Boys,exact,,2025,https://www.ielp.com/financial-information/annual-reports,Y,1B-10B,5521,N,,group only: Icahn Enterprises L.P. 9.66 bn FY2025; source https://www.ielp.com/financial-information/annual-reports
+001bV000015aBhSQAU,"TTI, Inc. - Europe",2255919,"TTI, Inc. - Europe",exact,,2025,https://www.berkshirehathaway.com/2025ar/2025ar.pdf,Y,200M-500M,572,N,,group only: Berkshire Hathaway Inc. 371.4 bn FY2025; source https://www.berkshirehathaway.com/2025ar/2025ar.pdf
+001bV000017Gd8MQAS,CFAO Healthcare,,CFAO (group only),none,,,,N,,,N,,
+001bV000018xv9qQAA,Maxxis International–USA,23626305,Maxxis International,close,,2025,https://www.cst.com.tw/en/upload/year_report/2605061454120000001.pdf,Y,1B-10B,967,N,,group only: Cheng Shin Rubber Ind. Co. 2.8 bn FY2025; source https://www.cst.com.tw/en/upload/year_report/2605061454120000001.pdf
+001bV000017Gd8rQAC,"SA Photonics, a CACI Company",7993108,"SA Photonics, a CACI Company",exact,,,,N,1B-10B,66,N,,"enrichment requested, result not yet read"
+001bV000015aNyRQAU,Suave Brands,,,none,,,,N,,,N,,
+001bV000017G5qxQAC,JCB Maquinaria,36028845,JCB Maquinaria,exact,,,,N,1B-10B,18,N,,"enrichment requested, result not yet read"
+001bV000015aFn0QAE,ComEd,4840111,ComEd,exact,8.1,2024,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000078/exc-20241231ars.pdf,N,1B-10B,5046,N,,Revenue 8.1 USD bn FY2024; source https://www.sec.gov/Archives/edgar/data/1109357/000110935725000078/exc-20241231ars.pdf
+001bV000018xv8UQAQ,PiSA USA,28711274,PiSA USA,exact,,,https://www.zoominfo.com/c/pisa-pharmaceuticals/372732353,Y,10B-100B,5,N,,"group only: PiSA Farmaceutica ~6.8 bn (FY not disclosed, estimate); source https://www.zoominfo.com/c/pisa-pharmaceuticals/372732353"
+001bV000018yJ47QAE,Dr August Oetker Nahrungsmittel,,,none,,,,N,,,N,,
+001bV000018yJ3wQAE,Solidigm,,,none,,,,N,,,N,,
+001bV000017G5rbQAC,ALPS ALPINE Europe,35719900,ALPS ALPINE Europe,exact,1.1,2025,https://www.validatis.de/unternehmen/alps-alpine-europe-gmbh-vormals-alps-electric-europe-gmbh-83b12f94-e617-4f17-b897-79a98254ece4/,N,1B-10B,208,N,,"Revenue 1.1 USD bn FY2025 (ALPS ALPINE EUROPE GmbH, EUR 1.01bn; formerly ALPS ELECTRIC EUROPE GmbH); source https://www.validatis.de/unternehmen/alps-alpine-europe-gmbh-vormals-alps-electric-europe-gmbh-83b12f94-e617-4f17-b897-79a98254ece4/"
+001bV000018yJ3bQAE,KEMET,,,none,,,,N,,,N,,
+001bV000017G5rpQAC,POMONA,,,none,,,,N,,,N,,
+001bV000015ZwFKQA0,Anixter International,31304733,Wesco Anixter,close,,,,N,1B-10B,3426,Y,"Clay: now Wesco Anixter, a division of Wesco (acquired 2020); renamed","not enriched (garbage, skipped to save credits)"
+001bV000018yJ2kQAE,Arvato,15909455,Arvato,exact,,2024,https://www.bertelsmann.com/en/news-and-media/videos/2024-financial-year.jsp,Y,1B-10B,13337,N,,group only: Bertelsmann SE & Co. KGaA 20.6 bn FY2024; source https://www.bertelsmann.com/en/news-and-media/videos/2024-financial-year.jsp
+001bV000017GdCGQA0,Netze BW GmbH,5844825,Netze BW GmbH,exact,5.7,2024,https://handelsregister.ai/de/organizations/stuttgart/bau-von-versorgungseinrichtungen-fuer-elektrizitaet-und-telekommunikation/netze-bw-gmbh-6361819d3c1778f7c23d6fd274f5aa6a,N,1B-10B,2444,N,,Revenue 5.7 USD bn FY2024; source https://handelsregister.ai/de/organizations/stuttgart/bau-von-versorgungseinrichtungen-fuer-elektrizitaet-und-telekommunikation/netze-bw-gmbh-6361819d3c1778f7c23d6fd274f5aa6a
+001bV000018xo1gQAA,Swift Transportation,39726307,Swift Transportation,exact,,2025,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001492691/4f7d7b93-0405-4130-b9a1-9212b90117cf.html,Y,1B-10B,11165,Y,"Clay answer: Status: merged: true, year 2017 (Knight-Swift merger)","group only: Knight-Swift Transportation Holdings 7.47 bn FY2025; source https://d18rn0p25nwr6d.cloudfront.net/CIK-0001492691/4f7d7b93-0405-4130-b9a1-9212b90117cf.html; Status: merged: true, year 2017 (Knight-Swift merger)"
+001bV000018yOwuQAE,Brenntag UK & Ireland,,,none,,,,N,,,N,,
+001bV000018xo1XQAQ,Simplot Foods,,,none,,,,N,,,N,,
+001bV000015aRBUQA2,Beacon,12118391,Beacon Mobility,close,,,https://gobeacon.com/about-us/investor-relations/,N,1B-10B,400,N,,No public standalone revenue (financials only for noteholders); source https://gobeacon.com/about-us/investor-relations/; Status: operating
+001bV000015aRBXQA2,Al Khayyat Investments (AKI),805171,Al Khayyat Investments (AKI),exact,1.0,2026,https://rocketreach.co/al-khayyat-investments-aki-profile_b5cb1cc6f42e1418,N,1B-10B,3701,N,,Revenue 1.0 USD bn FY2026; source https://rocketreach.co/al-khayyat-investments-aki-profile_b5cb1cc6f42e1418 (low-quality source)
+001bV000018xo0mQAA,KIND,185384,KIND,exact,1.5,2020,https://www.nosh.com/news/2020/mars-acquires-kind/,N,25M-75M,739,N,,Revenue 1.5 USD bn FY2020; source https://www.nosh.com/news/2020/mars-acquires-kind/; Status: acquired by Mars 2020 (brand continues)
+001bV000018y5r2QAA,Amazon UAE,,only 'Amazon UAE Best Deals' (unrelated deals page),none,,,,N,,,N,,
+001bV000015YHvJQAW,7-Eleven,34296112,7-Eleven,exact,,,,N,10B-100B,59850,N,,"enrichment requested, result not yet read"
+001bV000018yJ8eQAE,Jewel-Osco,7991763,Jewel-Osco,exact,,,,N,1B-10B,11588,N,,"enrichment requested, result not yet read"
+001bV000017FisRQAS,INEOS Aromatics,414493,INEOS Aromatics,exact,0.15,2025,https://www.pappers.be/nl/company/ineos-aromatics-belgium-0404137533,N,1B-10B,258,N,,"Revenue 0.15 USD bn FY2025 (INEOS Aromatics Belgium entity only, EUR 142m; no worldwide figure); source https://www.pappers.be/nl/company/ineos-aromatics-belgium-0404137533"
+001bV000018yJ8ZQAU,Shoppers Drug Mart,4823740,Shoppers Drug Mart,exact,13.6,2025,https://dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/investor-relations-reports/annual/2025/LCL_2025%20Annual%20Report.pdf,N,10B-100B,33525,N,,Revenue ~13.6 USD bn FY2025 (Loblaw Drug Retail segment CAD 18.669bn); source https://dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/investor-relations-reports/annual/2025/LCL_2025%20Annual%20Report.pdf; Status: acquired by Loblaw 2014
+001bV000018yJ8BQAU,Nutricia,21732742,Nutricia,exact,,2025,https://www.danone.com/newsroom/press-releases/full-year-results-2025.html,Y,500M-1B,2473,N,,group only: Danone ~29.5 bn FY2025 (Nutricia not disclosed separately); source https://www.danone.com/newsroom/press-releases/full-year-results-2025.html
+001bV000017Fit6QAC,Heidelberg Materials Deutschland,61273340,Heidelberg Materials Deutschland,exact,,2025,https://www.heidelbergmaterials.com/en/pr-2026-02-25,Y,1B-10B,159,N,,group only: Heidelberg Materials Group ~24.3 bn FY2025; source https://www.heidelbergmaterials.com/en/pr-2026-02-25; Status: parent renamed from HeidelbergCement 2022
+001bV000018y8zSQAQ,Decathlon France,23745096,DECATHLON FRANCE,exact,5.1,2024,"https://ww.fashionnetwork.com/news/Decathlon-sales-stall-in-france-in-2024-despite-olympics-but-grow-internationally,1716517.html",N,1B-10B,26663,N,,"Revenue 5.1 USD bn FY2024 (Decathlon France, EUR 4.73bn); source https://ww.fashionnetwork.com/news/Decathlon-sales-stall-in-france-in-2024-despite-olympics-but-grow-internationally,1716517.html; Status: active"
+001bV000015b3gPQAQ,Leidos UK and Europe,,Leidos (group only),none,,,,N,,,N,,
+001bV000018y8z4QAA,Mylan,,no entity on domain,none,,,,N,,,Y,Not from Clay: Mylan merged with Upjohn into Viatris (Nov 2020); no live Clay entity on mylan.com,
+001bV000018y8ysQAA,Bobbi Brown,538213,Bobbi Brown Cosmetics,close,,2026,https://www.sec.gov/Archives/edgar/data/1001250/000100125026000038/elq4fy2026exhibit991.htm,Y,500M-1B,1587,N,,group only: The Estee Lauder Companies 15.0 bn FY2026; source https://www.sec.gov/Archives/edgar/data/1001250/000100125026000038/elq4fy2026exhibit991.htm; Status: brand acquired by Estee Lauder 1995
+001bV000018y8ypQAA,Alcatel-Lucent,,only Alcatel-Lucent Motive / Thomson CSF legacy pages,none,,,,N,,,Y,Not from Clay: Alcatel-Lucent acquired by Nokia (2016); Clay only has legacy pages on this domain,
+001bV000018yJ5sQAE,Entergy Louisiana,,,none,,,,N,,,N,,
+001bV000018yJ5jQAE,Auchan France,,only store pages (e.g. Auchan Bagnolet),none,,,,N,,,N,,
+001bV000015aNwHQAU,Yazaki Europe,,only country offices (Belgium/Paris/Turkey etc.),none,,,,N,,,N,,
+001bV000017Gd7uQAC,Transdev Île-de-France,16177036,Transdev Île-de-France,exact,,,,N,1B-10B,649,N,,"enrichment requested, result not yet read"
+001bV000018yJ53QAE,NTT West Japan,2579378,NTT West,exact,,,,N,500M-1B,195,N,,"enrichment requested, result not yet read"
+001bV000015aBgTQAU,"University of Tennessee, Knoxville",34350821,"University of Tennessee, Knoxville",exact,3.281,2024,https://chancellor.utk.edu/wp-content/uploads/2025/05/PB-Campus-Advisory-Board-050225_FINAL.pdf,N,1B-10B,10012,N,,"Revenue 3.281 USD bn FY2024; source https://chancellor.utk.edu/wp-content/uploads/2025/05/PB-Campus-Advisory-Board-050225_FINAL.pdf; Status: active (university, not a company)"
+001bV000015aRBLQA2,Lipton,,,none,,,,N,,,N,,
+001bV000018yJ4pQAE,Quaker Oats,,,none,,,,N,,,N,,
+001bV000015aNxMQAU,Waitrose & Partners,,,none,,,,N,,,N,,
+001bV000015cKf6QAE,Suzano Packaging,,,none,,,,N,,,N,,
+001bV000018xv9hQAA,Bouygues Telecom,5904953,Bouygues Telecom,exact,8.8,2025,https://www.corporate.bouyguestelecom.fr/nous-connaitre-2/chiffres-cles/,N,1B-10B,11846,N,,Revenue 8.8 USD bn FY2025 (EUR 8.098bn); source https://www.corporate.bouyguestelecom.fr/nous-connaitre-2/chiffres-cles/; Status: active
+001bV000017G5qSQAS,Alabama Power Company,23831504,Alabama Power Company,exact,8.235,2025,https://annualreports.com/Click/33170,N,10B-100B,2617,N,,Revenue 8.235 USD bn FY2025; source https://annualreports.com/Click/33170; Status: operating subsidiary of Southern Company
+001bV000017G5qiQAC,Würth Industrie Service GmbH & Co. KG,42241023,Würth Industrie Service GmbH & Co. KG,exact,,,,N,1B-10B,815,N,,"enrichment requested, result not yet read"
+001bV000018xv8zQAA,Continental Industry,19330007,Continental Industry,exact,6.5,2025,https://www.continental.com/en/press/press-releases/20260304-fiscal-year-2025/,N,10B-100B,144,N,,"Revenue 6.5 USD bn FY2025 (ContiTech, EUR 6.0bn); source https://www.continental.com/en/press/press-releases/20260304-fiscal-year-2025/; Status: planned sale by Continental (2025)"
+001bV000018xv8sQAA,LIBERTY Steel Group,5299437,LIBERTY Steel Group,exact,,,https://www.gfgalliance.com/about/,Y,1B-10B,2274,N,,group only: GFG Alliance ~6.0 bn (FY not stated); source https://www.gfgalliance.com/about/; Status: active
+001bV000017G5rJQAS,Tata Steel Nederland,51153939,Tata Steel Nederland,exact,,,,N,10B-100B,4648,N,,"enrichment requested, result not yet read"
+001bV000018yJ45QAE,Enel Green Power,34220813,Enel Green Power,exact,,2024,https://www.enel.com/content/dam/enel-common/press/en/2025-march/Enel%20results%20FY%202024ENG.pdf,Y,1B-10B,5601,N,,group only: Enel S.p.A. 85.4 bn FY2024; source https://www.enel.com/content/dam/enel-common/press/en/2025-march/Enel%20results%20FY%202024ENG.pdf; Status: integrated into Enel 2016 (name continues as platform)
+001bV000017G5rXQAS,Nitto Americas,16479334,Nitto Americas,exact,,,,N,1B-10B,498,N,,"enrichment requested, result not yet read"
+001bV000018yJ3aQAE,Clinique,25410484,Clinique,exact,,2025,https://businesswire.com/news/home/20250820075434/en/,Y,1B-10B,11257,N,,group only: The Estee Lauder Companies 14.326 bn FY2025; source https://businesswire.com/news/home/20250820075434/en/; Status: active brand
+001bV000015aO1LQAU,BayWa r.e.,69359295,BayWa r.e.,exact,,,,N,10B-100B,1802,N,,"enrichment requested, result not yet read"
+001bV000018yJ2sQAE,EE,5994246,EE,exact,,,,N,1B-10B,11378,N,,"enrichment requested, result not yet read"
+001bV000018yJ2lQAE,NNR Global Logistics,3484775,NNR Global Logistics,exact,,,,N,1B-10B,1238,N,,"enrichment requested, result not yet read"
+001bV000015aNzDQAU,Coyote Logistics,37262300,Coyote Logistics,exact,,,,N,500M-1B,1195,Y,Clay description: Coyote Logistics is now part of RXO (acquired from UPS 2024),"not enriched (garbage, skipped to save credits)"
+001bV000018yOwvQAE,"GE Appliances, a Haier company",2220034,"GE Appliances, a Haier company",exact,,2024,https://smart-home.haier.com/media/l5tdgfto/haier-smart-home-fy-2024-annual-report.pdf,Y,1B-10B,5719,N,,group only: Haier Smart Home ~39.8 bn FY2024; source https://smart-home.haier.com/media/l5tdgfto/haier-smart-home-fy-2024-annual-report.pdf; Status: sold by GE to Haier 2016 (active)
+001bV000018xo1TQAQ,Kaltex,17419016,Grupo Kaltex,close,,,,N,1B-10B,976,N,,"enrichment requested, result not yet read"
+001bV000017GdCzQAK,"Proterial America, Ltd.",24093478,"Proterial America, Ltd.",exact,,,,N,1B-10B,217,N,,not enriched
+001bV000018yJ93QAE,The Home Depot Pro,31831089,Interline Brands,close,,,,N,500M-1B,707,N,,"enrichment requested, result not yet read"
+001bV000018yJ8uQAE,Johnson & Johnson Schaffhausen,,,none,,,,N,,,N,,
+001bV000018yJ8fQAE,Shaw's,375488,Shaw’s and Star Market,close,,2025,https://www.sec.gov/Archives/edgar/data/1646972/000164697226000028/aciq425earningsrelease.htm,Y,1B-10B,3842,N,,group only: Albertsons Companies 83.2 bn FY2025; source https://www.sec.gov/Archives/edgar/data/1646972/000164697226000028/aciq425earningsrelease.htm; Status: active banner
+001bV000018yJ8XQAU,No Frills,25069624,No Frills,exact,,,,N,1B-10B,6154,N,,"enrichment requested, result not yet read"
+001bV000017FithQAC,SEAT S.A.,12493384,SEAT S.A.,exact,17.1,2025,https://www.seat-cupra-mediacenter.com/content/dam/seat-media-center/homepage/anual-report/annual-report-2025.pdf,N,10B-100B,8112,N,,Revenue ~17.1 USD bn FY2025 (EUR 15.115bn); source https://www.seat-cupra-mediacenter.com/content/dam/seat-media-center/homepage/anual-report/annual-report-2025.pdf; Status: active (VW Group)
+001bV000018y8z2QAA,Argos,,,none,,,,N,,,N,,
+001bV000015aBxRQAU,Teva Pharmaceuticals - Netherlands,,,none,,,,N,,,N,,
+001bV000018yJ5tQAE,Entergy New Orleans,,,none,,,,N,,,N,,
+001bV000015aRBJQA2,ofi Vietnam,47389,ofi Vietnam,exact,,2024,https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2024/olam_annual_report_2024.pdf,Y,500M-1B,399,N,,group only: Olam Group Limited ~41.8 bn FY2024; source https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2024/olam_annual_report_2024.pdf; Status: active
+001bV000017Gd7wQAC,SPIE Nucléaire,39047971,SPIE Nucléaire,exact,,,,N,1B-10B,1287,N,,"enrichment requested, result not yet read"
+001bV000015aNwoQAE,Red Bull NA,,,none,,,,N,,,N,,
+001bV000015aBggQAE,Chicago Athletic Association,17531083,Chicago Athletic Association,exact,,,,N,75M-200M,67,N,,not enriched
+001bV000015aBh4QAE,Nash Finch,,,none,,,,N,,,Y,"Not from Clay: Nash Finch merged with Spartan Stores (2013), now SpartanNash; no Clay entity on domain",
+001bV000015aBhGQAU,Post Foods,,,none,,,,N,,,N,,
+001bV000018yJ4WQAU,Tata Steel Europe,,"only legacy pages (Corus, Hoogovens)",none,,,,N,,,N,,
+001bV000015aNxOQAU,Air Liquide USA,,,none,,,,N,,,N,,
+001bV000015aNxWQAU,Volvo Construction Equipment,34202348,Volvo Construction Equipment,exact,,,,N,1B-10B,7865,N,,"enrichment requested, result not yet read"
+001bV000017Gd8dQAC,EV Battery Solutions by Cox Automotive,58538481,EV Battery Solutions by Cox Automotive,exact,,,,N,1B-10B,90,N,,"enrichment requested, result not yet read"
+001bV000017G5qWQAS,Sumitomo Rubber USA,1851726,Sumitomo Rubber USA,exact,,2024,https://www.srigroup.co.jp/english/ir/library/financial-report/2024.html,Y,1B-10B,346,N,,"group only: Sumitomo Rubber Industries (JPY 1,211.9bn) FY2024; source https://www.srigroup.co.jp/english/ir/library/financial-report/2024.html; Status: active"
+001bV000015aNycQAE,Hitachi Rail,7863114,Hitachi Rail,exact,,,,N,1B-10B,16033,N,,not enriched
+001bV000017G5r3QAC,Linamar Innovation Hub (iHub),23633078,Linamar Innovation Hub (iHub),exact,,,,N,1B-10B,35,N,,not enriched
+001bV000017G5rNQAS,Sun Chemical,6137561,Sun Chemical,exact,,,,N,10B-100B,6529,N,,not enriched
+001bV000018yJ3uQAE,Shiseido Japan,6159758,資生堂ジャパン(株) (Shiseido Japan),exact,,,,N,1M-5M,508,N,,not enriched
+001bV000017G5rlQAC,Babcock France,1227238,Babcock France,exact,,,,N,200M-500M,288,N,,not enriched
+001bV000017G5s0QAC,UNIVEG,,,none,,,,N,,,Y,Not from Clay: UNIVEG merged with Greenyard Foods and renamed Greenyard (2015); domain is greenyard.group,
+001bV000018yJ2iQAE,Zodiac Aerospace,23905282,Zodiac Aerospace,exact,,,,N,1B-10B,3969,Y,"Clay description: Zodiac Aerospace is a Safran company since Feb 2018 (acquired, business absorbed into Safran)","not enriched (garbage, skipped to save credits)"
+001bV000017GdCIQA0,Hunter Douglas Architectural DACH,10754259,Hunter Douglas Architectural DACH,exact,,,,N,1B-10B,2,N,,not enriched
+001bV000015aNzaQAE,Hunter Douglas Europe,1836821,Hunter Douglas Europe,exact,,,,N,10B-100B,1797,N,,not enriched
+001bV000018yOwsQAE,Castel Afrique,98989,Castel Africa,close,,,,N,1B-10B,611,N,,not enriched
+001bV000018xo0tQAA,Eberspaecher Vecture,,,none,,,,N,,,N,,
+001bV000015aKBjQAM,ALDI USA,1735939,ALDI USA,exact,,,,N,10B-100B,26124,N,,not enriched
+001bV000017FisLQAS,Eni Energies et Services,29243723,Eni Energies et Services,exact,,,,N,10B-100B,1516,N,,not enriched
+001bV000018yJ8kQAE,TD SYNNEX North America,55885033,TD SYNNEX North America,exact,,,,N,1B-10B,13458,N,,not enriched
+001bV000017FisOQAS,Saint-Gobain North America,1911454,Saint-Gobain North America,exact,,,,N,10B-100B,6002,N,,not enriched
+001bV000017FisTQAS,Iberdrola Power,65653585,Iberdrola Power,exact,,,,N,1B-10B,283,N,,not enriched
+001bV000018yJ8HQAU,Toshiba Innovation,,,none,,,,N,,,N,,
+001bV000015aKChQAM,ABB USA,,,none,,,,N,,,N,,
+001bV000018yJ81QAE,JFE Steel,15246571,JFE Steel Corporation,exact,,,,N,1B-10B,477,N,,not enriched
+001bV000017Fit1QAC,JBS USA,1940784,JBS USA,exact,,,,N,1B-10B,5989,N,,not enriched
+001bV000018y904QAA,Whole Foods Market,,,none,,,,N,,,N,,
+001bV000015aNuCQAU,DB Schenker,20421612,DB Schenker,exact,,,,N,1B-10B,36792,N,,not enriched
+001bV000018y8ziQAA,British Gas,35381527,British Gas,exact,,,,N,10B-100B,10322,N,,not enriched
+001bV000018y8zYQAQ,AUDI,34655048,AUDI AG,close,,,,N,10B-100B,25276,N,,not enriched
+001bV000015aBx9QAE,Keurig Dr Pepper Emerging Brands,,,none,,,,N,,,N,,
+001bV000015aBxAQAU,Ball Aerospace,,,none,,,,N,,,Y,"Not from Clay: Ball Aerospace sold to BAE Systems (Feb 2024), now BAE Systems Space & Mission Systems",
+001bV000017Gd7MQAS,AGC Flat Glass Czech,41771226,AGC Flat Glass Czech,exact,,,,N,1B-10B,159,N,,not enriched
+001bV000018y8ybQAA,First Student,14172598,First Student,exact,,,,N,1B-10B,19544,N,,not enriched
+001bV000018yJ5qQAE,CenturyLink,,only SEAL Consulting legacy page,none,,,,N,,,Y,Not from Clay: CenturyLink rebranded as Lumen Technologies (2020),
+001bV000015aNwIQAU,Nintendo of America,2463501,Nintendo (Nintendo of America page),close,,,,N,10B-100B,7788,N,,not enriched
+001bV000017Gd7pQAC,TMK IPSCO,14140404,TMK IPSCO,exact,,,,N,1B-10B,601,Y,Clay description: TMK IPSCO is now part of Tenaris (acquired 2020),"not enriched (garbage, skipped to save credits)"
+001bV000017Gd7xQAC,Murata Power Solutions,30262473,Murata Power Solutions,exact,,,,N,500M-1B,423,N,,not enriched
+001bV000017Gd7zQAC,Plenitude,11446119,Plenitude,exact,,,,N,1B-10B,1793,N,,not enriched
+001bV000018yJ58QAE,Gatorade,,,none,,,,N,,,N,,
+001bV000015aBgOQAU,J.D. Irving,1542438,"J.D. Irving, Limited",exact,,,,N,10B-100B,2918,N,,not enriched
+001bV000015aBgVQAU,Dollar Shave Club,17710366,Dollar Shave Club,exact,,,,N,75M-200M,234,N,,not enriched
+001bV000015aBgsQAE,Honda,,,none,,,,N,,,N,,
+001bV000015aBhHQAU,Sunbelt Rentals,,"only Sunbelt sub-pages (Canada, Topp, NOLA)",none,,,,N,,,N,,
+001bV000018yJ4hQAE,Intermac Technologies,,,none,,,,N,,,Y,Not from Clay: Intermec acquired by Honeywell (2013); no live Clay entity,
+001bV000015aODOQA2,Molex,6287924,Molex,exact,,,,N,10B-100B,16047,N,,not enriched
+001bV000018xv9nQAA,Russell Athletic,446266,Russell Athletic,exact,,,,N,1B-10B,201,N,,not enriched
+001bV000018xv9gQAA,Pampers,,,none,,,,N,,,N,,
+001bV000017Gd8tQAC,The SYGMA Network,22009543,The SYGMA Network,exact,,,,N,500M-1B,1563,N,,not enriched
+001bV000018xv8gQAA,O2 (Telefónica UK),41331849,O2 (Telefónica UK),exact,,,,N,1B-10B,5352,N,,not enriched
+001bV000017G5rAQAS,Dalkia EN,15371139,Dalkia EN,exact,,,,N,500M-1B,649,N,,not enriched
+001bV000015aO0IQAU,TBC Corporation,15305700,TBC Corporation,exact,,,,N,500M-1B,1585,N,,not enriched
+001bV000018yJ3tQAE,Itochu Enex,,,none,,,,N,,,N,,
+001bV000015aG03QAE,GAF,24165442,GAF,exact,,,,N,500M-1B,3538,N,,not enriched
+001bV000015ZwFBQA0,SoCalGas,31200285,SoCalGas,exact,,,,N,1B-10B,3712,N,,not enriched
+001bV000018yJ36QAE,General Dynamics Electric Boat,17690053,General Dynamics Electric Boat,exact,,,,N,1B-10B,9877,N,,not enriched
+001bV000018yOwxQAE,Hochland - Outdoor Lifestyle,,,none,,,,N,,,N,,
+001bV000015aNzbQAE,Chiquita,10331667,Chiquita,exact,,,,N,1B-10B,2082,N,,not enriched
+001bV000017GdDBQA0,Bpost,15522920,Bpost,exact,,,,N,1B-10B,3289,N,,not enriched
+001bV000015aKBmQAM,Carrefour France,,Carrefour (group page only),none,,,,N,,,N,,
+001bV000018yJ8tQAE,Retail Business Services,12070798,Retail Business Services,exact,,,,N,,3475,N,,not enriched
+001bV000015aKC4QAM,Christian Dior,,,none,,,,N,,,N,,
+001bV000017FisPQAS,Dacia,37642495,Dacia,exact,,,,N,10B-100B,2125,N,,not enriched
+001bV000017FisfQAC,Safran Engineering Services,14759250,Safran Engineering Services,exact,,,,N,1B-10B,2218,N,,not enriched
+001bV000018yJ89QAE,Speedway,22825846,Speedway,exact,,,,N,10B-100B,19726,N,,not enriched
+001bV000018yJ7zQAE,Priceline,,Booking Holdings (parent only),none,,,,N,,,N,,
+001bV000015aNuDQAU,Panasonic,,,none,,,,N,,,N,,
+001bV000017FitAQAS,Würth Italia,25215771,Würth Italia,exact,,,,N,1B-10B,3047,N,,not enriched
+001bV000015aBw5QAE,"HGST,",23751706,"HGST, a Western Digital brand",exact,,,,N,1B-10B,3481,Y,Clay description: HGST has been acquired by Western Digital (brand absorbed),"not enriched (garbage, skipped to save credits)"
+001bV000018y8zXQAQ,Airtel India,,only Airtel Business (B2B arm),none,,,,N,,,N,,
+001bV000017FitmQAC,"Impact Biomedicines, Inc.",20901243,"Impact Biomedicines, Inc.",exact,,,,N,1B-10B,4,Y,"Clay description: wholly-owned subsidiary of Celgene (page redirects to Celgene, itself acquired by BMS 2019); 4 employees","not enriched (garbage, skipped to save credits)"
+001bV000017Gd7WQAS,ZEISS Medical Technology,25024785,ZEISS Medical Technology,exact,,,,N,1B-10B,5428,N,,not enriched
+001bV000017Gd7hQAC,Clayton Supply,36400082,Clayton Supply,exact,,,,N,500M-1B,163,N,,not enriched
+001bV000017Gd80QAC,"Praxair, Inc - a Linde Company",10786680,"Praxair, Inc - a Linde Company",exact,,,,N,10B-100B,5720,N,,not enriched
+001bV000015aNx7QAE,Luxottica,2693193,Luxottica,exact,,,,N,1B-10B,18057,N,,not enriched
+001bV000018yJ5EQAU,Sumitomo Electric Bordnetze,908961,Sumitomo Electric Bordnetze SE,exact,,,,N,10B-100B,796,N,,not enriched
+001bV000015aBgjQAE,AlphaGraphics,,,none,,,,N,,,N,,
+001bV000015aBhIQAU,Pattison Food Group,,,none,,,,N,,,N,,
+001bV000018yJ4XQAU,Ahold Nederland,,,none,,,,N,,,N,,
+001bV000018yJ4sQAE,Terremark Worldwide,,,none,,,,N,,,Y,Not from Clay: Terremark acquired by Verizon (2011) and its data-center business sold (2017); no Clay entity,
+001bV000017Gd8HQAS,The Roof Center,18079820,The Roof Center,exact,,,,N,500M-1B,70,N,,not enriched
+001bV000018xv9mQAA,Canon U.S.A.,39481282,Canon USA,close,,,,N,1B-10B,9710,N,,not enriched
+001bV000018xv9UQAQ,Tim Hortons México,33625719,Tim Hortons México,exact,,,,N,75M-200M,312,N,,not enriched
+001bV000018xv9HQAQ,Lagardère Travel Retail,19769077,Lagardère Travel Retail,exact,,,,N,1B-10B,8587,N,,not enriched
+001bV00001DhSfQQAV,Louis Dreyfus Company Brasil,,,none,,,,N,,,N,,
+001bV000018xv8cQAA,Reliance Digital,3774376,Reliance Digital,exact,,,,N,1B-10B,11218,N,,not enriched
+001bV000015ZwE1QAK,Nestlé Health Science,638290,Nestlé Health Science,exact,,,,N,1B-10B,5971,N,,not enriched
+001bV000018yJ42QAE,Oliver Peoples,40914099,Oliver Peoples,exact,,,,N,25M-75M,166,N,,not enriched
+001bV000015ZwF9QAK,Leroy Merlin,,,none,,,,N,,,N,,
+001bV000015ZwFNQA0,Windstream Intellectual Property Services,,only Broadview Networks / partner program pages,none,,,,N,,,N,,
+001bV000017GdC9QAK,Luminant,40908071,Luminant,exact,,,,N,1B-10B,1991,N,,not enriched
+001bV000015aNzcQAE,Robert Bosch,,,none,,,,N,,,N,,
+001bV000018xo1DQAQ,Manheim,,,none,,,,N,,,N,,
+001bV000017GdCxQAK,Yazaki North America,32234184,Yazaki North America,exact,,,,N,1B-10B,6436,N,,not enriched
+001bV000015aO0EQAU,Cabela's,239984,Cabela's,exact,,,,N,1B-10B,7021,N,,not enriched
+001bV000015YHumQAG,McKesson Canada,38577617,McKesson Canada,exact,,,,N,1B-10B,2253,N,,not enriched
+001bV000015YHvOQAW,Circle K,20000460,Circle K,exact,,,,N,10B-100B,49312,N,,not enriched
+001bV000018yJ87QAE,Performance Foodservice,41472390,Performance Foodservice,exact,,,,N,1B-10B,6135,N,,not enriched
+001bV000015aRBDQA2,GE Appliances,,,none,,,,N,,,N,,
+001bV000017FitBQAS,Würth Deutschland,5439885,Würth Deutschland,exact,,,,N,1B-10B,2171,N,,not enriched
+001bV000017FitHQAS,Lexus,24260937,Lexus,exact,,,,N,1B-10B,5136,N,,not enriched
+001bV000018y8zrQAA,GFG Alliance,15272468,GFG Alliance,exact,,,,N,1B-10B,1445,N,,not enriched
+001bV000015aBx1QAE,Anheuser-Busch,40309609,Anheuser-Busch,exact,,,,N,1B-10B,7149,N,,not enriched
+001bV000018y8ygQAA,Food Lion,26039247,Food Lion,exact,,,,N,1B-10B,26436,N,,not enriched
+001bV000018y8yWQAQ,Sharp Electronics Austria,4984768,Sharp Electronics Österreich,close,,,,N,10M-25M,24,N,,not enriched
+001bV000017Gd7eQAC,Georgia Power Company,6570920,Georgia Power Company,exact,,,,N,10B-100B,5627,N,,not enriched
+001bV000017Gd7iQAC,National Beef Packing Company LLC,37814510,National Beef Packing Company LLC,exact,,,,N,1B-10B,1788,N,,not enriched
+001bV000018yJ5RQAU,Nippon Express,5991796,日本通運(株) (Nippon Express),exact,,,,N,1B-10B,901,N,,not enriched
+001bV000015aBgBQAU,ALDI SÜD,,,none,,,,N,,,N,,
+001bV000018yJ4xQAE,Peugeot,36898816,Peugeot,exact,,,,N,10B-100B,9692,N,,not enriched
+001bV000018yJ4JQAU,Scottish Power,11793165,ScottishPower,exact,,,,N,1B-10B,5535,N,,not enriched
+001bV000017Gd8uQAC,50Hertz Transmission GmbH,27503827,50Hertz Transmission GmbH,exact,,,,N,1B-10B,1954,N,,not enriched
+001bV000015aNyTQAU,Asahi Beer USA,,,none,,,,N,,,N,,
+001bV000017G5rmQAC,Terapia - a SUN PHARMA Company,22801944,Terapia - a SUN PHARMA Company,exact,,,,N,200M-500M,270,N,,not enriched
+001bV000018yJ3NQAU,Vons,14621839,VONS,exact,,,,N,1B-10B,6635,N,,not enriched
+001bV000015aO7aQAE,"Alexion Pharmaceuticals, Inc.",16717959,"Alexion Pharmaceuticals, Inc.",exact,,,,N,1B-10B,5180,N,,not enriched
+001bV000018yJ2qQAE,Faurecia Interior Pilot,,,none,,,,N,,,N,,
+001bV000017GdCJQA0,San Diego Gas & Electric,41373264,San Diego Gas & Electric,exact,,,,N,1B-10B,2830,N,,not enriched
+001bV000017GdCRQA0,"Formosa Plastics Corporation, U.S.A.",8028024,"Formosa Plastics Corporation, U.S.A.",exact,,,,N,500M-1B,2513,N,,not enriched
+001bV000018xo1QQAQ,York International,,,none,,,,N,,,Y,Not from Clay: York International acquired by Johnson Controls (2005); York is now a JCI brand,
+001bV000017GdChQAK,Reemtsma Cigarettenfabriken GmbH,754598,Reemtsma Cigarettenfabriken GmbH,exact,,,,N,1B-10B,479,N,,not enriched
+001bV000015YHunQAG,RelayHealth,,,none,,,,N,,,N,,
+001bV000015aKBaQAM,Netscape,505070,Netscape Communications,exact,,,,N,500M-1B,4,Y,Clay description: acquired by AOL 1999; browser discontinued 2008; brand only used for a discount ISP; 4 employees,"not enriched (garbage, skipped to save credits)"
+001bV000015aKBvQAM,Christian Dior Couture,41838388,Christian Dior Couture,exact,,,,N,10B-100B,16398,N,,not enriched
+001bV000018yJ8iQAE,John Deere Germany,22134330,John Deere GmbH & Co. KG,close,,,,N,10M-25M,80,N,,not enriched
+001bV000015aKCAQA2,Spectrum,4679980,Spectrum,exact,,,,N,10B-100B,96082,N,,not enriched
+001bV00001Cb2eeQAB,Microsoft - Azure Silicon (SCHIE),,,none,,,,N,,,N,,
+001bV000018yJ8NQAU,Eli Lilly Holdings,26750211,Eli Lilly and Company UK & Ireland,close,,,,N,1B-10B,125,N,,not enriched
+001bV000017FisoQAC,Petroineos Ineos Lavéra,35670569,Petroineos Ineos Lavéra,exact,,,,N,1B-10B,458,N,,not enriched
+001bV000017FisrQAC,Lafarge France,642498,Lafarge France,exact,,,,N,1B-10B,1902,N,,not enriched
+001bV000018yJ7kQAE,Compass Group,,,none,,,,N,,,N,,
+001bV000018yJ7fQAE,MediaMarktSaturn Retail Group,36836284,Media-Saturn-Holding GmbH,close,,,,N,1B-10B,106,N,,not enriched
+001bV000015aNufQAE,Louis Vuitton,16058594,Louis Vuitton,exact,,,,N,1B-10B,27740,N,,not enriched
+001bV000015ZwEgQAK,FUJIFILM Business Innovation,19128763,FUJIFILM Business Innovation Corp.,exact,,,,N,500M-1B,596,N,,not enriched
+001bV000018y8zsQAA,OXXO,27881472,OXXO,exact,,,,N,1B-10B,33617,N,,not enriched
+001bV000015aBwhQAE,Otto Group,35188355,Otto Group,exact,,,,N,1B-10B,9456,N,,not enriched
+001bV000017FitkQAC,Direct Energy,12256883,Direct Energy,exact,,,,N,1B-10B,2065,N,,not enriched
+001bV000015aBxbQAE,American Honda Motor Co,24599723,"American Honda Motor Company, Inc.",exact,,,,N,1B-10B,14968,N,,not enriched
+001bV000017Gd7TQAS,Motherson SAS,52888234,Motherson SAS,exact,,,,N,1B-10B,1678,N,,not enriched
+001bV000017Gd7YQAS,Gulfstream Aerospace,14402225,Gulfstream Aerospace,exact,,,,N,10B-100B,14815,N,,not enriched
+001bV000015aNw7QAE,Beko,58359421,Beko Global,close,,,,N,1B-10B,2100,N,,not enriched
+001bV000015aO0mQAE,Beckman Coulter Life Sciences,16317587,Beckman Coulter Life Sciences,exact,,,,N,500M-1B,2391,N,,not enriched
+001bV000015aBh9QAE,Laing O'Rourke,,,none,,,,N,,,N,,
+001bV000018yJ4uQAE,The Home Depot México,536804,The Home Depot México,exact,,,,N,1B-10B,2131,N,,not enriched
+001bV000018yJ4RQAU,Telefónica Germany,73418265,Telefónica Germany,exact,,,,N,1B-10B,4083,N,,not enriched
+001bV000018yJ4IQAU,B&Q,,,none,,,,N,,,N,,
+001bV000015aNxaQAE,DRiV,73064597,DRiV,exact,,,,N,500K-1M,2318,N,,not enriched
+001bV000017Gd8fQAC,Hitachi Construction Machinery (Europe) NV (HCME),39880421,Hitachi Construction Machinery (Europe) NV (HCME),exact,,,,N,200M-500M,429,N,,not enriched
+001bV000015aNy4QAE,Kubota Tractor Corporation (USA),,,none,,,,N,,,N,,
+001bV000018xv9TQAQ,Fred Meyer,15519661,Fred Meyer,exact,,,,N,1B-10B,11569,N,,not enriched
+001bV000018xv9RQAQ,Nippon Sanso Europe (Nippon Gases),72606344,Nippon Sanso Europe,exact,,,,N,500M-1B,2168,N,,not enriched
+001bV000017G5qbQAC,Europac Group,31935681,Europac Group,exact,,,,N,500M-1B,312,Y,Clay: Europac page now points to dssmith.com; Europac acquired by DS Smith (2019),"not enriched (garbage, skipped to save credits)"
+001bV000015ZwDzQAK,JCPenney,29162607,JCPenney,exact,,,,N,1B-10B,35023,Y,"Clay description: JCPenney is now part of Catalyst Brands (merged with SPARC Group, 2025)","not enriched (garbage, skipped to save credits)"
+001bV000015ZwE6QAK,Southeastern Grocers,,,none,,,,N,,,N,,
+001bV000015aOEiQAM,Brake Parts,,,none,,,,N,,,N,,
+001bV000018xv8XQAQ,Vans,14409080,Vans,exact,,,,N,1B-10B,9857,N,,not enriched
+001bV000018yJ3LQAU,Parmalat,38422271,Parmalat Italia S.p.A.,close,,,,N,500M-1B,1377,N,,not enriched
+001bV000017GdCSQA0,DB Cargo,2152397,DB Cargo,exact,,,,N,1B-10B,4452,N,,not enriched
+001bV000015aNysQAE,GEA United States,,,none,,,,N,,,N,,
+001bV000017GdD3QAK,Arizona Public Service - APS,24091846,Arizona Public Service - APS,exact,,,,N,1B-10B,3155,N,,not enriched
+001bV000017GdDIQA0,Unishippers,33976047,Unishippers,exact,,,,N,500M-1B,958,N,,not enriched
+001bV000015aKBcQAM,Honda,,,none,,,,N,,,N,,
+001bV000018yJ8zQAE,Data Domain,,,none,,,,N,,,Y,"Not from Clay: Data Domain acquired by EMC (2009), EMC acquired by Dell (2016); no Clay entity",
+001bV000015aKC1QAM,Sikorsky,,"only Sikorsky sub-pages (Support Services, Global Helicopters)",none,,,,N,,,N,,
+001bV000018yJ8hQAE,SoftLayer Technologies,25447330,"SoftLayer, an IBM Company",exact,,,,N,1B-10B,415,Y,Clay description: SoftLayer is now IBM Cloud (acquired by IBM 2013),"not enriched (garbage, skipped to save credits)"
+001bV000015YHwBQAW,LyondellBasell EMEA,,LyondellBasell (parent only),none,,,,N,,,N,,
+001bV000015aFnhQAE,Siemens Medical Solutions,21159538,Siemens Healthineers,close,,,,N,10B-100B,55077,Y,Renamed: Siemens Medical Solutions is now Siemens Healthineers (matched entity on the domain),not enriched
+001bV000018yJ7jQAE,EDF Energy,1627385,EDF (UK),close,,,,N,10B-100B,8825,N,,not enriched
+001bV000015aNueQAE,Safeway,31376079,Safeway,exact,,,,N,10B-100B,49610,N,,not enriched
+001bV000015ZwEHQA0,Japan Tobacco International,874416,JTI,exact,,,,N,10B-100B,32038,N,,not enriched
+001bV000017FitNQAS,Southern California Edison (SCE),33187536,Southern California Edison (SCE),exact,,,,N,10B-100B,11847,N,,not enriched
+001bV000017FitaQAC,"Nippon Express de España, S.A.",28172599,"Nippon Express de España, S.A.",exact,,,,N,1B-10B,40,N,,not enriched
+001bV000017FitgQAC,Tokyo Electron US,2508287,Tokyo Electron US,exact,,,,N,10B-100B,2830,N,,not enriched
+001bV000015aBx2QAE,JD Sports Fashion,17809422,JD Sports Fashion,exact,,,,N,10B-100B,34795,N,,not enriched
+001bV000018y8z0QAA,Continental Tire,,,none,,,,N,,,N,,
+001bV000015aNveQAE,Calpine,24938830,Calpine,exact,,,,N,1B-10B,2241,N,,not enriched
+001bV000018yJ5vQAE,Allergan Plc,,only legacy Actavis/Forest pages ('now Allergan'),none,,,,N,,,Y,Not from Clay: Allergan plc acquired by AbbVie (May 2020); Clay only has legacy redirect pages,
+001bV000018yJ5mQAE,Tongwei Solar,,,none,,,,N,,,N,,
+001bV000017Gd7sQAC,Jumbo Amsterdam Zakelijk,,,none,,,,N,,,N,,
+001bV000018yJ4PQAU,L3 Technologies,,,none,,,,N,,,Y,Not from Clay: L3 Technologies merged with Harris into L3Harris (2019),
+001bV000017Gd8WQAS,Midea America,37920121,Midea America,exact,,,,N,10B-100B,543,N,,not enriched
+001bV000017Gd8vQAC,DKV Mobility,26191228,DKV Mobility,exact,,,,N,200M-500M,1712,N,,not enriched
+001bV000018xv92QAA,Sanderson Farms,,,none,,,,N,,,Y,Not from Clay: Sanderson Farms acquired by Cargill/Continental Grain and merged into Wayne-Sanderson Farms (2022),
+001bV000018xv8uQAA,Chevrolet,11097944,Chevrolet,exact,,,,N,1B-10B,12357,N,,not enriched
+001bV000018xv8oQAA,E-Z-Go,,,none,,,,N,,,N,,
+001bV000017G5r6QAC,YANMAR Europe,26611450,YANMAR Europe,exact,,,,N,1B-10B,221,N,,not enriched
+001bV000017G5rHQAS,Drax Group Canada,,Drax Group (parent only),none,,,,N,,,N,,
+001bV000015ZwEdQAK,Saks Fifth Avenue,,,none,,,,N,,,N,,
+001bV000017G5rZQAS,Teijin Automotive Technologies,1784950,Teijin Automotive Technologies,exact,,,,N,1B-10B,1217,N,,not enriched
+001bV000015ZwFQQA0,Cytiva,33759012,Cytiva,exact,,,,N,1B-10B,10021,N,,not enriched
+001bV000015aFnUQAU,Tiffany & Co.,14441142,Tiffany & Co.,exact,,,,N,1B-10B,10678,N,,not enriched
+001bV000015aNzJQAU,Apache Corporation,,,none,,,,N,,,N,,
+001bV000018xo1hQAA,Transgourmet Deutschland,19524510,Transgourmet Deutschland GmbH & Co. OHG,close,,,,N,10B-100B,1160,N,,not enriched
+001bV000018xo17QAA,Journeys,1973149,Journeys,exact,,,,N,10B-100B,8692,N,,not enriched
+001bV000018xo12QAA,Lancome Paris,,,none,,,,N,,,N,,
+001bV000015aKBdQAM,Honda Aircraft Company,32149030,Honda Aircraft Company,exact,,,,N,500M-1B,1156,N,,not enriched
+001bV000018yJ8wQAE,Hitachi Vantara,15878284,Hitachi Vantara,exact,,,,N,1B-10B,10415,N,,not enriched
+001bV000015YHvSQAW,"Progress Rail, A Caterpillar Company",16990530,"Progress Rail, A Caterpillar Company",exact,,,,N,1B-10B,1,N,,not enriched
+001bV000015YHvYQAW,Unilever USA,,,none,,,,N,,,N,,
+001bV000015YHwCQAW,LyondellBasell AMER,,LyondellBasell (parent only),none,,,,N,,,N,,
+001bV000018yJ7YQAU,Safran Federal Systems,54052049,Safran Federal Systems,exact,,,,N,25M-75M,174,N,,not enriched
+001bV000018y8zxQAA,Intermarché,,,none,,,,N,,,N,,
+001bV000018y8zkQAA,Devon Midstream Partners,,,none,,,,N,,,N,,
+001bV000015aO1JQAU,Yamaha Motor Corporation,12073157,"Yamaha Motor Co., Ltd.",close,,,,N,10B-100B,5255,N,,not enriched
+001bV000017Gd7lQAC,Colruyt Group Technics,65926323,Colruyt Group Technics,exact,,,,N,500M-1B,97,N,,not enriched
+001bV000015aNx6QAE,Boots UK,,,none,,,,N,,,N,,
+001bV000018yJ4cQAE,Daikin North America,2907240,Daikin U.S. Corporation,close,,,,N,1B-10B,61,N,,not enriched
+001bV000018yJ4mQAE,Overstock,31546052,Overstock,exact,,,,N,1B-10B,844,Y,"Clay description: Overstock is now a brand owned by Bed Bath & Beyond, Inc. (Overstock.com Inc renamed Beyond, Inc. 2023)","not enriched (garbage, skipped to save credits)"
+001bV000017Gd8XQAS,Daiichi Sankyo US,,,none,,,,N,,,N,,
+001bV000017Gd8wQAC,Avangrid,36096445,Avangrid,exact,,,,N,1B-10B,6658,N,,not enriched
+001bV000015aNyIQAU,Rexel USA,35784453,Rexel USA,exact,,,,N,10B-100B,3413,N,,not enriched
+001bV000018xv9AQAQ,L&T’s Hydrocarbon,,,none,,,,N,,,N,,
+001bV000015ZwEUQA0,Wieland-Werke,27656974,Wieland Group,close,,,,N,1B-10B,2407,N,,not enriched
+001bV000015ZwEEQA0,Nestlé Nespresso SA,4980044,Nestlé Nespresso SA,exact,,,,N,1B-10B,12884,N,,not enriched
+001bV000015aG06QAE,Hilti,,only Hilti Indonesia,none,,,,N,,,N,,
+001bV000017G5rUQAS,"Azteca Milling, L.P.",34061740,"Azteca Milling, L.P.",exact,,,,N,200M-500M,408,N,,not enriched
+001bV000017G5raQAC,FAYAT ENERGIE SERVICES,286926,FAYAT ENERGIE SERVICES,exact,,,,N,1B-10B,535,N,,not enriched
+001bV000017G5riQAC,Serco Space Services - Europe Careers,,Serco (group only),none,,,,N,,,N,,
+001bV000015aOE0QAM,HD Supply,15630770,HD Supply,exact,,,,N,10B-100B,11619,N,,not enriched
+001bV000017G5ryQAC,"VWR, part of Avantor",23266721,"VWR, part of Avantor",exact,,,,N,1B-10B,5820,N,,not enriched
+001bV000015aNzsQAE,Transportation Insight,,,none,,,,N,,,N,,
+001bV000018xo16QAA,Rockwellcollins,16673437,Rockwell Collins,exact,,,,N,1B-10B,7846,Y,"Not in Clay description: Rockwell Collins merged into Collins Aerospace (UTC, 2018), now RTX","not enriched (garbage, skipped to save credits)"
+001bV000018xo10QAA,TK Maxx,1865020,TK Maxx,exact,,,,N,1B-10B,9333,N,,not enriched
+001bV000015aO0JQAU,Future Electronics,31542578,Future Electronics,exact,,,,N,500M-1B,4726,N,,not enriched
+001bV000018xo0lQAA,JDH,63071056,JDH,exact,,,,N,200M-500M,328,N,,not enriched
+001bV000018yJ8SQAU,DSC,15635291,DSC from Johnson Controls,close,,,,N,1B-10B,4,N,,not enriched
+001bV000017Gd8RQAS,Flex-N-Gate,35765735,Flex-N-Gate,exact,,,,N,10B-100B,6228,N,,not enriched
+001bV000018xo1HQAQ,MovinCool,1268233,MovinCool,exact,,,,N,1B-10B,3,Y,"Clay description: MovinCool is a product brand/division of DENSO, not a separate company; 3 employees","not enriched (garbage, skipped to save credits)"
+001bV000015aNx2QAE,The Friedkin Group,39110803,The Friedkin Group,exact,,,,N,1B-10B,454,N,,not enriched
+001bV000018xv8hQAA,Reliance Metalcenter National City,,,none,,,,N,,,N,,
+001bV000015aO6EQAU,CertainTeed,35725123,CertainTeed,exact,,,,N,1B-10B,3559,N,,not enriched
+001bV000018xo13QAA,BMV - Transports et Logistique,36384204,BMV Groupe,close,,,,N,200M-500M,280,N,,not enriched
+001bV000017FisiQAC,"LG Chem America, Inc.",,,none,,,,N,,,N,,
+001bV000017FiszQAC,FCL Components Europe B.V.,,,none,,,,N,,,N,,
+001bV000018yOwwQAE,Hershey Business Systems,,,none,,,,N,,,N,,
+001bV000015aBghQAE,Student,,not searched,none,,,,N,,,Y,"Junk record: account named 'Student' on a university domain (a person/self-entry, not a company)",
+001bV000018xv9MQAQ,Ito-Yokado,,,none,,,,N,,,N,,
+001bV000017G5rOQAS,DITH,61762105,DITH,exact,,,,N,500M-1B,614,N,,not enriched
+001bV000015ZwEXQA0,UC Health,5537798,UC Health,exact,,,,N,1B-10B,6289,N,,not enriched
+001bV000018xo1CQAQ,IAC Group,1395591,IAC Group,exact,,,,N,1B-10B,6186,N,,not enriched
+001bV000015aNwXQAU,DSM,42881254,DSM,exact,,,,N,10B-100B,12020,Y,Clay description: DSM is part of dsm-firmenich since 9 May 2023; page inactive,"not enriched (garbage, skipped to save credits)"
+001bV000018yJ4iQAE,Marmot,31717828,Marmot,exact,,,,N,25M-75M,142,N,,not enriched
+001bV000018yJ4KQAU,Honda Trading,,"only regional Honda Trading subsidiaries (America, Brasil, Europe...)",none,,,,N,,,N,,
+001bV000015aO5YQAU,Momentive,27009423,Momentive,exact,,,,N,1B-10B,4416,N,,not enriched
+001bV000018yJ3QQAU,The UPS Store,1975086,The UPS Store,exact,,,,N,10B-100B,12662,N,,not enriched
+001bV000018xo1vQAA,GoTo Foods,53369630,GoTo Foods,exact,,,,N,1B-10B,20759,N,,not enriched
+001bV000017GdCnQAK,Crown Equipment Latinoamérica,10372057,Crown Equipment Latinoamérica,exact,,,,N,1B-10B,5,N,,not enriched
+001bV000017GdDHQA0,"Granite Services, Inc.",41258339,"Granite Services, Inc.",exact,,,,N,1B-10B,1202,Y,Clay description: Granite Services re-branded as FieldCore (Aug 2017); page inactive,"not enriched (garbage, skipped to save credits)"
+001bV000017Gd7rQAC,Kirkland Lake Gold (KL),41571494,Kirkland Lake Gold (KL),exact,,,,N,1B-10B,421,Y,Clay description: merged into Agnico Eagle Mines (Feb 2022),"not enriched (garbage, skipped to save credits)"
+001bV000018yJ4ZQAU,BSN medical,,,none,,,,N,,,Y,"Not from Clay: BSN medical acquired by Essity (2017), now part of Essity Health & Medical",
+001bV000018yJ4kQAE,Oldcastle,,,none,,,,N,,,N,,
+001bV000017G5qgQAC,Stinger Ghaffarian Technologies (SGT),1808431,Stinger Ghaffarian Technologies (SGT),exact,,,,N,1B-10B,571,Y,Clay description: SGT is now KBR (acquired 2018),"not enriched (garbage, skipped to save credits)"
+001bV000018yJ3sQAE,Tauber Oil Company,2083244,Tauber Oil Company,exact,,,,N,25M-75M,84,N,,not enriched
+001bV000015aRBRQA2,Shamrock Foods Company,36697149,Shamrock Foods Company,exact,,,,N,1B-10B,3639,N,,not enriched
+001bV000015aBgZQAU,Self,,not searched,none,,,,N,,,Y,"Junk record: account named 'Self' on a university domain (a person/self-entry, not a company)",
+001bV000015aBhAQAU,Indiana University,15150323,Indiana University Bloomington,close,,,,N,1B-10B,19619,N,,not enriched
+001bV000018yJ4vQAE,mdvnf.com,,,none,,,,N,,,Y,Account name is just the domain (mdvnf.com); no Clay entity; likely junk record,
+001bV000017GdDJQA0,WWEX Group,24755995,WWEX Group,exact,,,,N,500M-1B,392,N,,not enriched
+001bV000017FitUQAS,Young Oil and Gas Professionals (Calgary) LinkedIn Group,,not searched,none,,,,N,,,Y,"Junk record: a LinkedIn Group (Young Oil and Gas Professionals Calgary), not a company",
+001fn00000VWNNqAAP,Test,,,none,,,,N,,,Y,Junk record: account named Test with no domain,
+001bV000015aNyWQAU,"KONICA MINOLTA, INC",8752916,"Konica Minolta Business Solutions U.S.A., Inc.",close,,,,N,1B-10B,6963,N,,not enriched
+001bV000017G5rPQAS,Renault Trucks Africa LAPAC,,,none,,,,N,,,N,,
+001bV000018xo1eQAA,Carrix,18710358,"Carrix, Inc.",exact,,,,N,1B-10B,123,N,,not enriched
+001bV000018yOx2QAE,Recipes,,not searched,none,,,,N,,,Y,"Junk record: account named 'Recipes' (a website section), not a company",
+001bV000017GdDKQA0,"Drummond Company, Inc.",23191595,"Drummond Company, Inc.",exact,,,,N,1B-10B,693,N,,not enriched
