@@ -60,22 +60,24 @@ def fnum(x):
         return None
 
 
-UNVERIFIED = re.compile(r"not verified|inference|from memory|budget exhausted", re.I)
 rows = []
 for f in sorted(glob.glob(os.path.join(RDIR, "out_*.csv"))):
     for r in csv.DictReader(open(f)):
-        # "Do not guess": a value only counts if it has a source link and the row
-        # is not marked as inferred. Otherwise drop it.
-        unv = bool(UNVERIFIED.search(r.get("note") or ""))
-        for val, url, extra in (("revenue_usd_bn", "revenue_url", ()), ("hq_country", "country_url", ()),
-                                ("lyric_industry", "industry_url", ("lyric_sub_industry",)),
-                                ("parent_name", "parent_url", ())):
-            if unv or not (r.get(url) or "").strip().startswith("http"):
+        # "Do not guess". Revenue counts with any source link (Low = estimate site).
+        # Country, industry and parent count only with a source link AND High/Medium
+        # confidence; agents filled Low values from memory when the search budget ran out.
+        for val, url, conf, extra, need_hm in (
+                ("revenue_usd_bn", "revenue_url", "revenue_conf", (), False),
+                ("hq_country", "country_url", "country_conf", (), True),
+                ("lyric_industry", "industry_url", "industry_conf", ("lyric_sub_industry",), True),
+                ("parent_name", "parent_url", "parent_conf", ("is_unit",), True)):
+            ok = (r.get(url) or "").strip().startswith("http")
+            if need_hm and (r.get(conf) or "").strip().upper() not in ("H", "M"):
+                ok = False
+            if not ok:
                 r[val] = ""
                 for e in extra:
                     r[e] = ""
-        if unv:
-            r["is_unit"] = ""
         rows.append(r)
 
 out, C = [], Counter()
