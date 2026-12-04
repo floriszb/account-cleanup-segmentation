@@ -22,10 +22,17 @@ REV = os.environ.get("REVIEW_DIR", "/tmp/claude-0/s/669807506238/scratchpad/revi
 P = lambda *a: os.path.join(ROOT, *a)
 
 # ---- reviewer verdicts ------------------------------------------------------
+# Reviewer verdicts are keyed by the RowKey of the reviewed snapshot; map them to (Id, Field)
+# so they stay attached to the right row after the proposal files are regenerated.
+import json, re
+_map = json.load(open(P("phase2/research_raw/review_rowkey_map.json")))
 verdict = {}
 for f in glob.glob(os.path.join(REV, "out_*.csv")):
     for r in csv.DictReader(open(f)):
-        verdict[r["RowKey"]] = r
+        k = _map.get(r["RowKey"])
+        if k:
+            r["_reviewed_value"] = k[2]
+            verdict[(k[0], k[1])] = r
 
 
 def fnum(x):
@@ -104,7 +111,7 @@ def sheet(title, header, rows, widths=None, decision=True, color_by=None):
 
 
 PROP_COLS = ["RowKey", "Id", "Name", "Type", "Has open opp", "Wave", "Field", "Current value", "Proposed value",
-             "Source link", "Confidence", "Action", "Old strategy", "New strategy", "Note"]
+             "Source link", "Confidence", "Action", "Old strategy", "New strategy (all changes on this account)", "Note"]
 OUT_COLS = ["Reviewer verdict", "Reviewer reason", "Reviewer suggested value", "Auto-check"] + PROP_COLS
 W = {"Name": 30, "Field": 24, "Current value": 22, "Proposed value": 26, "Source link": 40, "Note": 60,
      "Reviewer reason": 50, "Reviewer suggested value": 22, "Auto-check": 30, "Id": 20, "RowKey": 11}
@@ -121,13 +128,15 @@ def load_props(prefix, fn):
 def to_rows(props):
     rows = []
     for r in props:
-        v = verdict.get(r["RowKey"], {})
+        v = verdict.get((r["Id"], r["Field"]), {})
         vv = v.get("Verdict", "")
+        if v and v.get("_reviewed_value") != r.get("Proposed value"):
+            vv = (vv + " (value changed since review)") if vv else vv
         if r["Field"] == "Revenue_Data_Source__c":
             vv = "follows revenue row"
         elif r["Action"] == "Needs research":
             vv = "n/a (no proposal)"
-        rows.append([vv, v.get("Reason", ""), v.get("Suggested_value", ""), autocheck(r)] + [r.get(c, "") for c in PROP_COLS])
+        rows.append([vv, v.get("Reason", ""), v.get("Suggested_value", ""), autocheck(r)] + [r.get(c if not c.startswith("New strategy") else "New strategy", "") for c in PROP_COLS])
     return rows
 
 
@@ -173,7 +182,23 @@ ws["A2"].font = Font(bold=True, size=14)
 sheet("Review first", OUT_COLS, first, W, color_by=("Reviewer verdict", "Auto-check"))
 sheet("Wave 1 (Whale-Orca)", OUT_COLS, to_rows(w1_main), W, color_by=("Reviewer verdict", "Auto-check"))
 sheet("Waves 2-4 (D9)", OUT_COLS, to_rows(d9_main), W, color_by=("Reviewer verdict", "Auto-check"))
-sheet("Create parents (D12)", OUT_COLS, to_rows(create), W, color_by=("Reviewer verdict", "Auto-check"))
+def _nn(x):
+    import unicodedata
+    x = unicodedata.normalize("NFKD", x or "").encode("ascii", "ignore").decode().lower().replace("create:", "")
+    x = re.sub(r"\([^)]*\)", " ", x).replace(".", "")
+    x = re.sub(r"\b(inc|corp|corporation|co|company|ltd|limited|llc|plc|ag|sa|se|nv|bv|gmbh|spa|holdings?|group|the|s a)\b", " ", x)
+    return re.sub(r"[^a-z0-9]+", " ", x).strip()
+groups = {}
+for r in create:
+    groups.setdefault(_nn(r["Proposed value"]), []).append(r)
+crow = to_rows(create)
+gi = {}
+for r in create:
+    g = _nn(r["Proposed value"]); gi[r["RowKey"]] = (g, len(groups[g]))
+CREATE_COLS = ["Parent group (dedup key)", "Units in group"] + OUT_COLS
+crow = [[gi[r[OUT_COLS.index("RowKey")]][0], gi[r[OUT_COLS.index("RowKey")]][1]] + r for r in crow]
+crow.sort(key=lambda r: (-r[1], r[0]))
+sheet("Create parents (D12)", CREATE_COLS, crow, W, color_by=("Reviewer verdict", "Auto-check"))
 sheet("Wrong company (D16)", OUT_COLS, to_rows(fx), W, color_by=("Reviewer verdict", "Auto-check"))
 
 cl = list(csv.DictReader(open(P("phase2/cleanup_delete_merge_proposals.csv"))))

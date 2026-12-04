@@ -22,6 +22,8 @@ from common import load_accounts, load_records, strategy, tier, norm_country, SU
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WAVE, RDIR = sys.argv[1], sys.argv[2]
 CONF = {"H": "High", "M": "Medium", "L": "Low"}
+WEAK_HOSTS = r"wikipedia\.|linkedin\.|seekingalpha\.|nasdaq\.com|finviz\.|macrotrends\.|stockanalysis\.|companiesmarketcap\.|zoominfo\.|growjo\.|craft\.co|rocketreach\.|zippia\.|prtimes\.|cbinsights\."
+APPROX = r"\b(nearly|approaching|more than|surpass\w*|lower bound|floor|projection|projected|forecast|expected|run-rate|over \$)"
 
 accs = load_accounts()
 byid = {a["Id"]: a for a in accs}
@@ -138,20 +140,35 @@ for r in rows:
     if web_mismatch:
         C["website_identity_unclear"] += 1
 
-    def act(conf):
-        if oo or web_mismatch:
+    def act(conf, url=""):
+        if oo or web_mismatch or re.search(r"not found|not verified|unverified|unconfirmed", note, re.I):
             return "Review"
+        if conf == "High" and re.search(WEAK_HOSTS, url or "", re.I):
+            return "Review"  # High needs the company's own site or a filing, not a reprint/aggregator
         return {"High": "Apply"}.get(conf, "Review")
+
+    defunct = bool(re.search(r"\bdefunct\b|liquidat|ceased operations|wound down|wind-down|bankrupt", note, re.I))
 
     # revenue ---------------------------------------------------------------
     rb = fnum(r.get("revenue_usd_bn"))
     rc = CONF.get((r.get("revenue_conf") or "").strip().upper(), "Low")
+    if rb and rb > 0 and defunct:
+        props.append(("AnnualRevenue", f"{rev:.0f}" if rev else "", "", r.get("revenue_url"), "Low", "Review",
+                      "company looks defunct per research; no revenue change proposed - see cleanup list. " + note))
+        rb = None
     if rb and rb > 0:
         new = round(rb * 1e9)
         if not rev or abs(new - rev) / rev > 0.10:
             n_rev = new
             fy = r.get("revenue_fy") or ""
-            ra = act(rc)
+            ra = act(rc, r.get("revenue_url"))
+            yrs = [int(y) for y in re.findall(r"(20\d\d)", (r.get("revenue_fy") or ""))]
+            if ra == "Apply" and (not yrs or max(yrs) < 2024):
+                ra, note = "Review", note + " [fiscal year missing or before 2024]"
+                C["revenue_stale_to_review"] += 1
+            if ra == "Apply" and re.search(APPROX, note, re.I):
+                ra, note = "Review", note + " [approximate or lower-bound figure]"
+                C["revenue_approx_to_review"] += 1
             fx = bool(re.search(r"\b(EUR|GBP|JPY|INR|SGD|RMB|CNY|CAD|SEK|ZAR|KRW|CHF|AUD|DKK|NOK|BRL|MXN|HKD|TWD)\b", note))
             near = any(abs(new - b) / b < 0.15 for b in (1e9, 5e9, 1e10))
             extra = ""
@@ -177,7 +194,7 @@ for r in rows:
     hc = norm_country((r.get("hq_country") or "").strip())
     cc = CONF.get((r.get("country_conf") or "").strip().upper(), "Low")
     if hc and hc != norm_country(a.get("BillingCountry")):
-        props.append(("BillingCountry", a.get("BillingCountry") or "", hc, r.get("country_url"), cc, act(cc), ""))
+        props.append(("BillingCountry", a.get("BillingCountry") or "", hc, r.get("country_url"), cc, act(cc, r.get("country_url")), ""))
         C["country_change"] += 1
 
     # industry --------------------------------------------------------------
@@ -188,7 +205,7 @@ for r in rows:
             C["industry_pair_invalid"] += 1
         else:
             n_ind, n_sub = li, ls
-            pr_act = act(ic)
+            pr_act = act(ic, r.get("industry_url"))
             props.append(("Lyric_Industry__c / Lyric_Sub_Industry__c", f"{ind} / {sub}", f"{li} / {ls}",
                           r.get("industry_url"), ic, pr_act, ""))
             C["industry_change"] += 1
@@ -200,9 +217,12 @@ for r in rows:
         cur = (a.get("Parent") or {}).get("Name") or ""
         p, pnote = find_parent(pn, a["Id"])
         if p and p["Id"] != a.get("ParentId"):
-            props.append(("ParentId", cur, f"{p['Id']} ({p['Name']})", r.get("parent_url"), pc, act(pc),
+            props.append(("ParentId", cur, f"{p['Id']} ({p['Name']})", r.get("parent_url"), pc, act(pc, r.get("parent_url")),
                           (pnote + "; " if pnote else "") + f"research says parent: {pn}"))
             C["parent_change"] += 1
+        elif not p and cur:
+            props.append(("ParentId", cur, f"(research says: {pn})", r.get("parent_url"), pc, "Review",
+                          f"account already has parent '{cur}'; research names '{pn}', which is not in Salesforce. Check which is right."))
         elif not p:
             props.append(("ParentId (create parent account)", cur, f"CREATE: {pn}", r.get("parent_url"), pc,
                           "Proposal: create parent",
