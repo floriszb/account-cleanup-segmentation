@@ -26,3 +26,20 @@ All 18 changes returned success. Each was verified independently: the Tooling AP
 Rollback: deleting fields through this connector is not available (Beta gate). Delete in Setup → Object Manager if needed. Picklist values can be deactivated there too.
 
 **Open item: field access.** The fields have no field-level security yet, so nobody can see them, including System Administrators. A SOQL query on Strategy__c returns "Invalid field". Next step is the permission set "Account Segmentation Fields", which needs approval.
+
+## Permission set: 4 Dec 2026 (approved: "permission set OK")
+
+- Created `Account_Segmentation_Fields` (0PSbV000000piobWAA): read on all 16 fields; edit only on Target_List_Reviewed__c, Source__c, Confirmed__c, Tool_Name__c, Archetype__c, Is_Modeling_Tool__c and Counts_As_Modeling_Tool__c.
+- Assigned to Floris Bakker (0PabV00000oM7dySAC).
+- Check: `Strategy__c` on all prospects in Salesforce
+
+| Strategy | Salesforce (all 10,157 prospects) | Python this morning (10,123, parked excluded) |
+|---|---|---|
+| Surround | 1,870 | 1,857 |
+| Replace | 2,893 | 2,884 |
+| None | 3,883 | 3,873 |
+| No focus | 1,254 | 1,254 |
+| Out of scope | 178 | 178 |
+| blank | 79 | 77 |
+
+The +34 difference is the 32 parked Coca-Cola prospects plus 2 prospects created since the morning pull. The formula behaves as specified.
