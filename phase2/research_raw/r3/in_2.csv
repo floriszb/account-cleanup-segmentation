@@ -1,0 +1,46 @@
+Id,Name,Website,BillingCountry,Revenue_USD_bn,Lyric_Industry,Lyric_Sub_Industry,Parent,Why_checked,Desk_screen_hint
+001bV000015aBgvQAE,University of Rochester,rochester.edu,US,10.00,Out of ICP,Out of ICP,,round revenue,
+001bV000018yJ4rQAE,TK Group,tkgroupbd.com,Bangladesh,10.00,Consumer Products,Food & Beverages,,"shared bulk revenue, round revenue",
+001bV000015aBgTQAU,"University of Tennessee, Knoxville",utk.edu,US,10.00,Out of ICP,Out of ICP,,round revenue,
+001bV000018yJ4ZQAU,BSN medical,bsnmedical.com,Germany,10.00,Pharma & Life Sciences,Medical Devices & Supply,,"unit?, shared bulk revenue, round revenue",screen parent: Essity
+001bV000018yJ4eQAE,Gillette,gillette.com,United States,10.00,Consumer Products,Home & Personal Care & Beauty,,"unit?, shared bulk revenue, round revenue",screen parent: Procter & Gamble
+001bV000018yJ4gQAE,Integrated DNA Technologies,idtdna.com,United States,10.00,Pharma & Life Sciences,Pharmaceutical & Biotech,,"unit?, shared bulk revenue, round revenue",screen parent: Danaher
+001bV000015ZwE7QAK,Ashley Furniture Industries,ashleyfurnitureindustriesllc.com,US,10.00,Consumer Products,Home & Furnishings,,"shared bulk revenue, round revenue",
+001bV000018yJ4WQAU,Tata Steel Europe,tatasteeleurope.com,United Kingdom,9.87,Process Manufacturing,Metals & Mining,,unit?,screen parent: Tata Steel
+001bV000018yJ4RQAU,Telefónica Germany,telefonica.de,Germany,9.62,Telecommunications,Wireless/Mobile Network,,unit?,screen parent: Telefónica S.A.
+001bV000017Gd8MQAS,CFAO Healthcare,cfaogroup.com,France,9.44,Retail & Distribution,Distributors,,unit?,screen parent: CFAO (Toyota Tsusho)
+001bV000018yJ4IQAU,B&Q,diy.com,United Kingdom,9.33,Retail & Distribution,Hardlines & Home Improvement,,unit?,screen parent: Kingfisher
+001bV000015aNxWQAU,Volvo Construction Equipment,volvoce.com,SE,9.27,Discrete Manufacturing,Industrial & Heavy Equipment,,unit?,screen parent: Volvo Group
+001bV000017Gd8XQAS,Daiichi Sankyo US,daiichisankyo.us,United States,9.12,Pharma & Life Sciences,Pharmaceutical & Biotech,,"unit?, group revenue?",screen parent: Daiichi Sankyo
+001bV000017Gd8eQAC,Arconic,arconic.com,United States,8.96,Discrete Manufacturing,Industrial & Heavy Equipment,,industry?,screen industry: Process Manufacturing / Metals & Mining
+001bV000015aNxqQAE,TTI,tti.com,US,8.80,Consumer Products,Consumer Electronics,,"industry?, unit?",screen industry: Retail & Distribution / Distributors; screen parent: Berkshire Hathaway
+001bV000015aNxwQAE,Bombardier,bombardier.com,CA,8.70,Discrete Manufacturing,Aerospace & Defense,,shared bulk revenue,
+001bV000018xv9gQAA,Pampers,pampers.com,United States,8.60,Consumer Products,Home & Personal Care & Beauty,,"unit?, shared bulk revenue",screen parent: Procter & Gamble
+001bV000015aNy5QAE,Bimbo Bakeries USA,bimbobakeriesusa.com,US,8.44,Consumer Products,Food & Beverages,,unit?,screen parent: Grupo Bimbo
+001bV000017Gd8tQAC,The SYGMA Network,sygmanetwork.com,United States,8.41,Logistics & 3PL,Asset-Based Carriers,,"industry?, unit?",screen industry: Retail & Distribution / Food Distribution; screen parent: Sysco
+001bV000017Gd8wQAC,Avangrid,avangrid.com,United States,8.31,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: Iberdrola
+001bV000017G5qTQAS,Central National Gottesman Inc.,cng-inc.com,United States,8.20,Process Manufacturing,Packaging & Paper,,shared bulk revenue,
+001bV000015aNyIQAU,Rexel USA,rexelusa.com,US,8.15,Consumer Products,Consumer Electronics,,"industry?, unit?",screen industry: Retail & Distribution / Distributors; screen parent: Rexel
+001bV000018xv9IQAQ,Mazda North American Operations,mazdausa.com,United States,8.00,Discrete Manufacturing,Auto & Auto Suppliers,,"unit?, shared bulk revenue, round revenue",screen parent: Mazda Motor Corporation
+001bV000015aNyNQAU,Staples,staples.com,US,8.00,Retail & Distribution,Hardlines & Home Improvement,,"shared bulk revenue, round revenue",
+001bV000015aNyTQAU,Asahi Beer USA,asahisuperdry.com,US,7.97,Consumer Products,Food & Beverages,,unit?,screen parent: Asahi Group Holdings
+001bV000015aNyZQAU,Penske Logistics,penskelogistics.com,US,7.84,Logistics & 3PL,Freight Forwarding & 3PL,,unit?,screen parent: Penske Transportation Solutions
+001bV000017G5qgQAC,Stinger Ghaffarian Technologies (SGT),kbr.com,United States,7.74,Discrete Manufacturing,Aerospace & Defense,,"unit?, group revenue?",screen parent: KBR
+001bV000017G5qjQAC,"Demoulas Super Markets, Inc.",shopmarketbasket.com,United States,7.70,Retail & Distribution,Grocery & Food Retail,,shared bulk revenue,
+001bV000018xv92QAA,Sanderson Farms,sandersonfarms.com,United States,7.59,Process Manufacturing,Food & Ingredients,,unit?,screen parent: Wayne-Sanderson Farms
+001bV000017G5qrQAC,Dana Incorporated,dana.com,United States,7.50,Discrete Manufacturing,Auto & Auto Suppliers,,shared bulk revenue,
+001bV000015aFo5QAE,Solenis,solenis.com,US,7.40,Process Manufacturing,Chemicals & Materials,,shared bulk revenue,
+001bV000015ZwE6QAK,Southeastern Grocers,segrocers.com,US,7.39,Retail & Distribution,Hardlines & Home Improvement,,industry?,screen industry: Retail & Distribution / Grocery & Food Retail
+001bV000018xv8gQAA,O2 (Telefónica UK),o2.co.uk,United Kingdom,7.31,Telecommunications,Wireless/Mobile Network,,unit?,screen parent: Virgin Media O2
+001bV000015ZwEEQA0,Nestlé Nespresso SA,nespresso.com,CH,7.27,Consumer Products,Food & Beverages,,unit?,screen parent: Nestlé
+001bV000018xv8cQAA,Reliance Digital,reliancedigital.in,India,7.17,Consumer Products,Consumer Electronics,,"industry?, unit?",screen industry: Retail & Distribution / Hardlines & Home Improvement; screen parent: Reliance Retail
+001bV000017G5rJQAS,Tata Steel Nederland,tatasteelnederland.com,Netherlands,7.05,Process Manufacturing,Metals & Mining,,unit?,screen parent: Tata Steel
+001bV000017G5rNQAS,Sun Chemical,sunchemical.com,United States,7.00,Process Manufacturing,Chemicals & Materials,,"unit?, shared bulk revenue, round revenue",screen parent: DIC Corporation
+001bV000015aG06QAE,Hilti,hilti.com,Liechtenstein,7.00,Discrete Manufacturing,Professional & Industrial Tools,,"shared bulk revenue, round revenue",
+001bV000018yJ45QAE,Enel Green Power,enelgreenpower.com,Italy,6.96,Energy & Utilities,Renewables,,unit?,screen parent: Enel
+001bV000017G5rTQAS,Aperam,aperam.com,Luxembourg,6.83,Discrete Manufacturing,Industrial & Heavy Equipment,,industry?,screen industry: Process Manufacturing / Metals & Mining
+001bV000018yJ3uQAE,Shiseido Japan,shiseido.co.jp,Japan,6.73,Consumer Products,Home & Personal Care & Beauty,,"unit?, group revenue?",screen parent: Shiseido
+001bV000017G5raQAC,FAYAT ENERGIE SERVICES,fayat.com,France,6.63,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: Fayat Group
+001bV000015ZwF0QAK,O-I,o-i.com,US,6.43,Process Manufacturing,Cement & Building Materials,,industry?,screen industry: Process Manufacturing / Packaging & Paper
+001bV000018yJ3aQAE,Clinique,clinique.com,United States,6.37,Consumer Products,Home & Personal Care & Beauty,,unit?,screen parent: Estée Lauder Companies
+001bV000017G5rmQAC,Terapia - a SUN PHARMA Company,sunpharma.com,Romania,6.32,Pharma & Life Sciences,Pharmaceutical & Biotech,,"unit?, group revenue?",screen parent: Sun Pharmaceutical Industries

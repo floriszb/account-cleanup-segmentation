@@ -1,0 +1,46 @@
+Id,Name,Website,BillingCountry,Revenue_USD_bn,Lyric_Industry,Lyric_Sub_Industry,Parent,Why_checked,Desk_screen_hint
+001bV000018yJ4uQAE,The Home Depot México,homedepot.com.mx,Mexico,10.00,Retail & Distribution,Hardlines & Home Improvement,,"unit?, shared bulk revenue, round revenue",screen parent: The Home Depot
+001bV000015aBggQAE,Chicago Athletic Association,chicagoathletichotel.com,US,10.00,Out of ICP,Out of ICP,,"shared bulk revenue, round revenue",
+001bV000015aBhAQAU,Indiana University,iu.edu,US,10.00,Out of ICP,Out of ICP,,"shared bulk revenue, round revenue",
+001bV000018yJ4iQAE,Marmot,marmot.com,United States,10.00,Retail & Distribution,"Fashion, Apparel & Footwear",,"shared bulk revenue, round revenue",
+001bV000015aBgtQAE,Aramark,aramark.com,US,10.00,Retail & Distribution,Restaurants/QSR,,"shared bulk revenue, round revenue",
+001bV000018yJ4hQAE,Intermac Technologies,intermec.com,United States,10.00,High-tech & Electronics,Electronics Manufacturing,,"shared bulk revenue, round revenue",
+001bV000015aAAQQA2,Northwestern University,northwestern.edu,US,10.00,Out of ICP,Out of ICP,,"shared bulk revenue, round revenue",
+001bV000015aBh9QAE,Laing O'Rourke,laingorourke.com.au,AU,10.00,Out of ICP,Out of ICP,,"shared bulk revenue, round revenue",
+001bV000017Gd8HQAS,The Roof Center,becn.com,United States,9.76,Retail & Distribution,Distributors,,unit?,screen parent: Beacon (QXO)
+001bV000015aNxMQAU,Waitrose & Partners,waitrose.com,GB,9.44,Retail & Distribution,Grocery & Food Retail,,unit?,screen parent: John Lewis Partnership
+001bV000018yJ4KQAU,Honda Trading,hondatrading.com,Japan,9.39,Discrete Manufacturing,Auto & Auto Suppliers,,unit?,screen parent: Honda Motor Co.
+001bV000017Gd8RQAS,Flex-N-Gate,flex-n-gate.com,United States,9.30,Discrete Manufacturing,Auto & Auto Suppliers,,shared bulk revenue,
+001bV000015aNxaQAE,DRiV,driv.com,US,9.18,Discrete Manufacturing,Auto & Auto Suppliers,,unit?,screen parent: Tenneco
+001bV000017Gd8dQAC,EV Battery Solutions by Cox Automotive,coxautoinc.com,United States,9.00,Energy & Utilities,Renewables,,"unit?, group revenue?, shared bulk revenue, round revenue",screen parent: Cox Automotive / Cox Enterprises
+001bV000015aNxmQAE,Stanford Health Care,stanfordhealthcare.org,US,8.90,Out of ICP,Out of ICP,,shared bulk revenue,
+001bV000017Gd8nQAC,The Winn-Dixie Company,winndixie.com,United States,8.70,Retail & Distribution,Grocery & Food Retail,,shared bulk revenue,
+001bV000015aNy0QAE,Ace Hardware Corporation,acehardware.com,US,8.60,Retail & Distribution,Hardlines & Home Improvement,,shared bulk revenue,
+001bV000015aNy4QAE,Kubota Tractor Corporation (USA),kubotausa.com,US,8.50,Discrete Manufacturing,Industrial & Heavy Equipment,,"unit?, shared bulk revenue",screen parent: Kubota Corporation
+001bV000018xv9WQAQ,Bausch Health,valeant.com,United States,8.43,Pharma & Life Sciences,Pharmaceutical & Biotech,,country?,screen country: Canada
+001bV000017Gd8vQAC,DKV Mobility,dkv-mobility.com,Germany,8.34,Logistics & 3PL,Freight Forwarding & 3PL,,industry?,screen industry: Out of ICP / Out of ICP
+001bV000015aNyXQAU,OSI Group,osigroup.com,US,8.20,Process Manufacturing,Food & Ingredients,,shared bulk revenue,
+001bV000015aOE2QAM,XPO Logistics,xpo.com,US,8.16,Logistics & 3PL,Freight Forwarding & 3PL,,industry?,screen industry: Logistics & 3PL / Asset-Based Carriers
+001bV000018xv9MQAQ,Ito-Yokado,itoyokado.co.jp,Japan,8.10,Retail & Distribution,Grocery & Food Retail,,unit?,screen parent: Seven & i Holdings
+001bV000015aNyPQAU,Hobby Lobby,hobbylobby.com,US,8.00,Retail & Distribution,Hardlines & Home Improvement,,"shared bulk revenue, round revenue",
+001bV000018xv9HQAQ,Lagardère Travel Retail,lagardere-tr.com,France,7.98,Retail & Distribution,Restaurants/QSR,,unit?,screen parent: Lagardère
+001bV000015aNyWQAU,"KONICA MINOLTA, INC",konicaminolta.us,FR,7.92,Pharma & Life Sciences,Medical Devices & Supply,,"industry?, country?",screen industry: High-tech & Electronics / Electronics Manufacturing; screen country: Japan
+001bV000015aNycQAE,Hitachi Rail,hitachirail.com,GB,7.80,Logistics & 3PL,Asset-Based Carriers,,"industry?, unit?",screen industry: Discrete Manufacturing / Industrial & Heavy Equipment; screen parent: Hitachi Ltd.
+001bV000017G5qiQAC,Würth Industrie Service GmbH & Co. KG,wuerth-industrie.com,Germany,7.70,Retail & Distribution,Distributors,,shared bulk revenue,
+001bV000015ZwDzQAK,JCPenney,jcpenney.com,US,7.60,Retail & Distribution,Hardlines & Home Improvement,,"industry?, unit?","screen industry: Retail & Distribution / Fashion, Apparel & Footwear; screen parent: Catalyst Brands"
+001bV000015aO3qQAE,KeHE Distributors,kehe.com,US,7.50,Consumer Products,Food & Beverages,,"industry?, shared bulk revenue",screen industry: Retail & Distribution / Food Distribution
+001bV000015ZwEUQA0,Wieland-Werke,wieland.com,DE,7.44,Discrete Manufacturing,Contract & Outsourced Manufacturing,,industry?,screen industry: Process Manufacturing / Metals & Mining
+001bV000017G5qyQAC,AMETEK Inc.,ametek.com,Italy,7.40,Discrete Manufacturing,Industrial & Heavy Equipment,,country?,screen country: United States
+001bV000018xv8hQAA,Reliance Metalcenter National City,reliancemetalcentersd.com,United States,7.32,Process Manufacturing,Metals & Mining,,unit?,"screen parent: Reliance, Inc."
+001bV000015aOEiQAM,Brake Parts,firstbrandsgroup.com,US,7.28,Discrete Manufacturing,Auto & Auto Suppliers,,unit?,screen parent: First Brands Group
+001bV000017G5rAQAS,Dalkia EN,dalkia.fr,France,7.19,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: Dalkia (EDF)
+001bV000018xv8UQAQ,PiSA USA,pisa-usa.com,United States,7.06,Pharma & Life Sciences,Pharmaceutical & Biotech,,unit?,screen parent: Laboratorios PiSA
+001bV000017G5rOQAS,DITH,dith.com,Switzerland,7.00,Retail & Distribution,Distributors,,"shared bulk revenue, round revenue",
+001bV000015ZwERQA0,Winsupply,winsupplyinc.com,US,7.00,Retail & Distribution,Distributors,,"shared bulk revenue, round revenue",
+001bV000017G5rPQAS,Renault Trucks Africa LAPAC,renault-trucks.com,France,6.97,Discrete Manufacturing,Auto & Auto Suppliers,,"unit?, group revenue?",screen parent: Volvo Group
+001bV000018yJ42QAE,Oliver Peoples,oliverpeoples.com,United States,6.88,Retail & Distribution,"Fashion, Apparel & Footwear",,unit?,screen parent: EssilorLuxottica
+001bV000017G5rXQAS,Nitto Americas,nitto.com,United States,6.74,Process Manufacturing,Chemicals & Materials,,unit?,screen parent: Nitto Denko
+001bV000018yJ3sQAE,Tauber Oil Company,tauberoil.com,United States,6.70,Energy & Utilities,Oil & Gas,,shared bulk revenue,
+001bV000015ZwF2QAK,New Balance,newbalance.com,US,6.50,Retail & Distribution,"Fashion, Apparel & Footwear",,shared bulk revenue,
+001bV000018yJ3bQAE,KEMET,kemet.com,United States,6.37,High-tech & Electronics,Electronics Manufacturing,,unit?,screen parent: Yageo
+001bV000015ZwF9QAK,Leroy Merlin,leroymerlin.com,FR,6.33,Retail & Distribution,Hardlines & Home Improvement,,unit?,screen parent: Adeo
