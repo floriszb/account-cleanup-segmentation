@@ -85,6 +85,7 @@ for d, ids in dom.items():
             f"both use {d}; not merged because the names differ")
 # 3. junk / test / defunct ---------------------------------------------------------------
 junk = {}
+sold = {}
 for f in find:
     if f["Field"] == "Hygiene: Names (test record)":
         junk[f["Id"]] = "test record name"
@@ -98,13 +99,21 @@ for f in glob.glob(os.path.join(ROOT, "phase2/research_raw/**/out_*.csv"), recur
 clay = os.path.join(ROOT, "phase2/research_raw/clay_out.csv")
 if os.path.exists(clay):
     for r in csv.DictReader(open(clay)):
-        if (r.get("garbage_flag") or "").upper() == "Y" and not (r.get("garbage_reason") or "").startswith("Not from Clay"):
-            junk.setdefault(r["Id"], "Clay: " + (r.get("garbage_reason") or "")[:160])
+        gr = r.get("garbage_reason") or ""
+        if (r.get("garbage_flag") or "").upper() == "Y" and not gr.startswith("Not from Clay"):
+            if re.search(r"\b(sold|acquired|acquisition|bought)\b", gr, re.I) and not re.search(r"defunct|ceased|closed|dissolved|merged into", gr, re.I):
+                sold[r["Id"]] = "Clay: " + gr[:160]
+            else:
+                junk.setdefault(r["Id"], "Clay: " + gr[:160])
 for i, why in junk.items():
     if i not in accs or i in parked or i in done:
         continue
     act = "Delete" if empty(i) and i not in open_opp else "Review: junk/defunct but has data"
     out(i, "Junk / test / defunct", act, "", why)
+
+for i, why in sold.items():
+    if i in accs and i not in parked and i not in done and i not in junk:
+        out(i, "Acquired / new owner (still operating)", "Review: update parent to new owner", "", why)
 
 hdr = ["Id", "Name", "Type", "Has open opp", "Category", "Proposed action", "Target", "Contacts", "Opps",
        "Solution Landscape rows", "Last activity", "Reason"]
