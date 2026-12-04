@@ -1,0 +1,13 @@
+Id,Name,Type,Has open opp,Field,Current value,Proposed value,Source link,Confidence,Action,Note
+001bV000018yJ5dQAE,SAIL,Prospect,No,Website,sail.ca,sail.co.in,https://www.sail.co.in,Medium,Review,Steel Authority of India; sail.ca is a different site. Source domain from research.
+001bV000015a9Z0QAI,Cleveland-Cliffs,Prospect,No,Website,arcelormittal.com,clevelandcliffs.com,,Low,Review,"Record name is Cleveland-Cliffs but website and revenue (61.35B) are ArcelorMittal's. Decide which company this record is; if Cleveland-Cliffs, fix website and revenue (18.6B FY2025)."
+001bV000018yJ7yQAE,Mobile Internet Service,Prospect,No,Name (owner action),Mobile Internet Service,Hyundai Mobis,https://en.wikipedia.org/wiki/Hyundai_Mobis,Medium,Owner action,Name is not a field we may write. Website mobis.com is Hyundai Mobis.
+001bV000015aBw6QAE,Philips,Prospect,No,Website,phillips.com,philips.com,,Low,Review,phillips.com is misspelled (Phillips is an auction house). Royal Philips is philips.com.
+001bV000015aNwhQAE,Philips,Prospect,No,Name (owner action),Philips,Signify (or merge into Philips),,Low,Owner action,lighting.com is Signify (former Philips Lighting). Rename to Signify or merge.
+001bV000015aBglQAE,Phillips 66,Prospect,No,Website,dcpmidstream.com,phillips66.com,,Low,Review,"dcpmidstream.com is DCP Midstream, a Phillips 66 subsidiary."
+001bV000015ZwENQA0,"The TJX Companies, Inc.",Prospect,No,Website,tjxcanada.ca,tjx.com,,Low,Review,Record is the group; website is TJX Canada.
+001bV000018yJ8mQAE,United Technologies,Prospect,No,Merge / owner action,United Technologies,Merge into RTX (or rename to Pratt & Whitney),https://www.rtx.com,Medium,Owner action,UTC became RTX in 2020; website is Pratt & Whitney's.
+001bV000015aRBMQA2,Bobbie,Prospect,No,Website,georgetown.edu,,,Low,Needs research,Infant formula company; georgetown.edu is wrong. Correct site not sourced.
+001bV000015aBh5QAE,UPS,Prospect,No,Name (owner action),UPS,UPS Supply Chain Solutions (or website ups.com),https://about.ups.com,Medium,Owner action,Decide whether the record is the group or the SCS segment.
+001bV000017Gd7hQAC,Clayton Supply,Prospect,No,Website,claytonhomes.com,,,Low,Needs research,Website is Clayton Homes (manufactured housing); entity unclear.
+001bV000017FitmQAC,"Impact Biomedicines, Inc.",Prospect,No,Website,celgene.com,,,Low,Needs research,Website is Celgene's; correct site not sourced.

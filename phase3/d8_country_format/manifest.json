@@ -1,0 +1,691 @@
+{
+ "source": "phase1/phase1_findings.csv",
+ "fields": [
+  "BillingCountry"
+ ],
+ "records": 1993,
+ "batches": [
+  {
+   "file": "batch_01.csv",
+   "rows": 20
+  },
+  {
+   "file": "batch_02.csv",
+   "rows": 200
+  },
+  {
+   "file": "batch_03.csv",
+   "rows": 200
+  },
+  {
+   "file": "batch_04.csv",
+   "rows": 200
+  },
+  {
+   "file": "batch_05.csv",
+   "rows": 200
+  },
+  {
+   "file": "batch_06.csv",
+   "rows": 200
+  },
+  {
+   "file": "batch_07.csv",
+   "rows": 200
+  },
+  {
+   "file": "batch_08.csv",
+   "rows": 200
+  },
+  {
+   "file": "batch_09.csv",
+   "rows": 200
+  },
+  {
+   "file": "batch_10.csv",
+   "rows": 200
+  },
+  {
+   "file": "batch_11.csv",
+   "rows": 173
+  }
+ ],
+ "refused": [
+  [
+   "001bV000015aNuHQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015ZwErQAK",
+   "open opp"
+  ],
+  [
+   "001bV000015aNwPQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aBx1QAE",
+   "open opp"
+  ],
+  [
+   "001bV000015a9YnQAI",
+   "open opp"
+  ],
+  [
+   "001bV000015aO0HQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvdQAG",
+   "open opp"
+  ],
+  [
+   "001bV000015aNzEQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aKCKQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015aNw7QAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aNy2QAE",
+   "open opp"
+  ],
+  [
+   "001bV000015a9Z9QAI",
+   "open opp"
+  ],
+  [
+   "001bV000015aOBMQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvTQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015aBwAQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aO5TQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aKCFQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015aNvKQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aNxgQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aNuoQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aNuOQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015YHv8QAG",
+   "open opp"
+  ],
+  [
+   "001bV000015aNvAQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aBwOQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aKBsQAM",
+   "open opp"
+  ],
+  [
+   "001bV000015aNvEQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aNzwQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015YHw5QAG",
+   "open opp"
+  ],
+  [
+   "001bV000015aNuYQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015b3gNQAQ",
+   "open opp"
+  ],
+  [
+   "001bV000015aNwlQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aNuRQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015ZwEHQA0",
+   "open opp"
+  ],
+  [
+   "001bV000015aBxGQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aBx9QAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aBwgQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aNyiQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aNu2QAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aKBYQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015YHw6QAG",
+   "open opp"
+  ],
+  [
+   "001bV000015aKCQQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015aOEAQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015aBwmQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015b3gPQAQ",
+   "open opp"
+  ],
+  [
+   "001bV000015aNwxQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvxQAG",
+   "open opp"
+  ],
+  [
+   "001bV000015aNuuQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015YHwTQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015aBxKQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015ZwEwQAK",
+   "open opp"
+  ],
+  [
+   "001bV000015aNtzQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015YHuuQAG",
+   "open opp"
+  ],
+  [
+   "001bV000015aRBKQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015aNzYQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aNyQQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aNvyQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvWQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015YHwDQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015aOEGQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015aNzKQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aNxkQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015YHwJQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015aKBSQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015aNyDQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aNuxQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015YHuqQAG",
+   "open opp"
+  ],
+  [
+   "001bV000015cKf6QAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aAAPQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015YHv0QAG",
+   "open opp"
+  ],
+  [
+   "001bV000015ZwEQQA0",
+   "open opp"
+  ],
+  [
+   "001bV000015aBgIQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aBwCQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015YHwIQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015YHutQAG",
+   "open opp"
+  ],
+  [
+   "001bV000015aNxvQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015a9ZEQAY",
+   "open opp"
+  ],
+  [
+   "001bV000015ZwFFQA0",
+   "open opp"
+  ],
+  [
+   "001bV000015aKC2QAM",
+   "open opp"
+  ],
+  [
+   "001bV000015aKBLQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015ZwESQA0",
+   "open opp"
+  ],
+  [
+   "001bV00001MHEr5QAH",
+   "open opp"
+  ],
+  [
+   "001bV000015ZwE9QAK",
+   "open opp"
+  ],
+  [
+   "001bV000015aHYSQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015aO0WQAU",
+   "open opp"
+  ],
+  [
+   "001bV000018Op2fQAC",
+   "open opp"
+  ],
+  [
+   "001bV000015aO6IQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aO1UQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aO6pQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aFmnQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015b3gLQAQ",
+   "open opp"
+  ],
+  [
+   "001bV000015aFnJQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015ZxA5QAK",
+   "open opp"
+  ],
+  [
+   "001bV000015aOA8QAM",
+   "open opp"
+  ],
+  [
+   "001bV000015aO6qQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aO0YQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015b3gOQAQ",
+   "open opp"
+  ],
+  [
+   "001bV000015aFziQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aO7WQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aO7PQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aFnmQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aO5oQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aFnZQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aG12QAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aO7JQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aRCCQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015a9Y8QAI",
+   "open opp"
+  ],
+  [
+   "001bV000015aFnOQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aOAdQAM",
+   "open opp"
+  ],
+  [
+   "001bV000015a9YoQAI",
+   "open opp"
+  ],
+  [
+   "001bV000015aO1lQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aO8ZQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aOB5QAM",
+   "open opp"
+  ],
+  [
+   "001bV000015a1i1QAA",
+   "open opp"
+  ],
+  [
+   "001bV000015a9XnQAI",
+   "open opp"
+  ],
+  [
+   "001bV000015a9XgQAI",
+   "open opp"
+  ],
+  [
+   "001bV000015aOB4QAM",
+   "open opp"
+  ],
+  [
+   "001bV000015aOAfQAM",
+   "open opp"
+  ],
+  [
+   "001bV000015aO1aQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aO3lQAE",
+   "open opp"
+  ],
+  [
+   "001bV000018yOo6QAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aOBsQAM",
+   "open opp"
+  ],
+  [
+   "001bV000015b3gQQAQ",
+   "open opp"
+  ],
+  [
+   "001bV000015aFnxQAE",
+   "open opp"
+  ],
+  [
+   "001bV000018yOoSQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aO5tQAE",
+   "open opp"
+  ],
+  [
+   "001bV00001HSGCPQA5",
+   "open opp"
+  ],
+  [
+   "001bV000015aO6jQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aBg1QAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aOEDQA2",
+   "open opp"
+  ],
+  [
+   "001bV000015aOBtQAM",
+   "open opp"
+  ],
+  [
+   "001bV000015aKBlQAM",
+   "open opp"
+  ],
+  [
+   "001bV000015aO7oQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aBhOQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015b3gMQAQ",
+   "open opp"
+  ],
+  [
+   "001bV000015YHuiQAG",
+   "open opp"
+  ],
+  [
+   "001bV000015aFoFQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015YHuxQAG",
+   "open opp"
+  ],
+  [
+   "001bV000015aOE9QAM",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvEQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvFQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015aO6WQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aG0jQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aNzoQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvGQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015a9YfQAI",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvkQAG",
+   "open opp"
+  ],
+  [
+   "001bV000015ZxBIQA0",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvBQAW",
+   "open opp"
+  ],
+  [
+   "001bV000015aNyuQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aOAmQAM",
+   "open opp"
+  ],
+  [
+   "001bV000015aNuvQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015YHvrQAG",
+   "open opp"
+  ],
+  [
+   "001bV000015ZxAWQA0",
+   "open opp"
+  ],
+  [
+   "001bV000015aNwpQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aO1hQAE",
+   "open opp"
+  ],
+  [
+   "001bV000015aNwYQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aNuTQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015aNvNQAU",
+   "open opp"
+  ],
+  [
+   "001bV000015a1hCQAQ",
+   "open opp"
+  ]
+ ]
+}

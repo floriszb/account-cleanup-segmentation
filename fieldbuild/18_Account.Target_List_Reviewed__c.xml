@@ -1,0 +1,1 @@
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata"><fields><fullName>Target_List_Reviewed__c</fullName><label>Target List Reviewed</label><description>Date the account's target lists were last reviewed.</description><inlineHelpText>Set when you review this account's target lists.</inlineHelpText><type>Date</type><required>false</required></fields></CustomObject>

@@ -1,0 +1,441 @@
+Id,Account,Competitor,Use_Case__c,CreatedBy,CreatedDate,Confirmed__c,Source__c,Archetype__c,Tool_Name__c,Is_Modeling_Tool__c
+a0IbV00000bFu30UAC,Kraft Heinz,OMP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-07,FALSE,,Planning,OMP,FALSE
+a0IbV00000bGHqoUAG,Unilever Headquarter,Kinaxis,Supply Planning / DRP / MPS,Floris Bakker,2026-09-07,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bGO2fUAG,Kraft Heinz,Aera Technology,Decision Automation / Orchestration,Floris Bakker,2026-09-07,FALSE,,Frontier,Aera Technology,FALSE
+a0IbV00000bGO7VUAW,Kraft Heinz,o9 Solutions,Demand Planning,Floris Bakker,2026-09-07,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bGOHBUA4,Mondelēz International,o9 Solutions,Demand Planning,Floris Bakker,2026-09-07,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bGOKPUA4,Mondelēz International,o9 Solutions,Supply Planning / DRP / MPS,Floris Bakker,2026-09-07,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bGONdUAO,Mondelēz International,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-07,FALSE,,Planning,SAP,FALSE
+a0IbV00000bGOc9UAG,Unilever Headquarter,Kinaxis,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-07,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bGOdlUAG,Unilever Headquarter,Kinaxis,Demand Planning,Floris Bakker,2026-09-07,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bGV7NUAW,ExxonMobil,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-07,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bGV7OUAW,ExxonMobil,Kinaxis,Supply Planning / DRP / MPS,Floris Bakker,2026-09-07,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bGV7PUAW,3M,Optilogic,Network Design & Optimization,Floris Bakker,2026-09-07,FALSE,,Modeling,Optilogic,TRUE
+a0IbV00000bGV7RUAW,Sysco,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-07,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bGV7TUAW,Caleres,Blue Yonder,Demand Planning,Floris Bakker,2026-09-07,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bGV7UUAW,Caleres,Blue Yonder,Allocation & Deployment Planning,Floris Bakker,2026-09-07,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bGV7aUAG,Granules,Internal Build / Self Build / Excel,Demand Planning,Floris Bakker,2026-09-07,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bGV7bUAG,Granules,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-07,FALSE,,Planning,SAP,FALSE
+a0IbV00000bGV7fUAG,"e.l.f. Cosmetics, Inc.",SAP,Demand Planning,Floris Bakker,2026-09-07,FALSE,,Planning,SAP,FALSE
+a0IbV00000bGV7gUAG,"e.l.f. Cosmetics, Inc.",SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-07,FALSE,,Planning,SAP,FALSE
+a0IbV00000bGV7hUAG,"e.l.f. Cosmetics, Inc.",Internal Build / Self Build / Excel,Demand Planning,Floris Bakker,2026-09-07,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bGV7iUAG,The HEINEKEN Company,Blue Yonder,Supply Planning / DRP / MPS,Floris Bakker,2026-09-07,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bGV7sUAG,"Ross Stores, Inc.",Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-07,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bGV7wUAG,Danaher Corporation,In-House Built,Network Design & Optimization,Floris Bakker,2026-09-07,FALSE,,Modeling,In-House Built,FALSE
+a0IbV00000bGV7xUAG,Xylem,NetStock,Demand Planning,Floris Bakker,2026-09-07,FALSE,,Planning,NetStock,FALSE
+a0IbV00000bGV7yUAG,"Giant Eagle, Inc.",In-House Built,Demand Planning,Floris Bakker,2026-09-07,FALSE,,Planning,In-House Built,FALSE
+a0IbV00000bGV7zUAG,"Giant Eagle, Inc.",In-House Built,Allocation & Deployment Planning,Floris Bakker,2026-09-07,FALSE,,Planning,In-House Built,FALSE
+a0IbV00000bGV84UAG,Recology,RouteSmart,Transportation & Load Optimization,Floris Bakker,2026-09-07,FALSE,,Modeling,RouteSmart,FALSE
+a0IbV00000bGV87UAG,Coca-Cola Consolidated,Blue Yonder,Supply Planning / DRP / MPS,Floris Bakker,2026-09-07,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bGV88UAG,Coca-Cola Consolidated,Blue Yonder,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-07,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bGV89UAG,Coca-Cola Consolidated,Blue Yonder,Transportation & Load Optimization,Floris Bakker,2026-09-07,FALSE,,Modeling,Blue Yonder,FALSE
+a0IbV00000bWyJuUAK,US Foods,Coupa (formerly LLamasoft),Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bWyJvUAK,US Foods,Blue Yonder,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Blue Yonder,FALSE
+a0IbV00000bWyJwUAK,US Foods,o9 Solutions,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,o9 Solutions,FALSE
+a0IbV00000bWyJxUAK,US Foods,Anaplan,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Anaplan,FALSE
+a0IbV00000bWyJyUAK,US Foods,RELEX,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,RELEX,FALSE
+a0IbV00000bWyJzUAK,Applied Materials,Coupa (formerly LLamasoft),Profitability to Serve,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bWyK0UAK,Applied Materials,Blue Yonder,Profitability to Serve,Floris Bakker,2026-09-10,FALSE,,Modeling,Blue Yonder,FALSE
+a0IbV00000bWyK1UAK,Applied Materials,Kinaxis,Profitability to Serve,Floris Bakker,2026-09-10,FALSE,,Modeling,Kinaxis,FALSE
+a0IbV00000bWyK2UAK,Applied Materials,o9 Solutions,Profitability to Serve,Floris Bakker,2026-09-10,FALSE,,Modeling,o9 Solutions,FALSE
+a0IbV00000bWyK3UAK,Applied Materials,Anaplan,Profitability to Serve,Floris Bakker,2026-09-10,FALSE,,Modeling,Anaplan,FALSE
+a0IbV00000bWyK4UAK,Applied Materials,Aera Technology,Profitability to Serve,Floris Bakker,2026-09-10,FALSE,,Modeling,Aera Technology,FALSE
+a0IbV00000bWyK5UAK,Diageo,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bWyK6UAK,Diageo,Blue Yonder,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Blue Yonder,FALSE
+a0IbV00000bWyK7UAK,Diageo,Kinaxis,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Kinaxis,FALSE
+a0IbV00000bWyK8UAK,Diageo,Anaplan,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Anaplan,FALSE
+a0IbV00000bWyK9UAK,Diageo,OMP,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,OMP,FALSE
+a0IbV00000bWyKAUA0,REI,Blue Yonder,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Blue Yonder,FALSE
+a0IbV00000bWyKBUA0,REI,Logility,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Logility,FALSE
+a0IbV00000bWyKCUA0,REI,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bWyKDUA0,REI,o9 Solutions,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,o9 Solutions,FALSE
+a0IbV00000bWyKEUA0,Nike,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bWyKFUA0,Nike,Blue Yonder,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Blue Yonder,FALSE
+a0IbV00000bWyKGUA0,Nike,o9 Solutions,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,o9 Solutions,FALSE
+a0IbV00000bWyKHUA0,Nike,Anaplan,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Anaplan,FALSE
+a0IbV00000bWyKIUA0,Nike,Logility,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Logility,FALSE
+a0IbV00000bWyKJUA0,Niagara Bottling,Blue Yonder,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Blue Yonder,FALSE
+a0IbV00000bWyKKUA0,Niagara Bottling,Logility,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Logility,FALSE
+a0IbV00000bWyKLUA0,Niagara Bottling,Oracle,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Oracle,FALSE
+a0IbV00000bWyKMUA0,The Campbell's Company,Blue Yonder,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Blue Yonder,FALSE
+a0IbV00000bWyKNUA0,The Campbell's Company,o9 Solutions,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,o9 Solutions,FALSE
+a0IbV00000bXBllUAG,Ashley Furniture Industries,Logility,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Logility,FALSE
+a0IbV00000bXBozUAG,Heineken Brasil,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXBqbUAG,Rich Products Corporation,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXBsDUAW,The Scotts Miracle-Gro Company,Kinaxis,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bXCOTUA4,James Hardie,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXCOUUA4,Nordstrom,Anaplan,Warehouse Capacity & Peak / Labor Planning,Floris Bakker,2026-09-10,FALSE,,Modeling,Anaplan,FALSE
+a0IbV00000bXCOVUA4,Ingram Micro,Coupa (formerly LLamasoft),Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCOWUA4,Ingram Micro,Blue Yonder,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXCOXUA4,Anheuser-Busch,o9 Solutions,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bXCOYUA4,Georgia-Pacific LLC,Coupa (formerly LLamasoft),Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCOZUA4,Ingredion,Blue Yonder,S&OE / Short-Term Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXCOaUAO,Georgia-Pacific LLC,SAS,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,SAS,FALSE
+a0IbV00000bXCObUAO,Vanderbilt University Medical Center,Tecsys,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,Tecsys,FALSE
+a0IbV00000bXCOcUAO,Qualcomm,Oracle,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXCOdUAO,Baxter International Inc.,Kinaxis,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bXCOeUAO,Capri Holdings Limited,Blue Yonder,Allocation & Deployment Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXCOfUAO,Cushman & Wakefield,AIMMS,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,AIMMS,TRUE
+a0IbV00000bXCOgUAO,Grainger,Internal Build / Self Build / Excel,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXCOhUAO,Chemours,OMP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,OMP,FALSE
+a0IbV00000bXCOiUAO,Daimler Truck North America,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXCOjUAO,Daimler Truck North America,Anaplan,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bXCOkUAO,Harley-Davidson Motor Company,Kinaxis,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Kinaxis,FALSE
+a0IbV00000bXCOlUAO,Panduit,Internal Build / Self Build / Excel,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXCOmUAO,Japan Tobacco International,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCOnUAO,Mölnlycke Health Care,SAP,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXCOoUAO,Ferrero,Kinaxis,Demand Sensing,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bXCOpUAO,GSK,SAP,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXCOqUAO,GSK,OMP,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,OMP,FALSE
+a0IbV00000bXCOrUAO,Schneider Electric,Kinaxis,Capacity Modeling & Run Strategy,Floris Bakker,2026-09-10,FALSE,,Modeling,Kinaxis,FALSE
+a0IbV00000bXCOsUAO,Schneider Electric,Coupa (formerly LLamasoft),Capacity Modeling & Run Strategy,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCOuUAO,Mölnlycke Health Care,Kinaxis,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bXCOvUAO,CDS Logistics,Internal Build / Self Build / Excel,Capacity Modeling & Run Strategy,Floris Bakker,2026-09-10,FALSE,,Modeling,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXCOwUAO,MJ Holding,GAINSystems,Allocation & Deployment Planning,Floris Bakker,2026-09-10,FALSE,,Planning,GAINSystems,FALSE
+a0IbV00000bXCOxUAO,PriceSmart,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCOyUAO,PriceSmart,RELEX,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,RELEX,FALSE
+a0IbV00000bXCOzUAO,Taylor Farms,RELEX,Out-of-Stock Forensics,Floris Bakker,2026-09-10,FALSE,,Frontier,RELEX,FALSE
+a0IbV00000bXCP0UAO,Franke Group,Spreadsheet / Excel / Sheets,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Spreadsheet / Excel / Sheets,FALSE
+a0IbV00000bXCP1UAO,GE Vernova,Internal Build / Self Build / Excel,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXCP2UAO,FedEx,AIMMS,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,AIMMS,TRUE
+a0IbV00000bXCP3UAO,ACCO Brands,SAP,Allocation & Deployment Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXCP4UAO,Franke Group,ToolsGroup,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,ToolsGroup,FALSE
+a0IbV00000bXCP6UAO,American Eagle,Internal Build / Self Build / Excel,End-to-End Composable Optimization,Floris Bakker,2026-09-10,FALSE,,Frontier,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXCP7UAO,FedEx,Internal Build / Self Build / Excel,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXCP8UAO,Franke Group,Board,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Board,FALSE
+a0IbV00000bXCP9UAO,Johnson & Johnson - Innovative,In-House Built,End-to-End Composable Optimization,Floris Bakker,2026-09-10,FALSE,,Frontier,In-House Built,FALSE
+a0IbV00000bXCPAUA4,JR286,In-House Built,Capacity Modeling & Run Strategy,Floris Bakker,2026-09-10,FALSE,,Modeling,In-House Built,FALSE
+a0IbV00000bXCPBUA4,Century Snacks,In-House Built,End-to-End Composable Optimization,Floris Bakker,2026-09-10,FALSE,,Frontier,In-House Built,FALSE
+a0IbV00000bXCPCUA4,The Coca-Cola Company,Optilogic,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Optilogic,TRUE
+a0IbV00000bXCPDUA4,Kimberly-Clark,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCPEUA4,IKEA,Optilogic,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Optilogic,TRUE
+a0IbV00000bXCPFUA4,WESCO International,Internal Build / Self Build / Excel,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXCPGUA4,Air Products,AIMMS,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,AIMMS,TRUE
+a0IbV00000bXCPHUA4,The Campbell's Company,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCPIUA4,Micron Technology,Internal Build / Self Build / Excel,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXCPJUA4,Exol,In-House Built,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,In-House Built,FALSE
+a0IbV00000bXCPKUA4,Mondelēz International,In-House Built,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,In-House Built,FALSE
+a0IbV00000bXCPLUA4,Bob Evans Foods,In-House Built,Predictions,Floris Bakker,2026-09-10,FALSE,,Frontier,In-House Built,FALSE
+a0IbV00000bXCPMUA4,The Coca-Cola Company,In-House Built,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,In-House Built,FALSE
+a0IbV00000bXCPNUA4,Johnson & Johnson - Medtech,In-House Built,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,In-House Built,FALSE
+a0IbV00000bXCPOUA4,ACCO Brands,In-House Built,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,In-House Built,FALSE
+a0IbV00000bXCPPUA4,ACCO Brands,Coupa (formerly LLamasoft),Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCPQUA4,Exol,Spreadsheet / Excel / Sheets,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Spreadsheet / Excel / Sheets,FALSE
+a0IbV00000bXCPRUA4,LOGISTEED,Optilogic,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,Optilogic,TRUE
+a0IbV00000bXCPTUA4,Krispy Kreme,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCPUUA4,Niagara Bottling,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXCPVUA4,Qualcomm,IBM,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,IBM,FALSE
+a0IbV00000bXGn3UAG,"TreeHouse Foods, Inc.",Blue Yonder,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXGn4UAG,"TreeHouse Foods, Inc.",E2open,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,E2open,FALSE
+a0IbV00000bXGn5UAG,The Coca-Cola Company,Kinaxis,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bXGn6UAG,The Coca-Cola Company,Aera Technology,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Aera Technology,FALSE
+a0IbV00000bXHKvUAO,Cardinal Health,Kinaxis,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Kinaxis,FALSE
+a0IbV00000bXHRNUA4,Colgate-Palmolive,Kinaxis,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,Kinaxis,FALSE
+a0IbV00000bXHROUA4,Colgate-Palmolive,Kinaxis,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Kinaxis,FALSE
+a0IbV00000bXNv0UAG,National Beverage Company (NBC),Internal Build / Self Build / Excel,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXNv1UAG,Theodore Alexander,Infor,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bXNv2UAG,Bahlsen,OMP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,OMP,FALSE
+a0IbV00000bXNv3UAG,FIFCO,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNv4UAG,The a2 Milk Company,Oracle,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXNv5UAG,Rexall Pharmacy Group Ltd,Blue Yonder,Allocation & Deployment Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXNv6UAG,Marico,SAP APO,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bXNv7UAG,Trulieve,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNv8UAG,National Beverage,Internal Build / Self Build / Excel,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXNv9UAG,Premium Waters,Spreadsheet / Excel / Sheets,Capacity Modeling & Run Strategy,Floris Bakker,2026-09-10,FALSE,,Modeling,Spreadsheet / Excel / Sheets,FALSE
+a0IbV00000bXNvAUAW,Allied Bakeries,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvCUAW,dm drogerie markt Österreich,RELEX,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bXNvDUAW,Drylock Technologies,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvEUAW,Shaklee,Infor,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bXNvFUAW,Keter,Internal Build / Self Build / Excel,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXNvGUAW,Simply Good,Anaplan,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bXNvHUAW,American Standard,o9 Solutions,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bXNvIUAW,MORINAGA,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvJUAW,Media Markt,RELEX,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bXNvKUAW,Princes,SAP APO,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bXNvLUAW,Dabur,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvMUAW,Alicorp,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvNUAW,Aunt Bessie's,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvOUAW,Britvic,SAP,Warehouse Capacity & Peak / Labor Planning,Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bXNvPUAW,Casio,Kinaxis,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bXNvQUAW,Bar-s Foods,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvRUAW,Treasury Wine Estates,John Galt Solutions,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,John Galt Solutions,FALSE
+a0IbV00000bXNvSUAW,Cadbury,o9 Solutions,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bXNvTUAW,Serta,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXNvUUAW,Britannia,SAP Ariba,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP Ariba,FALSE
+a0IbV00000bXNvVUAW,AriZona Beverage Co.,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvWUAW,Beats by Dre,Internal Build / Self Build / Excel,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXNvXUAW,JUUL Labs,Anaplan,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bXNvYUAW,Juul Labs,Anaplan,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bXNvZUAW,Melaleuca,Spreadsheet / Excel / Sheets,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Spreadsheet / Excel / Sheets,FALSE
+a0IbV00000bXNvaUAG,2SFG,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvbUAG,Varun Beverages,Oracle,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Oracle,FALSE
+a0IbV00000bXNvcUAG,San Miguel Pure Foods,Oracle,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXNvdUAG,The ComplEAT Food Group,Infor,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bXNveUAG,MAC,o9 Solutions,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bXNvfUAG,The Body Shop,RELEX,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bXNvgUAG,Royal Unibrew A/S,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvhUAG,Maison Kose,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNviUAG,Citizen Watch,o9 Solutions,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bXNvjUAG,Clicks Group,Blue Yonder,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXNvkUAG,Vestacy,Kinaxis,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bXNvlUAG,Lion,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXNvmUAG,Gorenje,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvnUAG,Lion Corporation,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvoUAG,Parle Products,SAP APO,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bXNvpUAG,Grupo Nutresa S.A.,Coupa (formerly LLamasoft),Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXNvqUAG,ITO EN,Oracle,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXNvrUAG,ZOBELE GROUP,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvsUAG,Wipro Enterprises,SAP,Warehouse Capacity & Peak / Labor Planning,Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bXNvtUAG,De' Longhi Group,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXNvuUAG,RH,Oracle,Allocation & Deployment Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXNvvUAG,Maytag,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXP3zUAG,"e.l.f. Cosmetics, Inc.",Pipe17,Decision Automation / Orchestration,Floris Bakker,2026-09-10,FALSE,,Frontier,Pipe17,FALSE
+a0IbV00000bXP40UAG,"e.l.f. Cosmetics, Inc.",Loop,Returns / Reverse Logistics,Floris Bakker,2026-09-10,FALSE,,Modeling,Loop,FALSE
+a0IbV00000bXP41UAG,KP Snacks,PIMSS/ScheduleZ,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,PIMSS/ScheduleZ,FALSE
+a0IbV00000bXP42UAG,Primient,Microsoft Copilot,Predictions,Floris Bakker,2026-09-10,FALSE,,Frontier,Microsoft Copilot,FALSE
+a0IbV00000bXP43UAG,Primient,Workday Adaptive Planning,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,Workday Adaptive Planning,FALSE
+a0IbV00000bXP44UAG,John B Sanfilippo & Son,OneStream,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,OneStream,FALSE
+a0IbV00000bXP45UAG,Dr. Oetker,Transporeon,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Transporeon,FALSE
+a0IbV00000bXP46UAG,Dr. Oetker,JAGGAER ONE,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,JAGGAER ONE,FALSE
+a0IbV00000bXP47UAG,Dr. Oetker,JAGGAER ONE,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,JAGGAER ONE,FALSE
+a0IbV00000bXP48UAG,Leggett & Platt,Amber Road (E2open),"Tariff, Trade & Landed Cost Optimization",Floris Bakker,2026-09-10,FALSE,,Modeling,Amber Road (E2open),FALSE
+a0IbV00000bXP49UAG,La Lorraine Bakery Group,Pcdata Distrib,Allocation & Deployment Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Pcdata Distrib,FALSE
+a0IbV00000bXP4AUAW,La Lorraine Bakery Group,Pcdata Distrib,Decision Automation / Orchestration,Floris Bakker,2026-09-10,FALSE,,Frontier,Pcdata Distrib,FALSE
+a0IbV00000bXP4BUAW,La Lorraine Bakery Group,RNV.ai,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-09-10,FALSE,,Planning,RNV.ai,FALSE
+a0IbV00000bXP4CUAW,Royal Cosun,Emerson AMS Optics,Predictions,Floris Bakker,2026-09-10,FALSE,,Frontier,Emerson AMS Optics,FALSE
+a0IbV00000bXP4DUAW,Royal Cosun,AspenTech Inmation,Predictions,Floris Bakker,2026-09-10,FALSE,,Frontier,AspenTech Inmation,FALSE
+a0IbV00000bXP4EUAW,TAIYO YUDEN,Alps Logistics ACCS,Warehouse Capacity & Peak / Labor Planning,Floris Bakker,2026-09-10,FALSE,,Modeling,Alps Logistics ACCS,FALSE
+a0IbV00000bXP4FUAW,Lesaffre,Transporeon,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Transporeon,FALSE
+a0IbV00000bXP4GUAW,Harry-Brot,SYNAOS Intralogistics Management Platform,Decision Automation / Orchestration,Floris Bakker,2026-09-10,FALSE,,Frontier,SYNAOS Intralogistics Management Platform,FALSE
+a0IbV00000bXP4HUAW,Harry-Brot,FICO Xpress Optimization,Capacity Modeling & Run Strategy,Floris Bakker,2026-09-10,FALSE,,Modeling,FICO Xpress Optimization,FALSE
+a0IbV00000bXP4IUAW,Harry-Brot,Peripass,Control Tower,Floris Bakker,2026-09-10,FALSE,,Frontier,Peripass,FALSE
+a0IbV00000bXP4JUAW,"Cal-Maine Foods, Inc.",Jitterbit Vinyl/App Builder,Decision Automation / Orchestration,Floris Bakker,2026-09-10,FALSE,,Frontier,Jitterbit Vinyl/App Builder,FALSE
+a0IbV00000bXP4KUAW,"Cal-Maine Foods, Inc.",Aeros ERP,Decision Automation / Orchestration,Floris Bakker,2026-09-10,FALSE,,Frontier,Aeros ERP,FALSE
+a0IbV00000bXP4LUAW,Toshiba,C.H. Robinson/Navisphere,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,C.H. Robinson/Navisphere,FALSE
+a0IbV00000bXP4MUAW,Toshiba,C.H. Robinson/Navisphere,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,C.H. Robinson/Navisphere,FALSE
+a0IbV00000bXP4NUAW,Toshiba,C.H. Robinson/Navisphere,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,C.H. Robinson/Navisphere,FALSE
+a0IbV00000bXP4OUAW,Fitbit,LevaData,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,LevaData,FALSE
+a0IbV00000bXP4PUAW,Meyer,NetSuite ERP,Decision Automation / Orchestration,Floris Bakker,2026-09-10,FALSE,,Frontier,NetSuite ERP,FALSE
+a0IbV00000bXP4QUAW,Groupe Bel,Generix Collaborative Replenishment,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,Generix Collaborative Replenishment,FALSE
+a0IbV00000bXP4RUAW,Equatorial Coca-Cola Bottling,Scala/Epicor ERP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Scala/Epicor ERP,FALSE
+a0IbV00000bXP4SUAW,Equatorial Coca-Cola Bottling,Waterplan,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,Waterplan,FALSE
+a0IbV00000bXP4TUAW,The ComplEAT Food Group,Ideagen Supply Chain,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,Ideagen Supply Chain,FALSE
+a0IbV00000bXP4UUAW,The ComplEAT Food Group,UpClear BluePlanner,Profitability to Serve,Floris Bakker,2026-09-10,FALSE,,Modeling,UpClear BluePlanner,FALSE
+a0IbV00000bXP4VUAW,Damm,Vistex,Profitability to Serve,Floris Bakker,2026-09-10,FALSE,,Modeling,Vistex,FALSE
+a0IbV00000bXP4WUAW,Amadori,Appian,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,Appian,FALSE
+a0IbV00000bXP4XUAW,Premium Waters,Westfalia Savanna.NET WMS,Warehouse Capacity & Peak / Labor Planning,Floris Bakker,2026-09-10,FALSE,,Modeling,Westfalia Savanna.NET WMS,FALSE
+a0IbV00000bXP4YUAW,The Scotts Miracle-Gro Company,Loadsmart ShipperGuide TMS,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Loadsmart ShipperGuide TMS,FALSE
+a0IbV00000bXj4IUAS,JeanCoutu,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4JUAS,Upbound Group,Oracle,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXj4KUAS,LG H&H,Internal Build / Self Build / Excel,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXj4LUAS,KIKO Milano Israel,ToolsGroup,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,ToolsGroup,FALSE
+a0IbV00000bXj4MUAS,Moen Incorporated,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4NUAS,TOTO LTD,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4OUAS,Emma US,RELEX,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bXj4PUAS,GEPP,RELEX,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bXj4QUAS,Serta Simmons Bedding,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXj4RUAS,Simply Good Foods,Anaplan,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bXj4SUAS,Coty Inc. (US),E2open,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,E2open,FALSE
+a0IbV00000bXj4TUAS,Groupe Bel,Kinaxis,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,Kinaxis,FALSE
+a0IbV00000bXj4UUAS,GBfoods,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4VUAS,Michael Foods,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4WUAS,Louis Dreyfus,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4XUAS,BODYARMOR Sports Nutrition,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4YUAS,Winland Foods,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4ZUAS,Conair Corporation,SAP APO,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bXj4aUAC,Liberty Coca-Cola Beverages,Blue Yonder,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXj4bUAC,Scandinavian Tobacco Group,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4cUAC,Belcorp Cosmetics,Coupa (formerly LLamasoft),"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bXj4dUAC,Hero Group,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4eUAC,DeLaval,SAP Ariba,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP Ariba,FALSE
+a0IbV00000bXj4fUAC,Ventura Foods,Oracle,Order Promising,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXj4gUAC,Kimball Electronics,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4hUAC,Chobani,SAP Ariba,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP Ariba,FALSE
+a0IbV00000bXj4iUAC,Asahi Beverages,SAP,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bXj4jUAC,Perfetti Van Melle,o9 Solutions,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,o9 Solutions,FALSE
+a0IbV00000bXj4kUAC,Tropicana Products Inc,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4lUAC,Driscoll's,Oracle,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXj4mUAC,Coca-Cola Beverages Northeast,Anaplan,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bXj4nUAC,Blue Diamond Growers,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4oUAC,Fitbit,LevaData,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,LevaData,FALSE
+a0IbV00000bXj4pUAC,Coca-Cola Deutschland,SAP,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bXj4qUAC,"Cal-Maine Foods, Inc.",Spreadsheet / Excel / Sheets,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,Spreadsheet / Excel / Sheets,FALSE
+a0IbV00000bXj4rUAC,DöhlerGroup,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4sUAC,Rubbermaid Home Products,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4tUAC,Mouser Electronics,Internal Build / Self Build / Excel,Warehouse Capacity & Peak / Labor Planning,Floris Bakker,2026-09-10,FALSE,,Modeling,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXj4uUAC,Great Lakes Cheese,Logility,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Logility,FALSE
+a0IbV00000bXj4vUAC,Ardent Mills,Internal Build / Self Build / Excel,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXj4wUAC,AGRANA Group,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4xUAC,Toshiba,Oracle,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXj4yUAC,SOMFY Group,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj4zUAC,Sensient Technologies Corporation,Logility,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Logility,FALSE
+a0IbV00000bXj50UAC,Versuni,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj51UAC,Fyffes,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj52UAC,Seneca Foods Corporation,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj53UAC,Harry-Brot,SAP APO,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bXj54UAC,Molkerei Alois Müller,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj55UAC,Lotus Bakeries,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj56UAC,Sazerac Company,Infor,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bXj57UAC,ETA CERKNO,Internal Build / Self Build / Excel,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXj58UAC,Franklin Electric,Oracle,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Oracle,FALSE
+a0IbV00000bXj59UAC,TAIYO YUDEN,SAP,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bXj5AUAS,Cooperl,RELEX,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bXj5BUAS,Plukon Food Group,RELEX,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bXj5CUAS,WESTFLEISCH,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5DUAS,Herman Miller,Infor,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bXj5EUAS,Tchibo Warszawa Sp. z o.o.,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5FUAS,HP Hood LLC,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5GUAS,Ebro Foods S.A,SAP APO,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bXj5HUAS,Johnson Brothers,Logility,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Logility,FALSE
+a0IbV00000bXj5IUAS,Steelcase,SAP,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bXj5JUAS,"Vishay Intertechnology, Inc.",SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5KUAS,Foster Farms,SAP APO,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bXj5LUAS,Clemens Food Group,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5MUAS,Ferrara,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5NUAS,Valio,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5OUAS,TINE,Infor,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bXj5PUAS,BizLink Group,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5QUAS,Haworth,SAP Ariba,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP Ariba,FALSE
+a0IbV00000bXj5RUAS,Blum Group,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5SUAS,Hochland,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5TUAS,Bonduelle,RELEX,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bXj5UUAS,NKT A/S,SAP Ariba,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP Ariba,FALSE
+a0IbV00000bXj5VUAS,Puig,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5WUAS,Suntory Global Spirits,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5XUAS,Campari Group,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5YUAS,"Swire Coca-Cola, USA",Internal Build / Self Build / Excel,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bXj5ZUAS,Schwan's Company,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5aUAC,Atkore,Oracle,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXj5bUAC,Haribo,SAP,Capacity Modeling & Run Strategy,Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bXj5cUAC,Post Consumer Brands,Kinaxis,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bXj5dUAC,TTM Technologies,Oracle,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXj5eUAC,Puratos,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5fUAC,Wella Company,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXj5gUAC,WK Kellogg Co,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5hUAC,L'Occitane,Anaplan,Allocation & Deployment Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bXj5iUAC,Dole Food Company,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bXj5jUAC,Prairie Farms,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5kUAC,Intersnack Group,Infor,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bXj5lUAC,Hero,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5mUAC,Coca-Cola Southwest Beverages,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5nUAC,Dr. Oetker,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5oUAC,Brown–Forman,SAP APO,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bXj5pUAC,Acuity,Oracle,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bXj5qUAC,Maker's Pride,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5rUAC,ABB E-mobility,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bXj5sUAC,Bacardi,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56PUAS,Rémy Cointreau,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56QUAS,Ruiz Foods,Infor,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bY56RUAS,Elida Beauty,Kinaxis,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bY56SUAS,Sargento,E2open,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,E2open,FALSE
+a0IbV00000bY56TUAS,"fairlife, LLC",Anaplan,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bY56UUAS,Dawn Foods Global,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bY56VUAS,Dole Packaged Foods,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bY56WUAS,Asahi Europe & International,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56XUAS,Sensata Technologies,Oracle,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bY56YUAS,Rich Products Corporation,SAP Ariba,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP Ariba,FALSE
+a0IbV00000bY56ZUAS,BlueTriton Brands,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56aUAC,Almarai,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56bUAC,Simmons Foods,Oracle,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bY56cUAC,Maple Leaf Foods Inc,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56dUAC,Nomad Foods,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56eUAC,"TreeHouse Foods, Inc.",Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bY56fUAC,Allegion,Oracle,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bY56gUAC,Lesaffre,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56hUAC,KP Snacks,Oracle,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bY56iUAC,William Grant & Sons,OMP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,OMP,FALSE
+a0IbV00000bY56jUAC,Gentex Corporation,Oracle,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bY56kUAC,Dannon,o9 Solutions,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bY56lUAC,BDR Thermea Group,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56mUAC,Del Monte Pacific,Anaplan,Warehouse Capacity & Peak / Labor Planning,Floris Bakker,2026-09-10,FALSE,,Modeling,Anaplan,FALSE
+a0IbV00000bY56nUAC,Culligan International,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56oUAC,Bath & Body Works,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56pUAC,Revlon,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56qUAC,Edgewell Personal Care,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bY56rUAC,Littelfuse,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56sUAC,Bob's Discount Furniture,SAP,Decision Automation / Orchestration,Floris Bakker,2026-09-10,FALSE,,Frontier,SAP,FALSE
+a0IbV00000bY56tUAC,Monster Energy,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56uUAC,Hager Group,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56vUAC,Labatt Brewing Company,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY56wUAC,The Boston Beer Company,Kinaxis,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,Kinaxis,FALSE
+a0IbV00000bY56xUAC,Griffith Foods,Logility,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Logility,FALSE
+a0IbV00000bY56yUAC,LIPTON Teas and Infusions,SAP Ariba,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP Ariba,FALSE
+a0IbV00000bY56zUAC,B&G,Oracle,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bY570UAC,Reyes Coca-Cola Bottling,Anaplan,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bY571UAC,BEIERSDORF NORTH AMERICA,OMP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,OMP,FALSE
+a0IbV00000bY572UAC,Ferrara Candy,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY573UAC,Coca-Cola Beverages Florida,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bY574UAC,McKee Foods Corporation,Internal Build / Self Build / Excel,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bY575UAC,Tata Consumer Products,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bY576UAC,C.H. Guenther,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY577UAC,Danone North America,o9 Solutions,"Risk, Resilience & Scenario Analysis",Floris Bakker,2026-09-10,FALSE,,Modeling,o9 Solutions,FALSE
+a0IbV00000bY578UAC,ASR Group,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY579UAC,Hain Celestial,Infor,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bY57AUAS,Vandemoortele,SAP Ariba,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP Ariba,FALSE
+a0IbV00000bY57BUAS,TDK Electronics,SAP Ariba,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP Ariba,FALSE
+a0IbV00000bY57CUAS,Flir,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57DUAS,The Marzetti Company,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57EUAS,Helen of Troy,o9 Solutions,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bY57FUAS,Rituals (B CorpTM),RELEX,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bY57GUAS,Picard Surgelés,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57HUAS,Leon's Furniture,Internal Build / Self Build / Excel,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bY57IUAS,nobilia-Werke J. Stickling GmbH & Co. KG,SAP,Warehouse Capacity & Peak / Labor Planning,Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bY57JUAS,Granarolo S.p.A.,Board,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Board,FALSE
+a0IbV00000bY57KUAS,Advanced Energy,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57LUAS,GROHE,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57MUAS,Aviko,SAP APO,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bY57NUAS,La Lorraine Bakery Group,Databricks,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Databricks,FALSE
+a0IbV00000bY57OUAS,Landis+Gyr,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57PUAS,KYOCERA AVX Components Corporation,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57QUAS,Lactalis Canada,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57RUAS,American Foods Group,Infor,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bY57SUAS,Inter Parfums,Spreadsheet / Excel / Sheets,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Spreadsheet / Excel / Sheets,FALSE
+a0IbV00000bY57TUAS,LEDVANCE,SAP APO,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP APO,FALSE
+a0IbV00000bY57UUAS,JAE Electronics,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57VUAS,WAGO,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57WUAS,Corbion,OMP,Network Design & Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,OMP,FALSE
+a0IbV00000bY57XUAS,Vector Group LTD,Oracle,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bY57YUAS,Viscofan,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57ZUAS,Agristo,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57aUAC,Powell,Oracle,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bY57bUAC,Paulaner Brauerei Gruppe GmbH & Co. KGaA,SAP,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bY57cUAC,Glen Dimplex,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57dUAC,GELITA,SAP,S&OP / Integrated Business Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57eUAC,Nobia,SAP,Transportation & Load Optimization,Floris Bakker,2026-09-10,FALSE,,Modeling,SAP,FALSE
+a0IbV00000bY57fUAC,LivSmart,Blue Yonder,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bY57gUAC,Boar's Head Brand,Anaplan,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Anaplan,FALSE
+a0IbV00000bY57hUAC,Elizabeth Arden,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57iUAC,Orkla Snacks,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57jUAC,Paulig Group,Infor,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,Infor,FALSE
+a0IbV00000bY57kUAC,Somfy France,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57lUAC,DyDo Group,Internal Build / Self Build / Excel,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bY57mUAC,Voltas,SAP,Production Planning & Detailed Scheduling (PPDS),Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57nUAC,Etos,Oracle,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Oracle,FALSE
+a0IbV00000bY57oUAC,Media Markt Saturn,RELEX,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,RELEX,FALSE
+a0IbV00000bY57pUAC,BellRing Brands (Premier Protein),o9 Solutions,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,o9 Solutions,FALSE
+a0IbV00000bY57qUAC,KOKUYO,Internal Build / Self Build / Excel,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Internal Build / Self Build / Excel,FALSE
+a0IbV00000bY57rUAC,Familiprix,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57sUAC,Wellness Forever,Blue Yonder,Allocation & Deployment Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bY57tUAC,Grupo AlEn,SAP,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57uUAC,Hood,SAP,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000bY57vUAC,HONOR Technologies Finland Oy,Blue Yonder,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Blue Yonder,FALSE
+a0IbV00000bY57wUAC,MillerKnoll,Kinaxis,Supply Planning / DRP / MPS,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bY57xUAC,Mead Johnson & Company,Kinaxis,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,Kinaxis,FALSE
+a0IbV00000bY57yUAC,Dr Wolff Group,Kinaxis,End-to-End Composable Optimization,Floris Bakker,2026-09-10,FALSE,,Frontier,Kinaxis,FALSE
+a0IbV00000bY57zUAC,Gruppo Veronesi,IBM,Demand Planning,Floris Bakker,2026-09-10,FALSE,,Planning,IBM,FALSE
+a0IbV00000bY580UAC,MUJI,Coupa (formerly LLamasoft),Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,Coupa (formerly LLamasoft),TRUE
+a0IbV00000bY581UAC,Grupo Distelsa,SAP,Supplier Collaboration,Floris Bakker,2026-09-10,FALSE,,Planning,SAP,FALSE
+a0IbV00000ci8FJUAY,Lactalis,Kinaxis,S&OP / Integrated Business Planning,Floris Bakker,2026-09-23,TRUE,Rep confirmed,Planning,Kinaxis,FALSE
+a0IbV00000dUXD2UAO,Mercedes-Benz Group,o9 Solutions,Supply Planning / DRP / MPS,Floris Bakker,2026-10-01,TRUE,Rep confirmed,Planning,o9 Solutions,FALSE
+a0IbV00000dVkjFUAS,Mercedes-Benz Group,o9 Solutions,Demand Planning,Floris Bakker,2026-10-01,TRUE,Rep confirmed,Planning,o9 Solutions,FALSE
+a0IbV00000dVksvUAC,Mercedes-Benz Group,o9 Solutions,S&OP / Integrated Business Planning,Floris Bakker,2026-10-01,TRUE,Rep confirmed,Planning,o9 Solutions,FALSE
+a0IbV00000dVl0zUAC,Mercedes-Benz Group,o9 Solutions,Supplier Collaboration,Floris Bakker,2026-10-01,TRUE,Rep confirmed,Planning,o9 Solutions,FALSE
+a0IbV00000dzhpZUAQ,DHL,Blue Yonder,Decision Automation / Orchestration,Floris Bakker,2026-10-07,TRUE,Rep confirmed,Frontier,Blue Yonder,FALSE
+a0IbV00000dzhpaUAA,DHL,Blue Yonder,Multi-Echelon Inventory Optimization (MEIO),Floris Bakker,2026-10-07,TRUE,Rep confirmed,Planning,Blue Yonder,FALSE
+a0IbV00000dzhpbUAA,DHL,Blue Yonder,Transportation & Load Optimization,Floris Bakker,2026-10-07,TRUE,Rep confirmed,Modeling,Blue Yonder,FALSE
+a0IbV00000fIcjzUAC,Primal Kitchen,o9 Solutions,Demand Planning,Patrick Searles,2026-10-20,TRUE,Rep confirmed,Planning,o9 Solutions,FALSE
+a0IbV00000fIs5ZUAS,Olipop,Anaplan,Supply Planning / DRP / MPS,Patrick Searles,2026-10-20,TRUE,Rep confirmed,Planning,Anaplan,FALSE
+a0IbV00000fO2x9UAC,SLB,Coupa (formerly LLamasoft),Network Design & Optimization,Patrick Searles,2026-10-21,TRUE,Rep confirmed,Modeling,Coupa (formerly LLamasoft),TRUE
+a0IbV00000gjha5UAA,Altria,Kinaxis,End-to-End Composable Optimization,Floris Bakker,2026-11-03,TRUE,Rep confirmed,Frontier,Kinaxis,FALSE
+a0IbV00000gjha6UAA,Altria,o9 Solutions,End-to-End Composable Optimization,Floris Bakker,2026-11-03,TRUE,Rep confirmed,Frontier,o9 Solutions,FALSE
+a0IbV00000gjha7UAA,Altria,OMP,End-to-End Composable Optimization,Floris Bakker,2026-11-03,TRUE,Rep confirmed,Frontier,OMP,FALSE

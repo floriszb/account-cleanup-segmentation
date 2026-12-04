@@ -1,0 +1,5 @@
+Action,Id_or_Name,Counts_As_Modeling_Tool__c,Competitor_Domain__c,Note
+update,Coupa (formerly LLamasoft),TRUE,,existing record
+update,Optilogic,TRUE,,existing record
+update,AIMMS,TRUE,,existing record
+insert,AnyLogic,TRUE,Modeling,new Competitor record (D6); website anylogic.com

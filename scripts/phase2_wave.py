@@ -30,11 +30,14 @@ parked = {r["Id"] for r in csv.DictReader(open(os.path.join(ROOT, "phase1/coca_c
           if r["Status"] == "Parked: Coca-Cola"}
 
 SUFFIX = re.compile(r"\b(inc|incorporated|corp|corporation|co|company|ltd|limited|llc|plc|ag|sa|se|nv|bv|"
-                    r"gmbh|spa|s\.a|ab|asa|oyj|holdings?|group|the)\b\.?", re.I)
+                    r"gmbh|spa|s\.a|ab|asa|oyj|holdings?|group|the|limited|participacoes|nv|kk|co ltd)\b\.?", re.I)
 
 
 def nn(s):
-    s = re.sub(r"[^\w\s&]", " ", (s or "").lower())
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"\([^)]*\)", " ", s).replace(".", "")
+    s = re.sub(r"[^\w\s&]", " ", s)
     return re.sub(r"\s+", " ", SUFFIX.sub(" ", s)).strip()
 
 
@@ -197,8 +200,9 @@ for r in rows:
                           (pnote + "; " if pnote else "") + f"research says parent: {pn}"))
             C["parent_change"] += 1
         elif not p:
-            props.append(("ParentId", cur, "", r.get("parent_url"), pc, "Needs research",
-                          f"parent '{pn}' has no account in Salesforce. We do not create accounts."))
+            props.append(("ParentId (create parent account)", cur, f"CREATE: {pn}", r.get("parent_url"), pc,
+                          "Proposal: create parent",
+                          f"parent '{pn}' has no account in Salesforce. D12: proposed new account, then link this unit to it."))
             C["parent_not_in_sf"] += 1
 
     new_strat = strategy(n_ind, n_sub, n_rev)

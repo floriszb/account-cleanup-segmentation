@@ -1,0 +1,46 @@
+Id,Name,is_unit,parent_name,parent_conf,parent_url,revenue_usd_bn,revenue_fy,revenue_conf,revenue_url,hq_country,country_conf,country_url,lyric_industry,lyric_sub_industry,industry_conf,industry_url,note
+001bV000018yIvuQAE,Puget Energy,N,,,,5.4,FY2025,L,https://craft.co/puget-energy/financials,United States,H,https://www.pse.com/-/media/PDFs/001-Energy-Supply/003-Acquiring-Energy/2026-Gas-Decarbonization-RFP/PES-10K-20251231.pdf,Energy & Utilities,Conventional Power & Utilities,L,https://www.cbinsights.com/company/puget-energy,Revenue from Craft aggregator (~99% from Puget Sound Energy); HQ Bellevue WA per FY2025 10-K cover page; industry from utility-subsidiary description
+001bV000018yIvqQAE,EUROIMMUN US,Y,Revvity,M,https://www.euroimmun.com/about-us/company-profile/,,,,,United States,L,https://medindexer.com/directory/euroimmun-us-inc,,,,,"US arm of Euroimmun (Lubeck, Germany), owned by Revvity; US address Mountain Lakes NJ; no standalone revenue found; industry not found in results"
+001bV000018yIvNQAU,Ziggo,Y,VodafoneZiggo,H,https://www.vodafoneziggo.nl/en/integrated-annual-report-2025/,,,,,Netherlands,H,https://www.vodafoneziggo.nl/en/integrated-annual-report-2025/,,,,,"Ziggo brand within VodafoneZiggo JV (Utrecht); standalone revenue not found, group 2025 revenue EUR 4.0bn (not assigned); industry not found in results"
+001bV000017GdVxQAK,Dutch Flower Group,N,,,,2.6,2025,M,https://dfg.nl/en/news/heemskerk-flowers-becomes-part-of-dutch-flower-group/,Netherlands,L,https://www.liza.nl/en/34109352/dutch-flower-group,,,,,"Revenue EUR 2.3bn combined per company press material, converted at approx 1.13 USD/EUR; HQ De Kwakel per third-party registry; industry not found in results"
+001bV000015aO41QAE,Hartmann,N,,,,2.78,2025,L,https://stockanalysis.com/quote/fra/PHH2/revenue/,Germany,L,https://www.globaldata.com/company-profile/paul-hartmann-ag/,,,,,Assumed Paul Hartmann AG (Heidenheim). Revenue EUR 2.46bn per stockanalysis at approx 1.13 USD/EUR; sources conflict (EUR 2.41bn Eulerpool); company annual report not opened; industry not found in results
+001bV000018yIuzQAE,The Chicopee,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yOwlQAE,Serta Simmons Bedding,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000015aO44QAE,Mary Kay,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018xiRGQAY,Alkegen,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018xiR1QAI,J M Smith,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yOwjQAE,Kodiak Building Partners,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000017GdWnQAK,NIPSCO,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018xiQPQAY,Entergy Nuclear,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000017GUAeQAO,Solar Turbines,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000017GUAfQAO,Indiana Michigan Power,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000017GUBBQA4,Vallen - Formerly Industrial Distribution Group (IDG),,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018xiQMQAY,BellRing Brands (Premier Protein),,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yIu2QAE,Sandvik Coromant,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000015aO3xQAE,BDR Thermea Group,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yItYQAU,NBTY / Nature's Bounty,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yItQQAU,ABF Ingredients,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000015aO53QAE,Monster Energy,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yIt9QAE,Trinity Solar,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yIsNQAU,Melaleuca,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yIsJQAU,Crane Worldwide Logistics,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yIsHQAU,Beats by Dre,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000017GUC3QAO,Oldcastle APG,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yIsGQAU,AriZona Beverage Co.,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000017GUByQAO,Alltech,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000015ZxAIQA0,Moderna,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000015aO5LQAU,"MAT Holdings, Inc.",,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yInlQAE,Granite,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000015aO63QAE,Ferrara Candy,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yInGQAU,"COSENTINO GLOBAL, S.L.U.",,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yInIQAU,Northvolt,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yIn6QAE,ConMet,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018yImyQAE,SHOWA,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000015aG0JQAU,Sargento,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000017Fw5oQAC,Southeastern Freight Lines,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000015aO6MQAU,Pfizer Belgium Luxembourg,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018xV8kQAE,Wilbur-Ellis Nutrition,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018xV8MQAU,Daher,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018xV85QAE,Air Transat,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000015aO6eQAE,Marvin,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
+001bV000018xV7yQAE,Ammega,,,,,,,,,,,,,,,,Not researched: WebSearch budget exhausted (shared limit) before this company; not found
