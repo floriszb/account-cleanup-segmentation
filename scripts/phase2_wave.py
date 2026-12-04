@@ -60,9 +60,23 @@ def fnum(x):
         return None
 
 
+UNVERIFIED = re.compile(r"not verified|inference|from memory|budget exhausted", re.I)
 rows = []
 for f in sorted(glob.glob(os.path.join(RDIR, "out_*.csv"))):
-    rows += list(csv.DictReader(open(f)))
+    for r in csv.DictReader(open(f)):
+        # "Do not guess": a value only counts if it has a source link and the row
+        # is not marked as inferred. Otherwise drop it.
+        unv = bool(UNVERIFIED.search(r.get("note") or ""))
+        for val, url, extra in (("revenue_usd_bn", "revenue_url", ()), ("hq_country", "country_url", ()),
+                                ("lyric_industry", "industry_url", ("lyric_sub_industry",)),
+                                ("parent_name", "parent_url", ())):
+            if unv or not (r.get(url) or "").strip().startswith("http"):
+                r[val] = ""
+                for e in extra:
+                    r[e] = ""
+        if unv:
+            r["is_unit"] = ""
+        rows.append(r)
 
 out, C = [], Counter()
 for r in rows:
