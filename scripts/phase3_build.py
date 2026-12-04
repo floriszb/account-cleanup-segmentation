@@ -5,7 +5,8 @@ Writes phase3/<name>/:
   batch_NN.csv      Id + new values, 200 rows per batch (batch_01 = the first 20 rows, shown for review first)
   rollback.csv      Id + values as they are in Salesforce today (from the Phase 0 backup)
   manifest.json     counts per batch and field
-Only rows with Action == "Apply" are loaded. Rows for accounts with an open opp are refused.
+Only rows with Action == "Apply" are loaded. Blank cells are left untouched by Data Loader
+(keep "Insert null values" OFF); #N/A in rollback.csv restores an empty field. Rows for accounts with an open opp are refused.
 """
 import csv, json, os, sys
 from collections import defaultdict
@@ -47,11 +48,12 @@ for n, b in enumerate(batches, 1):
     with open(os.path.join(out, f"batch_{n:02d}.csv"), "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(["Id"] + fields)
         for i in b:
-            w.writerow([i] + [upd[i].get(f, "#N/A") for f in fields])
+            w.writerow([i] + [upd[i].get(f, "") for f in fields])  # blank = not touched by Data Loader
     man["batches"].append({"file": f"batch_{n:02d}.csv", "rows": len(b)})
 with open(os.path.join(out, "rollback.csv"), "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(["Id"] + fields)
     for i in ids:
-        w.writerow([i] + [backup.get(i, {}).get(f, "") or "#N/A" for f in fields])
+        # restore only the fields this record changes; #N/A = set back to empty
+        w.writerow([i] + [((backup.get(i, {}).get(f, "") or "#N/A") if f in upd[i] else "") for f in fields])
 json.dump(man, open(os.path.join(out, "manifest.json"), "w"), indent=1)
 print(json.dumps({k: man[k] for k in ("fields", "records")}), len(batches), "batches", len(refused), "refused")

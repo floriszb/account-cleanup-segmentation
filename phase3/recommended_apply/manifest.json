@@ -1,0 +1,23 @@
+{
+ "source": "phase3/recommended_apply_rows.csv",
+ "fields": [
+  "AnnualRevenue",
+  "BillingCountry",
+  "Lyric_Industry__c",
+  "Lyric_Sub_Industry__c",
+  "ParentId",
+  "Revenue_Data_Source__c"
+ ],
+ "records": 153,
+ "batches": [
+  {
+   "file": "batch_01.csv",
+   "rows": 20
+  },
+  {
+   "file": "batch_02.csv",
+   "rows": 133
+  }
+ ],
+ "refused": []
+}
