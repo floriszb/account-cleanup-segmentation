@@ -212,7 +212,12 @@ for r in rows:
         props.append(("(all)", "", "", "", "Low", "Needs research", note or "nothing found"))
         C["nothing_found"] += 1
     for fld, cur, prop, url, conf, action, pnote in props:
-        out.append([a["Id"], a["Name"], a.get("Type") or "", "Yes" if oo else "No", WAVE, fld, cur, prop,
+        wv = WAVE
+        if WAVE == "D9":  # per-account wave for the bulk-estimate research
+            wv = {"Swordfish": "3", "Plankton": "4"}.get(a["_tier"], "1")
+            if wv == "3" and ind == "Consumer Products":
+                wv = "2"
+        out.append([a["Id"], a["Name"], a.get("Type") or "", "Yes" if oo else "No", wv, fld, cur, prop,
                     url or "", conf, old_strat, new_strat, action, pnote])
         C["rows_" + action] += 1
 
