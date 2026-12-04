@@ -60,25 +60,48 @@ def fnum(x):
         return None
 
 
-rows = []
-for f in sorted(glob.glob(os.path.join(RDIR, "out_*.csv"))):
-    for r in csv.DictReader(open(f)):
-        # "Do not guess". Revenue counts with any source link (Low = estimate site).
-        # Country, industry and parent count only with a source link AND High/Medium
-        # confidence; agents filled Low values from memory when the search budget ran out.
-        for val, url, conf, extra, need_hm in (
-                ("revenue_usd_bn", "revenue_url", "revenue_conf", (), False),
-                ("hq_country", "country_url", "country_conf", (), True),
-                ("lyric_industry", "industry_url", "industry_conf", ("lyric_sub_industry",), True),
-                ("parent_name", "parent_url", "parent_conf", ("is_unit",), True)):
-            ok = (r.get(url) or "").strip().startswith("http")
-            if need_hm and (r.get(conf) or "").strip().upper() not in ("H", "M"):
-                ok = False
-            if not ok:
-                r[val] = ""
-                for e in extra:
+GROUPS = (("revenue_usd_bn", "revenue_url", "revenue_conf", ("revenue_fy",), False),
+          ("hq_country", "country_url", "country_conf", (), True),
+          ("lyric_industry", "industry_url", "industry_conf", ("lyric_sub_industry",), True),
+          ("parent_name", "parent_url", "parent_conf", ("is_unit",), True))
+
+
+def clean(r):
+    """'Do not guess'. Revenue counts with any source link (Low = estimate site).
+    Country, industry and parent count only with a source link AND High/Medium
+    confidence; agents filled Low values from memory when the search budget ran out."""
+    for val, url, conf, extra, need_hm in GROUPS:
+        ok = (r.get(url) or "").strip().startswith("http")
+        if need_hm and (r.get(conf) or "").strip().upper() not in ("H", "M"):
+            ok = False
+        if not ok:
+            r[val] = ""
+            for e in extra:
+                if e != "revenue_fy":
                     r[e] = ""
-        rows.append(r)
+    return r
+
+
+# Round 1 files sit in RDIR, later rounds in RDIR/r2, RDIR/r3, ... A later round
+# overrides a field group only where it found a sourced value.
+files = sorted(glob.glob(os.path.join(RDIR, "out_*.csv"))) + sorted(glob.glob(os.path.join(RDIR, "r*", "out_*.csv")))
+merged = {}
+for f in files:
+    for r in csv.DictReader(open(f)):
+        r = clean(r)
+        if r["Id"] not in merged:
+            merged[r["Id"]] = r
+            continue
+        m = merged[r["Id"]]
+        for val, url, conf, extra, _ in GROUPS:
+            if (r.get(val) or "").strip():
+                for k in (val, url, conf) + extra:
+                    m[k] = r.get(k, "")
+        if (r.get("is_unit") or "").strip():
+            m["is_unit"] = r["is_unit"]
+        if (r.get("note") or "").strip():
+            m["note"] = r["note"]  # latest round's note
+rows = list(merged.values())
 
 out, C = [], Counter()
 for r in rows:
