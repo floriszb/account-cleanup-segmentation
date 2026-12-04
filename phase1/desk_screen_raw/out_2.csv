@@ -1,0 +1,483 @@
+Id,Name,industry_wrong,suggested_industry,suggested_sub_industry,country_wrong,suggested_country,is_unit,group_parent_name,revenue_is_parent_level,note
+001bV000015aBgAQAU,Lixil,N,,,N,,N,,N,no clear issue
+001bV000015aBgBQAU,ALDI SÜD,Y,Retail & Distribution,Grocery & Food Retail,N,,N,,N,ALDI is a grocer
+001bV000015aBgDQAU,Trans Canada,N,,,N,,N,,N,no clear issue
+001bV000015aBgEQAU,Wabtec Corporation,N,,,N,,N,,N,no clear issue
+001bV000015aNxXQAU,Republic National Distributing Company,Y,Retail & Distribution,Food Distribution,N,,N,,N,alcohol distributor
+001bV000015aODNQA2,Univar Solutions,N,,,N,,N,,N,no clear issue
+001bV000015aNxDQAU,Stora Enso,N,,,N,,N,,N,no clear issue
+001bV000017Gd87QAC,BlueScope North America,Y,Process Manufacturing,Metals & Mining,N,,Y,BlueScope Steel,Y,revenue is group level
+001bV000015aBgFQAU,Olympus,N,,,N,,N,,N,no clear issue
+001bV000018yJ5DQAU,Hino Motors,N,,,N,,N,,N,no clear issue
+001bV000017Gd88QAC,Oshkosh Corporation,N,,,N,,N,,N,no clear issue
+001bV000018yJ5CQAU,Ajinomoto Group,N,,,N,,N,,N,no clear issue
+001bV000015aBhRQAU,Alcon,N,,,N,,N,,N,no clear issue
+001bV000015aBgGQAU,Legrand Group,Y,Discrete Manufacturing,Industrial & Heavy Equipment,N,,N,,N,electrical equipment maker
+001bV000017Gd89QAC,Precision Castparts,N,,,N,,Y,Berkshire Hathaway,N,
+001bV000018yJ5BQAU,Esselunga,N,,,N,,N,,N,no clear issue
+001bV000018yJ5AQAU,Payless,N,,,N,,N,,N,no clear issue
+001bV000018yJ59QAE,JFE Shoji,N,,,N,,N,,N,no clear issue
+001bV000015aBgKQAU,Cintas,Y,Out of ICP,Out of ICP,N,,N,,N,uniform rental service
+001bV000018yJ58QAE,Gatorade,N,,,N,,Y,PepsiCo,N,
+001bV000015aBgIQAU,The Campbell's Company,N,,,N,,N,,N,no clear issue
+001bV000015cKf5QAE,Cushman & Wakefield,N,,,N,,N,,N,no clear issue
+001bV000015aNxEQAU,Bausch Health Companies Inc.,N,,,N,,N,,N,no clear issue
+001bV000015aBgJQAU,Office Depot,N,,,N,,N,,N,no clear issue
+001bV000017Gd8AQAS,EuroChem,N,,,N,,N,,N,no clear issue
+001bV000018yJ57QAE,Iliad,N,,,N,,N,,N,no clear issue
+001bV000017Gd8BQAS,Tenaska,N,,,N,,N,,N,no clear issue
+001bV000018yJ56QAE,Toho Holdings,Y,Retail & Distribution,Distributors,N,,N,,N,pharma wholesaler
+001bV000015aNwfQAE,Arkema,N,,,N,,N,,N,no clear issue
+001bV000015aNvtQAE,dsm-firmenich,N,,,N,,N,,N,no clear issue
+001bV000018yJ55QAE,Organización Soriana,N,,,N,,N,,N,no clear issue
+001bV000015aBgLQAU,Family Dollar,N,,,N,,Y,Dollar Tree,N,
+001bV000015aBgMQAU,Royal Mail,N,,,N,,N,,N,no clear issue
+001bV000018yJ54QAE,Muller UK & Ireland Group,N,,,N,,N,,N,no clear issue
+001bV000015aNwkQAE,Owens Corning,Y,Process Manufacturing,Cement & Building Materials,N,,N,,N,building materials maker
+001bV000015aNxlQAE,Discount Tire,Y,Retail & Distribution,Hardlines & Home Improvement,N,,N,,N,tire retailer
+001bV000017Gd8CQAS,Salzgitter AG,Y,Process Manufacturing,Metals & Mining,N,,N,,N,steel maker
+001bV000015aBg0QAE,AGCO,N,,,N,,N,,N,no clear issue
+001bV000018yJ53QAE,NTT West Japan,N,,,N,,Y,NTT,N,
+001bV000015aBgNQAU,Intuitive,N,,,N,,N,,N,no clear issue
+001bV000015aBgOQAU,J.D. Irving,N,,,N,,N,,N,no clear issue
+001bV000018yJ52QAE,DNP,N,,,N,,N,,N,no clear issue
+001bV000018yJ51QAE,Sumitomo Metal Mining,N,,,N,,N,,N,no clear issue
+001bV000018yJ50QAE,QVC Group (Qurate Retail Group),N,,,N,,N,,N,no clear issue
+001bV000015aBgbQAE,Trimble,Y,High-tech & Electronics,Technology & IT,N,,N,,N,tech company; revenue also looks overstated
+001bV000018yJ4zQAE,Marcegaglia,N,,,N,,N,,N,no clear issue
+001bV000018yJ4yQAE,Renesas Electronics,N,,,N,,N,,N,no clear issue
+001bV000018yJ4xQAE,Peugeot,N,,,N,,Y,Stellantis,N,
+001bV000015aBgPQAU,Kerry Group,N,,,N,,N,,N,no clear issue
+001bV000017Gd8DQAS,SHV Energy,N,,,N,,N,,N,no clear issue
+001bV000015ZwE7QAK,Ashley Furniture Industries,N,,,N,,N,,N,no clear issue
+001bV000015aAAQQA2,Northwestern University,N,,,N,,N,,N,no clear issue
+001bV000015aBgQQAU,Goodwin Procter LLP,N,,,N,,N,,N,no clear issue
+001bV000015aBgRQAU,Georgia Institute of Technology,N,,,N,,N,,N,no clear issue
+001bV000015aBgSQAU,Andersen Corporation,N,,,N,,N,,N,no clear issue
+001bV000015aBgTQAU,"University of Tennessee, Knoxville",N,,,N,,N,,N,no clear issue
+001bV000015aBgUQAU,DLA Piper,N,,,N,,N,,N,no clear issue
+001bV000015aBgVQAU,Dollar Shave Club,N,,,N,,Y,Unilever,N,
+001bV000015aBgWQAU,Arizona State University,N,,,N,,N,,N,no clear issue
+001bV000015aBgXQAU,Cooley,N,,,N,,N,,N,no clear issue
+001bV000015aBgYQAU,Goldman Sachs,N,,,N,,N,,N,no clear issue
+001bV000015aBgZQAU,Self,N,,,N,,N,,N,junk/placeholder record name
+001bV000015aBgcQAE,Toro,N,,,N,,N,,N,no clear issue
+001bV000015aBgdQAE,Cemex Sab De Cv,Y,Process Manufacturing,Cement & Building Materials,N,,N,,N,cement maker
+001bV000015aBgeQAE,Firmenich,Y,Process Manufacturing,Chemicals & Materials,N,,Y,dsm-firmenich,N,
+001bV000015aBgfQAE,Ahlstrom-Munksjö,N,,,N,,N,,N,no clear issue
+001bV000015aBggQAE,Chicago Athletic Association,N,,,N,,N,,N,no clear issue
+001bV000015aBghQAE,Student,N,,,N,,N,,N,junk/placeholder record name
+001bV000015aBgjQAE,AlphaGraphics,N,,,N,,N,,N,no clear issue
+001bV000015aBgkQAE,CJ Logistics,N,,,N,,N,,N,no clear issue
+001bV000015aBglQAE,Phillips 66,N,,,N,,N,,N,no clear issue
+001bV000015aBgmQAE,Pilot Travel Centers,Y,Retail & Distribution,Grocery & Food Retail,N,,N,,N,convenience/travel centers
+001bV000015aBgnQAE,Vestis,N,,,N,,N,,N,no clear issue
+001bV000015aBgoQAE,Quantiphi,N,,,N,,N,,N,no clear issue
+001bV000015aBgpQAE,USC,N,,,N,,N,,N,no clear issue
+001bV000015aBgqQAE,CamelBak,N,,,N,,N,,N,no clear issue
+001bV000015aBgrQAE,Pottery Barn,N,,,N,,Y,Williams-Sonoma,N,
+001bV000015aBgsQAE,Honda,N,,,N,,Y,Honda Motor Co.,N,
+001bV000015aBgtQAE,Aramark,N,,,N,,N,,N,no clear issue
+001bV000015aBguQAE,Gucci,N,,,N,,Y,Kering,N,
+001bV000015aBgvQAE,University of Rochester,N,,,N,,N,,N,no clear issue
+001bV000015aBgwQAE,City of Los Angeles,N,,,N,,N,,N,no clear issue
+001bV000015aBgxQAE,Rawlings Sporting Goods,N,,,N,,N,,N,no clear issue
+001bV000015aBgyQAE,"Shaw Industries Group,",Y,Consumer Products,Home & Furnishings,N,,Y,Berkshire Hathaway,N,
+001bV000015aBgzQAE,Roundy's Supermarkets,Y,Retail & Distribution,Grocery & Food Retail,N,,N,,N,supermarket chain
+001bV000015aBh3QAE,DSV - Global Transport and Logistics,N,,,N,,N,,N,no clear issue
+001bV000015aBh4QAE,Nash Finch,N,,,N,,Y,SpartanNash,N,
+001bV000015aBh5QAE,UPS,Y,Logistics & 3PL,Parcel & Post,N,,N,,N,parcel carrier
+001bV000015aBh7QAE,HCA Healthcare,N,,,N,,N,,N,no clear issue
+001bV000015aBh8QAE,Guardian,N,,,N,,N,,N,no clear issue
+001bV000015aBh9QAE,Laing O'Rourke,N,,,N,,N,,N,no clear issue
+001bV000015aBhAQAU,Indiana University,N,,,N,,N,,N,no clear issue
+001bV000015aBhBQAU,Raízen,N,,,N,,N,,N,no clear issue
+001bV000015aBhDQAU,Carnival Cruise Line,N,,,N,,N,,N,no clear issue
+001bV000015aBhEQAU,Premier Nutrition,Y,Consumer Products,Food & Beverages,N,,Y,BellRing Brands,N,
+001bV000015aBhFQAU,Ascension,N,,,N,,N,,N,no clear issue
+001bV000015aBhGQAU,Post Foods,N,,,N,,Y,Post Holdings,N,
+001bV000015aBhHQAU,Sunbelt Rentals,N,,,N,,N,,N,no clear issue
+001bV000015aBhIQAU,Pattison Food Group,Y,Retail & Distribution,Grocery & Food Retail,N,,Y,Jim Pattison Group,N,
+001bV000015aBhKQAU,Lenovo,N,,,Y,China,N,,N,Lenovo HQ China (site is US unit)
+001bV000015aBhLQAU,The Clorox Company,N,,,N,,N,,N,no clear issue
+001bV000015aBhMQAU,Kohler Co.,N,,,N,,N,,N,no clear issue
+001bV000015aBhNQAU,Martin Brower,N,,,N,,N,,N,no clear issue
+001bV000015aBhPQAU,Lineage Logistics Holdings LLC,N,,,N,,N,,N,no clear issue
+001bV000015aRBKQA2,Ocean Spray,N,,,N,,N,,N,no clear issue
+001bV000015aRBLQA2,Lipton,N,,,N,,Y,Ekaterra (ex-Unilever),N,
+001bV000015aRBMQA2,Bobbie,N,,,N,,N,,N,junk/placeholder record name
+001bV000017Gd8FQAS,WinCo Foods,N,,,N,,N,,N,no clear issue
+001bV000018yJ4XQAU,Ahold Nederland,N,,,N,,Y,Ahold Delhaize,N,
+001bV000018yJ4YQAU,Ambev,N,,,N,,Y,AB InBev,N,
+001bV000018yJ4ZQAU,BSN medical,N,,,N,,Y,Essity,N,
+001bV000018yJ4bQAE,"Coupang, Inc.",N,,,N,,N,,N,no clear issue
+001bV000018yJ4cQAE,Daikin North America,N,,,N,,Y,Daikin Industries,N,
+001bV000018yJ4dQAE,Fonterra,N,,,Y,New Zealand,N,,N,
+001bV000018yJ4eQAE,Gillette,N,,,N,,Y,Procter & Gamble,N,
+001bV000018yJ4fQAE,H. J. Heinz Company Australia Limited,N,,,N,,Y,Kraft Heinz,N,
+001bV000018yJ4gQAE,Integrated DNA Technologies,N,,,N,,Y,Danaher,N,
+001bV000018yJ4hQAE,Intermac Technologies,N,,,N,,N,,N,name/website mismatch (Intermac vs Intermec)
+001bV000018yJ4iQAE,Marmot,N,,,N,,N,,N,no clear issue
+001bV000018yJ4jQAE,Midea Group,N,,,N,,N,,N,no clear issue
+001bV000018yJ4kQAE,Oldcastle,N,,,N,,Y,CRH,N,
+001bV000018yJ4lQAE,Orica,N,,,N,,N,,N,no clear issue
+001bV000018yJ4mQAE,Overstock,N,,,N,,N,,N,no clear issue
+001bV000018yJ4nQAE,Peapod,N,,,N,,Y,Ahold Delhaize,N,
+001bV000018yJ4oQAE,Pep Boys,Y,Retail & Distribution,Hardlines & Home Improvement,N,,Y,Icahn Enterprises,N,
+001bV000018yJ4pQAE,Quaker Oats,N,,,N,,Y,PepsiCo,N,
+001bV000018yJ4qQAE,RRD,N,,,N,,N,,N,no clear issue
+001bV000018yJ4rQAE,TK Group,N,,,N,,N,,N,no clear issue
+001bV000018yJ4sQAE,Terremark Worldwide,N,,,N,,Y,Verizon,N,
+001bV000018yJ4tQAE,Tesoro,N,,,N,,Y,Marathon Petroleum,N,"Tesoro became Andeavor, acquired by MPC"
+001bV000018yJ4uQAE,The Home Depot México,N,,,N,,Y,The Home Depot,N,
+001bV000018yJ4vQAE,mdvnf.com,N,,,N,,N,,N,no clear issue
+001fn00000VWNNqAAP,Test,N,,,N,,N,,N,junk/placeholder record name
+001bV000015aBhQQAU,ALDO,Y,Retail & Distribution,"Fashion, Apparel & Footwear",N,,N,,N,shoe retailer
+001bV000015aNxUQAU,TechnipFMC,N,,,N,,N,,N,no clear issue
+001bV000015aBhSQAU,"TTI, Inc. - Europe",Y,Retail & Distribution,Distributors,N,,Y,TTI Inc. (Berkshire Hathaway),N,
+001bV000015aFnVQAU,AngloGold Ashanti,N,,,Y,United Kingdom,N,,N,AngloGold Ashanti plc UK-domiciled
+001bV000018yJ4WQAU,Tata Steel Europe,N,,,N,,Y,Tata Steel,N,
+001bV000018yJ4VQAU,Verbund,N,,,N,,N,,N,no clear issue
+001bV000017Gd8GQAS,WEC Energy Group,N,,,N,,N,,N,no clear issue
+001bV000018yJ4UQAU,MAN Truck & Bus,N,,,N,,Y,Traton (Volkswagen Group),N,
+001bV000017Gd8HQAS,The Roof Center,N,,,N,,Y,Beacon (QXO),N,
+001bV000017Gd8IQAS,ÖBB-Personenverkehr AG,Y,Out of ICP,Out of ICP,N,,Y,ÖBB-Holding,N,
+001bV000017Gd8JQAS,SSAB,N,,,N,,N,,N,no clear issue
+001bV000018yJ4TQAU,Seaboard,N,,,N,,N,,N,no clear issue
+001bV000015aNxFQAU,PetSmart,N,,,N,,N,,N,no clear issue
+001bV000018yJ4SQAU,MinebeaMitsumi,N,,,N,,N,,N,no clear issue
+001bV000018yJ4RQAU,Telefónica Germany,N,,,N,,Y,Telefónica S.A.,N,
+001bV000018yJ4QQAU,Braskem,N,,,N,,N,,N,no clear issue
+001bV000017Gd8KQAS,"THOR Industries, Inc.",N,,,N,,N,,N,no clear issue
+001bV000018yJ4PQAU,L3 Technologies,N,,,N,,Y,L3Harris Technologies,N,
+001bV000015aNxIQAU,SpartanNash,Y,Retail & Distribution,Food Distribution,N,,N,,N,food distributor
+001bV000015aNxJQAU,Celanese,N,,,N,,N,,N,no clear issue
+001bV000017Gd8LQAS,EnLink Midstream,N,,,N,,N,,N,no clear issue
+001bV000018yJ4OQAU,ABF Sugar,N,,,N,,Y,Associated British Foods,N,
+001bV000015aNxKQAU,VF Corporation,N,,,N,,N,,N,no clear issue
+001bV000018yJ4NQAU,Reitan Retail,N,,,N,,N,,N,no clear issue
+001bV000018yJ4MQAU,Vitesco Technologies Group Aktiengesellschaft,N,,,N,,N,,N,no clear issue
+001bV000015aNxVQAU,Zoetis,N,,,N,,N,,N,no clear issue
+001bV000015aNxLQAU,TK Elevator,N,,,N,,N,,N,no clear issue
+001bV000017Gd8MQAS,CFAO Healthcare,N,,,N,,Y,CFAO (Toyota Tsusho),N,
+001bV000015aNxMQAU,Waitrose & Partners,N,,,N,,Y,John Lewis Partnership,N,
+001bV000015aNxNQAU,Restaurant Brands International,N,,,N,,N,,N,no clear issue
+001bV000015aNxOQAU,Air Liquide USA,N,,,N,,Y,Air Liquide,N,
+001bV000018yJ4LQAU,SG Holdings,N,,,N,,N,,N,no clear issue
+001bV000017Gd8NQAS,Kingspan Group,Y,Process Manufacturing,Cement & Building Materials,Y,Ireland,N,,N,
+001bV000018yJ4KQAU,Honda Trading,N,,,N,,Y,Honda Motor Co.,N,
+001bV000015aNxPQAU,Hertz,N,,,N,,N,,N,no clear issue
+001bV000018yJ4JQAU,Scottish Power,N,,,N,,Y,Iberdrola,N,
+001bV000017Gd8OQAS,CenterPoint Energy,N,,,N,,N,,N,no clear issue
+001bV000018yJ4IQAU,B&Q,N,,,N,,Y,Kingfisher,N,
+001bV000015aNxRQAU,"Burlington Stores,",N,,,N,,N,,N,no clear issue
+001bV000015aNxSQAU,"Chick-fil-A, Inc",N,,,N,,N,,N,no clear issue
+001bV000015aNxTQAU,Burlington,Y,Retail & Distribution,"Fashion, Apparel & Footwear",N,,N,,N,duplicate of Burlington Stores; apparel retailer
+001bV000017Gd8PQAS,AGRAVIS Raiffeisen AG,N,,,N,,N,,N,no clear issue
+001bV000018yJ4HQAU,Murugappa,N,,,N,,N,,N,no clear issue
+001bV000017Gd8QQAS,Southwire Company,Y,Discrete Manufacturing,Industrial & Heavy Equipment,N,,N,,N,wire and cable maker
+001bV000017Gd8RQAS,Flex-N-Gate,N,,,N,,N,,N,no clear issue
+001bV000018yOx4QAE,fcl.ca,N,,,N,,N,,N,no clear issue
+001bV000017Gd8SQAS,Groupe Casino,N,,,N,,N,,N,no clear issue
+001bV000015aBhUQAU,SKF Group,N,,,N,,N,,N,no clear issue
+001bV000015aNxWQAU,Volvo Construction Equipment,N,,,N,,Y,Volvo Group,N,
+001bV000018xvA0QAI,Acer,N,,,N,,N,,N,no clear issue
+001bV000017Gd8TQAS,Boliden,N,,,N,,N,,N,no clear issue
+001bV000018xv9zQAA,Benteler,N,,,N,,N,,N,no clear issue
+001bV000015aODOQA2,Molex,Y,High-tech & Electronics,Electronics Manufacturing,N,,N,,N,connector maker
+001bV000018xv9yQAA,Equinix,N,,,N,,N,,N,no clear issue
+001bV000018xv9xQAA,JetBlue,Y,Out of ICP,Out of ICP,N,,N,,N,passenger airline
+001bV000018xv9wQAA,JDE Peet's,N,,,N,,N,,N,no clear issue
+001bV000018xv9vQAA,GPA,N,,,N,,N,,N,no clear issue
+001bV000015aNy8QAE,Groupe SEB,Y,Consumer Products,Consumer Electronics,N,,N,,N,small appliances
+001bV000015aNxaQAE,DRiV,N,,,N,,Y,Tenneco,N,
+001bV000017Gd8UQAS,Dole plc,N,,,N,,N,,N,no clear issue
+001bV000015aNxcQAE,QuikTrip,N,,,N,,N,,N,no clear issue
+001bV000017Gd8VQAS,Multimatic,N,,,N,,N,,N,no clear issue
+001bV000017Gd8WQAS,Midea America,N,,,N,,Y,Midea Group,N,
+001bV000015aNxeQAE,Skechers,N,,,N,,N,,N,no clear issue
+001bV000017Gd8XQAS,Daiichi Sankyo US,N,,,N,,Y,Daiichi Sankyo,Y,US unit; revenue is group level
+001bV000018xv9uQAA,IHI Corporation,N,,,N,,N,,N,no clear issue
+001bV000017Gd8YQAS,Ardagh Group,N,,,N,,N,,N,no clear issue
+001bV000015ZwE8QAK,Seagate Technology,N,,,N,,N,,N,no clear issue
+001bV000015aNxfQAE,Advance Auto Parts,N,,,N,,N,,N,no clear issue
+001bV000017Gd8ZQAS,AltaGas Ltd.,N,,,N,,N,,N,no clear issue
+001bV000017Gd8aQAC,EQT Corporation,N,,,N,,N,,N,no clear issue
+001bV000017Gd8bQAC,PPL Corporation,N,,,N,,N,,N,no clear issue
+001bV000017Gd8cQAC,RESONAC - Graphite Business Unit,N,,,N,,Y,Resonac Holdings,Y,unit; revenue is group level
+001bV000015ZwE9QAK,Xylem,N,,,N,,N,,N,no clear issue
+001bV000015aNxgQAE,Constellation Brands,N,,,N,,N,,N,no clear issue
+001bV000015cKf6QAE,Suzano Packaging,N,,,N,,N,,N,revenue is Suzano group level
+001bV000017Gd8dQAC,EV Battery Solutions by Cox Automotive,N,,,N,,Y,Cox Automotive / Cox Enterprises,Y,division; revenue is parent level
+001bV000018xv9tQAA,Catalyst Brands LLC,N,,,N,,N,,N,no clear issue
+001bV000015aNy1QAE,Packaging Corporation of America,N,,,N,,N,,N,no clear issue
+001bV000015aNxiQAE,The Hershey Company,N,,,N,,N,,N,no clear issue
+001bV000017Gd8eQAC,Arconic,Y,Process Manufacturing,Metals & Mining,N,,N,,N,aluminium products
+001bV000015ZwDxQAK,Givaudan,N,,,N,,N,,N,no clear issue
+001bV000015aNxjQAE,Deichmann,N,,,N,,N,,N,no clear issue
+001bV000015aNxkQAE,PVH,N,,,N,,N,,N,no clear issue
+001bV000018xv9sQAA,HELLA,N,,,N,,Y,FORVIA,N,
+001bV000018xv9rQAA,Avril,N,,,N,,N,,N,no clear issue
+001bV000017Gd8fQAC,Hitachi Construction Machinery (Europe) NV (HCME),N,,,N,,Y,Hitachi Construction Machinery,Y,revenue is group level
+001bV000015aNxdQAE,Ovintiv,N,,,N,,N,,N,no clear issue
+001bV000015aNxmQAE,Stanford Health Care,N,,,N,,N,,N,no clear issue
+001bV000017Gd8gQAC,Tricon Energy,N,,,N,,N,,N,no clear issue
+001bV000018xv9pQAA,JBM Group,N,,,N,,N,,N,no clear issue
+001bV000018xv9qQAA,Maxxis International–USA,N,,,N,,Y,Cheng Shin Rubber,N,
+001bV000017Gd8hQAC,Axpo Group,N,,,N,,N,,N,no clear issue
+001bV000017Gd8iQAC,Marelli,N,,,N,,N,,N,no clear issue
+001bV000015aNxtQAE,Avery Dennison,Y,Process Manufacturing,Chemicals & Materials,N,,N,,N,labels/materials maker
+001bV000017Gd8jQAC,Wayne Farms,N,,,N,,N,,N,no clear issue
+001bV000018xv9oQAA,Q8,N,,,N,,N,,N,no clear issue
+001bV000015aNxoQAE,Sprouts Farmers Market,N,,,N,,N,,N,no clear issue
+001bV000015ZwEVQA0,Sigma,N,,,N,,N,,N,no clear issue
+001bV000015aNxqQAE,TTI,Y,Retail & Distribution,Distributors,N,,Y,Berkshire Hathaway,N,
+001bV000015aNxrQAE,Ameren,N,,,N,,N,,N,no clear issue
+001bV000017Gd8kQAC,Knorr-Bremse AG,N,,,N,,N,,N,no clear issue
+001bV000018xv9nQAA,Russell Athletic,N,,,N,,Y,Fruit of the Loom (Berkshire Hathaway),N,
+001bV000015aNxsQAE,Carlsberg Group,N,,,N,,N,,N,no clear issue
+001bV000018xv9mQAA,Canon U.S.A.,N,,,N,,Y,Canon Inc.,N,
+001bV000017Gd8lQAC,Nexans,N,,,N,,N,,N,no clear issue
+001bV000017Gd8mQAC,DB InfraGO,Y,Out of ICP,Out of ICP,N,,Y,Deutsche Bahn,N,
+001bV000015aNxQQAU,Eastman,N,,,N,,N,,N,no clear issue
+001bV000015aNxuQAE,NOV,N,,,N,,N,,N,no clear issue
+001bV000018xv9lQAA,J-POWER,N,,,N,,N,,N,no clear issue
+001bV000015aNxvQAE,The J.M. Smucker Co.,N,,,N,,N,,N,no clear issue
+001bV000018xv9kQAA,SPAR,N,,,N,,N,,N,no clear issue
+001bV000015aNxxQAE,DACHSER,N,,,N,,N,,N,no clear issue
+001bV000015aNz4QAE,UCB,N,,,N,,N,,N,no clear issue
+001bV000018xv9jQAA,Fnac,N,,,N,,N,,N,no clear issue
+001bV000015aNxwQAE,Bombardier,N,,,N,,N,,N,no clear issue
+001bV000017Gd8nQAC,The Winn-Dixie Company,N,,,N,,N,,N,no clear issue
+001bV000017Gd8oQAC,STARK Group,N,,,N,,N,,N,no clear issue
+001bV000017Gd8pQAC,Fortis Inc.,N,,,N,,N,,N,no clear issue
+001bV000018xv9iQAA,Giti Tire,N,,,Y,Singapore,N,,N,Giti HQ Singapore
+001bV000015aRBNQA2,Holcim US,N,,,N,,Y,Holcim,N,
+001bV000017Gd8qQAC,Brose Group,N,,,N,,N,,N,no clear issue
+001bV000017Gd8rQAC,"SA Photonics, a CACI Company",N,,,N,,Y,CACI International,Y,revenue is CACI group level
+001bV000018xv9hQAA,Bouygues Telecom,N,,,N,,Y,Bouygues,N,
+001bV000015aNxyQAE,Graphic Packaging International,N,,,N,,N,,N,no clear issue
+001bV000017Gd8sQAC,Energy Harbor,N,,,N,,N,,N,no clear issue
+001bV000015aNy0QAE,Ace Hardware Corporation,N,,,N,,N,,N,no clear issue
+001bV000018xv9gQAA,Pampers,N,,,N,,Y,Procter & Gamble,N,
+001bV000018xv9fQAA,Altice USA,N,,,N,,N,,N,no clear issue
+001bV000015ZxB0QAK,Borealis,N,,,N,,N,,N,no clear issue
+001bV000018xv9eQAA,Seiko Epson,N,,,N,,N,,N,no clear issue
+001bV000015aNy2QAE,Breakthru Beverage Group,N,,,N,,N,,N,no clear issue
+001bV000015aNy3QAE,The Exchange,N,,,N,,N,,N,no clear issue
+001bV000015aNy4QAE,Kubota Tractor Corporation (USA),N,,,N,,Y,Kubota Corporation,N,
+001bV000015aNznQAE,Reyes Beverage Group,Y,Retail & Distribution,Food Distribution,N,,N,,N,beer/beverage distributor
+001bV000015ZwEIQA0,Nordex Group,N,,,N,,N,,N,no clear issue
+001bV000018xv9dQAA,UltraTech Cement,N,,,N,,N,,N,no clear issue
+001bV000018xv9cQAA,Yamazaki Baking,N,,,N,,N,,N,no clear issue
+001bV000018xv9bQAA,Nortura,N,,,N,,N,,N,no clear issue
+001bV000018xv9ZQAQ,NorgesGruppen,N,,,N,,N,,N,no clear issue
+001bV000018xv9aQAA,OBI,N,,,N,,N,,N,no clear issue
+001bV000018xv9YQAQ,WELCIA,N,,,N,,N,,N,no clear issue
+001bV000018xv9XQAQ,Zc Rubber,N,,,Y,China,N,,N,Zhongce Rubber is Chinese
+001bV000015aNy5QAE,Bimbo Bakeries USA,N,,,N,,Y,Grupo Bimbo,N,
+001bV000018xv9WQAQ,Bausch Health,N,,,Y,Canada,N,,N,duplicate of Bausch Health Companies Inc.; HQ Canada
+001bV000018xv9VQAQ,Agbar,N,,,N,,N,,N,no clear issue
+001bV000017Gd8tQAC,The SYGMA Network,Y,Retail & Distribution,Food Distribution,N,,Y,Sysco,N,
+001bV000018xv9UQAQ,Tim Hortons México,N,,,N,,Y,Restaurant Brands International,Y,revenue is RBI-level
+001bV000017Gd8uQAC,50Hertz Transmission GmbH,N,,,N,,Y,Elia Group,N,
+001bV000015aNyAQAU,Rockwell Automation,N,,,N,,N,,N,no clear issue
+001bV000018xv9TQAQ,Fred Meyer,N,,,N,,Y,Kroger,N,
+001bV000017Gd8vQAC,DKV Mobility,Y,Out of ICP,Out of ICP,N,,N,,N,fuel card/payments
+001bV000015aNyBQAU,Fincantieri,N,,,N,,N,,N,no clear issue
+001bV000015aNyCQAU,Yusen Logistics,N,,,N,,N,,N,no clear issue
+001bV000015aNyDQAU,Solventum,N,,,N,,N,,N,no clear issue
+001bV000017Gd8wQAC,Avangrid,N,,,N,,Y,Iberdrola,N,
+001bV000015aNyEQAU,B. Braun,N,,,N,,N,,N,no clear issue
+001bV000015ZwE3QAK,Howmet Aerospace,Y,Discrete Manufacturing,Aerospace & Defense,N,,N,,N,aerospace components
+001bV000015aNyFQAU,ICON,N,,,N,,N,,N,no clear issue
+001bV000018xv9SQAQ,Siemens Mobility,N,,,N,,Y,Siemens AG,N,
+001bV000017G5qSQAS,Alabama Power Company,N,,,N,,Y,Southern Company,N,
+001bV000015aNyjQAE,Zimmer Biomet,N,,,N,,N,,N,no clear issue
+001bV000015aNxbQAE,PUMA Group,N,,,N,,N,,N,no clear issue
+001bV000015ZwDyQAK,Fastenal,N,,,N,,N,,N,no clear issue
+001bV000015aNy6QAE,"McDermott International, Ltd",N,,,N,,N,,N,no clear issue
+001bV000015aNyHQAU,Emirates Global Aluminium (EGA),Y,Process Manufacturing,Metals & Mining,N,,N,,N,aluminium smelter
+001bV000015aNyXQAU,OSI Group,N,,,N,,N,,N,no clear issue
+001bV000017G5qTQAS,Central National Gottesman Inc.,N,,,N,,N,,N,no clear issue
+001bV000018xv9RQAQ,Nippon Sanso Europe (Nippon Gases),N,,,N,,Y,Nippon Sanso Holdings,Y,revenue is group level
+001bV000015ZwF1QAK,Marvell Technology,N,,,N,,N,,N,no clear issue
+001bV000018xv9QQAQ,Arvedi Group,N,,,N,,N,,N,no clear issue
+001bV000018xv9PQAQ,NH Foods,N,,,N,,N,,N,no clear issue
+001bV000015aOE2QAM,XPO Logistics,Y,Logistics & 3PL,Asset-Based Carriers,N,,N,,N,LTL carrier
+001bV000015aNyIQAU,Rexel USA,Y,Retail & Distribution,Distributors,N,,Y,Rexel,N,
+001bV000017G5qUQAS,Rhenus Automotive,Y,Logistics & 3PL,Freight Forwarding & 3PL,N,,Y,Rhenus Group,N,
+001bV000018xv9OQAQ,Welspun World,N,,,N,,N,,N,no clear issue
+001bV000017G5qVQAS,Eneco,Y,Energy & Utilities,Conventional Power & Utilities,N,,Y,Mitsubishi Corporation,N,
+001bV000015aNyJQAU,Sanmina,Y,High-tech & Electronics,Electronics Manufacturing,N,,N,,N,EMS provider
+001bV000018xv9NQAQ,Axfood,N,,,N,,N,,N,no clear issue
+001bV000015aO0zQAE,Uline,N,,,N,,N,,N,no clear issue
+001bV000017G5qWQAS,Sumitomo Rubber USA,Y,Discrete Manufacturing,Auto & Auto Suppliers,N,,Y,Sumitomo Rubber Industries,Y,tire maker
+001bV000018xv9MQAQ,Ito-Yokado,N,,,N,,Y,Seven & i Holdings,N,
+001bV000017G5qXQAS,Vår Energi,N,,,N,,N,,N,no clear issue
+001bV000018xv9LQAQ,Kintetsu World Express,N,,,N,,Y,Kintetsu Group Holdings,N,
+001bV000015aNyfQAE,Dover,N,,,N,,N,,N,no clear issue
+001bV000017G5qYQAS,Constellium,Y,Process Manufacturing,Metals & Mining,N,,N,,N,aluminium products
+001bV000015aNy9QAE,Ferrari,N,,,N,,N,,N,no clear issue
+001bV000018xv9KQAQ,DIA ESPAÑA,N,,,N,,N,,N,no clear issue
+001bV000015aRBOQA2,Chamberlain Group,N,,,N,,N,,N,no clear issue
+001bV000015aNyMQAU,Groupe Rocher,N,,,N,,N,,N,no clear issue
+001bV000017G5qZQAS,enercity,N,,,N,,N,,N,no clear issue
+001bV000015aNyNQAU,Staples,N,,,N,,N,,N,no clear issue
+001bV000015aNyOQAU,Harbor Freight Tools,N,,,N,,N,,N,no clear issue
+001bV000015aNyPQAU,Hobby Lobby,N,,,N,,N,,N,no clear issue
+001bV000015aNyQQAU,Perdue Farms,N,,,N,,N,,N,no clear issue
+001bV000015aNyRQAU,Suave Brands,N,,,N,,N,,N,no clear issue
+001bV000018xv9IQAQ,Mazda North American Operations,N,,,N,,Y,Mazda Motor Corporation,N,
+001bV000018xv9JQAQ,Soriana,N,,,N,,N,,N,duplicate of Organización Soriana
+001bV000015aNySQAU,Mondi,N,,,N,,N,,N,no clear issue
+001bV000017G5qaQAC,HOYER,Y,Logistics & 3PL,Freight Forwarding & 3PL,N,,N,,N,Hoyer is a logistics group
+001bV000018xv9HQAQ,Lagardère Travel Retail,N,,,N,,Y,Lagardère,N,
+001bV000018xv9GQAQ,Paltac Corporation,N,,,N,,N,,N,no clear issue
+001bV000015aNyTQAU,Asahi Beer USA,N,,,N,,Y,Asahi Group Holdings,N,
+001bV000017G5qbQAC,Europac Group,N,,,N,,Y,DS Smith,Y,revenue is DS Smith group level
+001bV000017G5qcQAC,Stadtwerke München GmbH,N,,,N,,N,,N,no clear issue
+001bV000018xv9FQAQ,Chugai Pharmaceutical,N,,,N,,N,,N,no clear issue
+001bV000017G5qdQAC,Vulcan Materials Company,Y,Process Manufacturing,Cement & Building Materials,N,,N,,N,aggregates
+001bV000018xv9EQAQ,Elbit Systems,N,,,N,,N,,N,no clear issue
+001bV000015aNyVQAU,HelloFresh,N,,,N,,N,,N,no clear issue
+001bV000015aNyWQAU,"KONICA MINOLTA, INC",Y,High-tech & Electronics,Electronics Manufacturing,Y,Japan,N,,N,imaging/business technology
+001bV000018xv9DQAQ,KATO,N,,,N,,N,,N,no clear issue
+001bV000015ZwEmQAK,Wärtsilä,N,,,N,,N,,N,no clear issue
+001bV000015aNy7QAE,TFI International Inc.,N,,,N,,N,,N,no clear issue
+001bV000017G5qeQAC,Nippon Paper Industries USA,N,,,N,,Y,Nippon Paper Industries,Y,revenue is group level
+001bV000018xv9CQAQ,Meiji Holdings,N,,,N,,N,,N,no clear issue
+001bV000015aNyYQAU,Sanmina,Y,High-tech & Electronics,Electronics Manufacturing,N,,N,,N,EMS provider; duplicate of Sanmina
+001bV000015aNyZQAU,Penske Logistics,N,,,N,,Y,Penske Transportation Solutions,N,
+001bV000015aNyaQAE,Banner Health,N,,,N,,N,,N,no clear issue
+001bV000015aNyUQAU,Lonza,N,,,N,,N,,N,no clear issue
+001bV000017G5qfQAC,Compagnie des Fromages & RichesMonts - Groupe SAVENCIA,N,,,N,,N,,N,no clear issue
+001bV000015aNybQAE,"Williams-Sonoma, Inc.",N,,,N,,N,,N,no clear issue
+001bV000015aNycQAE,Hitachi Rail,Y,Discrete Manufacturing,Industrial & Heavy Equipment,N,,Y,Hitachi Ltd.,N,
+001bV000015aNyGQAU,U.S. LBM,N,,,N,,N,,N,no clear issue
+001bV000015aNydQAE,Texas Health Resources,N,,,N,,N,,N,no clear issue
+001bV000015aNyeQAE,Commercial Metals Company,N,,,N,,N,,N,no clear issue
+001bV000018xv9BQAQ,AerCap,Y,Out of ICP,Out of ICP,N,,N,,N,aircraft lessor
+001bV000017G5qgQAC,Stinger Ghaffarian Technologies (SGT),N,,,N,,Y,KBR,Y,revenue is KBR group level
+001bV000018xv99QAA,Goldwind,N,,,Y,China,N,,N,Goldwind HQ China
+001bV000018xv9AQAQ,L&T’s Hydrocarbon,N,,,N,,Y,Larsen & Toubro,N,
+001bV000015aNygQAE,Vanderbilt University Medical Center,N,,,N,,N,,N,no clear issue
+001bV000018xv98QAA,Sytner Group,Y,Retail & Distribution,Hardlines & Home Improvement,N,,Y,Penske Automotive Group,N,
+001bV000017G5qhQAC,Agrial,N,,,N,,N,,N,no clear issue
+001bV000015aNyhQAE,Sanford Health,N,,,N,,N,,N,no clear issue
+001bV000017G5qiQAC,Würth Industrie Service GmbH & Co. KG,N,,,N,,N,,N,no clear issue
+001bV000017G5qjQAC,"Demoulas Super Markets, Inc.",N,,,N,,N,,N,duplicate of Market Basket
+001bV000017G5qkQAC,Continental Resources,N,,,N,,N,,N,no clear issue
+001bV000015aNyiQAE,Kmart Australia,N,,,N,,Y,Wesfarmers,N,
+001bV000017G5qlQAC,Teck Resources Limited,N,,,N,,N,,N,no clear issue
+001bV000018xv97QAA,Lawson,N,,,N,,N,,N,no clear issue
+001bV000018xv96QAA,Fuji Electric Global,Y,Discrete Manufacturing,Industrial & Heavy Equipment,N,,N,,N,power electronics/equipment
+001bV000018xv95QAA,Telenor Group,N,,,N,,N,,N,no clear issue
+001bV000015aOE6QAM,Ingersoll Rand,N,,,N,,N,,N,no clear issue
+001bV000017G5qmQAC,Core & Main,N,,,N,,N,,N,no clear issue
+001bV000015ZwDvQAK,Primark,N,,,N,,Y,Associated British Foods,N,
+001bV000015ZwDwQAK,Coterra Energy,N,,,N,,N,,N,no clear issue
+001bV000018xv94QAA,Arko,N,,,N,,N,,N,no clear issue
+001bV000017G5qnQAC,Gibson Energy,N,,,N,,N,,N,no clear issue
+001bV000018xv93QAA,Tata Power,N,,,N,,N,,N,no clear issue
+001bV000015ZwDzQAK,JCPenney,Y,Retail & Distribution,"Fashion, Apparel & Footwear",N,,Y,Catalyst Brands,N,department store
+001bV000018xv92QAA,Sanderson Farms,N,,,N,,Y,Wayne-Sanderson Farms,N,
+001bV000015ZwE0QAK,B&M Retail,N,,,N,,N,,N,no clear issue
+001bV000017G5qoQAC,VINCI Autoroutes,Y,Out of ICP,Out of ICP,N,,Y,VINCI,N,
+001bV000018xv91QAA,Müller,Y,Retail & Distribution,Grocery & Food Retail,N,,N,,N,Müller is a drugstore retailer
+001bV000017G5qpQAC,Masco Corporation,Y,Process Manufacturing,Cement & Building Materials,N,,N,,N,building products maker
+001bV000018xv90QAA,Biotwo,N,,,N,,N,,N,no clear issue
+001bV000015ZwE2QAK,Yum! Brands,N,,,N,,N,,N,no clear issue
+001bV000017G5qqQAC,Swatch Group,N,,,N,,N,,N,no clear issue
+001bV000018xv8zQAA,Continental Industry,N,,,N,,Y,Continental AG,N,
+001bV000015aNzFQAU,Sonoco,N,,,N,,N,,N,no clear issue
+001bV000018xv8yQAA,DIC,N,,,N,,N,,N,no clear issue
+001bV000015aO3qQAE,KeHE Distributors,Y,Retail & Distribution,Food Distribution,N,,N,,N,natural foods distributor
+001bV000017G5qrQAC,Dana Incorporated,N,,,N,,N,,N,no clear issue
+001bV00001DhSfQQAV,Louis Dreyfus Company Brasil,N,,,N,,N,,N,no clear issue
+001bV000017G5qsQAC,PacifiCorp,N,,,N,,N,,N,no clear issue
+001bV000017G5qtQAC,Réseau de Transport d'Électricité,N,,,N,,N,,N,no clear issue
+001bV000018xv8xQAA,Somnigroup International Inc.,N,,,N,,N,,N,no clear issue
+001bV000018xv8wQAA,KIOXIA,N,,,Y,Japan,Y,KIOXIA Holdings,N,
+001bV000015ZwEeQAK,Resideo,N,,,N,,N,,N,no clear issue
+001bV000017G5quQAC,Knight-Swift Transportation,Y,Logistics & 3PL,Asset-Based Carriers,N,,N,,N,truckload carrier
+001bV000017G5qvQAC,"Par Pacific Holdings, Inc.",N,,,N,,N,,N,no clear issue
+001bV000015ZwE4QAK,Consumers Energy,N,,,N,,N,,N,no clear issue
+001bV000018xv8vQAA,KIOXIA Holdings,N,,,N,,N,,N,no clear issue
+001bV000018xv8uQAA,Chevrolet,N,,,N,,Y,General Motors,N,
+001bV000015ZwEUQA0,Wieland-Werke,Y,Process Manufacturing,Metals & Mining,N,,N,,N,copper alloys; duplicate of Wieland Gruppe
+001bV000017G5qwQAC,"Rush Enterprises, Inc",Y,Retail & Distribution,Distributors,N,,N,,N,truck dealer group
+001bV000017G5qxQAC,JCB Maquinaria,N,,,N,,Y,JCB,N,
+001bV000018xv8tQAA,Coop Danmark A / S,N,,,N,,N,,N,no clear issue
+001bV000018xv8sQAA,LIBERTY Steel Group,N,,,N,,Y,GFG Alliance (Liberty Steel),N,
+001bV000018xv8rQAA,Kiabi,N,,,N,,N,,N,no clear issue
+001bV000017G5qyQAC,AMETEK Inc.,N,,,Y,United States,N,,N,AMETEK HQ Pennsylvania
+001bV000015ZwE5QAK,Amway,N,,,N,,N,,N,no clear issue
+001bV000015aFo5QAE,Solenis,N,,,N,,N,,N,no clear issue
+001bV000018xv8qQAA,ED&F Man Holdings,N,,,N,,N,,N,no clear issue
+001bV000015ZwE6QAK,Southeastern Grocers,Y,Retail & Distribution,Grocery & Food Retail,N,,N,,N,supermarket chain
+001bV000018xv8pQAA,BigBasket,N,,,N,,N,,N,no clear issue
+001bV000018xv8oQAA,E-Z-Go,N,,,N,,Y,Textron,N,
+001bV000018xv8nQAA,Harris Teeter,N,,,N,,Y,Kroger,N,
+001bV000017G5qzQAC,DAF Trucks NV,N,,,N,,Y,PACCAR,N,
+001bV000017G5r0QAC,RPM International Inc.,N,,,N,,N,,N,no clear issue
+001bV000018xv8mQAA,SECURE Energy Services,N,,,N,,N,,N,no clear issue
+001bV000018xv8lQAA,HORNBACH HOLDING,N,,,N,,N,,N,no clear issue
+001bV000018xv8kQAA,Yokohama Rubber Company,N,,,N,,N,,N,no clear issue
+001bV000015aNzNQAU,SanDisk,N,,,N,,N,,N,no clear issue
+001bV000017G5r1QAC,Pirelli,N,,,N,,N,,N,no clear issue
+001bV000018xv8jQAA,Emera,N,,,N,,N,,N,no clear issue
+001bV000017G5r2QAC,RUBIS,Y,Energy & Utilities,Oil & Gas,N,,N,,N,fuel distribution/storage
+001bV000015ZwEAQA0,Suzano,N,,,N,,N,,N,no clear issue
+001bV000015ZwECQA0,Dean Foods,N,,,N,,N,,N,no clear issue
+001bV000018xv8iQAA,FURUKAWA ELECTRIC CO.,N,,,N,,N,,N,no clear issue
+001bV000018xv8hQAA,Reliance Metalcenter National City,N,,,N,,Y,"Reliance, Inc.",N,
+001bV000017G5r3QAC,Linamar Innovation Hub (iHub),N,,,N,,Y,Linamar Corporation,Y,revenue is Linamar group level
+001bV000018xv8gQAA,O2 (Telefónica UK),N,,,N,,Y,Virgin Media O2,N,
+001bV000017G5r4QAC,Scoular,Y,Process Manufacturing,Food & Ingredients,N,,N,,N,grain merchandiser
+001bV000018xv8fQAA,Market Basket,N,,,N,,N,,N,no clear issue
+001bV000015ZwEDQA0,Syensqo,N,,,N,,N,,N,no clear issue
+001bV000017G5r5QAC,UGI Corporation,N,,,N,,N,,N,no clear issue
+001bV000015aOEiQAM,Brake Parts,N,,,N,,Y,First Brands Group,N,
+001bV000017G5r6QAC,YANMAR Europe,N,,,N,,Y,Yanmar Holdings,N,
+001bV000015ZwEEQA0,Nestlé Nespresso SA,N,,,N,,Y,Nestlé,N,
+001bV000015ZwEsQAK,Nutreco,Y,Process Manufacturing,Food & Ingredients,N,,Y,SHV Holdings,N,
+001bV000015aFn0QAE,ComEd,N,,,N,,Y,Exelon,N,
+001bV000015aNyLQAU,C&A,N,,,N,,N,,N,no clear issue
+001bV000018xv8eQAA,Billa,N,,,N,,N,,N,no clear issue
+001bV000017G5r7QAC,Bosch Rexroth,N,,,N,,Y,Bosch,N,
+001bV000017G5r8QAC,Garmin,N,,,N,,N,,N,no clear issue
+001bV000015ZwEFQA0,Watsco,N,,,N,,N,,N,no clear issue
+001bV000015ZwEGQA0,Memorial Sloan Kettering Cancer Center,N,,,N,,N,,N,no clear issue
+001bV000018xv8dQAA,Lufthansa Technik,N,,,N,,Y,Lufthansa Group,N,
+001bV000015aOE7QAM,Newell Brands,N,,,N,,N,,N,no clear issue
+001bV000017G5r9QAC,Bartels-Langness,N,,,N,,N,,N,no clear issue
+001bV000017G5rAQAS,Dalkia EN,N,,,N,,Y,Dalkia (EDF),N,
+001bV000017G5rBQAS,Klöckner & Co SE,N,,,N,,N,,N,no clear issue
+001bV000018xv8cQAA,Reliance Digital,Y,Retail & Distribution,Hardlines & Home Improvement,N,,Y,Reliance Retail,N,
+001bV000018xv8bQAA,Wieland Gruppe,N,,,N,,N,,N,no clear issue
+001bV000017G5rCQAS,"CVR Energy, Inc.",N,,,N,,N,,N,no clear issue
+001bV000018xv8aQAA,Party City,N,,,N,,N,,N,no clear issue
+001bV000017G5rDQAS,Domtar,N,,,N,,N,,N,no clear issue
+001bV000015ZwEJQA0,Polaris,N,,,N,,N,,N,no clear issue
+001bV000017G5rEQAS,Lindt & Sprüngli,N,,,N,,N,,N,no clear issue
+001bV000017G5rFQAS,AISIN World Corp. of America,N,,,N,,N,,N,no clear issue
+001bV000018xv8ZQAQ,Maruha Nichiro,N,,,N,,N,,N,no clear issue
+001bV000018xv8YQAQ,Air Water,N,,,N,,N,,N,no clear issue
+001bV000017G5rGQAS,Triumph Group,Y,Discrete Manufacturing,Aerospace & Defense,Y,United States,N,,N,aerospace
+001bV000018xv8XQAQ,Vans,N,,,N,,Y,VF Corporation,N,
+001bV000017G5rHQAS,Drax Group Canada,N,,,N,,Y,Drax Group,Y,revenue is Drax group level
+001bV000018xv8WQAQ,Hetero,N,,,N,,N,,N,no clear issue
+001bV000017G5rIQAS,Tönnies group of companies,N,,,N,,N,,N,no clear issue
+001bV000015ZwFMQA0,CF Industries,N,,,N,,N,,N,no clear issue
+001bV000015aNyKQAU,Ralph Lauren,N,,,N,,N,,N,no clear issue
+001bV000015aO0lQAE,GKN Aerospace,N,,,N,,Y,Melrose Industries,N,
+001bV000018xv8VQAQ,Savencia Cheese USA,N,,,N,,Y,Savencia,Y,revenue is Savencia group level
+001bV000015ZwF4QAK,Alfa Laval,N,,,N,,N,,N,no clear issue
+001bV000018xv8UQAQ,PiSA USA,N,,,N,,Y,Laboratorios PiSA,N,
+001bV000018xv8TQAQ,Eberspächer Group,N,,,N,,N,,N,no clear issue
+001bV000017G5rJQAS,Tata Steel Nederland,N,,,N,,Y,Tata Steel,N,
+001bV000017G5rKQAS,Kinross Gold Corporation,N,,,N,,N,,N,no clear issue
+001bV000015ZwEMQA0,Rentokil Initial,N,,,N,,N,,N,no clear issue
+001bV000015ZwENQA0,"The TJX Companies, Inc.",Y,Retail & Distribution,"Fashion, Apparel & Footwear",N,,N,,N,off-price apparel retailer
+001bV000018yJ4BQAU,GRIFOLS,N,,,N,,N,,N,no clear issue

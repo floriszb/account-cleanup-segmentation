@@ -1,0 +1,483 @@
+Id,Name,industry_wrong,suggested_industry,suggested_sub_industry,country_wrong,suggested_country,is_unit,group_parent_name,revenue_is_parent_level,note
+001bV000015aKBKQA2,Amazon,Y,Retail & Distribution,E-commerce & Marketplace,N,,N,,N,Amazon is e-commerce
+001bV000015aKBLQA2,Walmart,N,,,N,,N,,N,unknown/ok
+001bV000018y5r4QAA,Walmart Canada,N,,,N,,Y,Walmart,Y,country unit with group revenue
+001bV000018y5r3QAA,Saudi Arabian Oil Company,N,,,N,,N,,N,unknown/ok
+001bV000018y5r2QAA,Amazon UAE,N,,,N,,Y,Amazon,Y,country unit with group revenue
+001bV000015a1i5QAA,Apple,N,,,N,,N,,N,unknown/ok
+001bV000015YHuhQAG,McKesson,N,,,N,,N,,N,unknown/ok
+001bV000015YHujQAG,Volkswagen,N,,,Y,Germany,N,,N,
+001bV000017FisFQAS,Vitol,N,,,N,,N,,N,unknown/ok
+001bV000015YHukQAG,Cencora,N,,,N,,N,,N,unknown/ok
+001bV000015YHulQAG,Costco Wholesale,Y,Retail & Distribution,Grocery & Food Retail,N,,N,,N,
+001bV000015YHumQAG,McKesson Canada,N,,,N,,Y,McKesson,Y,
+001bV000015YHunQAG,RelayHealth,Y,Out of ICP,Out of ICP,N,,Y,McKesson,Y,health IT unit
+001bV000015aKBOQA2,AmerisourceBergen,N,,,N,,Y,Cencora,N,former name of Cencora; duplicate
+001bV000017FisGQAS,Glencore,N,,,N,,N,,N,unknown/ok
+001bV000015aKBRQA2,Samsung Electronics,N,,,N,,N,,N,unknown/ok
+001bV000015YHupQAG,Optum,Y,Out of ICP,Out of ICP,N,,Y,UnitedHealth Group,N,health services unit
+001bV000015aOBMQA2,Cardinal Health,N,,,N,,N,,N,unknown/ok
+001bV000015YHuuQAG,NVIDIA,N,,,N,,N,,N,unknown/ok
+001bV000018y5r1QAA,Opel,N,,,N,,Y,Stellantis,Y,Opel brand of Stellantis
+001bV000015YHuoQAG,TotalEnergies,N,,,N,,N,,N,unknown/ok
+001bV000015aOAiQAM,bp,N,,,N,,N,,N,unknown/ok
+001bV000015aOBRQA2,Chevron,N,,,N,,N,,N,unknown/ok
+001bV000015aO5PQAU,Ford,N,,,N,,N,,N,unknown/ok
+001bV000018y5r0QAA,Ford Motor Company,N,,,N,,N,,N,duplicate of Ford row
+001bV000015YHurQAG,General Motors,N,,,N,,N,,N,unknown/ok
+001bV000018yJ95QAE,Nichi-Iko Pharmaceutical,N,,,N,,N,,N,revenue implausible for Nichi-Iko
+001bV000018yJ94QAE,INEOS Koln,N,,,N,,Y,INEOS,Y,
+001bV000015aKBSQA2,Schwarz Group,N,,,N,,N,,N,unknown/ok
+001bV000015aKBTQA2,Diamond Green Diesel,N,,,N,,N,,N,unknown/ok
+001bV000015aKBUQA2,Foxconn,Y,High-tech & Electronics,Electronics Manufacturing,Y,Taiwan,N,,N,
+001bV000015YHuqQAG,Stellantis,N,,,N,,N,,N,unknown/ok
+001bV000015aKBVQA2,CVS Health,N,,,N,,N,,N,unknown/ok
+001bV000015YHutQAG,The Home Depot,N,,,N,,N,,N,unknown/ok
+001bV000018yJ93QAE,The Home Depot Pro,N,,,N,,Y,The Home Depot,Y,Interline Brands
+001bV000015YHusQAG,Cargill,N,,,N,,N,,N,unknown/ok
+001bV000017FisHQAS,BMW Group,N,,,N,,N,,N,unknown/ok
+001bV000015aKBYQA2,Kroger,N,,,N,,N,,N,unknown/ok
+001bV000017FisIQAS,King Soopers/City Market,N,,,N,,Y,Kroger,Y,
+001bV000015aKBXQA2,Mercedes-Benz,N,,,N,,N,,N,unknown/ok
+001bV000015aKBZQA2,Walgreens,N,,,N,,N,,N,duplicate of Walgreens row
+001bV000018yJ92QAE,Mitsubishi Corporation,N,,,N,,N,,N,unknown/ok
+001bV000015aKBaQAM,Netscape,N,,,N,,Y,Verizon,Y,legacy AOL brand
+001bV000015aKBbQAM,Verizon,N,,,N,,N,,N,unknown/ok
+001bV000015YHuwQAG,Marathon Petroleum Corporation,N,,,N,,N,,N,unknown/ok
+001bV000015YHuvQAG,Phillips 66,N,,,N,,N,,N,unknown/ok
+001bV000015aODMQA2,Toyota Motor Corporation,N,,,N,,N,,N,unknown/ok
+001bV000015aKBcQAM,Honda,N,,,N,,Y,Honda Motor,Y,American Honda unit
+001bV000015aKBdQAM,Honda Aircraft Company,N,,,N,,Y,Honda Motor,Y,
+001bV000018yJ91QAE,Mitsubishi Group,N,,,N,,N,,N,unknown/ok
+001bV000015aNz2QAE,Hyundai Motor Company,N,,,N,,N,,N,unknown/ok
+001bV000017FisJQAS,EDF DÉMÁSZ,Y,Energy & Utilities,Conventional Power & Utilities,N,,Y,EDF,Y,Hungarian utility
+001bV000015aKBeQAM,Fiat Chrysler Automobiles,N,,,N,,Y,Stellantis,N,FCA merged into Stellantis
+001bV00001601ZdQAI,Reliance Industries Limited,N,,,N,,N,,N,unknown/ok
+001bV000015aKBfQAM,Comcast,N,,,N,,N,,N,unknown/ok
+001bV000018yJ90QAE,Deutsche Telekom,N,,,N,,N,,N,unknown/ok
+001bV000015aOBbQAM,Valero,N,,,N,,N,,N,unknown/ok
+001bV000015aKBhQAM,AT&T,N,,,N,,N,,N,unknown/ok
+001bV000015aKBgQAM,Huawei,N,,,N,,N,,N,unknown/ok
+001bV000015aKBiQAM,Comcast,Y,Telecommunications,Wireline/Cable & Broadband,N,,Y,Comcast,N,Xfinity brand of Comcast; duplicate
+001bV000015aKBjQAM,ALDI USA,N,,,N,,Y,ALDI Sud,Y,
+001bV000017FisKQAS,Uniper,N,,,N,,N,,N,unknown/ok
+001bV000015YHv8QAG,Dell Technologies,N,,,N,,N,,N,unknown/ok
+001bV000015aKBmQAM,Carrefour France,N,,,N,,Y,Carrefour,Y,
+001bV000015YHv9QAG,Nestlé Europe,N,,,N,,Y,Nestle,Y,
+001bV000015YHuyQAG,Bosch,Y,Discrete Manufacturing,Auto & Auto Suppliers,N,,N,,N,Bosch main business is mobility; duplicate of Bosch row
+001bV000015YHuzQAG,Equinor,N,,,N,,N,,N,unknown/ok
+001bV000015YHv0QAG,Target,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8zQAE,Data Domain,N,,,Y,United States,Y,Dell Technologies,Y,EMC product line
+001bV000018yJ8yQAE,REWE Group,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8xQAE,Sony Group,N,,,N,,N,,N,unknown/ok
+001bV000015aKBkQAM,Deutsche Post,N,,,N,,N,,N,unknown/ok
+001bV000015YHv5QAG,Biogen,N,,,N,,N,,N,unknown/ok
+001bV000015YHv1QAG,Hitachi,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8wQAE,Hitachi Vantara,N,,,N,,Y,Hitachi,Y,
+001bV000015YHv3QAG,Ahold Delhaize,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8vQAE,ITOCHU,N,,,N,,N,,N,unknown/ok
+001bV000015YHv4QAG,RONA,N,,,N,,Y,Lowe's,Y,RONA owned by Lowes
+001bV000015aKC2QAM,Walgreens,N,,,N,,N,,N,unknown/ok
+001bV000015aKBoQAM,ADUSA Distribution and Transportation,Y,Retail & Distribution,Grocery & Food Retail,N,,Y,Ahold Delhaize,Y,
+001bV000015aKBpQAM,Ahold Delhaize USA,Y,Retail & Distribution,Grocery & Food Retail,N,,Y,Ahold Delhaize,Y,
+001bV000015YHv6QAG,Tesco,N,,,N,,N,,N,unknown/ok
+001bV000015aKBqQAM,Bosch,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8uQAE,Johnson & Johnson Schaffhausen,N,,,N,,N,,Y,group revenue on unit
+001bV000015YHv7QAG,Tesla,N,,,N,,N,,N,unknown/ok
+001bV000017FisLQAS,Eni Energies et Services,N,,,N,,Y,Eni,Y,
+001bV000018yJ8tQAE,Retail Business Services,N,,,N,,Y,Ahold Delhaize,Y,
+001bV000015YHvDQAW,LVMH,N,,,N,,N,,N,unknown/ok
+001bV000015aKBvQAM,Christian Dior Couture,N,,,N,,Y,LVMH,Y,
+001bV000015aKBrQAM,Enel,N,,,N,,N,,N,unknown/ok
+001bV000015YHvQQAW,Boeing,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8sQAE,Petrobras,N,,,N,,N,,N,unknown/ok
+001bV000015aO6oQAE,Siemens,Y,Discrete Manufacturing,Industrial & Heavy Equipment,N,,N,,N,
+001bV000015YHvCQAW,UPS,N,,,N,,N,,N,unknown/ok
+001bV000015YHvIQAW,RTX,N,,,N,,N,,N,unknown/ok
+001bV000015aKBnQAM,E.ON,N,,,N,,N,,N,unknown/ok
+001bV000015aKBtQAM,T-Mobile,N,,,N,,N,,N,unknown/ok
+001bV000015aKBuQAM,Mitsui & Co.,Y,Retail & Distribution,Distributors,Y,Japan,N,,N,trading house
+001bV000015aKBsQAM,FedEx,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8rQAE,Honda Motor,N,,,N,,N,,N,unknown/ok
+001bV000017FisMQAS,Energy Transfer,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8qQAE,JAPAN POST,N,,,N,,N,,N,unknown/ok
+001bV000015a9XkQAI,Procter & Gamble,Y,Consumer Products,Home & Personal Care & Beauty,N,,N,,N,
+001bV000015a9XlQAI,ADM,N,,,N,,N,,N,unknown/ok
+001bV000015YHvHQAW,Albertsons Companies,N,,,N,,N,,N,unknown/ok
+001bV000015YHvUQAW,Airbus,N,,,N,,N,,N,unknown/ok
+001bV000015aAAPQA2,Sysco,N,,,N,,N,,N,unknown/ok
+001bV000017FisNQAS,ENGIE,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8pQAE,Nissan Motor Corporation,N,,,N,,N,,N,unknown/ok
+001bV000015aKBwQAM,UK Ministry of Defence,Y,Out of ICP,Out of ICP,N,,N,,N,government
+001bV000015YHvJQAW,7-Eleven,N,,,N,,Y,Seven & i Holdings,Y,
+001bV000015aKBxQAM,United States Postal Service,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8oQAE,Seven & I Holdings,N,,,N,,N,,N,unknown/ok
+001bV000015YHvLQAW,Lockheed Martin,N,,,N,,N,,N,unknown/ok
+001bV000015YHvMQAW,Alimentation Couche-Tard,Y,Retail & Distribution,Grocery & Food Retail,N,,N,,N,
+001bV000015YHvKQAW,Roche,N,,,N,,N,,N,unknown/ok
+001bV000015YHvNQAW,Sam's Club,Y,Retail & Distribution,Grocery & Food Retail,N,,Y,Walmart,N,
+001bV000015aKByQAM,Lidl,Y,Retail & Distribution,Grocery & Food Retail,N,,N,,Y,Lidl US unit with large revenue
+001bV000015YHvOQAW,Circle K,Y,Retail & Distribution,Grocery & Food Retail,N,,Y,Alimentation Couche-Tard,Y,
+001bV000015YHvPQAW,Unilever Headquarter,N,,,N,,N,,N,unknown/ok
+001bV000015aNuiQAE,Schaeffler Group,N,,,N,,N,,N,unknown/ok
+001bV000015YHvRQAW,Bunge,N,,,N,,N,,N,unknown/ok
+001bV000015aKC0QAM,Collins Aerospace,N,,,N,,Y,RTX,Y,
+001bV000015YHvTQAW,Caterpillar Inc.,N,,,N,,N,,N,unknown/ok
+001bV000015aKC1QAM,Sikorsky,N,,,N,,Y,Lockheed Martin,Y,
+001bV000015YHvlQAG,IKEA,N,,,N,,N,,N,unknown/ok
+001bV000015YHv2QAG,BASF,N,,,N,,N,,N,unknown/ok
+001bV000015YHvSQAW,"Progress Rail, A Caterpillar Company",N,,,N,,Y,Caterpillar,Y,
+001bV000018yJ8nQAE,Aeon,N,,,N,,N,,N,unknown/ok
+001bV000015aO74QAE,Lilly,N,,,Y,United States,N,,N,
+001bV000015aKC3QAM,Merck & Co. (MSD),N,,,N,,N,,N,unknown/ok
+001bV000015aNvIQAU,Merck KGaA,N,,,N,,N,,N,revenue implausible
+001bV000018yJ8lQAE,United Technologies,N,,,N,,Y,RTX,N,legacy UTC name
+001bV000018yJ8mQAE,United Technologies,N,,,N,,Y,RTX,Y,Pratt & Whitney
+001bV000015YHvVQAW,Broadcom,N,,,N,,N,,N,unknown/ok
+001bV000015a9XvQAI,Publix,N,,,N,,N,,N,unknown/ok
+001bV000015aKBzQAM,LG Electronics,N,,,N,,N,,N,unknown/ok
+001bV000015YHvWQAW,Pfizer,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8kQAE,TD SYNNEX North America,N,,,N,,Y,TD SYNNEX,Y,
+001bV000018yJ8jQAE,ArcelorMittal,N,,,N,,N,,N,unknown/ok
+001bV000015aKC4QAM,Christian Dior,N,,,Y,France,Y,LVMH,Y,
+001bV000015aKC7QAM,ConocoPhillips,N,,,N,,N,,N,unknown/ok
+001bV000015a9Z0QAI,Cleveland-Cliffs,Y,Process Manufacturing,Metals & Mining,N,,N,,N,
+001bV000015aKC5QAM,Renault Group,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8iQAE,John Deere Germany,N,,,N,,Y,Deere & Company,Y,
+001bV000015YHvXQAW,repsol,N,,,N,,N,,N,unknown/ok
+001bV000015a9XwQAI,AbbVie,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8hQAE,SoftLayer Technologies,N,,,N,,Y,IBM,Y,
+001bV000015aKC6QAM,Panasonic,N,,,N,,N,,N,unknown/ok
+001bV000015YHvYQAW,Unilever USA,N,,,N,,N,,Y,group revenue on unit
+001bV000015YHvjQAG,AB InBev,Y,Consumer Products,Food & Beverages,N,,N,,N,
+001bV000015YHvdQAG,AstraZeneca,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8gQAE,UBE,N,,,N,,N,,N,unknown/ok
+001bV000015YHvZQAW,Performance Food Group,N,,,N,,N,,N,unknown/ok
+001bV000015aKC8QAM,Daimler Truck AG,N,,,N,,N,,N,unknown/ok
+001bV000015aKC9QAM,United Airlines,N,,,N,,N,,N,unknown/ok
+001bV000015YHveQAG,Rio Tinto,N,,,N,,N,,N,unknown/ok
+001bV000015YHvaQAG,The TJX Companies,Y,Retail & Distribution,"Fashion, Apparel & Footwear",N,,N,,N,
+001bV000018yJ8eQAE,Jewel-Osco,N,,,N,,Y,Albertsons Companies,Y,
+001bV000018yJ8fQAE,Shaw's,N,,,N,,Y,Albertsons Companies,Y,
+001bV000017FisOQAS,Saint-Gobain North America,Y,Process Manufacturing,Cement & Building Materials,N,,Y,Saint-Gobain,Y,
+001bV000017FisPQAS,Dacia,N,,,N,,Y,Renault Group,Y,
+001bV000015b3gNQAQ,HP,N,,,N,,N,,N,unknown/ok
+001bV000015YHvbQAG,Panasonic,N,,,Y,India,Y,Panasonic,Y,
+001bV000015aKCAQA2,Spectrum,Y,Telecommunications,Wireline/Cable & Broadband,N,,Y,Charter Communications,Y,Spectrum brand
+001bV000015aKCBQA2,Charter Communications,N,,,N,,N,,N,unknown/ok
+001bV000018yOx5QAE,Thales Australia,N,,,N,,Y,Thales,Y,
+001bV000018yOx6QAE,cop.com,N,,,N,,N,,N,unknown/ok
+001bV000015YHvnQAG,Novartis,N,,,N,,N,,N,unknown/ok
+001bV000015YHvcQAG,Tyson Foods,N,,,N,,N,,N,unknown/ok
+001bV000015ZwEBQA0,A.P. Moller - Maersk,N,,,N,,N,,N,unknown/ok
+001bV000015aKCCQA2,Tesla,N,,,N,,N,,N,duplicate of Tesla row
+001bV000015YHvgQAG,Intel,N,,,N,,N,,N,unknown/ok
+001bV000017FisQQAS,Enterprise Products,N,,,N,,N,,N,unknown/ok
+001bV000015YHvhQAG,GENERAL DYNAMICS,N,,,N,,N,,N,unknown/ok
+001bV000015YHviQAG,Tata Motors,N,,,N,,N,,N,unknown/ok
+001bV000015YHvfQAG,Saint-Gobain,N,,,N,,N,,N,unknown/ok
+001bV000015YHvwQAG,Uber,N,,,N,,N,,N,unknown/ok
+001bV000015aBhJQAU,"McLane Company, Inc.",Y,Retail & Distribution,Food Distribution,N,,Y,Berkshire Hathaway,N,
+001bV000015aKCDQA2,Best Buy Canada,N,,,N,,Y,Best Buy,Y,
+001bV000015aKCKQA2,Bayer,N,,,N,,N,,N,unknown/ok
+001bV000015YHvmQAG,Veolia,N,,,N,,N,,N,unknown/ok
+001bV000017FisRQAS,INEOS Aromatics,N,,,N,,Y,INEOS,Y,
+001bV000018yJ8dQAE,Marubeni,N,,,N,,N,,N,unknown/ok
+001bV000017FisSQAS,TRATON GROUP,N,,,N,,N,,N,unknown/ok
+001bV000015YHw6QAG,L'Oréal,N,,,N,,N,,N,unknown/ok
+001bV000015YHvoQAG,Sanofi,N,,,N,,N,,N,unknown/ok
+001bV000015aKCEQA2,Sanofi Pasteur,Y,Pharma & Life Sciences,Vaccines,N,,Y,Sanofi,Y,
+001bV000015YHvpQAG,Volvo Group,N,,,N,,N,,N,unknown/ok
+001bV000017FisTQAS,Iberdrola Power,N,,,N,,Y,Iberdrola,Y,
+001bV000017FisUQAS,DENSO Europe,N,,,N,,Y,DENSO,Y,
+001bV000015YHvqQAG,Bristol Myers Squibb,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8cQAE,TEPCO,N,,,N,,N,,N,unknown/ok
+001bV000015YHvtQAG,CONTINENTAL,N,,,N,,N,,N,unknown/ok
+001bV000015aKCGQA2,Orange,N,,,N,,N,,N,unknown/ok
+001bV000015YHw1QAG,Enbridge,N,,,N,,N,,N,unknown/ok
+001bV000017FisVQAS,Novo Nordisk,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8bQAE,Edeka,N,,,N,,N,,N,unknown/ok
+001bV000015aBgiQAE,General Electric,N,,,N,,N,,N,duplicate/predecessor of GE Aerospace
+001bV000015aKCIQA2,GE Aerospace,N,,,N,,N,,N,unknown/ok
+001bV000017FisWQAS,Porsche Holding,N,,,N,,Y,Volkswagen,N,
+001bV000015YHvuQAG,John Deere,N,,,N,,N,,N,unknown/ok
+001bV000015YHvvQAG,Woolworths Group,N,,,N,,N,,N,unknown/ok
+001bV000015YHwJQAW,Schneider Electric,N,,,N,,N,,N,unknown/ok
+001bV000015YHvxQAG,Mars,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8aQAE,Pilot Flying J,N,,,N,,N,,N,unknown/ok
+001bV000015YHvyQAG,Loblaw Companies Limited,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8ZQAU,Shoppers Drug Mart,Y,Retail & Distribution,Grocery & Food Retail,N,,Y,Loblaw Companies,Y,
+001bV000015YHvzQAG,Thermo Fisher Scientific,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8YQAU,Idemitsu Kosan,N,,,N,,N,,N,unknown/ok
+001bV000015YHw0QAG,Qualcomm,N,,,N,,N,,N,unknown/ok
+001bV000017FisXQAS,Plains,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8XQAU,No Frills,N,,,N,,Y,Loblaw Companies,Y,
+001bV000018yJ8WQAU,Les Mousquetaires,N,,,N,,N,,N,unknown/ok
+001bV000015YHw2QAG,Imperial Brands PLC,Y,Consumer Products,Food & Beverages,N,,N,,N,
+001bV000015aKCJQA2,ZF,N,,,N,,N,,N,unknown/ok
+001bV000015b3gJQAQ,Ingram Micro,N,,,N,,N,,N,unknown/ok
+001bV000015YHw9QAG,Magna International,N,,,N,,N,,N,unknown/ok
+001bV000015YHw5QAG,GSK,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8UQAU,Mercadona,N,,,N,,N,,N,unknown/ok
+001bV000015YHw7QAG,Abbott,N,,,N,,N,,N,unknown/ok
+001bV000015aKCSQA2,Vodafone Group,Y,Telecommunications,Wireless/Mobile Network,N,,N,,N,
+001bV000015aKCLQA2,Siemens Energy,N,,,N,,N,,N,unknown/ok
+001bV000015YHwAQAW,Best Buy,N,,,N,,N,,N,unknown/ok
+001bV000015aKCMQA2,Inditex (Zara),N,,,N,,N,,N,unknown/ok
+001bV000017FisYQAS,Porsche AG,N,,,N,,N,,N,unknown/ok
+001bV000015aO6LQAU,Janssen,N,,,N,,N,,N,unknown/ok
+001bV000015YHwDQAW,Philip Morris International,N,,,N,,N,,N,unknown/ok
+001bV000015YHwEQAW,Northrop Grumman,N,,,N,,N,,N,unknown/ok
+001bV000015YHwFQAW,Reyes Holdings,N,,,N,,N,,N,unknown/ok
+001bV000015aKCNQA2,OQ,N,,,N,,N,,N,unknown/ok
+001bV000015YHwIQAW,The HEINEKEN Company,N,,,N,,N,,N,unknown/ok
+001bV000015a9YdQAI,Dow,N,,,N,,N,,N,unknown/ok
+001bV000015YHwHQAW,US Foods,N,,,N,,N,,N,unknown/ok
+001bV00001Cb2eeQAB,Microsoft - Azure Silicon (SCHIE),N,,,N,,N,,N,unknown/ok
+001bV000017FisZQAS,EnBW Energie Baden-Württemberg AG,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8TQAU,Vale,N,,,N,,N,,N,unknown/ok
+001bV000015aKCOQA2,Sainsbury’s,N,,,N,,N,,N,unknown/ok
+001bV000015YHwNQAW,Migros Supermarkt,Y,Retail & Distribution,Grocery & Food Retail,N,,Y,Migros,N,
+001bV000015YHwOQAW,Volvo Car,N,,,N,,N,,N,unknown/ok
+001bV000017FisaQAC,CRH,N,,,N,,N,,N,unknown/ok
+001bV000015YHwKQAW,Honeywell,N,,,N,,N,,N,unknown/ok
+001bV000015YHwTQAW,Micron Technology,N,,,N,,N,,N,unknown/ok
+001bV000015YHwPQAW,Shell,N,,,N,,N,,N,unknown/ok
+001bV000015aKCVQA2,BAE Systems,N,,,N,,N,,N,unknown/ok
+001bV000015aBwTQAU,DSV,N,,,N,,N,,N,unknown/ok
+001bV000017FisbQAC,Lacoste,N,,,N,,N,,N,unknown/ok
+001bV000015aKCPQA2,Starbucks,N,,,N,,N,,N,unknown/ok
+001bV000015aKCQQA2,La Poste Groupe,Y,Logistics & 3PL,Parcel & Post,N,,N,,N,
+001bV000017FiscQAC,World Kinect,N,,,N,,N,,N,unknown/ok
+001bV000015YHvsQAG,THYSSENKRUPP,N,,,N,,N,,N,unknown/ok
+001bV000015aKCRQA2,JCI,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8SQAU,DSC,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8RQAU,Suzuki,N,,,N,,N,,N,unknown/ok
+001bV000015YHwSQAW,Amgen,N,,,N,,N,,N,unknown/ok
+001bV000015YHwLQAW,ASML,N,,,N,,N,,N,unknown/ok
+001bV000017FisdQAC,METRO/MAKRO,N,,,N,,N,,N,unknown/ok
+001bV000015aKCTQA2,Mitsubishi Electric,N,,,N,,N,,N,unknown/ok
+001bV000015YHwQQAW,BAT,Y,Consumer Products,Food & Beverages,N,,N,,N,
+001bV000018yJ8QQAU,Imperial,N,,,N,,Y,ExxonMobil,N,Imperial Oil; duplicate
+001bV000018yJ8PQAU,JFE Holdings,N,,,N,,N,,N,unknown/ok
+001bV000017FiseQAC,MSC Mediterranean Shipping Company,N,,,N,,N,,N,unknown/ok
+001bV000015YHwRQAW,Olam,N,,,Y,Singapore,N,,N,
+001bV000015YHw8QAG,Cenovus Energy,N,,,N,,N,,N,unknown/ok
+001bV000015aKCUQA2,CHS,N,,,N,,N,,N,unknown/ok
+001bV000017FisfQAC,Safran Engineering Services,N,,,N,,Y,Safran,Y,
+001bV000015YHwGQAW,Suncor,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8OQAU,Centrica,N,,,N,,N,,N,unknown/ok
+001bV000015aNu8QAE,AMD,N,,,N,,N,,N,unknown/ok
+001bV000017FisgQAC,Sonepar Deutschland GmbH,N,,,N,,Y,Sonepar,Y,
+001bV000015aKCXQA2,Lennar,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8NQAU,Eli Lilly Holdings,N,,,N,,Y,Eli Lilly,N,
+001bV000018yJ8MQAU,Lactalis Iberia,N,,,N,,Y,Lactalis Group,Y,
+001bV000015aHYUQA2,Cummins Inc.,N,,,N,,N,,N,unknown/ok
+001bV000017FishQAC,ONEOK,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8LQAU,Rajesh Exports,N,,,N,,N,,N,unknown/ok
+001bV000015YHwUQAW,MEDTRONIC,N,,,N,,N,,N,unknown/ok
+001bV000015aKBMQA2,"Imperial Oil, Canada",N,,,N,,Y,ExxonMobil,N,duplicate Imperial Oil
+001bV000015aKCiQAM,ABB,Y,Discrete Manufacturing,Industrial & Heavy Equipment,N,,N,,N,
+001bV000015YHwVQAW,Linde,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8KQAU,Emirates Global,N,,,N,,N,,N,unknown/ok
+001bV000015YHwWQAW,Koch,N,,,N,,N,,N,unknown/ok
+001bV000015aKCaQAM,Nucor,Y,Process Manufacturing,Metals & Mining,N,,N,,N,
+001bV000018yJ8JQAU,Subaru Corporation,N,,,Y,Japan,N,,N,
+001bV000017FisiQAC,"LG Chem America, Inc.",N,,,N,,Y,LG Chem,Y,
+001bV000018yJ8IQAU,Mitsubishi Heavy Industries,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8HQAU,Toshiba Innovation,N,,,N,,Y,Toshiba,Y,
+001bV000015YHwdQAG,Duke Energy,N,,,N,,N,,N,unknown/ok
+001bV000015aBwnQAE,EssilorLuxottica,Y,Pharma & Life Sciences,Medical Devices & Supply,N,,N,,N,
+001bV000018yJ8GQAU,Lactalis Group,N,,,N,,N,,N,unknown/ok
+001bV000015YHwXQAW,Holcim,N,,,N,,N,,N,unknown/ok
+001bV000015YHwYQAW,UNFI,N,,,N,,N,,N,unknown/ok
+001bV000017FisjQAC,Daikin Open Innovation Lab Silicon Valley (DSV),N,,,N,,Y,Daikin Industries,Y,
+001bV000015YHwZQAW,Inter IKEA Group,N,,,N,,N,,N,
+001bV000015aKCtQAM,Boehringer Ingelheim,N,,,N,,N,,N,unknown/ok
+001bV000015aKCYQA2,SABIC,N,,,N,,N,,N,unknown/ok
+001bV000015YHwaQAG,Takeda,N,,,N,,N,,N,unknown/ok
+001bV000015YHwbQAG,Arrow Electronics,N,,,N,,N,,N,unknown/ok
+001bV000015aKCZQA2,Asda,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8FQAU,Mitsubishi Chemical Group,N,,,N,,N,,N,unknown/ok
+001bV000015aKCdQAM,NRG Energy,N,,,N,,N,,N,unknown/ok
+001bV000015aKCfQAM,Danone,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8EQAU,Mazda Motor,N,,,N,,N,,N,unknown/ok
+001bV000015YHwcQAG,Penske Automotive Group,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8DQAU,Adani,N,,,N,,N,,N,unknown/ok
+001bV000015aRBBQA2,Sky UK,N,,,N,,Y,Comcast,N,
+001bV000017FiskQAC,Deutsche Bahn,N,,,N,,N,,N,unknown/ok
+001bV000015aKCFQA2,CMA CGM,N,,,N,,N,,N,unknown/ok
+001bV000015aKCmQAM,Air Liquide,N,,,N,,N,,N,unknown/ok
+001bV000015aKCbQAM,Ferguson,N,,,N,,N,,N,unknown/ok
+001bV000015YHwBQAW,LyondellBasell EMEA,N,,,N,,Y,LyondellBasell,Y,
+001bV000015YHwCQAW,LyondellBasell AMER,N,,,N,,Y,LyondellBasell,Y,
+001bV000015aKCcQAM,Westinghouse,N,,,N,,N,,N,revenue implausible
+001bV000018yJ8CQAU,Sumitomo Electric Industries,N,,,N,,N,,N,unknown/ok
+001bV000015aKClQAM,Jabil,Y,Discrete Manufacturing,Contract & Outsourced Manufacturing,N,,N,,N,
+001bV000017FislQAC,Southern Company,N,,,N,,N,,N,unknown/ok
+001bV000015aKCkQAM,Gilead Sciences,N,,,N,,N,,N,unknown/ok
+001bV000017FismQAC,FORVIA,N,,,N,,N,,N,unknown/ok
+001bV000017FisnQAC,PBF Energy,N,,,N,,N,,N,unknown/ok
+001bV000015aKCeQAM,Raytheon,N,,,N,,Y,RTX,N,
+001bV00001AQAS5QAP,NNPC,N,,,N,,N,,N,unknown/ok
+001bV000018yJ8BQAU,Nutricia,N,,,N,,Y,Danone,Y,
+001bV000015aKCgQAM,Intermountain Health,N,,,N,,N,,N,unknown/ok
+001bV000015aKChQAM,ABB USA,N,,,N,,Y,ABB,Y,
+001bV000018yJ8AQAU,Mercado Libre,N,,,N,,N,,N,unknown/ok
+001bV000018yJ89QAE,Speedway,N,,,N,,Y,7-Eleven,N,
+001bV000015aKCjQAM,UPMC,N,,,N,,N,,N,unknown/ok
+001bV000018yJ88QAE,Heraeus Group,N,,,N,,N,,N,unknown/ok
+001bV000018yJ87QAE,Performance Foodservice,N,,,N,,Y,Performance Food Group,N,
+001bV000015aNuuQAE,Medline,N,,,N,,N,,N,unknown/ok
+001bV000015a9YnQAI,Applied Materials,N,,,N,,N,,N,unknown/ok
+001bV000017FisoQAC,Petroineos Ineos Lavéra,N,,,N,,Y,INEOS,Y,
+001bV000015aKCWQA2,OMV,Y,Energy & Utilities,Oil & Gas,N,,N,,N,
+001bV000015aKCnQAM,Southwest Airlines,N,,,N,,N,,N,unknown/ok
+001bV000015aKCoQAM,Diageo NA,N,,,N,,Y,Diageo,Y,
+001bV000018yJ86QAE,Mercadona,N,,,N,,N,,N,duplicate of Mercadona row
+001bV000015aKCpQAM,Baker Hughes,N,,,N,,N,,N,unknown/ok
+001bV000015aKCqQAM,Bridgestone,N,,,N,,Y,Bridgestone,Y,
+001bV000017FispQAC,Canadian Natural Resources Limited (CNRL),N,,,N,,N,,N,unknown/ok
+001bV000018yJ85QAE,Hindalco Industries,N,,,N,,N,,N,unknown/ok
+001bV000015aKCrQAM,JLR,N,,,N,,Y,Tata Motors,N,
+001bV000015aKCsQAM,CNH,N,,,N,,N,,N,unknown/ok
+001bV000018yJ84QAE,PlayStation,N,,,N,,Y,Sony Group,N,
+001bV000015aNu9QAE,Eaton,N,,,N,,N,,N,unknown/ok
+001bV000017FisqQAC,"NextEra Energy, Inc.",N,,,N,,N,,N,unknown/ok
+001bV000015aNu1QAE,Komatsu,Y,Discrete Manufacturing,Industrial & Heavy Equipment,Y,Japan,N,,N,
+001bV000018yJ83QAE,BT Group,N,,,N,,N,,N,unknown/ok
+001bV000018yJ82QAE,Timewise Food Stores,N,,,N,,N,,N,revenue implausible; unknown
+001bV000015aKCuQAM,Anglo American,N,,,N,,N,,N,unknown/ok
+001bV000018yJ81QAE,JFE Steel,N,,,N,,Y,JFE Holdings,N,
+001bV000018yJ80QAE,L&T India,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7zQAE,Priceline,N,,,N,,Y,Booking Holdings,Y,
+001bV000015aNtzQAE,Nutrien,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7yQAE,Mobile Internet Service,N,,,Y,South Korea,N,,N,Hyundai Mobis
+001bV000015aNtxQAE,Coles,N,,,N,,N,,N,unknown/ok
+001bV000015aNtyQAE,HollyFrontier,N,,,N,,N,,N,unknown/ok
+001bV000015aNu0QAE,Carmax Auto Superstore Inc,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7xQAE,Toyota Industries,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7wQAE,Aisin Group,N,,,N,,N,,N,unknown/ok
+001bV000015aNu2QAE,Kraft Heinz,N,,,N,,N,,N,unknown/ok
+001bV000017FisrQAC,Lafarge France,Y,Process Manufacturing,Cement & Building Materials,N,,Y,Holcim,Y,
+001bV000018yJ7vQAE,Associated British Foods,N,,,N,,N,,N,unknown/ok
+001bV000015aFnhQAE,Siemens Medical Solutions,Y,Pharma & Life Sciences,Medical Devices & Supply,N,,Y,Siemens Healthineers,Y,
+001bV000015aNuGQAU,Siemens Healthineers,Y,Pharma & Life Sciences,Medical Devices & Supply,N,,Y,Siemens,N,
+001bV000017FissQAC,PACCAR,N,,,N,,N,,N,unknown/ok
+001bV000017FistQAC,Berkshire Hathaway Energy,N,,,N,,Y,Berkshire Hathaway,N,
+001bV000018yJ7uQAE,DCC,N,,,N,,N,,N,unknown/ok
+001bV000015aNu4QAE,Collins Aerospace,N,,,N,,Y,RTX,N,duplicate Collins
+001bV000015aNu5QAE,Carnival Corp.,N,,,N,,N,,N,unknown/ok
+001bV000017FisuQAC,CECONOMY,N,,,N,,N,,N,unknown/ok
+001bV000015aNu6QAE,McDonald's,N,,,N,,N,,N,unknown/ok
+001bV000015aNu7QAE,Flex,Y,Discrete Manufacturing,Contract & Outsourced Manufacturing,N,,N,,N,
+001bV000018yJ7tQAE,Kansai Electric Power,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7sQAE,RETHMANN,N,,,N,,N,,N,unknown/ok
+001bV000015aBg6QAE,TCL,N,,,N,,N,,N,unknown/ok
+001bV000015aNu3QAE,adidas,N,,,N,,N,,N,unknown/ok
+001bV000017FisvQAC,RWE,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7rQAE,Naturgy,N,,,N,,N,,N,unknown/ok
+001bV000015aNuAQAU,Sunoco LP,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7qQAE,Morrisons,N,,,N,,N,,N,unknown/ok
+001bV000015aNuBQAU,Stryker,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7pQAE,JD Logistics (Jingdong Logistics),N,,,N,,Y,JD.com,N,
+001bV000015aNuHQAU,3M,N,,,N,,N,,N,unknown/ok
+001bV000015aRBCQA2,HJ Heinz France SAS,N,,,N,,Y,Kraft Heinz,Y,
+001bV000015aNuKQAU,Pacific Gas & Electric,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7oQAE,Soldron,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7nQAE,Chubu Electric Power,N,,,N,,N,,N,unknown/ok
+001bV000015aNuDQAU,Panasonic,N,,,Y,United States,Y,Panasonic,N,
+001bV000015aNv2QAE,Thales,N,,,N,,N,,N,unknown/ok
+001bV000015aNuEQAU,Freeport-McMoRan,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7mQAE,Medipal Holdings,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7lQAE,National Grid plc,N,,,N,,N,,N,unknown/ok
+001bV000015aNuOQAU,Danaher Corporation,N,,,N,,N,,N,unknown/ok
+001bV000017FiswQAC,Union Pacific Railroad,N,,,N,,N,,N,unknown/ok
+001bV000015aRBDQA2,GE Appliances,N,,,N,,Y,Haier Smart Home,N,
+001bV000018yJ7kQAE,Compass Group,N,,,N,,Y,Compass Group PLC,N,
+001bV000018yJ7jQAE,EDF Energy,N,,,N,,Y,EDF,N,
+001bV000018yJ7iQAE,BCE,N,,,N,,N,,N,unknown/ok
+001bV000015aNuMQAU,Heidelberg Materials,Y,Process Manufacturing,Cement & Building Materials,N,,N,,N,
+001bV000015aNuIQAU,Rite Aid,N,,,N,,N,,N,unknown/ok
+001bV000017FisxQAC,Endesa,N,,,N,,N,,N,unknown/ok
+001bV000015aNuJQAU,Ericsson,N,,,N,,N,,N,unknown/ok
+001bV000015aNuNQAU,Core-Mark,N,,,N,,Y,Performance Food Group,N,
+001bV000017FisyQAC,Vattenfall,N,,,N,,N,,N,unknown/ok
+001bV000015aNuPQAU,Rogers Communications,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7hQAE,Assam Company India,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7gQAE,SYNNEX,N,,,N,,Y,TD SYNNEX,N,merged into TD SYNNEX
+001bV000015aNuQQAU,Pratt & Whitney,N,,,N,,Y,RTX,N,
+001bV000015aNuRQAU,International Paper,N,,,N,,N,,N,unknown/ok
+001bV000017FiszQAC,FCL Components Europe B.V.,N,,,N,,Y,Fujitsu,Y,
+001bV000015aNuSQAU,Sherwin-Williams,N,,,N,,N,,N,unknown/ok
+001bV000017Fit0QAC,Valeo,N,,,N,,N,,N,unknown/ok
+001bV000015aNuUQAU,Genuine Parts Company,N,,,N,,N,,N,unknown/ok
+001bV000017Fit1QAC,JBS USA,N,,,N,,Y,JBS,N,
+001bV000017Fit2QAC,BayWa AG,N,,,N,,N,,N,unknown/ok
+001bV000015aNv1QAE,BNSF Railway,Y,Logistics & 3PL,Asset-Based Carriers,N,,Y,Berkshire Hathaway,N,
+001bV000015aNuVQAU,Nokia,N,,,N,,N,,N,unknown/ok
+001bV000015aNv9QAE,Altria,Y,Consumer Products,Food & Beverages,N,,N,,N,
+001bV000015aNucQAE,Lear,N,,,N,,N,,N,unknown/ok
+001bV000015aNuWQAU,Johnson Controls,N,,,N,,N,,N,duplicate of Johnson Controls row
+001bV000017Fit3QAC,Würth Group,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7fQAE,MediaMarktSaturn Retail Group,Y,Retail & Distribution,Hardlines & Home Improvement,N,,Y,CECONOMY,N,
+001bV000018yJ7eQAE,ADEO,N,,,N,,N,,N,unknown/ok
+001bV000015aNuFQAU,H&M,N,,,N,,N,,N,unknown/ok
+001bV000015aNuXQAU,Fast Retailing,N,,,N,,N,,N,unknown/ok
+001bV000017Fit4QAC,Amphenol,Y,High-tech & Electronics,Electronics Manufacturing,N,,N,,N,
+001bV000015aNuYQAU,Henkel,N,,,N,,N,,N,unknown/ok
+001bV000015aNuaQAE,Macy's,Y,Retail & Distribution,"Fashion, Apparel & Footwear",N,,N,,N,
+001bV000015aNuoQAE,Dairy Farmers of America,N,,,N,,N,,N,unknown/ok
+001bV000017Fit5QAC,SHEIN U.S.,N,,,N,,Y,SHEIN,Y,
+001bV000017Fit6QAC,Heidelberg Materials Deutschland,Y,Process Manufacturing,Cement & Building Materials,N,,Y,Heidelberg Materials,Y,
+001bV000018yJ7dQAE,Cox Enterprises,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7cQAE,Lactalis,N,,,N,,Y,Lactalis Group,N,
+001bV000015aNubQAE,Waste Management,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7bQAE,Lithia,N,,,N,,N,,N,unknown/ok
+001bV000015aBx0QAE,Prysmian,N,,,N,,N,,N,unknown/ok
+001bV000015aNuZQAU,Richemont,N,,,N,,N,,N,unknown/ok
+001bV000017Fit7QAC,"JM Family Enterprises, Inc.",N,,,N,,N,,N,unknown/ok
+001bV000018yJ7aQAE,Octopus Energy,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7ZQAU,Empire,N,,,N,,N,,N,unknown/ok
+001bV000017Fit8QAC,Newmont Corporation,N,,,N,,N,,N,unknown/ok
+001bV000017Fit9QAC,EOG Resources,N,,,N,,N,,N,unknown/ok
+001bV000017FitAQAS,Würth Italia,N,,,N,,Y,Wurth Group,Y,
+001bV000017FitBQAS,Würth Deutschland,N,,,N,,Y,Wurth Group,Y,
+001bV000015aNufQAE,Louis Vuitton,N,,,N,,Y,LVMH,N,
+001bV000015aNueQAE,Safeway,Y,Retail & Distribution,Grocery & Food Retail,N,,Y,Albertsons Companies,N,
+001bV000018yJ7YQAU,Safran Federal Systems,N,,,N,,Y,Safran,Y,
+001bV000018yJ7XQAU,Selex - Gruppo Commerciale,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7WQAU,Toshiba Japan,N,,,N,,N,,N,unknown/ok
+001bV000015aNugQAE,CDW,N,,,N,,N,,N,unknown/ok
+001bV000018yJ7VQAU,Ipiranga,N,,,N,,Y,Ultrapar,N,
+001bV000015aNujQAE,Sobeys,Y,Retail & Distribution,Grocery & Food Retail,N,,Y,Empire Company,Y,
+001bV000015aNukQAE,Avnet,Y,Retail & Distribution,Distributors,N,,N,,N,
+001bV000015aNudQAE,Halliburton,N,,,N,,N,,N,unknown/ok
+001bV000015aNulQAE,Fresenius Medical Care,N,,,N,,N,,N,unknown/ok
+001bV000015aNumQAE,Meijer,N,,,N,,N,,N,unknown/ok
+001bV000018y904QAA,Whole Foods Market,N,,,N,,N,,N,unknown/ok
+001bV000015aNurQAE,SuperMicro,N,,,N,,N,,N,unknown/ok
+001bV000015aNv4QAE,Umicore,N,,,N,,N,,N,unknown/ok
+001bV000015aBwuQAE,Galp,N,,,N,,N,,N,unknown/ok
+001bV000017FitCQAS,American Electric Power,N,,,N,,N,,N,unknown/ok
+001bV000015aNutQAE,L3Harris Technologies,N,,,N,,N,,N,unknown/ok
+001bV000015a9YwQAI,BD,N,,,N,,N,,N,unknown/ok
+001bV000015aNusQAE,Rexel,N,,,N,,N,,N,unknown/ok
+001bV000018y903QAA,Sumitomo Chemical Company Limited,N,,,N,,N,,N,unknown/ok
+001bV000015a9YvQAI,Carrier,N,,,N,,N,,N,unknown/ok
+001bV000015aNupQAE,HeidelbergCement,N,,,N,,N,,N,old name of Heidelberg Materials; duplicate
+001bV000018y902QAA,Conad,N,,,N,,N,,N,unknown/ok
+001bV000015aNuLQAU,Love's Travel Stops,N,,,N,,N,,N,unknown/ok
+001bV000015aNuqQAE,Oxy,N,,,N,,N,,N,unknown/ok
+001bV000018y901QAA,POSTE ITALIANE,N,,,N,,N,,N,unknown/ok
+001bV000018y900QAA,Isuzu,N,,,N,,N,,N,unknown/ok
+001bV000018y8zzQAA,Lufthansa,Y,Out of ICP,Out of ICP,N,,N,,N,mainly passenger airline
+001bV000017FitDQAS,Neste,Y,Energy & Utilities,Oil & Gas,N,,N,,N,
+001bV000015aNv7QAE,Trane Technologies,N,,,N,,N,,N,unknown/ok
+001bV000015ZwEgQAK,FUJIFILM Business Innovation,N,,,N,,Y,Fujifilm,Y,
+001bV000015ZwEHQA0,Japan Tobacco International,N,,,N,,Y,Japan Tobacco,Y,
+001bV000017FitEQAS,Vestas,N,,,N,,N,,N,unknown/ok
+001bV000018y8zxQAA,Intermarché,N,,,N,,Y,Les Mousquetaires,N,
+001bV000018y8zyQAA,Shahi,N,,,N,,N,,N,revenue implausible
+001bV000017FitFQAS,Cognizant Life Sciences Manufacturing,Y,Out of ICP,Out of ICP,Y,United States,Y,Cognizant,Y,IT services
+001bV000015aNuxQAE,Southern Glazer's Wine & Spirits,Y,Retail & Distribution,Distributors,N,,N,,N,
