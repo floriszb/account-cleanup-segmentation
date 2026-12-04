@@ -191,20 +191,12 @@ for r in rows:
                 if new < 5e9:
                     C["revenue_drops_below_5bn"] += 1
     elif (r.get("is_unit") or "").upper() == "Y" or re.search(r"group revenue|group-level|group only|only group|group figure|parent revenue|parent's revenue|parent-level|group total", note, re.I):
-        if rev:
-            # The unit publishes no revenue of its own, so the figure it carries is (almost always)
-            # its group's. Proposal: clear it; the unit's weight then shows through Parent Tier.
-            n_rev = 0
-            props.append(("AnnualRevenue (clear: unit carries group revenue)", f"{rev:.0f}", "", "", "Medium", "Review",
-                          "unit of a larger group with no published revenue of its own; the current figure is the group's "
-                          "(or unsupported). Clear it and link the unit to its parent; Parent Tier shows the group's size. " + note))
-            props.append(("Revenue_Data_Source__c", a.get("Revenue_Data_Source__c") or "", "Unknown", "", "Medium", "Review",
-                          "goes with clearing the revenue"))
-            C["revenue_clear_unit"] += 1
-        else:
-            props.append(("AnnualRevenue", "", "", "", "Low", "Needs research",
-                          "only group revenue found; unit's own revenue not published. " + note))
-            C["revenue_needs_research"] += 1
+        # Unit with only group revenue published. Clearing revenue would leave it without a tier
+        # (Floris, 4 Dec), so keep the current value until the unit's own figure or estimate is found.
+        props.append(("AnnualRevenue", f"{rev:.0f}" if rev else "", "", "", "Low", "Needs unit estimate",
+                      "unit of a larger group: current revenue is probably the group's. Find the unit's own figure "
+                      "(legal-entity filing, segment report, or estimate) - do not clear. " + note))
+        C["revenue_needs_unit_estimate"] += 1
 
     # country ---------------------------------------------------------------
     hc = norm_country((r.get("hq_country") or "").strip())
@@ -246,18 +238,8 @@ for r in rows:
             C["parent_not_in_sf"] += 1
 
     new_strat = strategy(n_ind, n_sub, n_rev)
-    if not n_rev and n_ind != "Out of ICP":
-        pid = a.get("ParentId")
-        for fld, cur, prop, *_ in props:
-            if fld == "ParentId" and re.match(r"001\w{15}", prop or ""):
-                pid = prop.split(" ")[0]
-        if pid and pid in byid:
-            pa = byid[pid]
-            new_strat = strategy(pa.get("Lyric_Industry__c"), pa.get("Lyric_Sub_Industry__c"), pa["_rev"])
-            new_strat = f"{new_strat} (from parent)" if new_strat else ""
-        elif any(f.startswith("ParentId (create") for f, *_ in props):
-            new_strat = "(from parent, once created)"
-    if new_strat.replace(" (from parent)", "") != old_strat:
+
+    if new_strat != old_strat:
         C["strategy_change"] += 1
     if not props and not any((r.get(k) or "").strip() for k in ("revenue_usd_bn", "hq_country", "lyric_industry")):
         props.append(("(all)", "", "", "", "Low", "Needs research", note or "nothing found"))
