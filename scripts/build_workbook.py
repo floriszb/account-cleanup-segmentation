@@ -112,7 +112,7 @@ def sheet(title, header, rows, widths=None, decision=True, color_by=None):
 
 PROP_COLS = ["RowKey", "Id", "Name", "Type", "Has open opp", "Wave", "Field", "Current value", "Proposed value",
              "Source link", "Confidence", "Action", "Old strategy", "New strategy (all changes on this account)", "Note"]
-OUT_COLS = ["Reviewer verdict", "Reviewer reason", "Reviewer suggested value", "Auto-check"] + PROP_COLS
+OUT_COLS = ["Recommended", "Reviewer verdict", "Reviewer reason", "Reviewer suggested value", "Auto-check"] + PROP_COLS
 W = {"Name": 30, "Field": 24, "Current value": 22, "Proposed value": 26, "Source link": 40, "Note": 60,
      "Reviewer reason": 50, "Reviewer suggested value": 22, "Auto-check": 30, "Id": 20, "RowKey": 11}
 
@@ -127,6 +127,7 @@ def load_props(prefix, fn):
 
 def to_rows(props):
     rows = []
+    rev_rec = {}
     for r in props:
         v = verdict.get((r["Id"], r["Field"]), {})
         vv = v.get("Verdict", "")
@@ -136,7 +137,15 @@ def to_rows(props):
             vv = "follows revenue row"
         elif r["Action"] == "Needs research":
             vv = "n/a (no proposal)"
-        rows.append([vv, v.get("Reason", ""), v.get("Suggested_value", ""), autocheck(r)] + [r.get(c if not c.startswith("New strategy") else "New strategy", "") for c in PROP_COLS])
+        a = r.get("Action", "")
+        rec = ("Reject" if vv.startswith("WRONG") else "Review" if vv.startswith("CHECK") or autocheck(r) else a)
+        if rec == "Review" and vv == "OK":
+            rec = "Review - reviewer OK"
+        if r["Field"] == "AnnualRevenue":
+            rev_rec[r["Id"]] = rec
+        if r["Field"] == "Revenue_Data_Source__c":
+            rec = rev_rec.get(r["Id"], rec)
+        rows.append([rec, vv, v.get("Reason", ""), v.get("Suggested_value", ""), autocheck(r)] + [r.get(c if not c.startswith("New strategy") else "New strategy", "") for c in PROP_COLS])
     return rows
 
 
@@ -148,26 +157,28 @@ w1_main = [r for r in w1 if r["Action"] != "Proposal: create parent"]
 d9_main = [r for r in d9 if r["Action"] != "Proposal: create parent"]
 
 all_rows = to_rows(w1_main) + to_rows(d9_main) + to_rows(create) + to_rows(fx)
-first = [r for r in all_rows if r[0] in ("WRONG", "CHECK") or r[3]]
-first.sort(key=lambda r: (r[0] != "WRONG", r[0] != "CHECK"))
+first = [r for r in all_rows if r[1].startswith(("WRONG", "CHECK")) or r[4]]
+first.sort(key=lambda r: (not r[1].startswith("WRONG"), not r[1].startswith("CHECK")))
 
 # ---- README -----------------------------------------------------------------
 ws = wb.active
 ws.title = "README"
-vc = Counter(r[0] for r in all_rows)
-ac = sum(1 for r in all_rows if r[3])
+vc = Counter(r[1].split(" (")[0] for r in all_rows if r[1] and r[1] != "follows revenue row" and not r[1].startswith("n/a"))
+ac = sum(1 for r in all_rows if r[4])
+rc = Counter(r[0] for r in all_rows if r[1] not in ("follows revenue row",) and not r[1].startswith("n/a"))
 lines = [
     ["Account segmentation cleanup: review workbook", ""],
     ["Built", "4 Dec 2026. Nothing in this workbook has been written to Salesforce."],
     ["", ""],
     ["How to use", "1. Start with 'Review first': the rows the independent reviewer or the auto-checks flagged."],
-    ["", "2. In any tab, set 'Your decision' (column A) to Apply / Reject / Edit / Skip. Rows left blank keep the proposed Action."],
-    ["", "3. Rows already marked Action = Apply are High-confidence, sourced and not on open-opp accounts. You can accept them as a block."],
+    ["", "2. Column B 'Recommended' is my proposal after the independent review. Filter on it: 'Apply' and 'Review - reviewer OK' can be accepted as blocks; 'Reject' rows the reviewer found wrong (reason in column D)."],
+    ["", "3. Set 'Your decision' (column A) only where you disagree or want to decide: Apply / Reject / Edit / Skip. Rows left blank follow 'Recommended' only if you tell me to; otherwise blank = not loaded."],
     ["", "4. Send the file back. I build the Data Loader files and a rollback file from your decisions only."],
     ["", ""],
     ["Colours", "Red = reviewer says WRONG. Yellow = reviewer says CHECK. Orange = an auto-check failed."],
     ["Independent review", f"Every proposal row was checked line by line by a separate reviewer: "
                            f"OK {vc.get('OK',0)}, CHECK {vc.get('CHECK',0)}, WRONG {vc.get('WRONG',0)}. Auto-check failures: {ac}."],
+    ["Recommended", f"Column B combines my proposal with the review: Apply {rc.get('Apply',0)}, Review - reviewer OK {rc.get('Review - reviewer OK',0)} (Medium/Low source, independent reviewer found nothing wrong), Review {rc.get('Review',0)}, Reject {rc.get('Reject',0)}, create parent {rc.get('Proposal: create parent',0)}. Only 'Apply' rows were sourced at High confidence AND passed the independent review."],
     ["Auto-checks", "Apply needs High confidence and a source link, and no open opp. Industry pair must be valid. Revenue magnitude must be plausible, and a >10x jump is flagged."],
     ["", ""],
     ["Tabs", ""],
