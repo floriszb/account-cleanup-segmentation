@@ -1,0 +1,125 @@
+Id,Name,clay_entity_id,clay_name,clay_domain,unit_employees,employee_source,match_quality,note
+001bV000015YHv4QAG,RONA,,,,,,,Only individual RONA store pages (counts 1-4) on rona.ca; no RONA Inc. entity found
+001bV000015aKCqQAM,Bridgestone,92093,Bridgestone EMEA,bridgestone-emea.com,6506,Clay search result (linkedin.com/company/bridgestoneemea),M,Found by keyword search; regional SBU HQ Zaventem BE; no entity on bridgestone.eu
+001bV000015aBwtQAE,Evonik Foams,,,,,,,Only Evonik group (14929) and other business lines on evonik.com; no Foams unit
+001bV000018yJ5lQAE,SFR,831103,SFR,sfr.com,11352,Clay search result (linkedin.com/company/sfr),M,Domain differs (sfr.com vs sfr.fr); sfr.fr has only store pages + legacy Neuf Cegetel (361)
+001bV000015aRBNQA2,Holcim US,62685149,HolcimUS,amrize.com,,,L,Only legacy HolcimUS page (1710) whose domain amrize.com = parent Amrize; treated as group
+001bV000017G5qeQAC,Nippon Paper Industries USA,,,,,,,Only Japanese parent Nippon Paper Industries (109) on nipponpapergroup.com
+001bV000018yOx3QAE,Royal Canin Japon,,,,,,,"Only global Royal Canin division (7721, royalcanin.com); no Japan/Canada unit; royalcanin.co not in Clay"
+001bV000018y8zCQAQ,Faurecia Germany,,,,,,,"faurecia.de only has Faurecia Clarion (45), not the German unit; group Faurecia/FORVIA only otherwise"
+001bV000015aBgeQAE,Firmenich,45427642,Firmenich,dsm-firmenich.com,,,L,Legacy Firmenich page (4741) has domain dsm-firmenich.com = parent; treated as group
+001bV000015aBgzQAE,Roundy's Supermarkets,,,,,,,Only Roundys Pharmacy (45) on roundys.com
+001bV000017Gd8MQAS,CFAO Healthcare,,,,,,,cfaogroup.com shared by CFAO group (2779) and Mobility/Consumer units; no Healthcare unit
+001bV000018yJ3bQAE,KEMET,,,,,,,Only KEMET Singapore marketing entity (1) on kemet.com
+001bV000018yOwuQAE,Brenntag UK & Ireland,,,,,,,Only Brenntag group (12280); no UK & Ireland entity
+001bV000018xo1XQAQ,Simplot Foods,6684224,Simplot Foods,simplotfoods.com,,Clay data point (linkedin.com/company/simplot-foods),M,"Search result had no count; Clay data point returned ""not found"""
+001bV000018y8z4QAA,Mylan,15844896,Mylan,viatris.com,,,L,Legacy Mylan page (14049) has domain viatris.com = parent Viatris; treated as group; MYLAN N.V. on mylan.com has no count
+001bV000018y8ypQAA,Alcatel-Lucent,,,,,,,Only Alcatel-Lucent Motive sub-page (79) / Lucent Philippines on alcatel-lucent.com
+001bV000015aRBLQA2,Lipton,,,,,,,No entity on lipton.com
+001bV000015cKf6QAE,Suzano Packaging,,,,,,,No entity on suzanopackaging.com
+001bV000018yJ8uQAE,Johnson & Johnson Schaffhausen,,,,,,,No entity on cilag.ch
+001bV000015aBxRQAU,Teva Pharmaceuticals - Netherlands,75172901,Teva Netherlands,teva.nl,700,Clay data point (cites teva.nl/yourcareer working_at_teva page; linkedin.com/company/teva-netherlands),M,~700 at Dutch HQ Haarlem per Clay data point
+001bV000018yJ5tQAE,Entergy New Orleans,,,,,,,No entity on entergy-neworleans.com; only Entergy group (11489)
+001bV000015aNwoQAE,Red Bull NA,,,,,,,Only global Red Bull (26788) on redbull.com = group
+001bV000015aBh4QAE,Nash Finch,,,,,,,No entity on nashfinch.com
+001bV000018yJ4WQAU,Tata Steel Europe,27765872,Corus,tatasteeleurope.com,857,Clay search result (linkedin.com/company/corus),L,"Legacy Corus page (redirects to Tata Steel Europe page, which is not in Clay)"
+001bV000015aNxOQAU,Air Liquide USA,,,,,,,airliquide.com is shared; US filter returned only tiny entities; group Air Liquide = 40809
+001bV000018xo0tQAA,Eberspaecher Vecture,13710509,Eberspaecher Vecture Inc.,eberspaecher-vecture.com,12,Clay search result (linkedin.com/company/eberspaecher-vecture-inc.),H,
+001bV000015aBxAQAU,Ball Aerospace,,,,,,,No entity on ballaerospace.com
+001bV000018yJ5qQAE,CenturyLink,30156725,CenturyLink,,17980,Clay search result (linkedin.com/company/centurylink),L,Inactive legacy page (now Lumen = parent); likely group-level count
+001bV000015aBgsQAE,Honda,24599723,"American Honda Motor Company, Inc.",honda.com,14968,Clay search result (linkedin.com/company/american-honda-motor-company-inc-),M,honda.com shared by all Honda entities; picked US unit
+001bV000018yJ4hQAE,Intermac Technologies,,,,,,,No entity on intermec.com
+001bV000018xv9gQAA,Pampers,,,,,,,Only unrelated pages on pampers.com (brand of P&G)
+001bV000018yJ7zQAE,Priceline,3058676,Priceline,priceline.com,1898,Clay search result (linkedin.com/company/priceline-com),M,Row website is parent domain; matched by name on priceline.com
+001bV000015aBhIQAU,Pattison Food Group,,,,,,,"No entity on pattisonfoodgroup.com; Save-On-Foods banner (6317, saveonfoods.com) exists but is not PFG itself"
+001bV000018yJ4sQAE,Terremark Worldwide,,,,,,,No entity on terremark.com
+001bV000015ZwFNQA0,Windstream Intellectual Property Services,,,,,,,Only legacy Broadview Networks page (386) on windstreamenterprise.com
+001bV000018xo1DQAQ,Manheim,33425011,Manheim by Cox Automotive,manheim.com,5671,Clay search result (linkedin.com/company/manheim),H,
+001bV000015aRBDQA2,GE Appliances,7755250,"Haier US Appliance Solutions, Inc.",geappliances.com,,,L,"Only Haier US Appliance Solutions page on geappliances.com with count 8 (implausible vs 10,001+ band)"
+001bV000018yJ2qQAE,Faurecia Interior Pilot,,,,,,,No entity on faurecia-us.com
+001bV000018xo1QQAQ,York International,,,,,,,Only tiny York distributor/India pages on york.com
+001bV000015YHunQAG,RelayHealth,,,,,,,Only RelayHealth Pharmacy (28) / Relay Health McKesson (no count); not the unit
+001bV00001Cb2eeQAB,Microsoft - Azure Silicon (SCHIE),,,,,,,"Azure is part of Microsoft; only group-level entity, not looked up separately"
+001bV000015aOEiQAM,Brake Parts,41800930,Brake Parts Inc LLC,brakepartsinc.com,551,Clay search result (linkedin.com/company/brake-parts-inc),M,Row website is parent (First Brands) domain; matched on brakepartsinc.com
+001bV000015aKBcQAM,Honda,24599723,"American Honda Motor Company, Inc.",honda.com,14968,Clay search result (linkedin.com/company/american-honda-motor-company-inc-),M,Same entity as other Honda US row; honda.com shared by all Honda entities
+001bV000018yJ8zQAE,Data Domain,,,,,,,emc.com not in Clay results; Data Domain is a Dell product line
+001bV000015aKC1QAM,Sikorsky,,,,,,,Only Sikorsky Global Helicopters (217) / Aerospace Maintenance sub-units on sikorsky.com
+001bV000017Gd7sQAC,Jumbo Amsterdam Zakelijk,,,,,,,Only Jumbo Supermarkten group (22423) and Jumbo Foodmarkt on jumbo.com
+001bV000018yJ4PQAU,L3 Technologies,,,,,,,No entity on l3t.com
+001bV000018xv8oQAA,E-Z-Go,,,,,,,No entity on ezgo.txtsv.com / ezgo.com
+001bV000017G5rHQAS,Drax Group Canada,24849360,Drax Group Canada,drax.com,191,Clay search result (linkedin.com/company/drax-group-canada),H,
+001bV000015aNzJQAU,Apache Corporation,,,,,,,Only tiny Apache entities (1-2) on apachecorp.com
+001bV000018xo12QAA,Lancome Paris,,,,,,,Only spam/tiny pages on lancome-usa.com
+001bV000017Gd8XQAS,Daiichi Sankyo US,,,,,,,No entity on daiichisankyo.us; only Japanese group pages
+001bV000018xv9AQAQ,L&T’s Hydrocarbon,,,,,,,No entity on lnthydrocarbon.com (L&T Energy-CarbonLite is a different BU)
+001bV000017G5riQAC,Serco Space Services - Europe Careers,47325233,Serco Space Services - Europe Careers,serco.com,203,Clay search result (linkedin.com/company/serco-space-services-europe-careers),H,
+001bV000018yIzHQAU,Pinnacle Foods,2940523,Pinnacle Foods,pinnaclefoods.com,764,Clay search result (linkedin.com/company/pinnacle-foods-group-llc),H,
+001bV000017GdUjQAK,STARK Deutschland,3607485,STARK Deutschland,stark-deutschland.de,573,Clay search result (linkedin.com/company/stark-deutschland),H,
+001bV000015ZxBMQA0,"Hunter Douglas, Inc.",19673180,"Hunter Douglas, Inc.",hunterdouglas.com,3179,Clay search result (linkedin.com/company/hunter-douglas-us),H,
+001bV000018yGyYQAU,Iberdrola Renovables,13805848,Iberdrola Renovables,iberdrolarenovablesinternacional.com,439,Clay search result (linkedin.com/company/iberdrola-renovables),H,
+001bV000018yJ0GQAU,Kronospan,4090169,Kronospan,kronospan.com,3032,Clay search result (linkedin.com/company/kronospan),M,Unit and parent are the same company
+001bV000017TdxbQAC,Heineken Brasil,7655926,Brasil Kirin,heinekenbrasil.com.br,1885,Clay search result (linkedin.com/company/brasil-kirin),L,Legacy Brasil Kirin page on heinekenbrasil.com.br; not the HEINEKEN Brasil page
+001bV000018yIzAQAU,Asahi Kasei America,,,,,,,No entity on ak-america.com; only Asahi Kasei group
+001bV000018yIw4QAE,SOPREMA,779637,SOPREMA USA,soprema.us,381,Clay search result (linkedin.com/company/soprema-inc),H,
+001bV000015aO8BQAU,KTM,14462723,KTM AG,ktm.com,2369,Clay search result (linkedin.com/company/ktm-ag),H,
+001bV000015aO0nQAE,Beckman Coulter Diagnostics,18545575,Beckman Coulter Diagnostics,beckmancoulter.com,10734,Clay search result (linkedin.com/company/beckman-coulter),H,
+001bV000017GdH7QAK,Herman Miller,28655,Herman Miller,hermanmiller.com,3166,Clay search result (linkedin.com/company/herman-miller),H,
+001bV000017GdVEQA0,Resolute Forest Products,12628920,Resolute Forest Products,resolutefp.com,2375,Clay search result (linkedin.com/company/resolute-forest-products),M,Page description now describes Domtar (parent); count may blend
+001bV000018yGyqQAE,Origins,24453576,Origins,origins.com,516,Clay search result (linkedin.com/company/origins),H,
+001bV000015aOEUQA2,USG,892277,USG,usg.com,7711,Clay search result (linkedin.com/company/usgcorp),H,
+001bV000015aRBiQAM,Tropicana Products Inc,32389854,Tropicana Brands Group,tropicanabrandsgroup.com,,,L,Only Tropicana Brands Group (1262) = parent; tropicana.com has no unit entity
+001bV000017GdUoQAK,Superior Essex,24676627,Superior Essex,superioressex.com,1092,Clay search result (linkedin.com/company/superior-essex),H,
+001bV000018yIy3QAE,Lion,,,,,,,No entity on lionco.com
+001bV000018yIutQAE,Wintershall Dea,,,,,,,No entity on wintershalldea.com
+001bV000015aO92QAE,The Duracell Company,12370348,The Duracell Company,duracell.com,3163,Clay search result (linkedin.com/company/duracell),H,
+001bV000018xiQDQAY,Uniphar Clinical,12586781,Uniphar | Clinical,unipharclinical.com,,,L,"Uniphar | Clinical page found but count 6 (implausible vs 1,001-5,000 band)"
+001bV000018yItaQAE,Stellantis Fleet & Business Solutions,,,,,,,No entity on stellantisfleet.com
+001bV000017GUC1QAO,"Helena Agri-Enterprises, LLC",30314056,"Helena Agri-Enterprises, LLC",helenaagri.com,2600,Clay search result (linkedin.com/company/helena-agri),H,
+001bV000015ZxAuQAK,Haribo,26308,HARIBO International,haribo.com,683,Clay search result (linkedin.com/company/haribo-international),M,No parent; global HARIBO page chosen (HARIBO Germany page = 773)
+001bV000018xV8lQAE,Etos,39020268,Etos,etos.nl,2056,Clay search result (linkedin.com/company/etos),H,
+001bV000018yIvqQAE,EUROIMMUN US,38725700,Euroimmun US,euroimmun.us,83,Clay search result (linkedin.com/company/euroimmun-us),H,
+001bV000018yIuzQAE,The Chicopee,66180914,Chicopee,chicopee.com,,,L,"Chicopee page (Magnera brand, NL) count 11 (implausible vs 5,001-10,000 band)"
+001bV000018xiQPQAY,Entergy Nuclear,14521855,Entergy Nuclear Operations Inc,entergy-nuclear.com,381,Clay search result (linkedin.com/company/entergy-nuclear-operations-inc),H,
+001bV000017GUAeQAO,Solar Turbines,32251048,Solar Turbines,solarturbines.com,7501,Clay search result (linkedin.com/company/solarturbines),H,
+001bV000018yIu2QAE,Sandvik Coromant,2559096,Sandvik Coromant,coromant.com,5028,Clay search result (linkedin.com/company/sandvik-coromant),H,"Clay domain coromant.com, website sandvik.coromant.com"
+001bV000017GUC3QAO,Oldcastle APG,31407123,Oldcastle APG,oldcastleapg.com,3117,Clay search result (linkedin.com/company/oldcastle-apg),H,
+001bV000015aO6MQAU,Pfizer Belgium Luxembourg,,,,,,,No Belgium entity; only Pfizer group (108754)
+001bV000018xV8kQAE,Wilbur-Ellis Nutrition,,,,,,,No entity on wilburellisnutrition.com; only former parent Wilbur-Ellis (1764)
+001bV000018xV85QAE,Air Transat,8294108,Air Transat,airtransat.com,2726,Clay search result (linkedin.com/company/airtransat),H,
+001bV000015aO48QAE,Cimpor,29063982,CIMPOR,cimpor.com,825,Clay search result (linkedin.com/company/grupo-cimpor),H,
+001bV000018yIubQAE,Toyota Tsusho America,41756238,Toyota Tsusho America,taiamerica.com,1298,Clay search result (linkedin.com/company/toyota-tsusho-america),H,
+001bV000018yItbQAE,The Body Shop,,,,,,,Only consultant/franchise pages on thebodyshop.com
+001bV000018yIt2QAE,Citroën,11982702,Citroën,citroen.com,7285,Clay search result (linkedin.com/company/citroen),H,
+001bV000017Fw5nQAC,Brock Canada,4245653,Brock Canada,brockgroup.com,402,Clay search result (linkedin.com/company/brock-canada),H,brockgroup.com shared with group (Brock Group 3812)
+001bV000018xV87QAE,NYK Group companies,130411,NYK Group Europe Ltd,nykeurope.com,179,Clay search result (linkedin.com/company/nyk-group-europe),H,
+001bV000018xiRHQAY,Roca Tile USA,56020342,Roca Tile USA,rocatileusa.com,120,Clay search result (linkedin.com/company/rocatileusa),H,
+001bV000017GUAdQAO,Fendt,15347604,Fendt,fendt.com,845,Clay search result (linkedin.com/company/fendt),H,
+001bV000018yItWQAU,MAC,31756142,MAC Cosmetics,maccosmetics.com,13408,Clay search result (linkedin.com/company/mac-cosmetics),H,
+001bV000015aO6fQAE,ASR Group,15315072,ASR Group,asr-group.com,1747,Clay search result (linkedin.com/company/american-sugar-refining),H,
+001bV000018xV7YQAU,Somfy France,38940621,Somfy France,somfypro.fr,994,Clay search result (linkedin.com/company/somfy-france),H,
+001bV000018yHmZQAU,Schuler,70084982,ANDRITZ Schuler,schulergroup.com,269,Clay search result (linkedin.com/company/andritz-schuler),H,
+001bV000015aO7XQAU,Werner,26074939,Werner Ladder Co,wernerco.com,,,L,Only legacy Werner Ladder Co page (9) / Werner Tool & Die (3) on wernerco.com
+001bV000018yIhWQAU,STELIA Aerospace,4411789,STELIA Aerospace,stelia-aerospace.com,1839,Clay search result (linkedin.com/company/stelia-aerospace),H,
+001bV000018yIgIQAU,Handtmann,13838257,Handtmann Inc.,handtmann.us,145,Clay search result (linkedin.com/company/handtmann-inc-),H,
+001bV000018y6pwQAA,SIMPLE Mobile,,,,,,,Only a dealer page (6) on simplemobile.com
+001bV000018xV7xQAE,Kenworth,,,,,,,"Only Kenworth Trucks page (10, San Leandro, dealer-like) on kenworth.com; parent PACCAR 19214"
+001bV000015aO6qQAE,INX International Ink Co.,1046087,INX International Ink Co.,inxinternational.com,1374,Clay search result (linkedin.com/company/inx-international-ink-co-),H,
+001bV000018yIk5QAE,Keystone RV,637632,Keystone RV,keystonerv.com,1511,Clay search result (linkedin.com/company/keystone-rv),H,
+001bV000017GdbXQAS,Yale Lift Truck Technologies,,,,,,,Only Yale Chile (62) and parent Hyster-Yale (4600)
+001bV000018yIihQAE,ArcelorMittal Dofasco,,,,,,,No entity on dofasco.arcelormittal.com / dofasco.ca
+001bV000018yIh5QAE,Galbani,28284703,Egidio Galbani S.r.l.,galbani.it,,,L,Egidio Galbani S.r.l. page count 20 (implausible for the unit)
+001bV000017GN8hQAG,Bendix Commercial Vehicle Systems LLC,34241709,Bendix Commercial Vehicle Systems LLC,bendix.com,9303,Clay search result (linkedin.com/company/bendix-commercial-vehicle-systems-llc),H,
+001bV000017GdfGQAS,Neenah,87156,Neenah,neenah.com,817,Clay search result (linkedin.com/company/neenah),H,
+001bV000015aRBtQAM,Hach,955979,Hach,hach.com,3746,Clay search result (linkedin.com/company/hach),H,
+001bV000018yIk8QAE,A.S. Watson Benelux,43436634,AS Watson Benelux,werkenbijaswatson.nl,1214,Clay search result (linkedin.com/company/aswatson-benelux),H,
+001bV000018yIk2QAE,Case IH,27222307,Case IH,caseih.com,294,Clay search result (linkedin.com/company/case-ih),L,Locality American Falls; may be a dealer/regional page; count low for the brand
+001bV000015aO7IQAU,Valvoline Global Operations (Aramco),22775047,Valvoline Global Operations,valvolineglobal.com,2464,Clay search result (linkedin.com/company/valvolineglobal),H,
+001bV000018yIikQAE,Curtiss-Wright Valve Group,,,,,,,Only Phönix Armaturen-Werke (4) on cw-valvegroup.com
+001bV000018yIfKQAU,New Mexico Water Service,7575689,New Mexico Water Service Co.,newmexicowater.com,6,Clay search result (linkedin.com/company/new-mexico-water-service-co-),M,Small count (size band 2-10)
+001bV000015aO6wQAE,Michael Foods,868143,Michael Foods,michaelfoods.com,1387,Clay search result (linkedin.com/company/michael-foods),H,
+001bV000017Fw6cQAC,"Jack Williams Tire Company, Inc.",,,,,,,Website mavis.com = parent; only Mavis Tire (4221) = group
+001bV000015aO6zQAE,levy,24175366,Levy Restaurants,levyrestaurants.com,11737,Clay search result (linkedin.com/company/levy-restaurants),H,
+001bV000018yIitQAE,Quadrant,29051357,Quadrant,mcam.com,,,L,Legacy Quadrant page (411) has domain mcam.com = parent division MCAM (747); treated as group
+001bV000018yIfJQAU,Fikes Wholesale,23874104,Fikes Wholesale,fikesinc.com,95,Clay search result (linkedin.com/company/fikes-wholesale),H,fikesinc.com shared with The Fikes Companies (1476)
+001bV000017GdflQAC,Wells Enterprises,10274379,Wells Enterprises,wellsenterprisesinc.com,2003,Clay search result (linkedin.com/company/wells-enterprises),H,
+001bV000018y6ocQAA,HOLT CAT,36435984,HOLT CAT,holtcat.com,1853,Clay search result (linkedin.com/company/holt-cat),H,

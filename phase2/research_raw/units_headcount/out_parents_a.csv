@@ -1,0 +1,153 @@
+Parent_name,clay_entity_id,clay_name,clay_domain,group_employees,group_revenue_usd,revenue_basis,match_quality,note
+A.S. Watson Group (CK Hutchison),23802100,CK Hutchison Holdings Ltd,ckh.com.hk,216,,bracket 1B-10B,L,"no A.S. Watson group-level record (aswatson.com only has small China/Benelux entities); matched ultimate parent CK Hutchison, whose Clay figures are HQ-only (description: 300,000+ employees group-wide) - not usable for allocation"
+AD Ports Group,2039017,AD Ports Group,adportsgroup.com,7874,,bracket 500M-1B,H,Clay employee_count (LinkedIn-based); second Clay record 11732699 with 3428
+AGC Inc.,59145255,AGC Group,agc.com,4943,,bracket 10B-100B,H,"Clay employee_count likely undercounts; Clay description says over 50,000 employees"
+AGCO,5524253,AGCO Corporation,agcocorp.com,13441,11700000000,exact (Clay description: net sales ~$11.7B 2024),H,"Clay bracket 10B-100B; Clay description says 23,000+ employees"
+AMETEK,12095597,AMETEK,ametek.com,6317,9000000000,exact (Clay description: annual sales ~$9.0B),H,"Clay bracket 1B-10B; Clay description says ~22,500 colleagues"
+ANDRITZ Group,3087840,ANDRITZ,andritz.com,13769,,bracket 1B-10B,H,"Clay description says ~30,000 employees"
+AOL (Bending Spoons),34904273,AOL,aol.com,3596,,bracket 500M-1B,M,"AOL entity, not Bending Spoons (ultimate owner)"
+APA Corporation,27466928,Apache Corporation,apacorp.com,3031,,bracket 1B-10B,M,only Apache Corporation (subsidiary) record found on apacorp.com; no separate APA Corporation record
+ARDEX GmbH (ARDEX Group),15615681,ARDEX Group,ardex.com,377,,bracket 500M-1B,H,"Clay employee_count low; Clay description says 3,900+ employees"
+Aalberts N.V.,906314,Aalberts,aalberts.com,4483,,bracket 1B-10B,H,"Clay description says 12,943 employees"
+Ahold Delhaize,17625926,Ahold Delhaize,aholddelhaize.com,85016,,bracket 100B-1T,H,"Clay description says ~393,000 associates"
+Ahold Delhaize USA,27924985,Ahold Delhaize USA,adusa.com,2628,,bracket 1B-10B,H,"US division of Ahold Delhaize; Clay count reflects ADUSA services org only, not banner employees"
+Ahold Delhaize USA (Ahold Delhaize),27924985,Ahold Delhaize USA,adusa.com,2628,,bracket 1B-10B,H,"same entity as 'Ahold Delhaize USA'; ultimate parent Ahold Delhaize 17625926 (85016, bracket 100B-1T)"
+Air Liquide,11124472,Air Liquide,airliquide.com,40809,,bracket 10B-100B,H,"Clay description: ~65,000 employees, revenue close to EUR 27B in 2025 (EUR, not converted)"
+Airbus,14189547,Airbus,airbus.com,92125,,bracket 10B-100B,H,
+Albert Handtmann Holding GmbH & Co. KG (Handtmann group),,,handtmann.com,,,,,"no group-level Clay record on handtmann.com; only divisions found (e.g. Metallgusswerk 72874301, Processing 22188449)"
+Albertsons Companies,15005192,Albertsons Companies,albertsonscompanies.com,109798,,bracket 10B-100B,H,"Clay description says 285,000 associates"
+Alimentation Couche-Tard,14821243,Alimentation Couche-Tard,couche-tard.com,433,,bracket 10B-100B,M,"Clay employee_count implausibly low; second record 'Couche-Tard' 24510123 has 3348 / bracket 1B-10B; Clay description says 133,000+ employees"
+Altice France (Altice Group),25933936,Altice Group,altice.net,682,,bracket 1B-10B,M,no Altice France record found (alticefrance.com); matched Altice Group; Clay figures look low for group
+Amazon,29579184,Amazon,amazon.com,762700,,bracket 100B-1T,H,
+"American Honda Motor Co., Inc.",24599723,"American Honda Motor Company, Inc.",honda.com,14968,,bracket 1B-10B,H,"US subsidiary of Honda Motor Co., Ltd. (named parent used)"
+Amrize (spun off from Holcim 2025),20656120,Amrize,amrize.com,4313,11800000000,exact (Clay description: $11.8B revenue 2025),H,"Clay bracket 10B-100B; Clay description says 19,000 teammates"
+Anheuser-Busch InBev,36903978,AB InBev,ab-inbev.com,137041,,bracket 10B-100B,H,"Clay description says ~137,000 colleagues"
+ArcelorMittal,10864583,ArcelorMittal,arcelormittal.com,59671,,bracket 10B-100B,H,
+Artera,1894073,Artera Services,artera.com,69,,bracket 1B-10B,M,"Clay employee_count implausibly low for 10,001+ size bucket; artera.io is an unrelated healthcare company"
+Asahi Kasei,28849428,Asahi Kasei,asahi-kasei.com,10290,,bracket 10B-100B,H,"Clay description says 50,000 employees"
+Associated Materials,19354882,Associated Materials,associatedmaterials.com,1888,,bracket 500M-1B,H,"Clay description says ~3,500 employees"
+Atlas Holdings,2114544,Atlas Holdings LLC,atlasholdingsllc.com,173,,bracket 25M-75M,L,"PE-style holding company; Clay figures reflect HQ only, not portfolio companies - not usable for allocation"
+"Aurea (Mike Jatania consortium), previously Aurelius",50062101,AURELIUS,aurelius-group.com,528,,bracket 1B-10B,L,"matched previous owner AURELIUS (PE investor), not Aurea; figures are investor HQ, not usable for allocation"
+AutoZone,30863163,AutoZone,autozone.com,48636,,bracket 10B-100B,H,
+BAE Systems,17157784,BAE Systems,baesystems.com,56420,,bracket 10B-100B,H,"Clay description says 107,000 employees"
+BASF / LetterOne,10833621,BASF,basf.com,67656,,bracket 10B-100B,M,"joint owners; matched BASF only (LetterOne not looked up). Clay description: ~108,000 employees, sales ~EUR 60B 2025 (EUR, not converted)"
+BCE / Bell Canada,26013570,Bell,bell.ca,33904,,bracket 10B-100B,H,Bell Canada (wholly owned by BCE Inc.); bce.ca has no group record
+BMW Group,19264838,BMW Group,bmwgroup.com,68884,,bracket 100B-1T,H,"Clay description: 154,540 employees end-2025, revenue EUR 133.5B 2025 (EUR, not converted)"
+"Balmoral Funds LLC (acquired Aug 2025, now Rangen)",34658173,Balmoral Funds,balmoralfunds.com,29,,bracket 5M-10M,L,"PE firm; Clay figures are the fund manager only, not portfolio - not usable for allocation"
+Bass Pro Shops,2481584,Bass Pro Shops,basspro.com,10438,,bracket 1B-10B,H,
+"Bed Bath & Beyond, Inc.",23998323,Bed Bath & Beyond,bedbathandbeyond.com,13686,,bracket 1B-10B,M,"brand page owned by Beyond, Inc. (renamed Bed Bath & Beyond, Inc.); size bucket 501-1,000 conflicts with employee_count"
+Berkshire Hathaway,34030653,Berkshire Hathaway,berkshirehathaway.com,7428,,bracket 100B-1T,M,conglomerate; Clay employee_count far below group total (subsidiaries counted separately) - ratio unreliable
+"Berry Global (Health, Hygiene & Specialties, now spun off)",26911391,"Berry Global, Inc.",berryglobal.com,9832,,bracket 1B-10B,L,Berry Global merged into Amcor Apr 2025 per Clay description; HHS segment spun off separately - this record is not the current owner of the unit
+Biesse S.p.A.,35170399,Biesse,biesse.com,2970,,bracket 500M-1B,H,"Clay description says 4,200 employees"
+Booking Holdings,18456367,Booking Holdings (NASDAQ: BKNG),bookingholdings.com,19574,,bracket 10B-100B,H,
+Breakthru Beverage Group,22324908,Breakthru Beverage Group,breakthrubev.com,5429,8600000000,exact (Clay description: >$8.6B annual sales),H,"Clay bracket 1B-10B; Clay description says nearly 10,000 associates"
+Brenntag SE,2451260,Brenntag,brenntag.com,12280,,bracket 10B-100B,H,"Clay description: 18,100+ employees, sales EUR 16.2B 2024 (EUR, not converted)"
+Bridgestone Corporation,28223374,Bridgestone Corporation,bridgestone.com,1089,,bracket 1M-5M,M,"Clay figures clearly wrong for group (bracket 1M-5M); Clay description says ~116,000 employees - do not use for allocation"
+Bristol Myers Squibb,11585337,Bristol Myers Squibb,bms.com,38335,,bracket 10B-100B,H,
+C&C Group plc,35351912,C&C Group,candcgroupplc.com,686,,bracket 1B-10B,H,"Clay employee_count low vs size bucket 1,001-5,000"
+C.H. Robinson,2468219,C.H. Robinson,chrobinson.com,16704,,bracket 10B-100B,H,
+CCL Industries,37914524,CCL Label,ccllabel.com,3141,,bracket 1B-10B,L,"no CCL Industries group record found; matched CCL Label division. Clay description says parent CCL Industries employs 26,000+"
+CFAO (Toyota Tsusho Group),265034,CFAO,cfaogroup.com,2779,,bracket 1B-10B,H,"Clay description: 21,000 employees, revenues > EUR 6.9B (EUR, not converted); ultimate parent Toyota Tsusho not looked up"
+CK Birla Group,,,ckbirla.com,,,,,no matching Clay record found (ckbirla.com / ckbirlagroup.com)
+CNH Industrial,16323405,CNH,cnh.com,29515,,bracket 10B-100B,H,"Clay description says 35,000+ employees"
+CRH,22900636,CRH,crh.com,7049,,bracket 10B-100B,H,"Clay description says 80,000 people"
+Cable One,66270099,Cable One/Sparklight Careers,sparklight.com,7119,,bracket 1B-10B,M,no corporate Cable One record; careers page record used (Sparklight 41093600 has 1175). Employee figure uncertain
+California Water Service Group,19702223,California Water Service,calwater.com,722,,bracket 1B-10B,M,"main operating subsidiary (Cal Water), no separate Group record found"
+Canon Inc.,23567303,Canon Inc.,global.canon,6816,,bracket 10B-100B,H,"Clay description says ~180,000 employees"
+Carlisle Companies,2588261,Carlisle Companies Incorporated,carlisle.com,2549,,bracket 1B-10B,H,
+Carnival Corporation & plc,38264144,Carnival Corporation,carnivalcorp.com,3231,,bracket 10B-100B,H,"Clay employee_count far below group; Clay description says 160,000+ team members (2024)"
+Casey's General Stores,23166196,Casey's,caseys.com,21823,,bracket 10B-100B,H,
+Caterpillar Inc.,15573484,Caterpillar Inc.,caterpillar.com,67507,64800000000,exact (Clay description: 2024 sales and revenues $64.8B),H,Clay bracket 10B-100B
+Centrica plc,34281694,Centrica,centrica.com,18290,,bracket 10B-100B,H,
+"Charter Communications, Inc.",24480166,Charter Communications,spectrum.com,31331,,bracket 10B-100B,H,Spectrum brand record 4679980 shows 96082 employees / bracket 10B-100B (same group; Spectrum page is the active one)
+"Cheng Shin Rubber Ind. Co., Ltd.",36605051,正新橡膠工業股份有限公司 (Cheng Shin Rubber),cst.com.tw,478,,bracket 200M-500M,M,"Clay figures low for group; Maxxis International 23626305 (967, bracket 1B-10B) description says 20,000+ employees worldwide"
+Christof Group,5896111,Christof Industries,christof.com,311,,bracket 500M-1B,H,"Clay employee_count low vs size bucket 1,001-5,000"
+Cobham Ultra (Advent International),33017718,Ultra Electronics Group,ultra.group,2149,,bracket 1B-10B,M,Ultra group record (Advent-owned); Advent not looked up
+Cognizant Technology Solutions Corp,,,cognizant.com,,,,,"no Cognizant corporate record found in Clay (only sub-pages: Softvision 2260504, TriZetto 74621859, Life Sciences Mfg 33307721)"
+Colruyt Group,15883351,Colruyt Group,colruytgroup.com,11557,,bracket 1B-10B,H,"Clay description: 31,000+ employees, revenue EUR 10.6B 2025/26 (EUR, not converted)"
+Comer Industries,675417,Comer Industries,comerindustries.com,1031,,bracket 1B-10B,H,
+Compass Group,39430794,Compass Group,compass-group.com,58084,50000000000,approx lower bound (Clay description: over $50B revenue FY2026),H,"Clay bracket 1B-10B conflicts with description; Clay description says 600,000+ employees"
+Conagra Brands,33629444,Conagra Brands,conagrabrands.com,7825,,bracket 10B-100B,H,
+Costco Wholesale,14463076,Costco Wholesale,costco.com,90024,,bracket 100B-1T,H,
+Cox Automotive (Cox Enterprises),27935053,Cox Automotive Inc.,coxautoinc.com,11136,,bracket 1B-10B,H,"Clay description says 29,000+ employees; parent Cox Enterprises 16079942"
+Cox Enterprises,16079942,Cox Enterprises,coxenterprises.com,18493,23000000000,exact (Clay description of Cox Automotive record: Cox Enterprises $23B annual revenue),H,Clay bracket 1B-10B on Cox Enterprises record conflicts
+Culligan International,5560441,Culligan,culligan.com,107,,bracket 1B-10B,L,only a Latin America-language Culligan page found; no global Culligan International record - not usable for allocation
+Curtiss-Wright Corporation,16013625,Curtiss-Wright Corporation,curtisswright.com,5984,,bracket 1B-10B,H,"Clay description says ~9,200 employees"
+DCC plc,,,dcc.ie,,,,,no DCC plc record found in Clay (dcc.ie / dccplc.com returned nothing; dcc.com is an unrelated law firm)
+DIC Corporation,24633146,DIC Corporation,dic-global.com,846,,bracket 1B-10B,H,"Clay employee_count far below group (size bucket 10,001+)"
+DS Smith,610219,DS Smith,dssmith.com,13211,,bracket 1B-10B,H,DS Smith acquired by International Paper (2025) - not looked up
+"Daiichi Sankyo Co., Ltd.",31304985,Daiichi Sankyo,daiichisankyo.com,6439,,bracket 10B-100B,H,"Clay description says 20,000 people"
+Daikin Industries,36550031,"Daikin Industries, Ltd.",daikin.com,1446,29000000000,approx lower bound (Clay description: sales over $29B),H,Clay bracket 10B-100B; Clay employee_count far below group
+Danaher,34573664,Danaher,danaher.com,57309,,bracket 10B-100B,H,
+Danone,33794309,Danone,danone.com,72005,,bracket 10B-100B,H,"Clay description: 90,000 employees, revenue EUR 27.283B 2025 (EUR, not converted)"
+Delek US Holdings,35293151,Delek US,delekus.com,1736,,bracket 1B-10B,H,
+Delica AG (Migros),36522888,Migros-Gruppe / Groupe Migros / Migros,migros.ch,22465,,bracket 1B-10B,M,matched ultimate parent Migros Group (Delica AG itself not checked separately); Clay bracket looks low for Migros
+Dell Technologies,14591121,Dell Technologies,dell.com,119030,,bracket 100B-1T,H,
+Delta Electronics,10974213,Delta Electronics,deltaww.com,17670,,bracket 10B-100B,H,
+Demant,1003618,Demant,demant.com,4860,,bracket 1B-10B,H,"Clay description: 26,000+ employees, revenue > DKK 22B (DKK, not converted)"
+Domtar (Paper Excellence Group),35130891,Domtar,domtar.com,7277,,bracket 1B-10B,H,Domtar entity; Paper Excellence Group not separately found
+Dover Corporation,27172177,Dover Corporation,dovercorporation.com,6265,8000000000,approx lower bound (Clay description: annual revenue over $8B),H,"Clay bracket 1B-10B; Clay description says ~24,000 employees"
+Drax Group plc,20540892,Drax Group,drax.com,1940,,bracket 1B-10B,H,"Clay description says 3,400 employees"
+Eberspaecher,7452467,Eberspächer Group,eberspaecher.com,5442,,bracket 10B-100B,H,"Clay description says ~10,400 employees"
+Edison International,22962890,Edison International,edison.com,1435,,bracket 10B-100B,H,holding co.; Clay employee_count far below group (SCE counted separately)
+Empire Company Limited,35075719,Empire Company Limited,empireco.ca,80,,bracket 10B-100B,H,"Clay employee_count is HQ only; Clay description: ~129,000 people, ~$32B annual sales (likely CAD, not converted)"
+Eni S.p.A.,11269257,Eni,eni.com,32518,,bracket 10B-100B,H,
+Entergy Corporation,35440513,Entergy,entergy.com,11489,13800000000,exact (Clay description: annual GAAP revenues $13.8B),H,Clay bracket 10B-100B
+EssilorLuxottica,847206,EssilorLuxottica,essilorluxottica.com,76410,,bracket 10B-100B,H,"Clay description: 200,000+ employees, revenue EUR 26.5B 2024 (EUR, not converted)"
+Estee Lauder Companies,37561427,The Estée Lauder Companies Inc.,elcompanies.com,51481,,bracket 10B-100B,H,
+Estée Lauder Companies,37561427,The Estée Lauder Companies Inc.,elcompanies.com,51481,,bracket 10B-100B,H,same group as 'Estee Lauder Companies' row
+Evonik Industries,31053472,Evonik,evonik.com,14929,,bracket 10B-100B,H,"Clay description: ~31,000 employees, sales EUR 14.1B 2025 (EUR, not converted)"
+FORVIA,41906106,FORVIA,forvia.com,60166,,bracket 10B-100B,H,"Clay description says 137,500 people"
+Ferrero,,,ferrero.com,,,,,"no Ferrero group record found in Clay (only Ferrero Asia Limited 22141776, 32 employees)"
+First Brands Group,14346628,First Brands Group - UK,firstbrandsgroup.com,4,,bracket 1M-5M,L,only a small UK subsidiary record found; no group-level record - not usable
+Florida Crystals Corporation / Sugar Cane Growers Cooperative of Florida,15315072,ASR Group,asr-group.com,1747,,bracket 1B-10B,L,"owners (Florida Crystals / SCGC) not found as separate records; matched ASR Group, which is the example unit itself"
+Fontana Gruppo,,,,,,,,no Fontana Gruppo record found (fontana.com / fontanagroup.com -> unrelated US consultancy)
+Fortive,9334434,Fortive,fortive.com,8563,,bracket 1B-10B,H,"Clay description says ~10,000 employees"
+Forvia,41906106,FORVIA,forvia.com,60166,,bracket 10B-100B,H,same group as 'FORVIA' row
+Fruit of the Loom (Berkshire Hathaway),41162373,Fruit of the Loom,fruit.com,232,,bracket 500M-1B,H,named entity Fruit of the Loom; ultimate parent Berkshire Hathaway 34030653
+Fuji Oil Holdings,42128268,"Fuji Oil Co., Ltd.",fujioil.co.jp,124,,bracket 1B-10B,M,"Fuji Oil group record; Clay employee_count far below size bucket 5,001-10,000"
+GFG Alliance,15272468,GFG Alliance,gfgalliance.com,1445,,bracket 1B-10B,H,"Clay employee_count low for group; LIBERTY Steel Group 5299437 (2274, 1B-10B) description says 30,000+ people"
+GN Store Nord,6014574,GN Group,gn.com,7560,,bracket 1B-10B,H,
+General Dynamics,34529826,General Dynamics,gd.com,11120,,bracket 10B-100B,H,"Clay description says 100,000+ employees"
+General Motors,39741483,General Motors,gm.com,125681,,bracket 100B-1T,H,
+Glen Dimplex,38515299,Glen Dimplex,glendimplex.com,664,,bracket 1B-10B,H,"Clay description says 8,000+ people"
+"Goldwind Science & Technology Co., Ltd.",22710767,Goldwind,goldwind.com,4306,,bracket 10B-100B,H,"Clay description says ~11,000 employees"
+Grupo PiSA / Laboratorios PiSA,50500813,PiSA Farmacéutica,pisa.com.mx,9079,,bracket 500M-1B,H,"Clay description says 20,000+ collaborators"
+HEINEKEN N.V.,5887735,The HEINEKEN Company,theheinekencompany.com,47006,,bracket 10B-100B,H,"Clay description says 90,000+ employees"
+HOLT Group,36435984,HOLT CAT,holtcat.com,1853,,bracket 500M-1B,M,no HOLT Group record; matched HOLT CAT (which is the example unit)
+HUBNER GmbH & Co. KG (HUBNER Group),20036243,HÜBNER Group,hubner-group.com,550,,bracket 1B-10B,H,"Clay description says 3,300+ employees"
+Haier Smart Home,16068116,Haier,haier.com,19413,55900000000,"exact (Clay description: Haier Group 2024 revenue RMB 401.6B, approx USD 55.9B)",M,"record is Haier Group (parent of listed Haier Smart Home); figure is Haier Group, not Haier Smart Home"
+Heartland Food Products Group,1289805,Heartland Food Products Group,heartlandfpg.com,769,,bracket 500M-1B,H,"Clay description says 1,200+ employees"
+Heidelberg Materials,61091697,Heidelberg Materials,heidelbergmaterials.com,8297,,bracket 10B-100B,H,"Clay description says ~49,000 employees"
+Hendrix Genetics,26644056,Hendrix Genetics,hendrix-genetics.com,911,,bracket 200M-500M,H,"Clay description says 2,880+ employees"
+Henkel,41709535,Henkel,henkel.com,42757,,bracket 10B-100B,H,"Clay description says ~47,000 colleagues"
+Hitachi Construction Machinery,26033019,Hitachi Construction Machinery,hitachicm.com,5963,,bracket 1B-10B,H,"Clay description: ~26,000 employees, FY2024 revenue JPY 1,371.3B (JPY, not converted)"
+"Hitachi Construction Machinery Co., Ltd.",26033019,Hitachi Construction Machinery,hitachicm.com,5963,,bracket 1B-10B,H,same group as 'Hitachi Construction Machinery' row
+"Hitachi, Ltd.",5589466,Hitachi,hitachi.com,60399,,bracket 10B-100B,H,"Clay description says 280,000+ employees"
+"Honda Motor Co., Ltd.",39800414,Honda,global.honda,26895,,bracket 1B-10B,M,Clay revenue bracket 1B-10B is implausibly low for Honda group; treat with caution
+Hunter Douglas,1836821,Hunter Douglas Europe,hunterdouglasgroup.com,1797,,bracket 10B-100B,M,"group website domain but record labelled Europe; Hunter Douglas, Inc. (US) 19673180 has 3179 / bracket 1B-10B"
+Hyatt Hotels Corporation (Unbound Collection by Hyatt brand),15025683,Hyatt,hyatt.com,84737,,bracket 1B-10B,H,
+Hyster-Yale,2998027,Hyster-Yale Materials Handling,hyster-yale.com,4600,,bracket 1B-10B,H,
+"Hyster-Yale, Inc.",2998027,Hyster-Yale Materials Handling,hyster-yale.com,4600,,bracket 1B-10B,H,same group as 'Hyster-Yale' row
+IBG Industrie-Beteiligungs-Gruppe (ABICOR GROUP),1028409,ABICOR BINZEL,binzel-abicor.com,575,,bracket 500M-1B,M,no ABICOR GROUP / IBG holding record found; matched ABICOR BINZEL (the example unit)
+IBM,17529818,IBM,ibm.com,347303,,bracket 10B-100B,H,
+INEOS,565799,INEOS,ineos.com,12235,,bracket 10B-100B,H,"Clay description says 26,000 colleagues"
+ITT Inc.,36700291,ITT Inc.,itt.com,9793,,bracket 1B-10B,H,"Clay description: 15,000+ employees; expected $5.4B annual revenue after SPX FLOW acquisition (forward-looking, not used)"
+Iberdrola,39832855,Iberdrola,iberdrola.com,27421,,bracket 10B-100B,H,"Clay description says 42,300+ employees"
+Interfor Corporation,1673598,Interfor,interfor.com,2135,,bracket 1B-10B,H,
+J C Bamford Excavators (JCB),17537100,JCB,jcb.com,11275,,bracket 1B-10B,H,"Clay description says 20,000+ employees"
+J.R. Simplot Company,65269779,Simplot Company,simplot.com,5729,,bracket 1B-10B,H,"Clay description says 18,000+ employees"
+Jim Pattison Group,17582557,The Jim Pattison Group,jimpattison.com,131,,bracket 1B-10B,H,"Clay employee_count is HQ only; Clay description: 50,000+ employees, sales over $16B in 2023 (likely CAD, not converted)"
+Johnson & Johnson,24216398,Johnson & Johnson,jnj.com,135239,,bracket 10B-100B,H,
+Johnson Controls,22805040,Johnson Controls,johnsoncontrols.com,61305,,bracket 10B-100B,H,
+Jumbo Groep Holding,33031515,Jumbo Supermarkten,jumbo.com,22423,,bracket 1B-10B,H,main Jumbo record (no separate holding record)
+KOSTAL Group,1950129,KOSTAL Group,kostal.com,5298,,bracket 10B-100B,H,"Clay description says ~20,000 employees"
+Kenvue,15819909,Kenvue,kenvue.com,14503,,bracket 10B-100B,H,Clay description says Kenvue is now part of Kimberly-Clark
+Kerry Logistics Network (JV partner),,,kerrylogistics.com,,,,,"no Kerry Logistics Network group record found (only regional subsidiaries: KLN Middle East 30891475, Kerry Freight Eurasia 2582135)"
+Kirin Holdings,7453807,"Kirin Holdings Co., Ltd.",kirinholdings.com,540,,bracket 10B-100B,H,"Clay employee_count is HQ-level only (size bucket 10,001+)"
+Knauf,17080399,Knauf,knauf.com,2,,bracket 1B-10B,M,"Clay employee_count (2) unusable; Clay description says 43,500 team members"
+Knight-Swift Transportation,6908871,Knight-Swift Transportation,knight-swift.com,335,,bracket 1B-10B,H,Clay employee_count far below group (subsidiaries counted separately)
+Knorr-Bremse,27587251,Knorr-Bremse AG,knorr-bremse.com,8319,,bracket 10B-100B,H,"Clay description: ~30,500 employees, 2024 revenue ~EUR 7.9B (EUR, not converted)"
+Koch Industries,35887294,Koch,kochind.com,130000,125000000000,"approx lower bound (Clay enrichment: more than $125B, year not stated, source kochinc.com/about)",H,"search result had no headcount/revenue; filled via one Clay custom enrichment: ~130,000 employees worldwide (year not stated). Note employee figure is a group total, not LinkedIn-based like most other rows"
+Kroger,31960259,Kroger,thekrogerco.com,152890,,bracket 100B-1T,H,Clay description says nearly half a million associates
+Kronospan,4090169,Kronospan,kronospan.com,3032,,bracket 1B-10B,H,"Clay description says 15,000+ people"

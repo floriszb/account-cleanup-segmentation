@@ -1,0 +1,153 @@
+Parent_name,clay_entity_id,clay_name,clay_domain,group_employees,group_revenue_usd,revenue_basis,match_quality,note
+L'Oreal,28940,L'Oréal,loreal.com,97328,,bracket 10B-100B,H,
+L3Harris Technologies,15498556,L3Harris Technologies,l3harris.com,31320,,bracket 10B-100B,H,
+LCI Industries,17289297,LCI Industries,lci1.com,12,,bracket 5M-10M,M,"Clay profile data looks wrong for group (12 employees, 5M-10M) while size bucket says 10,001+; do not use without check"
+LKQ Corporation,31069029,LKQ Corporation,lkqcorp.com,7934,,bracket 10B-100B,H,Clay employee_count likely undercounts group (LinkedIn-based)
+LS Cable & System,6297985,LS Cable & System,lscns.co.kr,1664,,bracket 500M-1B,H,Clay employee_count and revenue bracket look low for the group incl. subsidiaries such as Superior Essex
+LVMH,2471355,LVMH,lvmh.com,153849,,bracket 10B-100B,H,"Clay description states 211,000 employees and EUR 80.8B revenue in 2025"
+LVMH Moet Hennessy Louis Vuitton,2471355,LVMH,lvmh.com,153849,,bracket 10B-100B,H,"same entity as LVMH; Clay description states 211,000 employees and EUR 80.8B revenue in 2025"
+Lactalis,17060500,Lactalis Group,lactalis.com,21984,,bracket 1B-10B,H,"Clay description states 80,000 employees; Clay revenue bracket likely too low"
+Larsen & Toubro,3309130,Larsen & Toubro,larsentoubro.com,147452,,bracket 10B-100B,H,
+Lesaffre,1210745,Lesaffre,lesaffre.com,5449,,bracket 1B-10B,H,"Clay description states 11,700 employees and EUR 3.2B turnover"
+Linamar Corporation,26249126,Linamar Corporation,linamar.com,6804,,bracket 1B-10B,H,"Clay description states 31,000+ employees and sales of $7.9B in 2022"
+Lipton Teas and Infusions (ekaterra),18850125,LIPTON Teas and Infusions,liptonteas.com,2733,,bracket 1B-10B,H,
+Loblaw Companies,41615036,Loblaw Companies Limited,loblaw.ca,24313,,bracket 10B-100B,H,Clay employee_count likely undercounts group
+Lockheed Martin,36189993,Lockheed Martin,lockheedmartin.com,116364,,bracket 10B-100B,H,
+Lowe's Companies,47714,"Lowe's Companies, Inc.",lowes.com,115138,,bracket 10B-100B,H,"Clay description states 300,000+ associates"
+Lumen Technologies,26607497,Lumen Technologies,lumen.com,40379,,bracket 10B-100B,H,
+MEIKO Maschinenbau GmbH & Co. KG (MEIKO Group),15996935,MEIKO Group,meiko.com,1167,,bracket 500M-1B,H,"Clay description states 2,500+ employees"
+Madison Industries,3303000,Madison Industries,madison.net,134,,bracket 1B-10B,H,"Clay employee_count (134) far below size bucket 10,001+; not usable as group headcount"
+"Mars, Incorporated",36886265,Mars,mars.com,57794,,bracket 200M-500M,H,"Clay revenue bracket clearly wrong for Mars (do not use); Clay description states 170,000+ associates"
+Marubeni Corporation,41484058,Marubeni Corporation,marubeni.com,11086,,bracket 1B-10B,H,"Clay description states 50,000+ group employees"
+Masco Corporation,33975162,Masco Corporation,masco.com,10496,,bracket 1B-10B,H,
+Massy Holdings Ltd,14768244,The Massy Group,massygroup.com,334,,bracket 1B-10B,H,"Clay employee_count is LinkedIn page size; Clay description states 12,000+ employees"
+Mativ Holdings,22297453,Mativ,mativ.com,3134,,bracket 1B-10B,H,
+Mavis Tire Express Services,20697889,Mavis Tire,mavis.com,4221,,bracket 1B-10B,H,"Clay employee_count likely undercounts group (size bucket 10,001+)"
+McKesson,57602470,McKesson,mckesson.com,25499,,bracket 500K-1M,H,Clay revenue bracket clearly wrong for McKesson (do not use); employee_count likely undercounts group
+McKesson Corporation,57602470,McKesson,mckesson.com,25499,,bracket 500K-1M,H,same entity as McKesson; Clay revenue bracket clearly wrong (do not use)
+Mean Well Enterprises (group),7408909,MEAN WELL,meanwell.com,86,,bracket 75M-200M,H,"Clay employee_count (86) far below group; Clay description states 2,800 employees"
+Mercedes-Benz Group,20617280,Mercedes-Benz Group AG,mercedes-benz.com,2108,,bracket 10B-100B,H,"Clay employee_count (2,108) is far below group size; do not use as group headcount without check"
+"Merck & Co., Inc. (MSD)",15271782,MSD,msd.com,39950,,bracket 10B-100B,H,
+Microsoft,40113878,Microsoft,microsoft.com,230448,,bracket 100B-1T,H,
+Midea Group,38850758,Midea Group,midea-group.com,19917,,bracket 10B-100B,H,Clay employee_count likely undercounts group
+Migros Industrie (Migros Group),36522888,Migros-Gruppe / Groupe Migros / Migros,migros.ch,22465,,bracket 1B-10B,M,"matched to Migros Group (ultimate parent), not Migros Industrie division; group employee_count likely undercount"
+MillerKnoll,4617527,MillerKnoll,millerknoll.com,10325,,bracket 1B-10B,H,
+Mitsubishi Chemical Group (Mitsubishi Chemical Advanced Materials),33272340,Mitsubishi Chemical Group,mcgc.com,1938,,bracket 10B-100B,H,"Clay employee_count (1,938) far below group size; not usable as group headcount"
+"Mitsui Chemicals, Inc.",23888273,Mitsui Chemicals Group,mitsuichemicals.com,2791,,bracket 1B-10B,H,"Clay description states 19,000+ group employees"
+Mohawk Industries (Unilin),41228183,Mohawk Industries,mohawkind.com,12193,,bracket 10B-100B,H,
+Mondelez International,33749813,Mondelēz International,mondelezinternational.com,51622,,bracket 10B-100B,H,"Clay description states ~80,000 employees"
+Mouser Electronics,27800599,Mouser,mouser.com,2826,,bracket 500M-1B,H,Mouser is part of TTI Inc. / Berkshire Hathaway; figures are Mouser only
+Murata Manufacturing,9333647,Murata,murata.com,7721,,bracket 10B-100B,H,Clay employee_count likely undercounts group
+"NIPPON EXPRESS HOLDINGS, INC.",3292405,NX GROUP (NIPPON EXPRESS GROUP),nipponexpress.com,10138,,bracket 10B-100B,M,group LinkedIn page used; the holdings-company profile (6724034) shows only 10 employees; employee_count likely undercounts group
+NRG Energy,11338042,NRG Energy,nrg.com,15759,,bracket 10B-100B,H,
+NTT (Nippon Telegraph and Telephone),24694784,NTT,global.ntt,6367,,bracket 10B-100B,H,"Clay employee_count (6,367) far below group; Clay description states 340,000 employees and $90B+ revenue"
+Nature's Variety (owned by Agrolimen),,,,,,,,"Agrolimen group not found in Clay; Affinity Petcare (2936762, an Agrolimen pet-food unit, 984 employees, bracket 200M-500M) is the closest entity but not group level"
+Nexus Capital Management (65%; Unilever 35%),,,,,,,,Nexus Capital Management (US private equity) not found in Clay; group headcount/revenue not meaningful for a PE fund owner
+Nine Dragons Paper (Holdings) Limited,16904964,玖龙纸业,ndpaper.com,391,,bracket 1B-10B,H,Clay employee_count (391) far below group size; not usable as group headcount
+Nippon Paper Industries,20206150,"Nippon Paper Industries Co., Ltd.",nipponpapergroup.com,109,,bracket 1B-10B,M,Clay employee_count (109) far below group size; not usable as group headcount
+Nippon Yusen Kabushiki Kaisha (NYK Line),14418861,NYK Line,nyk.com,5400,,bracket 10B-100B,H,Clay employee_count likely undercounts group
+Nokia,26013819,Nokia,nokia.com,100291,,bracket 1B-10B,H,Clay revenue bracket 1B-10B looks low for Nokia; check
+Novamex,12278180,Novamex,novamex.com,733,,bracket 25M-75M,H,
+Olam Group,70319159,Olam,olamgroup.com,8751,,bracket 500M-1B,H,Clay revenue bracket clearly too low for Olam (do not use)
+Otsuka Holdings,19683458,"Otsuka Holdings Co., Ltd.",otsuka.com,82,,bracket 10B-100B,M,holding-company page only (82 employees); not usable as group headcount
+PACCAR,8442557,PACCAR,paccar.com,19214,,bracket 10B-100B,H,
+PBF Holding Co LLC (PBF Energy),64997898,PBF Energy,pbfenergy.com,1950,,bracket 1B-10B,H,Clay revenue bracket looks low for PBF; check
+PPG Industries,5139400,PPG,ppg.com,31667,,bracket 10B-100B,H,Clay description states net sales of $15.8B in 2024
+PacifiCorp (Berkshire Hathaway Energy),37132677,PacifiCorp,pacificorp.com,2965,,bracket 10B-100B,M,"matched to PacifiCorp, not Berkshire Hathaway Energy; revenue bracket looks high for PacifiCorp alone"
+PepsiCo,16341776,PepsiCo,pepsico.com,150293,,bracket 10B-100B,H,
+PepsiCo / Strauss Group (joint venture),16341776,PepsiCo,pepsico.com,150293,,bracket 10B-100B,L,"JV parent ambiguous; Clay profile of Sabra (34394078) says PepsiCo completed buy-in Dec 2024 and Sabra is now fully owned by PepsiCo, so PepsiCo used"
+Performance Food Group Company,34761153,Performance Food Group,pfgc.com,8143,,bracket 10B-100B,H,"Clay description states 30,000+ associates"
+Pfizer Inc.,11937773,Pfizer,pfizer.com,108754,,bracket 10B-100B,H,
+Pierer Mobility AG (Bajaj Mobility AG),14462723,KTM AG,ktm.com,2369,,bracket 1B-10B,M,matched to KTM AG (main operating subsidiary); Pierer/Bajaj Mobility AG holding entity not found in Clay
+Pon Holdings B.V.,37320354,Pon,pon.com,3036,,bracket 1B-10B,H,"Clay description states 10,000 employees"
+Post Holdings,16467080,Post Holdings,postholdings.com,1066,,bracket 1B-10B,H,"Clay employee_count (1,066) far below group size; not usable as group headcount"
+ProDriven Global (per company site),17519042,ProDriven Global Brands,prodrivenbrands.com,1762,,bracket 1B-10B,H,"Clay description states 5,000+ employees (formerly WernerCo)"
+Procter & Gamble,33475002,Procter & Gamble,pg.com,96251,,bracket 200M-500M,H,Clay revenue bracket clearly wrong for P&G (do not use)
+QXO / Beacon Roofing Supply,9326404,QXO,qxo.com,3612,,bracket 1B-10B,M,matched to QXO (acquirer of Beacon); employee_count likely undercounts combined group
+Quorum Software,8099376,Quorum Software,quorumsoftware.com,1787,,bracket 500M-1B,H,"Clay description states 1,700 team members; revenue bracket looks high for a software firm of this size; check"
+RPM International,31730374,RPM International Inc.,rpminc.com,771,,bracket 1B-10B,H,Clay employee_count (771) far below group size; Clay description states $7.9B company
+Red Bull GmbH,14754713,Red Bull,redbull.com,26788,,bracket 1B-10B,H,Clay revenue bracket looks low for Red Bull; check
+Reliance Retail (Reliance Industries),15596626,Reliance Industries Limited,ril.com,207584,,bracket 100B-1T,H,"matched to ultimate parent Reliance Industries; Reliance Retail alone is Clay 795909 (74,485 employees, bracket 1B-10B)"
+Resonac Holdings Corporation,57151104,Resonac,resonac.com,1756,,bracket 1B-10B,H,Clay employee_count likely undercounts group
+Restaurant Brands International,29391794,Restaurant Brands International,rbi.com,9059,,bracket 1B-10B,H,
+Retail Ecommerce Ventures (REV),40191999,Retail Ecommerce Ventures,retailecommerceventures.com,50,,,H,no revenue in Clay; employee_count is LinkedIn page only
+Revlon,23892248,Revlon,revlon.com,8885,,bracket 1B-10B,H,
+Revvity,25045259,Revvity,revvity.com,3639,,bracket 1B-10B,H,"Clay description states 11,000+ employees and $3B+ revenue"
+Rexel (via Rexel Canada Electrical Inc.),2917839,Rexel,rexel.com,17098,,bracket 10B-100B,H,"Clay description states 26,000+ employees and EUR 19.4B sales in 2025"
+Reynolds American Inc. (BAT),39203253,BAT,bat.com,46342,,bracket 10B-100B,M,"matched to ultimate parent BAT, not Reynolds American itself"
+Rhenus Group,562645,Rhenus Logistics,rhenus.group,15562,,bracket 1B-10B,H,"Clay description states 39,000 employees and EUR 8.2B turnover"
+"Ricoh Europe PLC (ultimate: Ricoh Company, Ltd.)",34607912,RICOH Company Limited,ricoh.com,897,,bracket 10B-100B,H,"matched to ultimate parent Ricoh Company; employee_count (897) far below group size; Clay description states FY to Mar-2026 sales JPY 2,608B (approx USD 16.4B)"
+Roca Group,24476850,Roca Group,rocagroup.com,7814,,bracket 1B-10B,H,"Clay description states 20,000 employees"
+SANY Group,1241249,SANY Group,sanyglobal.com,7354,,bracket 10B-100B,H,Clay employee_count likely undercounts group
+SK On,33653880,SK On,sk-on.com,1182,,bracket 500M-1B,H,Clay employee_count and bracket look low; check
+SOPREMA Group,1893547,Soprema Group,soprema.com,263,,bracket 1B-10B,H,"Clay employee_count (263) far below group size (size bucket 5,001-10,000)"
+SRM Concrete (Smyrna Ready Mix),51518539,SRM Concrete,smyrnareadymix.com,1301,,bracket 1B-10B,H,"size bucket 5,001-10,000; employee_count likely undercount"
+STARK Group A/S,139601,STARK Group,starkgroup.dk,5625,,bracket 10B-100B,H,"Clay description states 18,500+ employees and EUR 7.76B net sales; Clay bracket 10B-100B looks high"
+Safran,2459296,Safran,safran-group.com,77752,,bracket 10B-100B,H,"Clay description states 100,000 employees"
+Sakata INX Corporation,24652997,SAKATA INX CORPORATION,inx.co.jp,1624,,bracket 1B-10B,H,
+Samvardhana Motherson International,61402911,Motherson Group,motherson.com,25786,,bracket 1B-10B,H,"Clay description states 205,000+ employees and USD 22.9B revenue in 2025-26"
+Sandvik AB,2572411,Sandvik,home.sandvik,34349,,bracket 10B-100B,H,"Clay description states ~41,000 employees and ~SEK 123B revenue in 2024"
+Sanwa Holdings Corporation,29578315,Sanwa Holdings Corp,sanwa-hldgs.co.jp,9,,bracket 1B-10B,M,holding-company page (9 employees); not usable as group headcount
+Saudi Aramco,19368034,aramco,aramco.com,168800,,bracket 100B-1T,H,
+Seaboard Transportation Group,23986925,The Seaboard Transport Group,seaboardtransportgroup.com,328,,bracket 500M-1B,H,"size bucket 1,001-5,000; employee_count likely undercount"
+Serco Group plc,31624150,Serco,serco.com,33101,,bracket 1B-10B,H,
+Seven & i Holdings,36574519,Seven & i Holdings,7andi.com,463,,bracket 10B-100B,H,holding-company LinkedIn page; employee_count (463) not usable as group headcount
+Sigdo Koppers,61029279,Sigdo Koppers,sigdokoppers.cl,487,,bracket 1B-10B,H,Clay employee_count (487) far below group size
+Solar A/S,16075595,Solar Group,solar.eu,2882,,bracket 1B-10B,H,
+Somfy SA,20101885,SOMFY Group,somfy-group.com,2472,,bracket 1B-10B,H,Clay employee_count likely undercounts group
+Southern Company Gas,8065749,Southern Company,southerncompany.com,11222,,bracket 10B-100B,M,"matched to ultimate parent Southern Company, not Southern Company Gas itself"
+SpartanNash,15371959,SpartanNash,spartannash.com,4127,,bracket 1B-10B,M,Clay profile now describes C&S Wholesale Grocers (acquirer); figures may reflect SpartanNash page only
+Standard Industries,32144424,Standard Industries,standardindustries.com,4569,,bracket 1B-10B,H,"Clay description states 20,000+ employees and ~$11B annual revenue"
+Stellantis,24462387,Stellantis,stellantis.com,120405,,bracket 100B-1T,H,
+Stellantis (Pro One division),24462387,Stellantis,stellantis.com,120405,,bracket 100B-1T,H,group-level Stellantis used
+Stellantis N.V.,24462387,Stellantis,stellantis.com,120405,,bracket 100B-1T,H,same entity as Stellantis
+Stone Canyon Industries Holdings,,,,,,,,group entity not found in Clay (only subsidiary Sociedad Punta de Lobos found)
+Subaru Corporation,5252427,Subaru Corporation,subaru.co.jp,255,,bracket 1B-10B,H,Clay employee_count (255) and bracket far below group size; not usable
+Suzano S.A.,25408804,Suzano,suzano.com.br,23920,,bracket 1B-10B,H,"Clay description states 35,000+ direct and indirect employees"
+TFI International,30839251,TFI International Inc.,tfiintl.com,571,,bracket 10B-100B,H,Clay employee_count (571) far below group size; not usable as group headcount
+Taiwan Cement Corporation,46611974,TCC Group Holdings(台泥企業團),taiwancement.com,252,,bracket 1B-10B,H,Clay employee_count (252) far below group size; not usable as group headcount
+Tata Steel Limited,15414851,TATA STEEL,tatasteel.com,1318,,,M,"Clay profile has no revenue and employee_count (1,318) far below group size; not usable"
+Techtronic Industries (Hoover North America),40182783,Techtronic Industries - TTI,ttigroup.com,9576,,bracket 10B-100B,H,"Clay description states 45,000+ employees"
+Telefónica S.A.,5931322,Telefónica,telefonica.com,123046,,bracket 10B-100B,H,
+Tempur Sealy International,25490501,Tempur Sealy International,tempursealy.com,2676,,bracket 1B-10B,H,"Clay employee_count likely undercounts; now part of Somnigroup International (Clay profile 9239 has unusable data: 45 employees, 500K-1M; its description states 20,000 employees)"
+Tenaris,26960374,Tenaris,tenaris.com,13827,,bracket 10B-100B,H,"Clay description states ~29,000 employees"
+Tenneco Inc.,38548570,Tenneco,tenneco.com,20561,,bracket 500M-1B,H,Clay revenue bracket clearly too low for Tenneco group (do not use)
+Teva Pharmaceutical Industries,16795601,Teva Pharmaceuticals,tevapharm.com,28639,,bracket 10B-100B,H,
+Textron,34417856,Textron,textron.com,24295,,bracket 10B-100B,H,
+The Brock Group,23319483,Brock Group,brockgroup.com,3812,,bracket 1B-10B,H,"Clay employee_count likely undercounts; Brock Canada profile description states 17,000+ group employees"
+The Campbell's Company,50575123,The Campbell's Company,thecampbellscompany.com,9414,,bracket 10B-100B,H,
+The Estee Lauder Companies,66065363,Estée Lauder Companies Inc.,elcompanies.com,79,,bracket 1B-10B,M,this Clay profile shows only 79 employees; not usable as group headcount
+The Estée Lauder Companies,66065363,Estée Lauder Companies Inc.,elcompanies.com,79,,bracket 1B-10B,M,same entity; Clay profile shows only 79 employees; not usable as group headcount
+The HEINEKEN Company,5887735,The HEINEKEN Company,theheinekencompany.com,47006,,bracket 10B-100B,H,"Clay description states 90,000+ employees"
+The Home Depot,4542795,The Home Depot,homedepot.com,145052,,bracket 10B-100B,H,
+"The Home Depot, Inc.",4542795,The Home Depot,homedepot.com,145052,,bracket 10B-100B,H,same entity as The Home Depot
+The Magnum Ice Cream Company,65185171,The Magnum Ice Cream Company,magnumicecream.com,5853,,bracket 1B-10B,H,
+The Wonderful Company,36056758,The Wonderful Company,wonderful.com,5700,,bracket 1B-10B,H,"Clay description states $6B company with 10,000 employees"
+Thor Industries,31177915,"THOR Industries, Inc.",thorindustries.com,279,,bracket 1B-10B,H,Clay employee_count (279) far below group size; not usable
+Tokyo Electron Limited,18788492,Tokyo Electron,tel.com,6252,,bracket 1B-10B,H,Clay employee_count and bracket likely low for group
+Toyota Motor Corporation,3397602,Toyota Motor Corporation,global.toyota,41449,,bracket 100B-1T,H,"Clay description states nearly 350,000 employees globally"
+Toyota Tsusho Corporation,1266572,Toyota Tsusho Corporation,toyota-tsusho.com,2059,,bracket 10B-100B,H,"Clay description states ~70,000 group employees"
+Transat A.T. Inc.,20206558,Transat,transat.com,1310,,bracket 1B-10B,H,"size bucket 5,001-10,000; employee_count likely undercount"
+Transformco,7397587,Transformco,transformco.com,754,,bracket 1B-10B,H,"Clay employee_count (754) far below size bucket 10,001+"
+Transport UK Group,7622139,Transport UK Group,transport-uk.com,212,,bracket 1B-10B,H,"Clay employee_count (212) far below size bucket 10,001+; not usable as group headcount"
+Tropicana Brands Group (PAI Partners / PepsiCo),32389854,Tropicana Brands Group,tropicanabrandsgroup.com,1262,,bracket 200M-500M,H,"JV entity itself used; Clay description states 2,000+ associates; revenue bracket looks low"
+UPS,3374821,UPS,ups.com,188570,,bracket 10B-100B,H,"Clay description states almost 500,000 employees"
+Uniphar plc,1595226,Uniphar Group,uniphar.ie,880,,bracket 1B-10B,H,
+Veralto,634297,Veralto,veralto.com,749,,bracket 1B-10B,H,"Clay employee_count (749) far below group; Clay description states $5.5B company with 17,000 associates"
+Veralto Corporation,634297,Veralto,veralto.com,749,,bracket 1B-10B,H,"same entity as Veralto; Clay description states $5.5B company with 17,000 associates"
+Verizon,24490762,Verizon,verizon.com,97970,,bracket 100B-1T,H,
+Verizon Communications (via TracFone),24490762,Verizon,verizon.com,97970,,bracket 100B-1T,H,same entity as Verizon
+Viatris,6185247,Viatris,viatris.com,18848,,bracket 10B-100B,H,
+Videojet Technologies (Veralto),634297,Veralto,veralto.com,749,,bracket 1B-10B,M,"matched to ultimate parent Veralto, not Videojet itself; Clay description states $5.5B and 17,000 associates"
+Virgin Media O2 (Telefonica / Liberty Global JV),241405,Virgin Media O2,virginmediao2.co.uk,8381,,bracket 1B-10B,H,JV entity itself used (50:50 Liberty Global / Telefonica); employee_count likely undercounts
+Vistra Corp.,3062589,Vistra Corp.,vistracorp.com,2899,,bracket 10B-100B,H,Clay employee_count likely undercounts group
+Volvo Group,3429061,Volvo Group,volvogroup.com,81306,,bracket 10B-100B,H,"Clay description states ~100,000 employees"
+WT Microelectronics,31598494,WT Microelectronics 文曄科技(股)公司,wtmec.com,1922,,bracket 10B-100B,H,
+Walmart Inc.,32411462,Walmart,walmart.com,503390,,bracket 100B-1T,H,Clay description states 2.1 million associates
+Wego Chemical Group,,,,,,,,not found in Clay by domain or description
+Western Digital,39234049,WD,wd.com,21168,,bracket 10B-100B,H,
+Wienerberger AG,27494350,wienerberger,wienerberger.com,4132,,bracket 1B-10B,H,Clay description states 2025 revenue EUR 4.6B; employee_count likely undercounts group
+Windstream Holdings,41203856,Windstream,uniti.com,8309,,bracket 10B-100B,M,Clay profile says Windstream merged with Uniti Group; revenue bracket looks high for Windstream; check
+Yageo Corporation,44572001,YAGEO Group,yageogroup.com,3109,,bracket 1B-10B,H,Clay employee_count likely undercounts group
+bp,12341140,bp,bp.com,80954,,bracket 100B-1T,H,
+dsm-firmenich,11582430,dsm-firmenich,dsm-firmenich.com,28650,,bracket 10B-100B,H,"Clay description states close to 30,000 employees"

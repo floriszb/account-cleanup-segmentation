@@ -1,0 +1,125 @@
+Id,Name,clay_entity_id,clay_name,clay_domain,unit_employees,employee_source,match_quality,note
+001bV000018yIdwQAE,KOSTAL Industrie Elektrik,12165512,KOSTAL Industrie Elektrik GmbH & Co. KG,kostal-industrie-elektrik.com,154,Clay search result (employee_count); https://www.linkedin.com/company/kostal-industrie-elektrik,H,LinkedIn size bucket 201-500
+001bV000015aG0TQAU,Lippert Components,30288949,Lippert,lippert.com,4064,Clay search result (employee_count); https://www.linkedin.com/company/lippert,M,"Lippert brand page (lippert.com); lci1.com only returned tiny/parent-labelled pages; bucket 10,001+ may include LCI-wide staff"
+001bV000017FyIwQAK,"CTB, Inc.",23623957,"CTB, Inc.",ctbinc.com,309,Clay search result (employee_count); https://www.linkedin.com/company/ctbinc,H,"bucket 1,001-5,000; Clay count 309 looks low vs bucket"
+001bV000017GdgrQAC,Pepperidge Farm,11778094,Pepperidge Farm,pepperidgefarm.com,1942,Clay search result (employee_count); https://www.linkedin.com/company/pepperidge-farm,H,"bucket 1,001-5,000"
+001bV000018yIb9QAE,HUBNER Photonics,32283490,HUBNER Photonics,hubner-photonics.com,26,Clay search result (employee_count); https://www.linkedin.com/company/hubner-photonics,L,"HUBNER Photonics page count 26 conflicts with bucket 1,001-5,000 (bucket likely group-level); Cobolt AB sub-unit shows 47"
+001bV000018yIb5QAE,Aalberts Integrated Piping Systems,3696695,Aalberts integrated piping systems,aalberts-ips.com,1126,Clay search result (employee_count); https://www.linkedin.com/company/aalberts-integrated-piping-systems,H,"bucket 5,001-10,000 conflicts with count 1126"
+001bV000017GdgmQAC,Fluke Reliability,38775333,Fluke Reliability,fluke.com,354,Clay search result (employee_count); https://www.linkedin.com/company/fluke-reliability,H,"Fluke Reliability page on fluke.com; bucket 501-1,000. Fluke Corporation (parent-level) = 3368"
+001bV000018yIb7QAE,Euroimmun Medical Diagnostics Canada,,,,,,,No Euroimmun Canada entity; only Turkey/South Africa country pages on euroimmun.com
+001bV000018yIb4QAE,AD Industrie,60454329,Motherson Aerospace SAS,ad-industries.fr,630,Clay search result (employee_count); https://www.linkedin.com/company/motherson-aerospace-sas,H,"Now Motherson Aerospace SAS (formerly AD Industries); bucket 1,001-5,000"
+001bV000015aG1EQAU,Matthew Clark,,,,,,,"Only matthewclark.co.uk pages are 2-10 size shells (count 3), not the real wholesaler; left blank"
+001bV000018xmPbQAI,Merck Sharp & Dohme (Ireland),29261343,MSD Ireland,msd-ireland.com,1770,Clay search result (employee_count); https://www.linkedin.com/company/msdireland,H,"bucket 1,001-5,000"
+001bV000018xmOxQAI,ARRK,,,,,,,No ARRK Japan entity; arrk.com pages are other countries (ARRK Engineering GmbH 1095 is a different unit)
+001bV000018yIXGQA2,Nortek,36442690,"Nortek, Inc.",nortekinc.com,1631,Clay search result (employee_count); https://www.linkedin.com/company/nortek-inc-,L,"Nortek, Inc. (nortekinc.com), not nortek.com; legacy page; bucket 5,001-10,000. Nortek Air Solutions LLC sub-unit = 1281"
+001bV000017GdgnQAC,Elizabeth Arden,45020114,Elizabeth Arden,elizabetharden.com,1901,Clay search result (employee_count); https://www.linkedin.com/company/elizabeth-arden,H,"bucket 1,001-5,000"
+001bV000017FyIqQAK,Atlanta Gas Light,26221999,Atlanta Gas Light,atlantagaslight.com,478,Clay search result (employee_count); https://www.linkedin.com/company/atlanta-gas-light,H,"bucket 1,001-5,000; count 478 low vs bucket"
+001bV000017FyImQAK,Morton Salt,10904791,Morton Salt,mortonsalt.com,1182,Clay search result (employee_count); https://www.linkedin.com/company/morton-salt,H,"bucket 1,001-5,000"
+001bV000015aRByQAM,Sabra Dipping Company,34394078,Sabra Dipping Company,sabra.com,432,Clay search result (employee_count); https://www.linkedin.com/company/sabra-dipping-company-llc,H,"bucket 501-1,000"
+001bV000018yIbBQAU,Hoover,,,,,,,"hoover.com pages are tiny shells (Hoover Commercial count 5, Hoover Floors 3); no reliable unit entity"
+001bV000018yIagQAE,Loctite,,,,,,,loctite.com pages are regional shells (Loctite Latam 3); Loctite is a Henkel brand without its own headcount in Clay
+001bV000018yIXpQAM,Noatum,25909495,Noatum,noatum.com,708,Clay search result (employee_count); https://www.linkedin.com/company/noatum-group,H,"bucket 1,001-5,000; description cites 4,200 staff"
+001bV000018xWhfQAE,Marken,19901601,Marken,marken.com,2213,Clay search result (employee_count); https://www.linkedin.com/company/marken,H,"bucket 1,001-5,000"
+001bV00001EnWROQA3,LipCo Foods,17355609,LipCo Foods,lipcofoods.com,214,Clay search result (employee_count); https://www.linkedin.com/company/lipco-foods,H,"bucket 1,001-5,000; count 214 low vs bucket"
+001bV000017GdgoQAC,Rust-Oleum Corporation,22813403,Rust-Oleum Corporation,rustoleum.com,1542,Clay search result (employee_count); https://www.linkedin.com/company/rust-oleum,H,"bucket 1,001-5,000"
+001bV000018yIahQAE,The Glidden,,,,,,,"glidden.com pages are tiny (GLIDDEN PAINT count 4); brand of PPG, no reliable unit count"
+001bV000018yIUIQA2,Kerry Indev Logistics Pvt,,,,,,,"kerryindev.com matched a personal page (Dr. Xavier Britto), no count"
+001bV000018yITRQA2,ARDEX Americas,33579046,ARDEX Americas,ardexamericas.com,299,Clay search result (employee_count); https://www.linkedin.com/company/ardexamericas,H,bucket 201-500
+001bV000018yITaQAM,Goldwind Americas,,,,,,,No Goldwind Americas entity; goldwind.com is the parent group (4306) - not used
+001bV000018xZaAQAU,Johnson's Baby Products,,,,,,,johnsonsbaby.com pages are tiny shells (count 2-3); brand of Kenvue
+001bV000018xZZWQA2,ITT Bornemann,26429280,ITT Bornemann,bornemann.com,96,Clay search result (employee_count); https://www.linkedin.com/company/itt-bornemann-usa-inc-,H,"ITT Bornemann page; bucket 1,001-5,000; Joh. Heinr. Bornemann GmbH page = 34"
+001bV000018yIS7QAM,Lightsource BP,41400479,Lightsource bp,lightsourcebp.com,1098,Clay search result (employee_count); https://www.linkedin.com/company/lightsourcebp,H,"bucket 1,001-5,000"
+001bV000018y8tvQAA,Magotteaux,24862573,Magotteaux,magotteaux.com,972,Clay search result (employee_count); https://www.linkedin.com/company/magotteaux,H,"bucket 1,001-5,000; description cites 3,000+"
+001bV000018yIUCQA2,Abellio London,,,,,,,No Abellio London entity; abellio.com is Abellio/Transport UK Group (the parent) - not used
+001bV000018yITiQAM,Putzmeister,34037062,"Putzmeister America, Inc.",putzmeister.com,255,Clay search result (employee_count); https://www.linkedin.com/company/putzmeister-america,M,"Putzmeister America, Inc. (putzmeister.com, not the given microsite domain); bucket 5,001-10,000"
+001bV000018yITnQAM,Silent-Aire,23539735,Silent-Aire,silent-aire.com,1285,Clay search result (employee_count); https://www.linkedin.com/company/silentaire,H,"bucket 1,001-5,000"
+001bV000018yIRrQAM,Central Nuclear de Cofrentes,40484501,IBERDROLA GENERACION NUCLEAR SA,cncofrentes.es,45,Clay search result (employee_count); https://www.linkedin.com/company/iberdrola-generacion-nuclear-sa,M,"Iberdrola Generacion Nuclear SA on cncofrentes.es; may cover Iberdrola nuclear generation broadly; bucket 1,001-5,000"
+001bV000015aO9OQAU,Leica Biosystems,38420464,Leica Biosystems,leicabiosystems.com,2541,Clay search result (employee_count); https://www.linkedin.com/company/leica-biosystems,H,"bucket 1,001-5,000"
+001bV000018y8u7QAA,Certas Energy,10910042,Certas Energy,certasenergy.co.uk,1217,Clay search result (employee_count); https://www.linkedin.com/company/certas-energy,H,"bucket 1,001-5,000"
+001bV00001EnBN4QAN,Jarritos US,63849991,Jarritos US,jarritos.com,358,Clay search result (employee_count); https://www.linkedin.com/company/jarritosusa,H,"bucket 1,001-5,000"
+001bV000018yITgQAM,Novoferm,466186,Novoferm GmbH,novoferm.de,263,Clay search result (employee_count); https://www.linkedin.com/company/novoferm,M,"Novoferm GmbH on novoferm.de (novoferm.com only had a 2-10 shell); bucket 1,001-5,000"
+001bV000015aO9CQAU,R.J. Reynolds Tobacco Company,396192,R. J. Reynolds Tobacco Company,rjrt.com,154,Clay search result (employee_count); https://www.linkedin.com/company/r-j-reynolds-tobacco,H,"bucket 10,001+; count 154 very low vs bucket; alt page RJR Tobacco = 191"
+001bV000018xZZYQA2,Waterlogic,17147013,Waterlogic International,waterlogic.com,104,Clay search result (employee_count); https://www.linkedin.com/company/waterlogic-international,M,"Waterlogic International on waterlogic.com; bucket 1,001-5,000; count 104 low vs bucket"
+001bV000018y8ulQAA,National Engineering Industries,6346065,National Engineering Industries Ltd. (NBC Bearings),nbcbearings.com,2704,Clay search result (employee_count); https://www.linkedin.com/company/nbc-bearings,H,"bucket 1,001-5,000"
+001bV000018y8uBQAQ,Fluke Biomedical,,,,,,,flukebiomedical.com only matched an unrelated reseller (RossCo Solutions)
+001bV000018yOwbQAE,Solar,4510214,Solar Sverige AB,solar.se,436,Clay search result (employee_count); https://www.linkedin.com/company/solar-sverige-ab,H,"Solar Sverige AB; bucket 501-1,000"
+001bV000018xWhFQAU,CCL Design Automotive,20094889,CCL Design,ccldesign.com,1089,Clay search result (employee_count); https://www.linkedin.com/company/ccldesign,H,"CCL Design; bucket 5,001-10,000. Row is CCL Design Automotive (US) - this is the CCL Design division page"
+001bV000018yITdQAM,Hyster,33694380,Hyster,hyster.com,299,Clay search result (employee_count); https://www.linkedin.com/company/hysterco,H,"bucket 5,001-10,000; count 299 very low vs bucket"
+001bV000018yITvQAM,Unilin Panels,25231363,Unilin Panels,unilinpanels.com,310,Clay search result (employee_count); https://www.linkedin.com/company/unilin-panels,H,"bucket 5,001-10,000; count 310 low vs bucket"
+001bV000018yITzQAM,Videojet Technologies Netherlands,,,,,,,"No Videojet Netherlands entity; videojet.com is Videojet Technologies (the parent, 3874) - not used"
+001bV000018y8ujQAA,Dover Fueling Solutions,26677069,Dover Fueling Solutions,doverfuelingsolutions.com,3122,Clay search result (employee_count); https://www.linkedin.com/company/dover-fueling-solutions,H,"bucket 1,001-5,000; Wayne Fueling Systems sub-brand page = 519"
+001bV000018y8uCQAQ,Oticon,17195892,Oticon,oticon.com,1442,Clay search result (employee_count); https://www.linkedin.com/company/oticon-as,H,"Oticon A/S page; bucket 10,001+; Oticon USA page = 780"
+001bV000018yOwDQAU,Alon USA,27902168,Alon USA,alonusa.com,252,Clay search result (employee_count); https://www.linkedin.com/company/alon-usa,H,"bucket 1,001-5,000; count 252 low vs bucket"
+001bV000018yIPyQAM,Westburne,14968926,Westburne,westburne.ca,926,Clay search result (employee_count); https://www.linkedin.com/company/westburne-electric,H,"bucket 1,001-5,000"
+001bV000018yIOyQAM,Pipelife,33672689,Pipelife International,pipelife.com,904,Clay search result (employee_count); https://www.linkedin.com/company/pipelife-international,H,"Pipelife International; bucket 1,001-5,000"
+001bV000017GLWrQAO,ChemTreat,6980202,ChemTreat,chemtreat.com,1563,Clay search result (employee_count); https://www.linkedin.com/company/chemtreat-inc-,H,"bucket 1,001-5,000"
+001bV000018yIGKQA2,ABICOR BINZEL,1028409,ABICOR BINZEL,binzel-abicor.com,575,Clay search result (employee_count); https://www.linkedin.com/company/abicor-binzel,H,"bucket 1,001-5,000"
+001bV000018yIFDQA2,EACOM Timber Corporation,,,,,,,eacom.ca not found in Clay
+001bV000018yIAuQAM,Ultra Maritime,53560447,Ultra Maritime,umaritime.com,964,Clay search result (employee_count); https://www.linkedin.com/company/ultramaritime,H,"bucket 1,001-5,000"
+001bV000018yIPYQA2,Sparklight,41093600,Sparklight,sparklight.com,1175,Clay search result (employee_count); https://www.linkedin.com/company/mysparklight,M,Sparklight page; note Sparklight is a DBA of Cable One so headcount effectively overlaps the parent; Cable One/Sparklight Careers page = 7119
+001bV000018yIPSQA2,Pier 1 Imports,11969680,Pier 1,pier1.com,4873,Clay search result (employee_count); https://www.linkedin.com/company/pier-1-imports,L,Pier 1 page bucket 11-50 vs count 4873 (count reflects pre-bankruptcy staff); doubtful
+001bV000018xc28QAA,Alside,31831121,Alside,alside.com,562,Clay search result (employee_count); https://www.linkedin.com/company/alside-building-materials,H,"bucket 501-1,000"
+001bV000015aO9jQAE,HEINEKEN Beverages (Distell),36291728,HEINEKEN Beverages,heinekenbeverages.co.za,2494,Clay search result (employee_count); https://www.linkedin.com/company/heineken-beverages,H,"HEINEKEN Beverages page; bucket 1,001-5,000; legacy Distell page (same domain) = 3144"
+001bV000018yIGeQAM,Mouser Electronics Italy,,,,,,,No Mouser Italy entity; mouser.com is the parent Mouser Electronics (2826) - not used
+001bV000018yIOIQA2,SK Battery America,27379748,SK battery America,skbatteryamerica.com,1176,Clay search result (employee_count); https://www.linkedin.com/company/skbatteryamerica,H,"bucket 1,001-5,000"
+001bV000018yINTQA2,Aveda,2541742,Aveda,aveda.com,3291,Clay search result (employee_count); https://www.linkedin.com/company/aveda,H,"bucket 1,001-5,000"
+001bV000018yIMBQA2,EVRAZ North America,11949847,EVRAZ North America,evrazna.com,1778,Clay search result (employee_count); https://www.linkedin.com/company/evraz-north-america,H,"bucket 1,001-5,000"
+001bV000018yIGqQAM,Armour Transportation Systems,25516939,Armour Transportation Systems,armour.ca,616,Clay search result (employee_count); https://www.linkedin.com/company/armour-transportation-systems,H,"bucket 1,001-5,000"
+001bV000018yIGcQAM,Delta Faucet,16789356,Delta Faucet Company,deltafaucetcompany.com,2037,Clay search result (employee_count); https://www.linkedin.com/company/delta-faucet-company,H,"bucket 1,001-5,000"
+001bV000018yIGYQA2,Walterscheid Powertrain Group companies,56703548,Walterscheid,walterscheid-group.com,382,Clay search result (employee_count); https://www.linkedin.com/company/walterscheid-brand,M,"Walterscheid on walterscheid-group.com (walterscheid.com not in Clay); bucket 1,001-5,000; count 382 low vs bucket"
+001bV000018yIPoQAM,Costco Business Delivery,28992853,Costco Business Delivery,costcobusinessdelivery.com,155,Clay search result (employee_count); https://www.linkedin.com/company/costco-business-delivery,L,Costco Business Delivery page bucket 2-10 vs count 155; doubtful
+001bV000018xc2RQAQ,Keystone Automotive Operations,,,,,,,keystoneautomotive.com not found in Clay
+001bV000017GLWmQAO,Hendrix Genetics Layers,35338066,Hendrix Genetics Layers,hendrix-genetics.com,106,Clay search result (employee_count); https://www.linkedin.com/company/hendrixgeneticslayers,H,"Hendrix Genetics Layers page; bucket 1,001-5,000. Hendrix Genetics group page = 911"
+001bV000015a1hAQAQ,Otsuka America Pharmaceutical US,12083189,Otsuka Pharmaceutical Companies (U.S.),otsuka-us.com,3877,Clay search result (employee_count); https://www.linkedin.com/company/otsuka-pharmaceutical-companies,M,"Page covers both Otsuka US pharma companies (OAPI + OPDC), not OAPI alone; bucket 1,001-5,000"
+001bV000018yIGbQAM,Carlisle Coatings & Waterproofing,17586223,Carlisle Coatings & Waterproofing,carlisleccw.com,17,Clay search result (employee_count); https://www.linkedin.com/company/carlislecoatingswaterproofing,L,Carlisle CCW page count 17 vs bucket 201-500; doubtful
+001bV000018yCzjQAE,BMW Manufacturing,22675000,"BMW Manufacturing Co., LLC",bmwusfactory.com,7663,Clay search result (employee_count); https://www.linkedin.com/company/bmw-manufacturing,H,"bucket 10,001+; description cites 11,000+"
+001bV000018yI0KQAU,Canpar Express,3634011,Canpar Express,canpar.com,577,Clay search result (employee_count); https://www.linkedin.com/company/canparexpress,H,"bucket 1,001-5,000; description cites 1,700"
+001bV000018xVqHQAU,Keya Group,10999512,Keya Cosmetics Ltd.,keyagroupbd.com,282,Clay search result (employee_count); https://www.linkedin.com/company/keya-cosmetics-ltd.,L,"Only Keya Cosmetics Ltd. (a Keya Group company) found on keyagroupbd.com, not the group itself"
+001bV000018yHyTQAU,Eltek,485873,Eltek - a brand of Delta,eltek.com,726,Clay search result (employee_count); https://www.linkedin.com/company/deltanorway,H,"bucket 1,001-5,000"
+001bV000018yIAdQAM,Chalmette Refining,17739934,Chalmette Refining,chalmetterefining.com,29,Clay search result (employee_count); https://www.linkedin.com/company/chalmette-refining,H,"bucket 501-1,000; count 29 very low; description cites 500 employees"
+001bV000018yI4VQAU,Prevost,34238619,Prevost,prevostcar.com,800,Clay search result (employee_count); https://www.linkedin.com/company/prevost,H,"bucket 1,001-5,000"
+001bV000018yI4PQAU,Buick/GMC,770530,Buick,buick.com,130,Clay search result (employee_count); https://www.linkedin.com/company/buick,L,"Buick brand page; count 130 vs bucket 10,001+ (bucket is GM-level); brand has no separate workforce"
+001bV000018yI0nQAE,ace Apparatebau construction & engineering,4371454,ace Apparatebau construction & engineering GmbH,christof-group.com,11,Clay search result (employee_count); https://www.linkedin.com/company/ace-apparatebau-construction-engineering-gmbh,M,ace Apparatebau page on christof-group.com (parent domain); bucket 51-200
+001bV000018yI0AQAU,Straight Talk,,,,,,,straighttalk.com not found in Clay
+001bV000018yHyLQAU,Acument Global Technologies,18734939,Acument Global Technologies - North America,fontanagruppoagtna.com,871,Clay search result (employee_count); https://www.linkedin.com/company/acument-global-technologies-northamerica,H,"bucket 1,001-5,000; description cites 1,500+"
+001bV000018xVpIQAU,Mean Well USA,25845180,"MEAN WELL USA, INC.",meanwellusa.com,33,Clay search result (employee_count); https://www.linkedin.com/company/mean-well-usa-inc-,H,bucket 11-50
+001bV000018xVpDQAU,Jabra,16522217,Jabra,jabra.com,1885,Clay search result (employee_count); https://www.linkedin.com/company/jabra,H,"bucket 1,001-5,000"
+001bV000018xVpKQAU,OPW Engineered Systems,1098333,OPW Engineered Systems,opwglobal.com,44,Clay search result (employee_count); https://www.linkedin.com/company/opw-engineered-systems,H,OPW Engineered Systems page on opwglobal.com; bucket 51-200. OPW Global page = 72
+001bV000018yCzMQAU,Wego International Floors,,,,,,,wegointernationalfloors.com not found in Clay
+001bV000018yCz4QAE,Dimplex,11022602,Dimplex UK,dimplex.co.uk,222,Clay search result (employee_count); https://www.linkedin.com/company/dimplexuk,H,"Dimplex UK; bucket 501-1,000"
+001bV000018yI4QQAU,Cadillac,15065094,Cadillac,cadillac.com,1081,Clay search result (employee_count); https://www.linkedin.com/company/cadillac,L,Cadillac brand page; bucket 201-500; brand has no separate workforce from GM
+001bV000018yI4TQAU,Mercedes AMG,25945836,Mercedes-AMG GmbH,mercedes-amg.com,2617,Clay search result (employee_count); https://www.linkedin.com/company/mercedes-amg-gmbh,H,"bucket 1,001-5,000; description cites ~2,400"
+001bV000018yI0MQAU,H-E Parts International,,,,,,,h-eparts.com not found in Clay
+001bV000015aRCDQA2,Essilor of America,,,,,,,No Essilor of America entity; essilor.com top page is Essilor Group (global) - not used
+001bV000018xVpFQAU,MEIKO,,,,,,,"meiko.us not found; meiko.com is MEIKO Group (the parent, 1167) - not used"
+001bV000015a1i7QAA,Zoox,33103950,Zoox,zoox.com,5186,Clay search result (employee_count); https://www.linkedin.com/company/zoox-inc,H,"bucket 1,001-5,000"
+001bV000015a1hUQAQ,Noatum Logistics,19468406,Noatum Logistics,noatumlogistics.com,2443,Clay search result (employee_count); https://www.linkedin.com/company/noatum-logistics,H,"bucket 1,001-5,000"
+001bV000018xlhCQAQ,WAMGROUP,17749715,WAMGROUP,wamgroup.com,1225,Clay search result (employee_count); https://www.linkedin.com/company/wamgroup,H,"bucket 1,001-5,000; WAMGROUP has no parent in input"
+001bV000018yI0eQAE,ND Paper,41309883,ND Paper,ndpaper.com,516,Clay search result (employee_count); https://www.linkedin.com/company/ninedragons-paper-mills,M,"ND Paper on ndpaper.com (us.ndpaper.com subdomain); bucket 1,001-5,000"
+001bV000015a1i2QAA,Telefónica USA,,,,,,,No Telefonica USA entity; telefonica.com pages are parent/other regions - not used
+001bV000018yHyNQAU,American Dynamics,4832699,American Dynamics,americandynamics.net,15,Clay search result (employee_count); https://www.linkedin.com/company/american-dynamics,L,"American Dynamics page count 15 vs bucket 10,001+ (JCI-level bucket); doubtful"
+001bV000018xVpUQAU,Viqua,25713959,VIQUA,viqua.com,21,Clay search result (employee_count); https://www.linkedin.com/company/viqua-uv,H,bucket 201-500; count 21 low vs bucket
+001bV000018yExtQAE,Subaru of America,11248058,Subaru of America,subaru.com,4275,Clay search result (employee_count); https://www.linkedin.com/company/subaru-of-america,H,"bucket 1,001-5,000"
+001bV000018yHy2QAE,Feeney Brothers Utility Services,34574133,Feeney Brothers Utility Services,feeneybrothers.com,340,Clay search result (employee_count); https://www.linkedin.com/company/feeney-brothers-excavation-llc,H,"bucket 501-1,000"
+001bV000018yHvTQAU,Clif Bar & Company,34314044,Clif Bar,clifbar.com,593,Clay search result (employee_count); https://www.linkedin.com/company/clif-bar,H,"bucket 1,001-5,000"
+001bV00001JZIMrQAP,84.51°,15983544,84.51,8451.com,1362,Clay search result (employee_count); https://www.linkedin.com/company/84-51,H,"bucket 1,001-5,000"
+001bV000017GdpGQAS,Hollingshead Cement,,,,,,,"Only SRM Concrete (the parent, smyrnareadymix.com) found - no Hollingshead Cement entity; left blank"
+001bV000015aOATQA2,Koch Engineered Solutions,27137102,Koch Engineered Solutions,kochengineeredsolutions.com,30105,Clay search result (employee_count); https://www.linkedin.com/company/koch-engineered-solutions,M,"Koch Engineered Solutions on kochengineeredsolutions.com; count 30105 vs bucket 1,001-5,000 - inconsistent"
+001bV000018yExbQAE,See's Candies,,,,,,,sees.com not found in Clay
+001bV000017G0cCQAS,Sealy,5793907,Sealy,sealy.com,1110,Clay search result (employee_count); https://www.linkedin.com/company/sealy,H,"bucket 5,001-10,000"
+001bV000018yHvZQAU,Chocolat Frey AG,,,,,,,chocolatfrey.ch not found in Clay
+001bV000017GdpCQAS,Amazon Lab126,513590,Amazon Lab126,amazon.jobs,3964,Clay search result (employee_count); https://www.linkedin.com/company/lab126,H,"Amazon Lab126 on amazon.jobs; bucket 1,001-5,000"
+001bV000017GaqoQAC,Ben & Jerry's,234064,Ben & Jerry's,benjerry.com,1789,Clay search result (employee_count); https://www.linkedin.com/company/ben-&-jerry's,H,"bucket 501-1,000"
+001bV000018yHwVQAU,Hoval,764818,Hoval,hoval.com,481,Clay search result (employee_count); https://www.linkedin.com/company/hoval-aktiengesellschaft,H,"bucket 1,001-5,000; count 481 low vs bucket"
+001bV000015aOARQA2,FIJI Water,19483599,FIJI Water,fijiwater.com,753,Clay search result (employee_count); https://www.linkedin.com/company/fiji-water,M,FIJI Water on fijiwater.com (US page; input domain is .co.uk); bucket 201-500
+001bV000018yEyQQAU,poppi,11850109,poppi,drinkpoppi.com,1067,Clay search result (employee_count); https://www.linkedin.com/company/poppi,H,bucket 201-500
+001bV000017GdsbQAC,Archeio Technologies (Acquired by Quorum Software),35472879,Aucerna (now part of Quorum Software),quorumsoftware.com,126,Clay search result (employee_count); https://www.linkedin.com/company/aucerna,L,"Row is Archeio (acquired by Quorum) but domain is quorumsoftware.com (the parent). Used Aucerna (now part of Quorum) as closest, doubtful; Quorum Software parent = 1787"
+001bV00001EnC4rQAF,Splenda,,,,,,,"Splenda: only Heartland Food Products Group (the parent, heartlandfpg.com) found; left blank"
+001bV000017GdvVQAS,Blommer Chocolate Company,1204492,Blommer Chocolate Company,blommer.com,611,Clay search result (employee_count); https://www.linkedin.com/company/blommer-chocolate-company,H,"bucket 501-1,000"
+001bV000018yHt8QAE,Instinct Pet Food,17386522,Instinct,instinctpetfood.com,232,Clay search result (employee_count); https://www.linkedin.com/company/instinctpetfood,H,bucket 201-500
+001bV00001BbRvHQAV,Gnosis by Lesaffre,23227232,Gnosis by Lesaffre,gnosisbylesaffre.com,422,Clay search result (employee_count); https://www.linkedin.com/company/gnosis-by-lesaffre,H,bucket 201-500
+001bV000015aOBHQA2,Wine Warehouse CA,,,,,,,winewarehouse.com not found; only Breakthru Beverage Group (the parent) found - not used
+001bV000018yHt9QAE,Massy Distribution (Trinidad),17272749,Massy Distribution (Trinidad),massydistribution.com,414,Clay search result (employee_count); https://www.linkedin.com/company/massydistributiontrinidad,H,"bucket 501-1,000"
+001bV000018yOqHQAU,Brenntag Canada,,,,,,,No Brenntag Canada entity; brenntag.com is Brenntag SE (the parent) - not used
+001bV000015aOBhQAM,LiquidPower Specialty Products Inc,24953147,LiquidPower Specialty Products Inc.,liquidpower.com,282,Clay search result (employee_count); https://www.linkedin.com/company/liquidpower-specialty-products-inc,H,bucket 201-500
+001bV000015aOBiQAM,"TMC, a division of C.H. Robinson",,,,,,,mytmc.com not found in Clay
