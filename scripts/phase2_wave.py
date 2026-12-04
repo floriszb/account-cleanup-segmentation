@@ -113,7 +113,7 @@ for r in rows:
         r["hq_country"] = ""
 # Never put group revenue on a unit: drop revenue where the note says the figure is a total
 for r in rows:
-    if (r.get("is_unit") or "").upper() == "Y" and re.search(r"revenue is [^;.]*\btotal\b", r.get("note") or "", re.I):
+    if (r.get("is_unit") or "").upper() == "Y" and re.search(r"revenue is [^;.]*\btotal\b|effectively the group|is the group figure|group's consolidated|LCI Industries' consolidated", r.get("note") or "", re.I):
         r["revenue_usd_bn"] = ""
         r["note"] = (r.get("note") or "") + " [group total dropped: unit]"
 

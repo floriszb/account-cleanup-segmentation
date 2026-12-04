@@ -1,0 +1,1670 @@
+Fiscal 2024
+Financial Results
+Supplementary Financial Summary
+May 9, 2025
+Asahi Kasei Corporation
+
+Detailed supplementary data on business results are now disclosed in the
+Financial Factbook on our website.
+https://www.asahi-kasei.com/ir/library/finance/xlsx/2503-factbook.xlsx
+       Focus of FY 2024 results and FY 2025 forecast
+                      FY 2024 results                                                      FY 2025 forecast
+                                  Net income attributable                                                 Net income attributable
+       Operating income                                                   Operating income
+                                  to owners of the parent                                                 to owners of the parent
+                           YoY                            YoY                                   YoY                                 YoY
+   ¥211.9 billion +50.6%           ¥135.0 billion +208.2%          ¥   215.0 billion        +   1.5%        ¥125.0 billion        -7.4%
+  Before goodwill amortization:                                        Before goodwill amortization:
+
+   ¥   244.5 billion +43.6%                                        ¥   247.0 billion        +   1.0%
+
+                       FY 2024 results                                                      FY 2025 forecast
+ • Operating income increased from previous year, reaching         •     Aiming for new record high operating income. Foreign
+   record high for first time in 6 years; increased operating            exchange and petrochemical market price assumptions
+   income in all segments, First Priority businesses in each             premised on economic uncertainty with risks from U.S. tariff
+   segment such as Pharmaceuticals, Critical Care, and Digital           policy etc., but continuing to focus on growth of First Priority
+   Solutions contributing to income growth                               businesses and acceleration of cost reductions
+ • Net income improved significantly from the previous year        •     Net income expected to decrease with losses accompanying
+   when impairment loss was recorded on certain businesses in            structural transformation in accordance with current MTP
+   Material
+
+                      • Full-year dividend of ¥38 per share for FY 2024 (¥2 increase)
+Shareholder returns
+                      • FY 2025 dividend forecast at ¥40 (¥2 increase)
+
+ Progress of MTP      • Announced “Trailblaze Together” medium-term management plan for fiscal 2025–2027                                    2
+      New business categories and positioning from fiscal 2025
+
+ ┃ Reconfiguration of subsegments starting in fiscal 2025 (see p. 17)
+ ┃ Clarification of positioning of each business, such as First Priority etc., and evolving Diversity × Specialty
+
+                                                        Healthcare                 Homes                            Material
+
+      First Priority                                   Pharmaceuticals
+⚫Gaining income from past investments                                          Overseas Homes                   Electronics
+⚫Continue aggressive investment, including              Critical Care
+ inorganic growth
+
+
+      Growth Potential
+                                                                                 Real estate
+⚫Growth drivers of future business                       Life Science           development                 Energy & Infrastructure
+⚫Promote alliance strategies from a competitive
+ perspective
+
+
+      Earnings Base Expansion                                               Order-built, remodeling,
+                                                                               Rental/brokerage
+                                                                                                                Car Interior
+⚫Generate stable earnings
+⚫Growth investment based on strong awareness of                              Construction Materials            Comfort Life
+ capital efficiency
+
+      Profitability improvement &                                                                           Performance Chemical
+      business model change
+⚫Restructuring businesses with sluggish earnings/low
+ capital efficiency                                                                                           Essential Chemical
+⚫Changing to new business models through
+ utilization of intangible assets
+                                                                                                                                      3
+           Progress of business portfolio transformation
+    ┃ During the previous MTP (FY22–24) the portion of operating income from First Priority businesses increased as
+      Pharmaceuticals, Critical Care, and Digital Solutions returned to a growth trajectory
+    ┃ During the current MTP (FY25–27) income growth centered on First Priority businesses will accelerate further as
+      investments bear fruit
+
+  ◼ Change in composition of operating income before goodwill amortization1
+                                                                                                                                                 Profitability
+                                                                                                                                                                     FY 2027 plan
+
+                                                                                                                                                                                               50%
+                                                                                                                                               improvement &
+                                                                                                              FY 2024                          business model
+                                                                                                                                                                                       About
+                                                                                                                                                   change
+                              FY 20212                                                             Profitability
+
+
+                                                                                                                                    41%
+                                                                                                 improvement &
+
+                                                       28%
+                                                                                                 business model
+                     Profitability                                                                   change
+                   improvement &
+                   business model        First                                                                            First                              Earnings Base          First
+                       change           Priority                                                                         Priority                              Expansion           Priority
+                                                                                                    Earnings Base
+                                                                                                      Expansion
+                       Earnings Base       Growth
+                         Expansion        Potential
+                                                                                                                       Growth                                       Growth
+                                                                                                                      Potential                                    Potential
+
+                                                                                                                                                                         306.0
+              (¥ billion)       231.0                                                                             244.5             247.0
+                                                           165.0                       170.3
+       Operating
+income before goodwill
+      amortization
+    (company-wide)
+                                FY 2021                    FY 2022                    FY 2023                    FY 2024            FY 2025                              FY 2027
+   1 Excluding Others in Material, business category of Others, and corporate expenses and eliminations                             forecast                              plan                   4
+   2 Result of FY 2021 is reclassified to the current business categories with simplified calculation for reference
+1. Consolidated results for FY 2024
+
+
+
+
+                                      5
+         FY 2024 consolidated financial results
+  ┃ Net sales increased by ¥252.4 billion (+9.1%) to ¥3,037.3 billion, in line with previous forecast (Feb. 2025)
+  ┃ Operating income increased by ¥71.2 billion (+50.6%) to ¥211.9 billion, exceeding previous forecast
+  ┃ Net income attributable to owners of the parent increased by ¥91.2 billion (+208.2%) to ¥135.0 billion, exceeding previous forecast
+
+                                                                                                                     Increase                     FY 2024
+                                                                       FY 2023                     FY 2024                        % change                       % change
+                                                                                                                    (decrease)                forecast in Feb.
+  Net sales                                        (¥ billion)             2,784.9                   3,037.3              252.4       +9.1%          3,044.0          -0.2%
+  Operating income                                 (¥ billion)                140.7                    211.9               71.2      +50.6%            200.0         +6.0%
+                         Operating margin                                         5.1%                       7.0%         +1.9%                           6.6%
+  Operating income before
+                                                   (¥ billion)                170.3                    244.5               74.2      +43.6%            234.0         +4.5%
+  goodwill amortization
+
+  EBITDA1                                          (¥ billion)                322.9                    398.0               75.1      +23.3%            386.0         +3.1%
+                             EBITDA margin                                      11.6%                    13.1%            +1.5%                          12.7%
+  Net income attributable to
+                                                   (¥ billion)                  43.8                   135.0               91.2     +208.2%            110.0        +22.7%
+  owners of the parent
+  EPS                                                  (¥)                    31.60                    97.94              66.34     +209.9%            79.47        +23.2%
+  EPS before goodwill amortization                     (¥)                    52.96                   121.61              68.65     +129.6%          104.04         +16.9%
+    Exchange rate, naphtha price
+  ¥/US$ exchange rate (market average)                                           145                       153                                             153
+  ¥/€ exchange rate (market average)                                             157                       164                                             164
+  Naphtha price (¥/kL, domestic)                                              69,200                    75,700                                          76,300
+                                                                                                                                                                              6
+1 EBITDA = operating income, depreciation, and amortization (tangible, intangible, and goodwill)
+    FY 2024 results (operating income change factors)
+┃ About half of the ¥71.2 billion year-on-year increase is substantive as an effect of increased sales, improved profitability,
+  etc.
+┃ Positive effect of measures to increase sales and improve profitability such as appropriate product pricing based on
+  feedstock costs and cost reductions, in addition to increased shipments in each segment
+
+                                                                                                                                                         (¥ billion)
+                     Effect of increased
+                      sales, improved
+                      profitability, etc.
+                                                                                                      +9.2                    (5.1)
+                                                                                                                        Impact of Calliditas
+                                                                             +14.0             Reduced amortization
+                                                                                               due to previous year's
+                                                                                                                           acquisition
+                                                                        Market conditions in   impairment related to
+                                                        +18.0              Basic Materials            Material
+                                                                        (inventory valuation
+                                                         Foreign        and improved terms
+                                                        exchange1                                                                              211.9
+                                 +35.1                                        of trade)
+
+
+                                                               Net effect of foreign exchange, market prices,
+                                                                            and one-time factors
+      140.7                                                                         +36.1
+                                                                    +¥71.2 billion (+50.6%)
+
+     FY 2023                                                                                                                                   FY 2024
+
+  1 Including foreign currency translation adjustment                                                                                                                  7
+              FY 2024 results by segment
+                                                                                             ◼ Operating income change factors
+                      Sales (YoY)                           Operating income (YoY)                     Healthcare                   +¥15.5 billion
+         +¥252.4 billion (+9.1%)                            +¥71.2 billion (+50.6%)           Increased income with positive effect of foreign exchange due
+                                                                                              to weaker yen, growth of mainstay products in
+                                                                                              Pharmaceuticals, and firm performance of mainstay products
+(¥ billion)
+                                   3,037.3                                         211.9      in Critical Care, etc.
+          2,784.9                                                                             Health Care                                 +¥7.7 billion
+                        +62.1      615.9     Healthcare
+                                                                                    64.0      Critical Care                               +¥7.8 billion
+              553.8     (+11.2%)
+
+                                                                        +15.5                             Homes                     +¥13.0 billion
+                                                             140.7     (+32.0%)
+
+                        +81.5 1,035.9                                                         Increased income with higher average unit prices and reduced
+              954.4     (+8.5%)                               48.5                            costs in order-built homes, etc.
+                                             Homes                                  95.9
+                                                                        +13.0                 Homes                                      +¥11.8 billion
+                                                                       (+15.6%)
+                                                                                              Construction Materials                      +¥1.1 billion
+                                                              83.0
+                        +107.0                                                                           Material                   +¥44.8 billion
+              1,261.7    (+8.5%)
+                                   1,368.8
+                                             Material                               87.4      Increased income with positive effect of foreign exchange due
+                                                                       +44.8                  to weaker yen, firm performance of mainstay products in Life
+                                                              42.6     (+105.3%)              Innovation, and improved terms of trade due to higher
+                                                                                              petrochemical market prices in Environmental Solutions, etc.
+                                             Others/
+               15.0                 16.8     corporate                                        Environmental Solutions                    +¥21.9 billion
+                                             expenses and     -33.3                -35.4
+                                             eliminations                                     Mobility & Industrial                       +¥7.4 billion
+              FY 2023              FY 2024                   FY 2023               FY 2024    Life Innovation                            +¥17.0 billion
+                                                                                                                                                              8
+        FY 2024 results by segment (vs. forecast in Feb.)
+                                                                                        ◼ Operating income change factors
+                     Sales                                Operating income
+              (vs. forecast in Feb.)                      (vs. forecast in Feb.)                  Healthcare                      +¥5.7 billion
+          -¥6.7 billion (-0.2%)                         +¥11.9 billion (+6.0%)           Income exceeded forecast with SG&A expenses, and
+                                                                                         amortization of goodwill etc. on Calliditas lower than
+(¥ billion)                                                                              expected in Pharmaceuticals, etc.
+
+       3,044.0                 3,037.3                                                   Health Care                                   +¥6.3 billion
+
+                                                                              211.9      Critical Care                                  -¥0.6 billion
+         620.0        -4.1      615.9
+                     (-0.7%)
+                                         Healthcare     200.0
+                                                                               64.0
+                                                                                                     Homes                        +¥4.4 billion
+                                                                   +5.7
+                                                         58.3      (+9.8%)               Income exceeded forecast with greater than expected
+                                         Homes                                           progress in construction work and cost reductions in order-
+        1,043.0       -7.1     1,035.9                                                   built homes, etc.
+                     (-0.7%)
+                                                                                         Homes                                         +¥4.3 billion
+                                                                       +4.4    95.9
+                                                         91.5                            Construction Materials                        +¥0.1 billion
+                                                                   (+4.8%)
+
+
+                                         Material                                                   Material                      +¥5.1 billion
+        1,365.0       +3.8     1,368.8
+                     (+0.3%)                                           +5.1              Income exceeded forecast with improved terms of trade and
+                                                         82.3                  87.4
+                                         Others/                   (+6.2%)               one-time revenue, etc. in Environmental Solutions
+                                         corporate
+                                         expenses and
+                                                                                         Environmental Solutions                       +¥3.9 billion
+          16.0                  16.8     eliminations
+                                                         -32.1                -35.4      Mobility & Industrial                         +¥0.4 billion
+
+       FY 2024                                          FY 2024                          Life Innovation                                -¥0.1 billion
+                               FY 2024                                        FY 2024                                                                   9
+   forecast in Feb.                                 forecast in Feb.
+   FY 2024 results (non-operating income/expenses and extraordinary income/loss)
+┃ Non-operating income/expenses improved significantly from the previous year when impairment at PTT Asahi
+  Chemical severely impacted equity in earnings/losses of affiliates
+┃ Extraordinary income/loss improved significantly from the previous year when impairment loss was recorded on certain
+  businesses such as Basic Materials
+                                                                                                       (¥ billion)
+
+                                                          FY 2023          FY 2024          Increase (decrease)
+          Net non-operating income (expenses)                   (50.6)            (18.5)                  32.2
+             Gain on sales of investment securities              27.1                32.5                  5.4
+             Gain on sales of noncurrent assets                   0.5                 0.3                 (0.2)
+             Insurance income                                    15.3                 9.5                 (5.8)
+             Gain on business transfer                            3.0                   –                 (3.0)
+             Settlement income                                    6.2                   –                 (6.2)
+             Gain on negative goodwill                              –                 2.2                  2.2
+          Total extraordinary income                             52.1                44.5                 (7.6)
+             Loss on valuation of investment securities           1.8                 2.3                  0.5
+             Loss on disposal of noncurrent assets                8.0                 8.5                  0.5
+             Impairment loss                                     92.8                12.2                (80.7)
+             Loss on product compensation                           –                 2.0                  2.0
+             Business structure improvement expenses             10.7                18.4                  7.7
+          Total extraordinary loss                              113.4                43.4                (70.0)
+          Net extraordinary income (loss)                       (61.3)                1.1                 62.4           10
+         FY 2024 results (balance sheets)
+  ┃ Total assets increased by ¥352.5 billion with increased goodwill and other intangible assets due to consolidation of
+    Calliditas and ODC, etc.
+  ┃ D/E ratio rose by 0.12 points with increased interest-bearing debt to fund acquisitions of Calliditas and ODC, etc.
+
+                                                                                                        (¥ billion)
+                                 At end of     Increase                                  At end of     Increase
+                                 Mar. 2025    (decrease)                                 Mar. 2025    (decrease)        ◼ Interest-bearing debt and D/E ratio
+      Current assets                1,769.4        119.4 Liabilities                        2,101.3         287.2
+
+         Cash and deposits           393.5          55.4     Accounts payable                193.6          (19.7)
+                                                                                                                      Benchmark
+         Accounts receivable         491.4           5.5     Interest-bearing debt
+                                                                                     1
+                                                                                            1,157.5         240.4        0.7
+         Inventories                 719.3          40.5     Other liabilities               750.2           66.4
+                                                                                                                       D/E ratio                             0.62
+         Other current assets        165.2          18.1 Net assets                         1,913.9          65.3                     0.57
+      Noncurrent assets             2,245.8        233.1     Net worth                      1,859.4          46.0
+                                                                                                                                                 0.51
+         Property, plant and
+         equipment
+                                     920.6          67.3       Shareholders' equity         1,366.8          54.9
+                                                               Accumulated other
+         Goodwill                    389.6          29.0       comprehensive income
+                                                                                             492.7            (8.9)
+         Other intangible
+                                     540.9         146.9     Non-controlling interests        54.5           19.3       Interest-                           1,157.5
+         assets
+                                                                                                                      bearing debt    939.5      917.0
+         Investment securities       168.4         (19.9)                                                               (¥ billion)
+         Other noncurrent
+         assets
+                                     226.2           9.8
+                                                                 Total liabilities
+           Total assets             4,015.2        352.5                                    4,015.2         352.5
+                                                                 and net assets                                        (At end of) Mar. 2023   Mar. 2024   Mar. 2025
+                                                                                                                                                                       11
+1 Excluding lease obligations
+    FY 2024 results (cash flows)
+                  Increased working capital due to higher feedstock costs, etc., but greater cash provided due to
+  Operating CF
+                  improved EBITDA
+
+  Investing CF    Greater cash used due to acquisitions of Calliditas and ODC
+
+                                                                                                                     (¥ billion)
+◼ Operating CF (inflow)                  ◼ Investing CF (outflow)                    ◼ Free cash flow (outflow)
+                                             Outlays for M&A
+                                             Outlays for capital       381.1
+                                             expenditure, etc.
+              295.3        301.5
+
+
+                                                                       199.5                         152.7
+                                            213.6
+
+                                             78.4            142.6
+   90.8
+                                                                       181.7
+                                             135.2            142.6                                                 (79.7)
+                                                                                        (122.8)
+
+ FY 2022    FY 2023       FY 2024          FY 2022         FY 2023    FY 2024          FY 2022      FY 2023     FY 2024
+                                                                                                                                   12
+2. Forecast for FY 2025
+
+
+
+
+                          13
+         FY 2025 forecast (consolidated)
+
+  ┃ Net sales increase by ¥79.7 billion (+2.6%) to ¥3,117.0 billion
+  ┃ Operating income increase by ¥3.1 billion (+1.5%) to ¥215.0 billion
+  ┃ Net income attributable to owners of the parent increase by ¥10.0 billion (-7.4%) to ¥125.0 billion
+
+                                                                                                                                               FY 2025       Increase
+                                                                                                       FY 2024                                                           % change
+                                                                         H1                H2                      H1 forecast   H2 forecast   forecast     (decrease)
+
+       Net sales                                     (¥ billion)       1,490.3          1,547.0         3,037.3      1,512.0       1,605.0      3,117.0          79.7      +2.6%
+       Operating income                              (¥ billion)         108.9             103.0          211.9         95.0         120.0        215.0           3.1      +1.5%
+                             Operating margin                                 7.3%              6.7%        7.0%          6.3%          7.5%         6.9%        -0.1%
+       Operating income before
+                                                     (¥ billion)         124.6             119.9          244.5        111.0         136.0        247.0           2.5      +1.0%
+       goodwill amortization
+
+       EBITDA1                                       (¥ billion)         197.5             200.5          398.0        192.0         221.0        413.0          15.0      +3.8%
+                                 EBITDA margin                              13.3%            13.0%         13.1%         12.7%         13.8%        13.2%         0.1%
+       Net income attributable to
+       owners of the parent
+                                                     (¥ billion)           60.2              74.7         135.0         42.0          83.0        125.0         (10.0)      -7.4%
+       EPS                                               (¥)             43.46             54.48          97.94        30.47         60.22        90.69         (7.25)      -7.4%
+       EPS before goodwill amortization                  (¥)             54.80             66.81        121.61         42.08         71.83       113.90         (7.71)      -6.3%
+         Exchange rate/naphtha price
+       ¥/US$ exchange rate (market average)                                  153               153           153           140           140          140
+       ¥/€ exchange rate (market average)                                    166               162           164           160           160          160
+       Naphtha price (¥/kL, domestic)                                     78,000            73,300        75,700        55,000        55,000       55,000
+                                                                                                                                                                                    14
+1 EBITDA = operating income, depreciation, and amortization (tangible, intangible, and goodwill)
+    FY 2025 forecast (operating income change factors)
+┃ Aiming for increased operating income despite ¥28.0 billion negative impact of foreign exchange and petrochemical market price
+  assumptions premised on economic uncertainty with risks from U.S. tariff policy etc. and business divestiture in Healthcare
+┃ Substantive increase of ¥31.1 billion excluding negative impact of foreign exchange, market prices, and one-time factors; continued firm
+  income growth is expected centered on First Priority businesses
+
+                                                                                                        Effect of increased sales,       (¥ billion)
+
+                                                                                                       improved profitability, etc.
+
+
+                          -18.0                                                                                 +31.1
+                     Impact of changing             -7.0                      -3.0
+                      foreign exchange          Impact of market
+                                                                        Business divestiture
+                         assumptions          conditions in Essential
+                                                                           in Healthcare
+                         (incl. foreign         Chemical business
+                     currency translation   (inventory valuation and
+                        adjustments)        worsened terms of trade)
+
+     211.9         Negative impact of foreign exchange,                                                                               215.0
+                    market prices, and one-time factors                                        183.9
+                                    -¥28.0 billion
+                                                                   +¥3.1 billion (+1.5%)
+
+
+     FY2024                                                                                                                           FY2025
+                                                                                                                                      forecast         15
+    Main impacts and risks of U.S. tariff policy in FY 2025
+┃ The impact for operations located in the U.S. is currently expected to be immaterial, as increased procurement costs are to be
+  suppressed by utilizing prior inventory, raising sales prices, changing to alternative suppliers, etc.
+┃ Risks of decreased demand due to global economic stagnation, price increases by suppliers, etc., are not currently incorporated in the
+  forecast; further review will be made as appropriate after Q1 (FY25 forecast does incorporate certain risk of deteriorating earnings in
+  petrochemical-related business)
+
+       Segment                                             Main impacts, risks, and countermeasures
+                            •   U.S. sites of Life Science procure certain products and components from outside the U.S., but the impact is
+                                to be suppressed by raising sales prices, etc.
+     Healthcare
+                            •   U.S. sites of Critical Care procure certain components from outside the U.S., but the impact is to be
+                                suppressed by utilizing inventory of components, raising sales prices, etc.
+
+                            •   U.S. sites of the North American business procure certain materials from outside the U.S., but the impact is
+                                to be suppressed by raising sales prices, etc.
+        Homes
+                            •   Both domestic Japanese and overseas businesses face the risk of decreased inclination to purchase among
+                                consumers due to global economic stagnation, suppliers raising prices, etc.
+
+                            •   U.S. sites of Car Interior procure certain materials from outside the U.S., but the impact is to be suppressed
+                                by raising sales prices, etc.
+
+       Material             •   Automotive-related businesses face the risk of decreased demand, and petrochemical businesses face the
+                                risk of lower market prices, due to global economic stagnation, suppliers raising prices, etc. (FY25 forecast
+                                assumes domestic naphtha of ¥55,000/kL in recognition of a certain risk of deteriorating earnings in
+                                petrochemical-related business)
+
+                                                                                                                                                 16
+         Revision of business categories
+Business categories from FY 2025                                                                    Former categories
+  Segment       Business categories                          Businesses                              Business categories
+                   Pharmaceuticals         Pharmaceuticals (domestic and overseas)
+                                                                                                          Health Care
+                    & Life Science            Life Science (Bioprocess, CDMO, etc.)
+                                                                                                                              Notes:
+Healthcare                                 ACT (professional defibrillators/AEDs, etc.)                                       On subsequent pages, results indicated by
+                     Critical Care         CMS (LifeVest wearable defibrillator, etc.)                    Critical Care       “FY 2023 (recalculated)” and “FY 2024
+                                         Sleep apnea diagnosis and treatment devices                                          (recalculated)” are recalculated in
+                                                                                                                              accordance with the FY 2025 business
+                                         Order-built homes                   Development1
+                                                                                                                              categories.
+                      Housing            Rental/brokerage1                    Remodeling                    Homes
+  Homes                                  Overseas homes (North American, Australian)
+                    Construction              Insulation                           AAC
+                                                                                                                              Former fiscal year results thus indicated
+                                                                                                     Construction Materials
+                     Materials                                                                                                are also recalculated to reflect the changes
+                                                                                                        Life Innovation       indicated in the footnotes below.
+                     Electronics         Electronic materials              Electronic devices
+                                                                                                       (Digital Solutions)
+                     Car Interior        Car interior material                                        Mobility & Industrial   1 Within Housing, sales of “development” and
+
+                                          Separators               Ion-exchange membrane                                      “rental/brokerage” were formerly disclosed as
+               Energy & Infrastructure                                                              Environmental Solutions   components of “real estate”; both sales and operating
+                                                Hollow-fiber membrane (Microza)
+                                                                                                                              income of these businesses are now disclosed with
+                                            Fibers            Consumables (Saran Wrap, etc.)                                  condominium management business transferred from
+ Material2          Comfort Life                                                                        Life Innovation
+                                                                                                                              "development" to "rental/brokerage“
+                                          High-performance materials (functional additives, etc.)
+
+                                         Engineering plastics                                                                 2 Starting in fiscal 2025, certain R&D and DX functions
+                Performance Chemical                                                                  Mobility & Industrial
+                                                  Performance coating materials                                               which had been included in corporate expenses and
+                                                                                                                              eliminations are now included in Material. Figures for fiscal
+                                          Basic materials (petrochemical-related business)                                    2024 have been recalculated to reflect this change.
+                  Essential Chemical                                                                Environmental Solutions
+                                               Elastomers
+
+Others
+Corporate expenses and eliminations2                                                                                                                                                    17
+              FY 2025 forecast by segment
+                                                                                                                                            ◼ Operating income change factors
+                     Sales (YoY)                                            Operating income (YoY)                                                         Healthcare                                 +¥3.0 billion
+          +¥79.7 billion (+2.6%)                                                  +¥3.1 billion (+1.5%)                                        Negative effect of divestiture and foreign exchange due to
+                                                                                                                                               stronger yen, but increased income with greater sales of
+(¥ billion)                                                                                                                                    mainstay products
+         3,037.3                      3,117.0
+                                                                                                                                               Pharmaceuticals & Life Science                                -¥0.2 billion
+                                                                                                            215.0                              Critical Care                                                 +¥3.2 billion
+                           -2.9          613.0           Healthcare 211.9
+              615.9                                                                                      Effect of shared costs1
+
+                          (-0.5%)                                                                                                                              Homes                                  +¥5.1 billion
+                                                                                  64.0        +3.0             67.0                            Increased income mainly with growth of North American
+                                                                                             (+4.6%)
+                                                                                                                                               operations in Overseas homes business
+                                       1,119.0           Homes
+          1,035.9 +83.1
+                          (+8.0%)
+                                                                                                                                               Housing                                                       +¥4.8 billion
+                                                                                              +5.1                                             Construction Materials                                        +¥0.3 billion
+                                                                                  95.9       (+5.3%)
+                                                                                                             101.0
+                                                                                                                                                              Material                               -¥13.9 billion
+                                                                                                                                               Firm performance of Electronics but decreased income with
+                           -2.8                          Material                                                                              negative effect of foreign exchange due to stronger yen and
+          1,368.8         (-0.2%)
+                                       1,366.0                                               -13.9                                             worsened terms of trade, as well as impact of inventory
+                                                                                  79.9       (-17.4%)                                          valuation and maintenance turnaround in Essential Chemical
+                                                                                                               66.0                            Electronics                                   +¥0.5 billion
+                                                          Others/
+                                                          corporate                                                                            Car Interior                                   -¥3.3 billion
+                                                          expenses and                                                                         Energy & Infrastructure                        -¥2.5 billion
+              16.8                        19.0                                                                -19.0
+                                                          eliminations            -27.9                                                        Comfort Life                                   -¥3.0 billion
+              FY 2024                   FY 2025                               FY 2024                          FY 2025                         Performance Chemical                           -¥0.5 billion
+         (recalculated)                 forecast                            (recalculated)                    forecast1                        Essential Chemical                           -¥11.2 billion
+
+ 1 Due to a change in allocation of shared costs starting in fiscal 2025, operating income will be lower by ¥1.0 billion in Healthcare, ¥1.6 billion in Homes, and ¥3.8 billion in Material, while corporate expenses and
+
+   eliminations will be ¥6.4 billion less than they would have been. See p. 19.                                                                                                                                              18
+    FY 2025 forecast (change in allocation of shared costs)
+┃ Due to a change in allocation of shared costs starting in fiscal 2025, operating income will be lower in each segment and business
+  category than formerly; there is no impact on total consolidated operating income
+                                                                                                                                      (¥ billion)
+                                                FY 2024       FY 2025 forecast                         of which,
+                                                                                                                            Increase (decrease)
+                                                                                  Increase                                 excluding the impact
+                                            operating income     operating                        impact of changes in          of changes in
+                                                                                 (decrease)
+                                              (recalculated)      income                           allocation criteria       allocation criteria
+      Healthcare segment                                 64.0            67.0             3.0                      (1.0)                   3.9
+        Pharmaceuticals & Life Science                    26.6           26.4             (0.2)                    (1.0)                    0.7
+        Critical Care                                     37.4           40.6              3.2                        –                     3.2
+      Homes segment                                    95.9            101.0              5.1                      (1.6)                   6.7
+        Housing                                           91.3           96.1              4.8                     (1.2)                    6.0
+        Construction Materials                             4.6            4.9              0.3                     (0.3)                    0.7
+      Material segment                                 79.9              66.0           (13.9)                     (3.8)                 (10.1)
+        Electronics                                       22.1           22.6              0.5                     (0.5)                    1.0
+        Car Interior                                      10.8            7.5             (3.3)                    (0.1)                   (3.2)
+        Energy & Infrastructure                            2.8            0.3             (2.5)                    (0.7)                   (1.8)
+        Comfort Life                                      19.7           16.7             (3.0)                    (0.6)                   (2.4)
+        Performance Chemical                               7.7            7.2             (0.5)                    (0.5)                    0.0
+        Essential Chemical                                20.2            9.0            (11.2)                    (1.0)                 (10.2)
+        Others in Material                              (3.5)             2.7              6.2                     (0.3)                    6.5
+      Others                                             2.9              3.0              0.1                        –                     0.1
+      Corporate expenses and eliminations              (30.9)           (22.0)             8.9                      6.4                     2.5
+        Consolidated                                  211.9            215.0              3.1                         –                    3.1      19
+        Main KPIs
+     Operating                    Improved in FY 2024 with income growth centered on First Priority businesses; continued income growth expected
+      margin                      in FY 2025 but margin to remain flat due to impact of the stronger yen and lower petrochemical market prices
+
+          ROIC                    Declined slightly in FY 2024 due to tax benefit in previous year, expected to remain around the same level in FY 2025
+
+                                  Improvement in FY 2024 with significant recovery of net income; while shareholders' equity is forecasted to decrease
+           ROE                    due to greater shareholder returns and the stronger yen, decline forecasted in FY 2025 with losses accompanying
+                                  structural transformation, etc.
+
+ ◼ Operating income, operating margin                                                        ◼ ROIC1, ROE
+ (¥ billion)                                                                                 10.3%           ROIC        ROE
+                       8.2%
+Operating margin
+                                                                          7.0%    6.9%                                           7.4%
+                                                                                                                                              6.7%
+
+Operating income                                                          244.5   247.0      6.6%
+                 231.0                   4.7%            5.1%                                                       5.9%         5.5%
+ before goodwill                                                                                                                              5.3%
+  amortization                                                                                          4.0%
+                                        165.0            170.3                                                        2.5%
+
+
+Operating income
+                       202.6                                              211.9   215.0
+
+                                        127.7            140.7
+
+                                                                                                        -5.5%
+                      FY 2021          FY 2022          FY 2023         FY 2024   FY 2025    FY 2021   FY 2022      FY 2023     FY 2024      FY 2025
+                                                                                  forecast                                                   forecast     20
+  1 ROIC = (operating income − income taxes) ÷ average annual invested capital
+         Shareholder returns
+   ┃ Fiscal 2024 dividends increased by ¥2 to ¥38 per share
+   ┃ Fiscal 2025 dividends forecasted to increase by ¥2 to ¥40 per share in line with shareholder returns policy of MTP shown below
+   ┃ Completion of ¥30.0 billion share repurchase announced in November 2024, performing cancellation of repurchased shares
+
+
+         (¥ billion)                                                                             3.8%             3.9%            3.9%
+                               3.7%             3.6%                              3.6%
+                                                                                                                                                    Shareholder returns policy
+                                                                 3.4%
+
+                            3.4%               3.3%
+                                                                                                                 30.0
+                                                                                                                                       2.9%
+      Adjusted DOE 1                                              3.0%            3.0%          2.9%                  2.8%                              Determining level of shareholder
+      DOE
+      Share repurchase
+                                                                                                                                                    1   returns based on medium-term
+                                                                                                                                                        FCF outlook
+                               47.2             47.2             47.2             50.0           50.0             52.2            54.4
+      Total dividends
+
+                                                                                                                                                        Aiming for medium- to long-term
+
+                             FY 2019          FY 2020          FY 2021           FY 2022        FY 2023         FY 2024          FY 2025
+                                                                                                                                                    2   progressive dividends with DOE of
+                                                                                                                                                        3% as a benchmark
+                                                                                                                                 forecast
+
+ Dividends per share                                                                                                                                    Share repurchase is decided by
+                                 34               34               34              36              36               38              40
+          (¥)                                                                                                                                           comprehensively considering
+Dividend payout ratio          45.4%            59.1%            29.1%              -           113.9%           38.8%            44.1%             3   optimal capital structure,
+                                                                                                                                                        investment projects, cash flow, and
+      Net worth                                                                                                                                         share price conditions
+                              1,359.3          1,467.5          1,687.4          1,660.3        1,813.4          1,859.4         1,846.6
+      (¥ billion)
+                     2
+Shareholders’ equity
+                              1,302.8          1,335.9          1,459.4          1,317.5        1,311.9          1,366.8         1,437.4
+      (¥ billion)
+                                                                                                                                                                                              21
+ 1 Adjusted DOE (dividends on equity) = total dividends ÷ shareholders’ equity     2 Shereholders’ equity= Net worth -other components of capital
+3. Results by segment
+
+
+
+
+                        22
+     Healthcare              Sales and operating income increase/decrease
+  ┃ Operating income increased due to positive sales volume factor with steady expansion of mainstay products in the
+    Health Care business category, and positive sales prices factor for defibrillators in Critical Care
+
+
+      ◼ Operating income increase/decrease                                                                                                                                                                         (¥ billion)
+                                                                                           +10.5                             (0.4)
+                                                       +7.1                                                                                                       (1.7)
+
+                                                                                                                                                       Including -¥5.1 billion impact
+                                                                                                                                                          of Calliditas acquisition
+                                                                                                                                                                                                      64.0
+                48.5
+                                                                                                 +¥15.5 billion (+32.0%)
+
+
+
+               FY 2023                                Sales                                Sales                             Foreign                             Others 3                          FY 2024
+                                                     volume                                prices 1                         exchange 2
+
+                                                                       Sales                                                                               Operating income
+                                                                                                                                                                                    Increase (decrease) due to:
+                                                                             Increase                                                      Increase
+                                             FY 2023         FY 2024                        % change       FY 2023         FY 2024                         % change      Sales         Sales        Foreign
+                                                                            (decrease)                                                   (decrease)                                                               Others3
+                                                                                                                                                                        volume        prices1      exchange2
+
+      Healthcare Segment                        553.8          615.9              62.1        +11.2%            48.5           64.0             15.5         +32.0%         7.1          10.5            (0.4)       (1.7)
+      Health Care                               208.4          245.2              36.8        +17.7%            18.9           26.6              7.7         +40.8%          9.4           1.7            0.3        (3.7)
+      Critical Care                             345.4          370.7              25.3         +7.3%            29.6           37.4              7.8         +26.4%         (2.4)          8.8           (0.6)        2.1
+
+1 Excluding effect of foreign exchange. 2 Effect of foreign exchange associated with sales prices.
+                                                                                                                                                                                                                                 23
+3 Including foreign currency translation adjustment, fixed cost variance, and nonrecurring income/expense related to licensing, new consolidations, etc.
+                      Healthcare      Pharmaceuticals & Life Science
+         ◼ Operating income (¥ billion)                                                                                ◼ Operating income change factors
+                                                                                                                                                  ⚫ Pharmaceuticals: Impact of Calliditas acquisition, but
+Operating margin
+                                                                                                 14%                                                operating income increase with greater shipments of
+                                                                13%
+ before goodwill                                                                                                         FY 2024                    mainstay products centered on Envarsus XR, etc.
+                                  11%                                                            33.7
+  amortization                                                  33.1                                                        vs                    ⚫ Medical: Greater shipments of Planova and positive
+                                                                                                                         FY 2023                    effect of foreign exchange due to weaker yen, but
+Operating income
+ before goodwill                  23.9                                                                                                              operating income held steady with increased expenses
+                                                                                                                                                    related to new plant operation, etc.
+  amortization
+                                                                                                                                                  ⚫ Pharmaceuticals: Increased SG&A expenses due to R&D,
+                                                                                                                                                    but operating income increase with greater shipments of
+                                                                26.6                             26.4                    FY 2025                    mainstay products such as Tarpeyo, Envarsus XR, etc.
+Operating income                  18.9                                                                                      vs
+                                                                                                                         FY 2024                  ⚫ Life Science: Operating income decrease with negative
+                                                                                                                                                    effect of foreign exchange due to stronger yen,
+                                                                                                                                                    divestiture of blood purification business, etc.
+                                FY 2023                      FY 2024                          FY 2025
+                                                                                             forecast1
+
+                                                                                                                                    ◼ U.S. sales of Envarsus XR and Tarpeyo
+                         Pharmaceuticals                                                         First Priority
+                                                                                                                        ($ million)
+                                                                                                                             400       Tarpeyo2 (kidney disease therapeutic agent)
+ in the current MTP
+
+
+
+
+                        ⚫ Income growth of Envarsus XR (Veloxis), Tarpeyo (Calliditas), and
+  Business strategy
+
+
+
+
+                          mainstay domestic products                                                                                   Envarsus XR (immunosuppressant drug)
+                                                                                                                             300
+                        ⚫ Continuing growth investment (additional M&A, in-licensing)
+                          focused on therapeutic areas of immunology and transplantation,
+                                                                                                                             200
+                          etc.
+
+                         Life Science                                                         Growth Potential               100
+
+                        ⚫ Firm growth of Planova (virus removal filters)
+                                                                                                                                0
+                        ⚫ Order expansion at Bionova (CDMO business)                                                                    FY 2020         FY 2021      FY 2022          FY 2023             FY 2024
+                                                                                                                                                                         2 Sales recorded from October 2024 with consolidation
+
+
+       1 Negative impact of ¥1.0 billion due to change in allocation of shared costs starting in FY 2025. See p. 19.                                                                                                             24
+ Healthcare              Main pharmaceuticals
+                                                                 FY 2023                                        FY 2024                              FY 2024 vs FY 2023
+                                                                                                                                                  Increase
+                                                     H1            H2               Total          H1              H2             Total                           % change
+                   (Sales region, monetary unit)                                                                                                 (decrease)
+            Veloxis Pharmaceuticals
+             Envarsus XR          (US, $ million)         107           114             220             135             161            295                75        +33.9%
+           Calliditas Therapeutics AB
+             Tarpeyo              (US, $ million)                                                                       104            104              104                     -
+            Asahi Kasei Pharma
+             Teribone           (Japan, ¥ billion)        19.4          19.5            38.8            20.5            20.5           41.0              2.2          +5.6%
+             Reclast            (Japan, ¥ billion)         0.6           0.7             1.3             0.6             0.6            1.2             (0.1)         -4.6%
+             Kevzara            (Japan, ¥ billion)         5.4           5.8            11.2             5.5             4.2            9.71            (1.5)        -13.2%
+             Plaquenil          (Japan, ¥ billion)         2.9           2.9             5.8             3.2             2.3            5.5             (0.3)         -4.8%
+             Recomodulin        (Japan, ¥ billion)         4.1           4.1             8.2             3.5             3.3            6.8             (1.4)        -17.2%
+             Cresemba           (Japan, ¥ billion)         0.3           0.3             0.6             1.6             2.5            4.0              3.4        +536.9%
+             Empaveli           (Japan, ¥ billion)         0.1           0.6             0.7             1.0             0.9            1.9              1.2        +174.6%
+                                                                                                           1 Some impact of curtailed shipments from May to September 2024
+
+
+Product name               Generic name                             Classification                                   Indication                                     Formulation
+Envarsus XR                Tacrolimus extended-release tablets      Immunosuppressant drug                           Suppression of kidney transplant rejection     Tablet
+                                                                                                                     Primary IgA nephropathy with risk of disease
+Tarpeyo                    Budesonide delayed release capsules      Kidney disease therapeutic agent                                                                Capsule
+                                                                                                                     progression
+Teribone                   Teriparatide acetate                     Synthetic human parathyroid hormone (PTH)        Osteoporosis with high risk of fracture        Injection
+Reclast                    Zoledronic acid                          Osteoporosis drug                                Osteoporosis                                   Injection
+                                                                                                                     Rheumatoid arthritis not responding well to
+Kevzara                    Sarilumab (rDNA origin)                  Interleukin-6 inhibitor                                                                         Injection
+                                                                                                                     conventional treatments
+                                                                                                                     Cutaneous lupus erythematosus,
+Plaquenil                  Hydroxychloroquine sulfate               Immunomodulator                                                                                 Tablet
+                                                                                                                     systemic lupus erythematosus
+Recomodulin                Recombinant thrombomodulin alfa          Anticoagulant                                    Disseminated intravascular coagulation         Injection
+
+Cresemba                   Isavuconazonium sulfate                  Antifungal agent                                 Aspergillosis, mucormycosis, cryptococcosis    Capsule, Injection
+
+Empaveli                   Pegcetacoplan                            Complement protein C3 inhibitor                  Paroxysmal nocturnal hemoglobinuria            Injection            25
+  Healthcare     Pharmaceuticals pipeline
+
+
+Development Code name,
+                                        Indication                            Origin        Development Region/remarks
+stage       generic name
+                                                                                                        Phase I in Japan was
+Phase III        TA799, apraglutide     Short bowel syndrome                  Licensed      Licensor    conducted by Asahi Kasei
+                                                                                                        Pharma
+                                                                                                        Additional indication
+                 ART-123, recombinant   Chemotherapy-induced peripheral
+Phase II                                                                In-house            In-house    Joint U.S.-Japan Phase I study
+                 thrombomodulin alfa    neuropathy (CIPN)                                               complete
+Phase II                                Pain associated with osteoarthritis
+                 AK1830                                                       Licensed      In-house
+Phase II                                Chronic low back pain
+Phase I          AK1910                 Autoimmune diseases                   Licensed      In-house
+Phase III        ART-123, recombinant
+                                        Severe sepsis with coagulopathy       In-house      In-house    United States, Europe, etc.
+(overseas)       thrombomodulin alfa
+                                                                                                        United States
+Phase I          ART-123, recombinant   Chemotherapy-induced peripheral
+                                                                        In-house            In-house    Joint U.S.-Japan Phase I study
+(overseas)       thrombomodulin alfa    neuropathy (CIPN)                                               complete
+Phase I
+                 VEL-101                SOT (solid organ transplant)          Licensed      In-house    United States, etc.
+(overseas)
+                                                                                                        Global (Asahi Kasei Pharma
+Phase II                                                                      Co-
+                 LY3857210              Chronic pain                                        Licensee    has promotion rights in
+(licensed out)                                                                development               Japan and China)
+
+
+
+
+                                                                                                                                         26
+                     Healthcare       Critical Care
+                                                                                                                    ◼ Operating income change factors
+        ◼ Operating income (¥ billion)
+                                                                                                                                                  ⚫ ACT: Operating income increased with higher selling
+                                                                                                                                                    prices of AEDs and professional defibrillators, lower unit
+ Operating margin                                                                                                                                   costs, and positive effect of foreign exchange due to
+                                                           15%                             15%                                                      weaker yen
+  before goodwill                                                                                                        FY 2024
+                  14%                                                                                                       vs                    ⚫ CMS: Operating income increased with greater number of
+   amortization
+                                                            56.2                           58.3                          FY 2023                    new patients and positive effect of foreign exchange due
+Operating income                                                                                                                                    to weaker yen
+                                  47.5
+ before goodwill                                                                                                                                  ⚫ Sleep apnea diagnosis device: Operating income
+  amortization                                                                                                                                      increased with greater shipments
+                                                                                                                                                  ⚫ ACT: Operating income increase with greater shipments
+                                                                                                                                                    and higher selling prices of both AEDs and professional
+Operating income                                           37.4                            40.6                          FY 2025                    defibrillators
+                                  29.6                                                                                      vs                    ⚫ CMS: Operating income increase with greater number of
+                                                                                                                         FY 2024                    new patients
+                                                                                                                                                  ⚫ Sleep apnea diagnosis device: Operating income
+                                FY 2023                 FY 2024                         FY 2025                                                     increase with greater shipments
+                                                                                        forecast
+                                                                                                                                 ◼ Sales of ACT and CMS (dollar-based)3
+                                                                                                                       ($ million)
+                        Critical Care                                                      First Priority                   3,000
+in the current MTP
+
+
+
+
+                                                                                                                                                      Positive effect from surge in demand
+ Business strategy
+
+
+
+
+                                                                                                                                                        for ventilators due to COVID-19
+                       ⚫ Steady growth with rising market share for professional defibrillators,
+                         AEDs, etc. in ACT1                                                                                 2,000
+                                                                                                                                         CMS
+                       ⚫   Greater penetration of potential market for LifeVest in CMS2
+                       ⚫ Create demand and expand earnings for new devices such as sleep
+                                                                                                                            1,000
+                         apnea diagnosis and treatment devices (Itamar, Respicardia), etc.                                               ACT
+
+
+                                                                                                                               0
+                                                                                                                                        FY 2020           FY 2021           FY 2022           FY 2023           FY 2024
+
+1 Acute Care Technology: Professional defibrillators, AEDs, CPR-related, temperature management, software solutions, etc.                                                                                                               27
+2 Cardiac Management Solutions: LifeVest wearable defibrillators, cardiac disease diagnosis and management, etc. 3 Results from FY 2020 to FY 2023 aligned to the current categories by simplified calculation for reference purposes
+     Homes                Sales and operating income increase/decrease
+┃ Operating income increased with improved sales factor due to higher unit prices and improved marginal profit ratio
+  due to cost reductions in order-built homes, etc.
+
+   ◼ Operating income increase/decrease                                                                                                                                                               (¥ billion)
+                                                                      +5.1                                                   +0.8                        +2.5
+                                        +5.9
+                                                                                                (1.3)
+                                                                                                                                        • Real estate            +1.0
+                                                                                                                                        • Remodeling             +0.7
+                                                                                                                                        • Construction Materials +1.1
+
+
+
+           83.0                                                                                                                                                                            95.9
+                                                                                     +¥13.0 billion (+15.6%)
+
+
+
+          FY 2023                       Sales              Marginal profit ratio            Fixed costs                     Overseas                    Others                            FY 2024
+
+                                                           Order-built homes
+
+                                                     Sales                                                                       Operating income
+                                                                                                                                                            Increase (decrease) due to:
+                                                           Increase                                             Increase                           Order-built homes
+                                  FY 2023   FY 2024                     % change      FY 2023     FY 2024                    % change
+                                                          (decrease)                                           (decrease)                              Marginal                     Overseas      Others
+                                                                                                                                           Sales                       Fixed cost
+                                                                                                                                                        Profit
+Homes segment                       954.4       1,035.9        81.5          +8.5%       83.0           95.9        13.0       +15.6%         5.9           5.1             (1.3)         0.8         2.5
+Homes                               912.9         993.5        80.6          +8.8%       79.5           91.3        11.8       +14.9%         5.9           5.1             (1.3)         0.8         1.41
+Construction Materials               41.5          42.3         0.8          +2.0%        3.4            4.6         1.1       +33.2%           -             -                -            -         1.1
+
+1 Real estate, Remodeling, etc.
+                                                                                                                                                                                                                28
+                        Homes
+                                          Housing (Order-built, Development, Rental/brokerage, Remodeling, Construction Materials)
+           ◼ Operating income (¥ billion)                                                                             ◼ Operating income change factors
+                                                                                                                                                     ⚫ Order-built homes: Lower volume of work, but operating income
+                               Operating margin                                                                                                        increased with effect of higher average unit prices resulting from
+                                                                11%                              11%
+                                  10%                                                                                                                  larger and higher value-added units and effect of improved
+                                                                                                                          FY 2024                      marginal profit ratio by cost reductions
+    Operating income                                            83.6                             84.0                        vs                      ⚫ Development: Product mix worsened compared to previous year
+                                  71.5                                                                                    FY 2023                      having many units in urban centers, but operating income held
+Remodeling, construction                                                                                                                               steady with increased number of units sold
+          materials, etc.                                        17.1                             18.1                                               ⚫ Rental/brokerage: Operating income increased with firm growth in
+Rental management                  15.9                          9.1                               8.7                                                 number of units under management
+           Development              9.3                                                                                                              ⚫ Order-built homes: Increased fixed costs such as labor costs, but
+                                                                                                                                                       operating income holding steady with higher average unit prices
+                                                                 44.6                             44.1                    FY 2025
+                 Order-built       34.9                                                                                                              ⚫ Development: Fewer units sold, but operating income holding
+                                                                                                                             vs
+                                                                                                                                                       steady with improved product mix
+                                                                                                                          FY 2024
+                                                                                                                                                     ⚫ Rental/brokerage: Operating income increase with firm growth in
+                                FY 2023                      FY 2024                          FY 2025                                                  number of units under management
+                               (recalculated)              (recalculated)                     forecast1
+
+                                                                                                                                        ◼ Trends in orders received for order-built homes
+                                                                                                                                                                                       (percentage change from previous year)
+                        Real estate development                                               Growth Potential                    (¥ billion)
+   in the current MTP
+
+
+
+
+                                                                                                                                                                                                 426.4             439.2
+    Business strategy
+
+
+
+
+                                                                                                                                    500.0
+                        ⚫ Reinforcing land purchasing and expanding business utilizing the land                                                    355.6                      393.9            （+8.2%）           （+3.0%）
+                                                                                                                                    400.0        （-7.5%）               （+10.8%）
+                                                                                                                                                Multi-dwelling
+                        Order-built homes, Rental/brokerage,                                                                        300.0           homes
+                                                                                                Earnings Base                                                                                     183.9             191.9
+                        Remodeling, Construction Materials                                                                                          130.9                      157.5
+                                                                                                  Expansion
+                                                                                                                                    200.0            Unit
+                        ⚫ Strengthen profitability of the order-built homes business with larger                                                    homes
+                          and higher added value units and expanded apartment buildings                                             100.0
+
+                          business                                                                                                                  224.7                     236.5               242.4             247.3
+                                                                                                                                       0.0
+                                                                                                                                                   FY 2022                    FY 2023            FY 2024       FY 2025 forecast
+                                                                                                                                                                                                                                  29
+        1 Negative impact of ¥1.2 billion in Housing and ¥0.3 billion in Construction Materials due to change in allocation of shared costs starting in FY 2025. See p. 19.
+                       Homes
+                                      Housing (Overseas Homes)
+          ◼ Operating income (¥ billion)                                                                                ◼ Operating income change factors
+                                                                                                                                                     ⚫ North American: Impact of ODC acquisition, but
+ Operating margin                                                                              6%
+  before goodwill               5%                            5%                                                                                       operating income increased with positive effect of foreign
+   amortization                                                                              19.0                           FY 2024                    exchange due to weaker yen, and recovery in volume of
+                                                                                                                               vs                      work compared to previous year when demand stagnated
+ Operating income                                                                                                           FY 2023                  ⚫ Australian: Operating income increased with positive
+                               12.8                           14.1
+  before goodwill                                                                                                                                      effect of foreign exchange due to weaker yen, and
+   amortization                                                                                                                                        progress in passing on higher material costs
+                                                                                              17.0                                                   ⚫ North American: Operating income increase with
+                                                             12.3                                                           FY 2025                    improved housing demand and income contribution from
+Operating income               11.5
+                                                                                                                               vs                      ODC
+                                                                                                                            FY 2024                  ⚫ Australian: Operating income increase with gradual
+                                                                                                                                                       improvement in housing demand
+                             FY 2023                      FY 2024                          FY 2025
+                                                                                            forecast
+
+                                                                                                                              (¥ billion)
+                                                                                                                                            ◼ Sales in North America and Australia
+                        Overseas Homes                                                      Growth Potential                     400.0
+  in the current MTP
+
+
+
+
+                                                                                                                                             North America (Synergos)
+   Business strategy
+
+
+
+
+                        ⚫ Reinforcing the Synergos model1 and sustainable growth by
+                                                                                                                                 300.0       Australia (NEX)
+                          expanding regional coverage in North American business
+                        ⚫ Expand market share in Australia and improve profitability and
+                                                                                                                                 200.0
+                          capital efficiency by reforming operational processes in Australian
+                          business
+                                                                                                                                 100.0
+
+
+                                                                                                                                    0.0
+                                                                                                                                              FY 2020          FY 2021    FY 2022       FY 2023       FY 2024
+       1 A business model that integrates core steps of the construction process for shortening the construction period and providing high quality homes
+                                                                                                                                                                                                                    30
+                Material
+      (former business categories)            Sales and operating income increase/decrease
+   ┃ Operating income increased with positive sales volume factor centered on Life Innovation, positive sales prices factor
+     due to appropriate pricing based on feedstock costs, and positive foreign exchange factor due to weaker yen
+                                                                                                                                                                                                                             (¥ billion)
+◼ Operating income increase/decrease
+                                                                                                              (11.4)                            +13.0                             (1.1)
+                                                                            +26.5
+
+
+                                         +17.9                                                                                                                                                                            87.4
+
+        42.6
+                                                                                                 +¥44.8 billion (+105.3%)
+
+      FY 2023                             Sales                             Sales                            Feedstock                         Foreign                              Others 3                             FY 2024
+                                         volume                             prices1                            costs1                         exchange 2
+                                                                Sales                                                                                 Operating income
+                                                                                                                                                                              Increase (decrease) due to:
+                                                                      Increase                                              Increase
+                                          FY 2023       FY 2024                   % change       FY 2023      FY 2024                    % change                 5      Sales        Feedstock            Foreign
+                                                                     (decrease)                                            (decrease)                 Sales Volume                                                         Others3
+                                                                                                                                                                              1                 1
+                                                                                                                                                                        prices           cost             exchange2
+      Material Segment                    1,261.7 1,368.8               107.0        +8.5%          42.6         87.4          44.8 +105.3%                 17.9            26.5           (11.4)             13.0             (1.1)
+                                                                                                                                                                                                                                         4
+      Environmental Solutions               502.0        547.7           45.6        +9.1%            2.3        24.1          21.9 +956.1%                  (1.1)          18.2            (7.3)               5.4             6.7
+        of which, Basic Materials           293.5        321.9           28.3        +9.6%           (8.4)       12.6          21.0               -
+      Mobillity & Industrial                374.7        406.7           32.0        +8.5%          12.6         19.9            7.4     +58.6%               2.1             9.1           (3.6)               3.1            (3.3)
+      Life Innovation                       384.7        413.9           29.1        +7.6%          28.3         45.3          17.0      +60.0%             16.9             (0.8)              2.0             4.5            (5.6)
+        of which, Digital Solutions         128.5        146.7           18.3      +14.2%           12.5         24.1          11.6      +92.2%
+                                                                                                                                                                                                      4                              4
+      Others in Material                        0.3          0.5           0.3     +95.7%            (0.6)        (2.0)         (1.4)             -              -                -         (2.5)                    -          1.1
+1 Excluding effect of foreign exchange. 2 Effect of foreign exchange associated with sales prices and feedstock costs. 3 Foreign currency translation adjustment, fixed costs, inventory valuation, etc. 4 “Others” in
+
+operating income of Environmental Solutions includes increase/decrease related to internal sales price which correlates with “Feedstock cost” for the segment; to compensate, corresponding positive and negative
+figures are shown as “Feedstock cost” and “Others” of Others in Material. 5 Certain business was transferred from Mobility & Industrial to Environmental Solutions in fiscal 2024; for comparison purposes, results of fiscal                31
+2023 are recalculated in accordance with the new classifications.
+               Material
+     (former business categories)           Overview by business
+◼ Operating income
+ (¥ billion)    Environmental
+                                                                                               Mobility & Industrial                                                        Life Innovation
+                  Solutions
+                                                                                                                                                                                        45.3
+
+
+
+                                                 24.1                                                                                                                  28.3
+
+                                                                                                                          19.9
+
+      Of which,
+                                                                                                12.6
+                                                                                                                                                                                                24.1       Of which,
+          Basic                                             Of which,                                                                                                                                         Digital
+      Materials                                  12.6           Basic                                                                                                  12.5                                Solutions
+          (8.4)
+                         2.3                                Materials
+                                 1                                                                        1
+                     FY 2023                   FY 2024                                        FY 2023                   FY 2024                                     FY 2023                   FY 2024
+
+
+                             Main businesses                                                                                    FY 2024 vs FY 2023 (YoY)
+                                                                                      Increased shipments of lithium-ion battery (LIB) separator mainly for consumer electronics, but operating
+                                              Separators                              income decreased with increased expenses related to establishment of new company and North American
+         Environmental                                                                investment, and regular price revisions, etc.
+         Solutions
+                                                                                      Operating income increased with improved terms of trade due to higher petrochemical market prices and
+                                              Basic Materials                         reduced fixed costs, etc.
+                                              Car Interior                            Operating income increased with improved terms of trade due to weaker yen and progress in passing on
+         Mobility &                           Material                                increased costs, and greater shipments of PVC synthetic leather in China, etc.
+         Industrial                           Engineering                             Operating income increased with improved terms of trade due to weaker yen and progress in passing on
+                                              plastics & others                       increased costs
+                                                                                      Operating income increased with firm performance of electronic materials for AI servers and high-end
+         Life Innovation                      Digital Solutions                       smartphones, and electronic components for camera modules, as well as positive impact of foreign exchange
+                                                                                      due to weaker yen
+1 Certain business was transferred from Mobility & Industrial to Environmental Solutions in fiscal 2024; for comparison purposes, results of fiscal 2023 are recalculated in accordance with the new classifications.
+                                                                                                                                                                                                                        32
+                  Material        Electronics
+     ◼ Operating income (¥ billion)                                                                                ◼ Operating income change factors
+                                                              15%                             14%
+                                                                                                                                       ⚫ Electronic materials: Negative effect of foreign exchange
+                   Operating margin                                                                                                      due to stronger yen, but operating income increase with
+                                                                                                                                         firm performance of devices for communication servers
+                                 9%                                                                                 FY 2025              centered on AI servers, and for high-end smartphones
+                                                                                                                       vs
+                                                                                                                    FY 2024            ⚫ Electronic devices: Negative effect of foreign exchange
+                                                              22.1                            22.6                                       due to stronger yen, but operating income increase with
+                                                                                                                                         expand sales of products for camera modules and car
+Operating income                                                                                                                         audio
+                                 11.0
+
+                               FY 2023                      FY 2024                        FY 2025
+                             (recalculated)               (recalculated)                   forecast1
+
+                                                                                                                              ◼ Sales growth rate of main products1
+                         Electronics                                                             First Priority        200
+                                                                                                                                 Mobile device camera module ICs                                  24%
+   in the current MTP
+    Business strategy
+
+
+
+
+                        ⚫ Propose optimal materials for the advanced semiconductor package                             180       Glass fabric for printed circuit boards                          21%
+                          market based on experience in semiconductor chips and materials for
+                          substrates and packaging processes in electronic materials                                   160
+                                                                                                                                 Pimel photosensitive insulator                                   18%
+                        ⚫ Especially, expand production capacity for Pimel as semiconductor                            140
+                          buffer coat/interlayer dielectric with strong demand in the growing
+                          field of cutting-edge semiconductor for AI servers                                           120
+                        ⚫ Development and commercialization of new electronic materials
+                                                                                                                       100
+                                                                                                                                  FY 2021             FY 2022              FY 2023           FY 2024
+                                                                                                                                                                     1 CAGR from FY2021 indexed to 100
+
+
+   1 Negative impact of ¥0.5 billion due to change in allocation of shared costs starting in FY 2025. See p. 19.                                                                                         33
+                 Material        Car Interior
+   ◼ Operating income (¥ billion)                                                                                 ◼ Operating income change factors
+
+Operating margin
+ before goodwill
+                              10%                              10%
+  amortization                                                                                    8%
+                                                                                                                    FY 2025           Increased shipments, but operating income decrease with
+Operating income                                               16.0                                                    vs             negative effect of foreign exchange due to stronger yen,
+ before goodwill              13.2                                                                                  FY 2024           higher raw material costs, increased SG&A expenses, etc.
+  amortization
+                                                                                                 12.4
+
+
+Operating income               8.3                             10.8
+                                                                                                  7.5
+
+                             FY 2023                         FY 2024                           FY 2025
+                           (recalculated)                 (recalculated)                      forecast1
+
+                                                                                                                          ◼ Sales of Sage
+                                                                                               Earnings Base
+                        Car Interior                                                             Expansion
+                                                                                                                   ($ billion)
+  in the current MTP
+
+
+
+
+                                                                                                                      1,200
+   Business strategy
+
+
+
+
+                       ⚫ Firm income growth as a solution-providing business with adaptability                        1,000
+                         leveraging a product lineup matching customer needs, innovative
+                                                                                                                        800
+                         design, and advanced processing and finishing
+                       ⚫ Expanding business platform with regionally optimized manufacturing                            600
+                         in the U.S., Europe, Japan, and China                                                          400
+
+                                                                                                                        200
+
+                                                                                                                           0
+                                                                                                                                 FY 2021         FY 2022         FY 2023         FY 2024
+
+  1 Negative impact of ¥0.1 billion due to change in allocation of shared costs starting in FY 2025. See p. 19.                                                                                  34
+               Material          Energy & Infrastructure
+ ◼ Operating income (¥ billion)                                                                                        ◼ Operating income change factors
+                             4%
+           Operating
+            margin
+                                                               2%                                                                           ⚫ Separators: Shipment volumes even with previous year,
+                                                                                                                                              but operating income decrease with increased expenses
+                                                                                                                                              related to establishment of new company in previous
+                                                                                                                          FY 2025             year and North American investment in Hipore, and
+                                                                                                                             vs
+                                                                                                 0%                       FY 2024
+                                                                                                                                              nonrecurrence of one-time revenue at Polypore (dry-
+Operating income                                                                                                                              process LIB separator and lead battery separator)
+                                                                                                                                            ⚫ Ion-exchange membrane: Operating income increase
+                                5.0                            2.8                               0.3                                          with firm sales both of plants and membranes
+
+                             FY 2023                        FY 2024                           FY 2025
+                            (recalculated)               (recalculated)                       forecast1
+
+
+                                                                                                                            ◼ Sales volume and EBITDA trends for Hipore
+                     Energy & Infrastructure                                          Growth Potential          (EBITDA, ¥ billion)
+in the current MTP
+
+
+
+
+                                                                                                                     30.0
+ Business strategy
+
+
+
+
+                     ⚫ Improve earnings through recovery in demand for Hipore wet-                                                                           Sales volume (automotive)
+                                                                                                                     25.0
+                       process LIB separator in Separators. Operation of North American                                                                      Sales volume (consumer electronics)
+                       plant from H2 2027, full-scale earnings contribution from FY 2028                             20.0                                    EBITDA
+                     ⚫ Enhance capacity for expansion and steady income growth based on                              15.0
+                       long-standing business foundations as a solution provider in the ion-
+                       exchange membrane process chlor-alkali business                                               10.0
+
+                                                                                                                      5.0
+
+                                                                                                                      0.0
+                                                                                                                                  FY 2020    FY 2021        FY 2022        FY 2023        FY 2024
+
+1 Negative impact of ¥0.7 billion due to change in allocation of shared costs starting in FY 2025. See p. 19.                                                                                         35
+        Material              Comfort Life, Performance Chemical, Essential Chemical
+  ◼ Operating income (¥ billion)                                                                                                 ◼ Operating income change factors
+          Operating income                                                          7%
+          Operating margin                                  6%                                              6%
+               Earnings Base
+                 Expansion                                                                                                                                Operating income decrease with negative effect of
+                                                                                                                                   FY 2025
+        Comfort Life                                                               19.7                    16.7                       vs
+                                                                                                                                                          foreign exchange due to stronger yen, and higher
+                                                           16.0                                                                                           fixed costs due to operation of new plant and
+                                                                                                                                   FY 2024
+                                                                                                                                                          maintenance turnaround, etc.
+                                                         FY 2023                FY 2024                  FY 2025
+                                                     (recalculated)          (recalculated)             forecast1
+
+                                                                                    3%                      3%
+         Profitability improvement &
+           business model change
+                                                                                                                                                           Operating income decrease with negative effect of
+                                                           1%                                                                       FY 2025
+Performance Chemical                               2.8                                                                                 vs
+                                                                                                                                                           foreign exchange due to stronger yen, worsened
+                                                                                    7.7                     7.2                     FY 2024
+                                                                                                                                                           terms of trade, and lower shipments in
+                                                                                                                                                           performance coating materials
+                                                        FY 2023                 FY 2024                  FY 2025
+                                                     (recalculated)          (recalculated)             forecast1
+
+                                                                             5%
+         Profitability improvement &                                                                         2%
+                                                                                                                                                           Operating income decrease with negative effect of
+           business model change                                                                                                    FY 2025
+                                                                                   20.2                                                                    foreign exchange due to stronger yen, impact of
+                                                                                                                                       vs
+  Essential Chemical                                                                                         9.0                    FY 2024
+                                                                                                                                                           inventory valuation due to lower petrochemical
+                                                                                                                                                           market prices, and maintenance turnaround
+                                                          (7.5)
+                                                                   -2%
+                                                        FY 2023                  FY 2024                  FY 2025
+                                                      (recalculated)           (recalculated)            forecast1                                                                                             36
+ 1 Negative impact of ¥0.6 billion in Comfort Life, ¥0.5 billion in Performance Chemical, and ¥1.0 billion in Essential Chemical due to change in allocation of shared costs starting in FY 2025. See p. 19.
+    Net sales breakdown by segment (new business categories)
+                                                                                                                                                                                         （¥ billion）
+                                                              FY 2023                                    FY 2024                                      FY 2025         %change          % change
+                                   H1           H2          (recalculated)    H1           H2          (recalculated)   H1 forecast    H2 forecast    forecast      FY 24 vs FY 23   FY 25 vs FY 24
+
+  Healthcare                        266.5        287.3             553.8       292.7        323.2             615.9          300.0          313.0         613.0            +11.2%             -0.5%
+  Pharmaceuicals & Life Science     100.9        107.5              208.4      113.5        131.7              245.2          116.0          118.0        234.0            +17.7%             -4.6%
+     Pharmaceuticals                    56.3         59.5           115.8          66.2         86.0           152.2           92.0           92.0        184.0            +31.4%           +20.9%
+     Life Science                       44.5         48.0            92.6          47.3         45.7            93.0           24.0           26.0          50.0             +0.5%           -46.3%
+  Critical Care                     165.7        179.7              345.4      179.2        191.5              370.7          184.0          195.0        379.0              +7.3%            +2.2%
+  Homes                             462.6        491.8             954.4       505.2        530.7          1,035.9           551.0          568.0      1,119.0              +8.5%            +8.0%
+  Housing                           440.6        472.2              912.9      484.2        509.3              993.5          529.0          545.0      1,074.0              +8.8%           +8.1%
+     Order-built                    195.6        205.4              401.0      194.0        225.5              419.5          212.0          229.0        441.0              +4.6%            +5.1%
+     Devepolment                        12.2         33.7            45.9          33.6         19.1            52.7           25.0           22.5          47.5           +14.9%             -9.8%
+     Rental/brokerage                   74.9         80.9           155.7          80.8         87.3           168.1           92.0           94.5        186.5              +7.9%          +11.0%
+     Remodeling                         27.9         28.3            56.3          28.0         29.7            57.8           31.0           34.0          65.0             +2.7%          +12.5%
+     Overseas Homes                 129.4        123.3              252.8      146.4        146.6              293.0          172.5          167.5        340.0            +15.9%           +16.0%
+     Others                              0.6          0.7              1.3          1.3          1.1              2.4          (3.5)          (2.5)         (6.0)          +86.9%                     -
+  Construction Materials                22.0         19.5            41.5          20.9         21.4            42.3           22.0           23.0          45.0             +2.0%            +6.3%
+  Material                          610.2        651.5          1,261.7        685.7        683.1          1,368.8           652.0          714.0      1,366.0              +8.5%             -0.2%
+  Electronics                           61.0         67.4           128.5          72.5         74.3           146.7           74.0           82.0        156.0            +14.2%             +6.3%
+  Car Interior                          65.8         66.5           132.3          77.8         81.5           159.3           74.0           79.0        153.0            +20.4%             -4.0%
+  Energy & Infrastructure               65.0         68.4           133.3          70.2         68.0           138.2           66.0           78.0        144.0              +3.6%            +4.2%
+  Comfort Life                      126.5        129.8              256.3      129.8        137.3              267.1          133.0          149.0        282.0              +4.2%            +5.6%
+  Performance Chemical              118.6        123.8              242.4      126.4        120.9              247.4          113.0          118.0        231.0              +2.1%            -6.6%
+  Essential Chemical                171.1        193.6              364.7      207.0        197.3              404.3          189.0          205.0        394.0            +10.9%             -2.5%
+  Others in Material                     2.2          2.1              4.3          2.0          3.7              5.7           3.0            3.0           6.0           +33.4%             +5.3%
+Others                                  6.6          8.4            15.0           6.7          10.1           16.8             9.0          10.0          19.0            +12.2%           +13.2%
+         Consolidated             1,345.9      1,439.0         2,784.9       1,490.3      1,547.0         3,037.3         1,512.0        1,605.0      3,117.0               +9.1%            +2.6%
+                                                                                                                                                                                                          37
+         Operating income breakdown by segment (new business categories)
+                                                                                                                                                                                                                   （¥ billion）
+
+                                                                             FY 2023                                           FY 2024                                      FY 2025         %change              % change
+                                                  H1            H2        (recalcutlated)       H1              H2          (recalculated)   H1 forecast   H2 forecast     forecast1      FY 24 vs FY 23       FY 25 vs FY 24
+
+  Healthcare                                        19.8          28.7             48.5              33.2            30.8           64.0           32.9           34.1           67.0            +32.0%                +4.6%
+  Pharmaceuicals & Life Science                      7.5           11.4            18.9            14.3            12.4             26.6            14.2          12.2           26.4           +40.8%                  -0.9%
+  Critical Care                                     12.3           17.3            29.6            18.9            18.5             37.4            18.7          21.9           40.6           +26.4%                  +8.6%
+  Homes                                            35.4           47.6            83.0            43.6            52.3             95.9            48.0          53.0          101.0            +15.6%                 +5.3%
+  Housing                                           32.7           46.8            79.5            41.9            49.4             91.3            45.8          50.3           96.1           +14.9%                  +5.2%
+      Order-built                                   14.9           20.0            34.9            15.2            29.4             44.6            18.2          25.9           44.1           +27.7%                  -1.1%
+      Devepolment                                    0.9            8.4             9.3             6.8             2.3              9.1             6.4           2.3            8.7             -2.0%                 -4.6%
+      Rental/brokerage                               7.8            8.1            15.9             8.3             8.8             17.1             9.2           8.9           18.1             +7.2%                 +6.0%
+      Remodeling                                     3.2            3.4             6.6             3.4             4.0              7.4             3.4           4.4            7.8           +11.3%                  +6.0%
+      Overseas Homes                                 5.1            6.4            11.5             8.0             4.3             12.3             8.6           8.4           17.0             +6.8%               +38.5%
+      Others                                         0.8            0.5             1.3             0.3             0.7              1.0             0.1           0.4            0.4            -25.8%                -53.2%
+  Construction Materials                             2.6            0.8             3.4             1.7             2.9              4.6             2.2           2.7            4.9           +33.2%                  +7.2%
+  Material                                         14.6           21.7            36.3            46.4            33.5             79.9            23.8          42.2           66.0           +120.3%                -17.4%
+  Electronics                                        4.5            6.5            11.0            11.8            10.4             22.1            10.0          12.6           22.6          +100.4%                  +2.1%
+  Car Interior                                       4.8            3.5             8.3             5.7             5.1             10.8             2.7           4.8            7.5           +29.3%                 -30.5%
+  Energy & Infrastructure                            3.4            1.6             5.0             1.5             1.3              2.8             0.0           0.3            0.3            -42.6%                -89.5%
+  Comfort Life                                       6.7            9.3            16.0            10.9             8.8             19.7             7.3           9.4           16.7           +23.1%                 -15.3%
+  Performance Chemical                               0.9            1.9             2.8             5.5             2.2              7.7             3.2           4.0            7.2          +171.5%                  -6.1%
+  Essential Chemical                               (6.8)          (0.7)           (7.5)            12.6             7.6             20.2             0.5           8.5            9.0                 -                -55.5%
+  Others in Material                                 1.1          (0.5)             0.6           (1.5)           (2.0)            (3.5)             0.1           2.6            2.7                 -                     -
+Others                                               1.6            1.6             3.2             0.8             2.1              2.9             1.3           1.7            3.0             -7.3%                 +2.4%
+Corporate expenses and eliminations               (15.5)         (14.6)          (30.1)          (15.2)          (15.7)           (30.9)          (11.0)        (11.0)         (22.0)                 -                     -
+            Consolidated                           55.9          84.9            140.7          108.9           103.0            211.9            95.0         120.0          215.0              +50.6%                +1.5%
+
+1 Due to a change in allocation of shared costs starting in fiscal 2025, operating income will be lower by ¥1.0 billion in Healthcare, ¥1.6 billion in Homes, and ¥3.8 billion in Material, while corporate expenses and
+                                                                                                                                                                                                                                 38
+  eliminations will be ¥6.4 billion less than they would have been. See p. 19.
+4. Appendix
+
+
+
+
+              39
+     Overseas sales1
+┃ Higher portion of overseas sales year-on-year due to effect of weaker yen
+┃ Sales in The Americas increasing with acquisitions in Healthcare and Homes in the U.S.
+
+
+     (¥ billion)
+                                                                                                           3,037.3
+                                                                                       2,726.5   2,784.9             Other regions
+                                                                                                            7.1%     Europe
+                                                2,461.3
+                                                                                        6.9%      7.0%      9.4%     China
+         2,106.1                                    6.2%                                8.9%      9.0%
+                                                                                                            10.1%    Other Asia
+             5.9%                                   9.7%                                10.5%     9.8%
+             9.4%                                  11.5%
+                                                                                                            21.9%    The Americas
+            10.2%                                                                       18.5%     20.4%
+                                                   15.8%
+            15.9%
+
+
+
+                                                                                        49.4%               45.3%    Japan
+            57.2%                                  51.9%                                          47.2%
+
+
+
+
+          FY 2020                                 FY 2021                              FY 2022   FY 2023   FY 2024
+
+
+1 The Accounting Standard for Revenue Recognition is applied beginning with FY 2021.
+                                                                                                                                     40
+         Depreciation and amortization
+                                                                                                                                                                                  (¥ billion)
+                                                                                                                               1
+                                                                                Depreciation and amortization                                                  Amortization of goodwill
+
+                                                                                of which,                             of which,         FY 2025                                              FY 2025
+                                                                       2
+                                                            FY 2023                PPA             FY 2024               PPA                              FY 2023           FY 2024
+                                                                                            3                                      3
+                                                                                                                                        forecast                                             forecast
+                                                                              amortization                          amortization
+
+                Healthcare segment                                47.2               26.8               54.7               32.5              55.0             23.0              25.3              25.0
+                    Health Care                                   24.3               14.4               30.6               19.6                                5.0               6.5
+                    Critical Care                                 22.9               12.4               24.2               12.9                               18.0              18.8
+                Homes segment                                     20.1                4.4               20.7                5.0              22.0              1.3               1.9                2.0
+                    Homes                                         17.8                4.4               18.4                5.0                                1.3               1.9
+                    Construction Materials                         2.3                  -                2.3                  -                                  -                 -
+                Material segment                                  72.0                4.0               64.1                4.1              74.0              5.3               5.5                5.0
+                    Environmental Solutions                       32.1                0.2               27.5                0.2                                0.2               0.2
+                    Mobility & Industrial                         18.6                3.7               17.9                3.9                                4.9               5.3
+                    Life Innovation                               21.2                0.1               18.5                  -                                0.2                 -
+                    Others in Material                             0.2                  -                0.2                  -                                  -                 -
+                Others                                             0.9                  -                1.1                  -                 1.0              -                 -                    -
+                Corporate expenses and
+                                                                   12.4                     -            12.9                      -          14.0                   -                 -                -
+                eliminations
+                        Consolidated                           152.6                 35.1             153.5                41.5            166.0              29.6              32.6              32.0
+
+1 Amortization of goodwill is excluded and shown separately on the right.
+2 Certain business was transferred from Mobility & Industrial to Environmental Solutions in fiscal 2024; for comparison purposes, results of fiscal 2023 are recalculated in accordance with the new classifications.
+                                                                                                                                                                                                                        41
+3 Amortization of intangible assets from PPA at the time of acquisition.
+               Capex, R&D expenditures
+      ◼ Capex (¥ billion)                                                                                              ◼ R&D expenditures (¥ billion)
+
+
+                                                                                                  262.0
+                                                                                                                                                                                                                   121.0
+                                                                                                                                                                                             110.6
+                                                                                                                                                  105.0                106.6
+                                                                            211.0
+
+                                                      183.7                                                                    Health Care
+                                174.9
+              Health Care
+             Critical Care                                                                                                    Critical Care
+                 Homes
+                                                                                                                              Homes
+            Construction
+                                                                                                                        Construction
+               Materials
+                                                                                                                            Materials
+Environmental Solutions                                                                                       Environmental Solutions
+
+                                                                                                                  Mobility & Industrial
+   Mobility & Industrial
+                                                                                                                          Life Innovation
+         Life Innovation
+                                                                                                                       Other in Material
+      Other in Material                                                                                                Others/corporate
+      Others/corporate                                                                                                    expenses and
+         expenses and                                                                                                      eliminations FY 2022                        FY 2023 1             FY 2024               FY 2025
+                       FY 2022                        FY 2023 1            FY 2024               FY 2025
+          eliminations
+                                                                                                 forecast                                                                                                          forecast
+                                                                                                                                                                                                                              42
+      1 Certain business was transferred from Mobility & Industrial to Environmental Solutions in fiscal 2024; for comparison purposes, results of fiscal 2023 are recalculated in accordance with the new classifications.
+               Major investments
+(FY 2022–)
+                  Business                                                                                                                           Completion of construction
+Segment                                      Project                      Capacity                Location
+                  category                                                                                               H1 2022     H2 2022     H1 2023   H2 2023 H1 2024 H2 2024 H1 2025   H2 2025
+                                  Capacity increase for Planova                                                         Completed in H2 2022
+                                                                              ー              Oita-shi, Oita, Japan
+                                   BioEX virus removal filters
+                                 Construction of new assembly
+                                                                                               Nobeoka-shi,
+                                 plant for Planova virus removal              ー
+  Healthcare
+
+
+
+
+                                                                                               Miyazaki, Japan                             Completed in May 2024
+                                              filters
+                Health Care       Capacity increase at biologics
+                                                                              ー               California, the U.S.                                              To be completed in FY 2025 or later
+                                         CDMO Bionova
+
+                                 Establishment of plasmid DNA                                                                 Process development :To be completed in H1 2025
+                                    manufacturing facility by                 ー                 Texas, the U.S.
+                                    biologics CDMO Bionova                                                             GMP1 manufacturing :To be completed in FY 2025 or later
+
+                                   Renovation of hydroelectric
+                                                                                               Nishiusuki-gun,
+                                          power plants                        ー                                                                              To be completed in H1 2025
+                                                                                               Miyazaki, Japan
+                                     (Suigasaki power plant)
+                                 Capacity increase for Hipore LIB        350 million            Hyuga-shi,
+                                                                                                                                                     To be completed in H2 2024
+                                            separator                      m2/y                Miyazaki, Japan
+               Environmental
+                                 Capacity increase for Hipore LIB        600 million       North Carolina, the U.S.
+                 Solutions                                                                                                                                              To be completed in H1 2026
+                                        separator coating                   m2/y          Hyuga-shi, Miyazaki, Japan
+  Material
+
+
+
+
+                                Construction of integrated plant         700 million
+                                for base film manufacturing and              m2/y              Ontario, Canada                                                          To be completed in FY 2027
+                                 coating of Hipore LIB separator       (as coated film)
+
+                Mobility &       Capacity increase for Dinamica                            Nobeoka-shi, Miyazaki,
+                                                                                                                                     Completed in H1 2022
+                                                                        4 million m2/y
+                Industrial               artificial suede                                         Japan
+                                     New plant for Ceolus                                  Kurashiki-shi, Okayama,
+                                    microcrystalline cellulose
+                                                                              －
+                                                                                                    Japan                                      Completed in H2 2022
+                   Life
+                Innovation         Capacity increase for Pimel
+                                    photosensitive insulator
+                                                                              ー            Fuji-shi, Shizuoka, Japan                                       Completed in H2 2024
+
+1 Manufacturing pharmaceuticals in accordance with Good Manufacturing Practices
+                                                                                                                                                                                                      43
+              Major M&A
+ (FY 2022–)
+                                                                                                                  Consolidation on statements of income
+              Business
+Segment
+              category      Company                  Operations                 Cost     Goodwill
+                                                                                                    H1 2022 H2 2022 H1 2023 H2 2023 H1 2024 H2 2024 H1 2025 H2 2025
+
+
+                                                  Biopharmaceutical
+                                                manufacturing process
+                            Bionova                                            ¥42.9      ¥35.5
+                                            development, GMP-compliant                              Jul. 2022
+ Healthcare
+
+
+
+
+                          Holdings, Inc.     manufacturing of current and      billion    billion
+              Health                        next-generation antibody drugs
+               Care
+                                              Development, manufacture,
+                            Calliditas                                         ¥167.8     ¥45.6
+                                               and sale of medicine and                                                                       Oct. 2024
+                         Therapeutics AB           related products            billion    billion
+
+
+                               Focus
+                            Companies
+                                            Residential construction work in   ¥36.2      ¥12.8
+                         (Focus Plumbing                                                                    Nov. 2022
+                                                    North America              billion    billion
+                          LLC and 4 other
+ Homes
+
+
+
+
+              Homes         companies)
+
+                             ODC
+                                            Residential construction work in   ¥35.0      ¥17.0
+                          Construction,                                                                                               Sep. 2024
+                                                    North America              billion    billion
+                              LLC
+
+                                                                                                                                                                 44
+              Progress of structural transformation
+             (FY 2022–)
+Segm             Business                                                                                                 Execution period
+                                                  Project
+ ent             category                                                         H1 2022     H2 2022     H1 2023     H2 2023       H1 2024    H2 2024      H1 2025         H2 2025
+
+                              Withdrawal of Sepacell leukocyte reduction filter    Divestiture of Chinese subsidiary in
+                                                                                                                              Scheduled to be withdrawn within a few years
+                                                business                                                    Nov. 2023
+Healthcare
+
+
+
+
+               Health Care       Divestiture of blood purification business                                               Transferred in Apr. 2025
+
+
+                                     Divestiture of diagnostics business                                     Scheduled to be transferred in Jul. 2025
+Homes
+
+
+
+
+               Construction
+                                      Closure of Iwakuni Plant for AAC                           Scheduled to close at the end of Mar. 2025
+                Materials
+
+              Environmental        Withdrawal of acrylonitrile and other                                                                             Deconstruction of plant facilities
+                Solutions        operations of PTT Asahi Chemical Co., Ltd.          Conclusion of production and sales at the end of Dec. 2024         scheduled within a few years
+
+
+
+                                Divestiture of photomask pellicles business       Divestiture in Jul. 2023
+Material
+
+
+
+
+                                Establishment of joint venture for spunbond                  Establishment and
+                  Life        nonwovens fabric business with Mitsui Chemicals      deconsolidation in Oct. 2023
+               Innovation
+                                                                                         Divestiture of container
+                                                                                           business in Oct. 2023
+                                Divestiture of businesses of Asahi Kasei Pax
+                                                                                   Divestiture of film business in Apr. 2024
+
+
+                                                                                                                                                                                          45
+         Quarterly sales
+                                                                                                                                                                                                                  (¥ billion)
+                                                                           FY 2022                                                  FY 2023                                                   FY 2024
+
+                                                          Q1            Q2            Q3             Q4           Q1*1          Q2*1          Q3*1           Q4*1           Q1            Q2             Q3             Q4
+
+Material Segment                                        339.4         339.4          327.0         310.8         296.8         313.4          328.9         322.6         350.5         335.2          337.9            345.1
+   Environmental Solutions                               149.9         141.4          136.8         131.8         116.2          121.8         134.8         129.2         146.9          132.3         130.3           138.2
+      of which, Basic Materials                          100.1           87.3           88.7          85.9          66.2          72.1           80.8          74.4          88.0           78.4          75.3           80.1
+   Mobility & Industrial                                   92.5          99.7           94.0          92.3          90.1          94.3           94.1          96.2        104.2          100.0         101.9           100.6
+   Life Innovation                                         96.9          98.3           96.0          86.5          90.3          97.3         100.0           97.2          99.4         102.9         105.8           105.8
+      of which, Digital Solutions                          34.2          32.3           29.9          26.1          29.4          31.7           33.1          34.3          35.7           36.8          37.8           36.5
+   Others in Material                                        0.2           0.2            0.2           0.2           0.2           0.0            0.0           0.0          (0.0)          0.0            0.0           0.5
+Homes Segment                                           206.6         213.8          230.1         248.4         221.1         241.6          240.0         251.7         236.5         268.7          264.3            266.4
+   Homes                                                 197.5         203.5          219.5         238.8         210.5          230.2         229.5         242.7         226.4          257.9         253.0           256.3
+   Construction Materials                                    9.2         10.3           10.7            9.6         10.6          11.4           10.5            9.0         10.1           10.8          11.3           10.1
+Health Care Segment                                     121.4         124.1          128.6         122.8         129.4         137.1          145.5         141.7         145.8         147.0          162.2            161.0
+   Health Care                                             50.5          48.5           54.5          46.8          51.1          49.8           56.4          51.2          56.3           57.2          70.8           60.9
+   Critical Care                                           71.0          75.6           74.1          76.0          78.3          87.3           89.2          90.6          89.4           89.8          91.4          100.1
+Others                                                       3.0           3.5            3.4           4.1           3.4           3.1            3.8           4.6           3.2           3.6            4.5           5.5
+    Consolidated                                        670.4         680.8          689.2         686.1         650.7         695.2          718.2         720.7         735.9         754.4          768.9            778.1
+
+1 Certain business was transferred from Mobility & Industrial to Environmental Solutions in fiscal 2024; for comparison purposes, results of fiscal 2023 are recalculated in accordance with the new classifications.           46
+            Quarterly operating income
+                                                                                                                                                                                                               (¥ billion)
+                                                                                        FY 2022                                           FY 2023                                            FY 2024
+
+                                                                         Q1           Q2          Q31         Q41          Q12         Q22          Q32         Q42           Q1          Q2          Q33          Q4
+
+      Material Segment                                                   26.8        13.9           8.1        (7.7)         7.6        10.1        13.0         11.8        26.6         23.6        19.2         18.0
+          Environmental Solutions                                         10.2          2.4         (2.6)     (12.2)         (0.7)       (0.9)         2.2         1.7          9.9          6.6         3.1            4.5
+             of which, Basic Materials                                      8.3         1.2         (4.2)       (8.5)        (5.1)       (2.9)        (0.3)        0.0          6.1          4.8         1.0            0.6
+          Mobility & Industrial                                             5.2         3.9          0.5         1.2          3.0         3.7          1.4         4.5          5.6          6.1         2.5            5.8
+          Life Innovation                                                 12.1          7.5          7.7         0.6          4.5         7.2          9.8         6.9        12.4         12.2        13.1             7.6
+             of which, Digital Solutions                                    6.7         3.8          3.2         0.5          2.0         3.3          4.0         3.3          6.2          6.6         6.7            4.7
+          Others in Material                                               (0.6)        0.1          2.5         2.7          0.8         0.2         (0.4)       (1.2)        (1.2)       (1.3)         0.4            0.1
+      Homes Segment                                                      15.3        18.3         18.5         23.3        13.4         21.9        21.9         25.7        17.0         26.6        26.3         26.0
+          Homes                                                           15.0        17.9         17.9        23.1         12.5         20.2        21.2         25.6        16.5         25.5        24.6         24.8
+          Construction Materials                                            0.3         0.4          0.6         0.1          0.9         1.7          0.7         0.1          0.5          1.2         1.7            1.1
+      Health Care Segment                                                14.8        11.0         11.4           4.6         9.6        10.3        15.8         12.9        15.6         17.6        17.8         13.1
+          Health Care                                                     10.0          4.5          7.9         0.5          5.1         2.4          8.0         3.4          7.4          6.9       10.1             2.2
+          Critical Care                                                     4.8         6.5          3.5         4.1          4.5         7.9          7.8         9.5          8.2        10.7          7.6        10.8
+      Others                                                                0.6         1.2          0.8         1.7          0.6         1.0          0.6         0.9          0.2          0.6         0.7            1.4
+      Corporate expenses and eliminations                                  (8.1)       (7.9)        (8.6)     (10.2)         (9.4)       (9.2)        (8.7)       (9.1)        (9.5)       (9.4)        (9.1)      (10.3)
+          Consolidated                                                   49.4        36.4         30.3         11.7        21.8         34.1        42.6         42.2        49.9         59.0        54.9         48.1
+1 Figures for fiscal 2022 retroactively revised to reflect result of PPA (purchase price allocation) completed in Q1 2023 related to Focus Companies acquired on October 31, 2022
+2 Certain business was transferred from Mobility & Industrial to Environmental Solutions in fiscal 2024; for comparison purposes, results of fiscal 2023 are recalculated in accordance with the new classifications.
+                                                                                                                                                                                                                              47
+3 Figures for Q3 of FY 2024 are retroactively revised to reflect the purchase price allocation results completed in Q4 2024 related to Calliditas Therapeutics AB acquired in Q2 2024.
+           Operating income trend1
+  ┃ Income structure is more resilient with steady income growth in Homes and income expansion in Healthcare; Material
+    impacted by severe operating environment after peak in fiscal 2018, but overall operating income recovered from nadir
+    in fiscal 2022 and reached new record high in fiscal 2024
+                                                                                                                                                                                                                              Operating margin
+                                                9.7% 9.7% 8.2% 8.2% 8.2%
+             7.9% 6.6%      7.6% 8.0% 8.5% 8.5%                                    7.0% 6.9%
+        4.1%           5.5%                                              4.7% 5.1%
+                                                                                                                                                                                                         211.9
+(¥ billion)                                                                                                                    209.6                               202.6                                              215.0
+                                                                                                                  198.5
+                                                                                                                                         177.3
+                                                                                                                                                                                                                                   Material
+                                                                                                                                                      171.8
+                                                                                        165.2        159.2
+                                                                           157.9                                                                                                             140.7
+                                                              143.3                                                                                                             127.7
+
+                       122.9
+                                    104.3                                                                                                                                                                                          Healthcare
+                                                  92.0
+
+           57.6
+                                                                                                                                                                                                                                   Homes
+
+   0                                                                                                                                                                                                                               Others/
+                                                                                                                                                                                                                                   corporate expenses
+                                                                                                                                                                                                                                   and eliminations
+                                                                                                                                                                                         2                                     3
+           2009         2010         2011         2012         2013         2014         2015         2016         2017         2018      2019         2020         2021        2022         2023         2024         2025
+       1 Results of past fiscal years are reclassified to the current disclosure segments with simplified calculation for reference                                                                                 forecast
+       2 Figures for fiscal 2022 retroactively revised to reflect result of PPA (purchase price allocation) completed in Q1 2023 related to Focus Companies acquired on October 31, 2022
+       3 Due to a change in allocation of shared costs starting in fiscal 2025, operating income will be lower by ¥1.0 billion in Healthcare, ¥1.6 billion in Homes, and ¥3.8 billion in Material, while corporate expenses and eliminations will be    48
+        ¥6.4 billion less than they would have been. See p. 19
+    Notes and schedule
+•   Figures for operating income by business category include intrasegment transactions which are eliminated from the segment totals.
+
+
+
+
+                                      Schedule for announcement
+                                         of financial results for
+                                              Q1 fiscal 2025
+
+                                             July 31, 2025 (JST)
+
+        Disclaimer
+        The forecasts and estimates shown in this document are dependent on a variety of assumptions and economic conditions.
+        Plans and figures depicting the future do not imply a guarantee of actual outcomes.
+
+
+                                                                                                                                        49
+
