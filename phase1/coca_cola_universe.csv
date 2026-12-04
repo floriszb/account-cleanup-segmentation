@@ -1,5 +1,6 @@
 Id,Name,Type,Owner,Parent,AnnualRevenue,Website,Why included,Status
 001bV000015aG0xQAE,ABARTA,Prospect,Floris Bakker,,974062000,abartacocacola.com,"name, domain",Parked: Coca-Cola
+001bV000015aNwgQAE,Arca Continental,Prospect,Mark Harden,,11565324000,arcacontal.com,known bottler: added on Floris's instruction (D4),Parked: Coca-Cola
 001bV000015aO7LQAU,BODYARMOR Sports Nutrition,Customer,Mark Harden,The Coca-Cola Company,1400000000,drinkbodyarmor.com,name,Parked: Coca-Cola
 001bV000015aG1CQAU,CCBJ,Prospect,Mark Harden,,941975000,ccbji.co.jp,domain,Parked: Coca-Cola
 001bV000018xi5eQAA,COCA - COLA NORDIC SERVICES,Prospect,Floris Bakker,,524903000,coca-cola.dk,"name, domain",Parked: Coca-Cola
@@ -29,8 +30,13 @@ Id,Name,Type,Owner,Parent,AnnualRevenue,Website,Why included,Status
 001bV000015a1hcQAA,Heartland Coca-Cola,Prospect,Mark Harden,,600000000,heartlandcocacola.com,"name, domain",Parked: Coca-Cola
 001bV000018yIyZQAU,Hindustan Coca-Cola Beverages,Prospect,Floris Bakker,,2864887000,hccb.in,"name, domain",Parked: Coca-Cola
 001bV000015aO7eQAE,Liberty Coca-Cola Beverages,Prospect,Mark Harden,,1349963000,libertycoke.com,"name, domain",Parked: Coca-Cola
+001bV000015aBhNQAU,Martin Brower,Prospect,Mark Harden,Reyes Holdings,10000000000,martinbrower.com,in hierarchy under Reyes Holdings,Parked: Coca-Cola
+001bV000015aOEFQA2,Niagara Bottling,Customer,Stephen Musciano,,5729773,niagarawater.com,known bottler: added on Floris's instruction (D4),Parked: Coca-Cola
 001bV000018yILBQA2,Nigerian Bottling,Prospect,Floris Bakker,,667489000,nigerianbottlingcompanyltd.com,known bottler: Coca-Cola HBC bottler in Nigeria,Parked: Coca-Cola
+001bV000018xo0nQAA,Pepsi Bottling Ventures,Prospect,Floris Bakker,,5000000000,pepsibottlingventures.com,known bottler: added on Floris's instruction (D4),Parked: Coca-Cola
+001bV000015aNznQAE,Reyes Beverage Group,Prospect,Mark Harden,Reyes Holdings,8500000000,reyesbeveragegroup.com,in hierarchy under Reyes Holdings,Parked: Coca-Cola
 001bV000015aO5nQAE,Reyes Coca-Cola Bottling,Customer,Mark Harden,Reyes Holdings,1900000000,reyescocacola.com,"name, domain",Parked: Coca-Cola
+001bV000015YHwFQAW,Reyes Holdings,Prospect,Mark Harden,,40000000000,reyesholdings.com,known bottler: added on Floris's instruction (D4),Parked: Coca-Cola
 001bV000015aBh0QAE,Solar Coca-Cola,Prospect,Floris Bakker,,10000000000,solarbr.com.br,name,Parked: Coca-Cola
 001bV000015aOAaQAM,Swire Coca-Cola LTD - China,Prospect,Mark Harden,,500000000,swirecocacola.com,"name, domain",Parked: Coca-Cola
 001bV000015ZxAfQAK,"Swire Coca-Cola, USA",Prospect,Mark Harden,,3000000000,swirecc.com,"name, domain",Parked: Coca-Cola
@@ -42,7 +48,3 @@ Id,Name,Type,Owner,Parent,AnnualRevenue,Website,Why included,Status
 001bV00001AsL61QAF,TCCC - North America Operating Unit,Customer,Mark Harden,The Coca-Cola Company,,,name,Parked: Coca-Cola
 001bV000015YHw4QAG,The Coca-Cola Company,Customer,Mark Harden,,43004000000,coca-cola.com,"name, domain",Parked: Coca-Cola
 001bV000018yJ4wQAE,コカ・コーラ ボトラーズジャパン株式会社,Prospect,Floris Bakker,,10000000000,ccbji.co.jp,domain,Parked: Coca-Cola
-001bV000015YHwFQAW,Reyes Holdings,Prospect,Mark Harden,,40000000000,reyesholdings.com,"name suggests bottler, not confirmed as Coca-Cola",NOT included - please confirm
-001bV000015aNwgQAE,Arca Continental,Prospect,Mark Harden,,11565324000,arcacontal.com,"name suggests bottler, not confirmed as Coca-Cola",NOT included - please confirm
-001bV000015aOEFQA2,Niagara Bottling,Customer,Stephen Musciano,,5729773,niagarawater.com,"name suggests bottler, not confirmed as Coca-Cola",NOT included - please confirm
-001bV000018xo0nQAA,Pepsi Bottling Ventures,Prospect,Floris Bakker,,5000000000,pepsibottlingventures.com,"name suggests bottler, not confirmed as Coca-Cola",NOT included - please confirm

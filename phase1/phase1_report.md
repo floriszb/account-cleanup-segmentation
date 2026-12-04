@@ -22,7 +22,7 @@ Nothing has been written to Salesforce, HubSpot or anywhere else. Everything bel
 | **Salesforce → HubSpot sync** | **Live.** HubSpot property history for McKesson shows `annualrevenue`, `industry` and `name` "changed by the matching record in Salesforce that then synced to HubSpot". So every Account change we make (revenue, country, website, industry) **will sync to HubSpot**. HubSpot Data Enrichment also writes revenue, so the two systems can overwrite each other. |
 | Packages | Slack, LID (Sales Navigator), lemlist, Sales Insights. I found no Account triggers from them. lemlist may read Account fields for campaigns. |
 
-Per your rule ("if a write would sync to another system, say so and wait"), **I am waiting.** See decision D1.
+**D1 answered (4 Dec):** proceed. Salesforce is the source of truth, and changes are allowed to sync to HubSpot.
 
 ## 2. Counts against the 3 Dec baselines
 
@@ -43,11 +43,11 @@ Every gap is within a few records, so I did not stop.
 
 | Wave | Accounts |
 |---|---|
-| W1, ≥$5B | 1,928 (1,857 in ICP) |
+| W1, ≥$5B | 1,923 |
 | W2, Swordfish Consumer Products | 424 |
 | W3, other Swordfish except retail | 2,491 |
 | W4, Plankton and retail under $5B (report only) | 5,202 |
-| Parked: Coca-Cola | 32 prospects (43 accounts of any type) |
+| Parked: Coca-Cola | 37 prospects (49 accounts of any type) |
 | No revenue | 78 |
 
 **Strategy today, using the proposed formula on current data:** Surround 1,857, Replace 2,884, None 3,873, No focus 1,254, Out of scope 178, blank 77.
@@ -60,22 +60,22 @@ Every gap is within a few records, so I did not stop.
 
 | Action | Rows | Meaning |
 |---|---|---|
-| Apply (High) | 2,157 | Country code → full name only (US → United States). Prospects and open-opp accounts. The region formula reads both forms, so no tier, region or strategy changes. |
+| Apply (High) | 2,152 | Country code → full name only (US → United States). Prospects and open-opp accounts. The region formula reads both forms, so no tier, region or strategy changes. |
 | Review | 312 | |
 | Needs research | 245 | Mostly likely-children with no parent, and related accounts sharing one revenue figure (Ford / Ford Motor Company, LyondellBasell AMER/EMEA, Hitachi / Hitachi Vantara). |
 | Duplicate | 416 | Listed only, never merged. |
 | Hygiene: report | 5,619 | |
-| Parked: Coca-Cola | 43 | |
+| Parked: Coca-Cola | 49 | |
 
-**`phase1/wave1_desk_screen.csv`** has 870 rows from a screen of all 1,928 Wave 1 accounts. The screen used general knowledge, **not sources**, so every row is Low and Review or Needs research. Its job is to point Phase 2 research at the right records.
+**`phase1/wave1_desk_screen.csv`** has 869 rows from a screen of the 1,923 Wave 1 accounts not parked. The screen used general knowledge, **not sources**, so every row is Low and Review or Needs research. Its job is to point Phase 2 research at the right records.
 
 | Flag | Accounts | Examples |
 |---|---|---|
-| Industry or sub-industry looks wrong | 233 (20 would change strategy) | Amazon on Grocery, Costco on Distributors, Owens Corning on Distributors, P&G on Industrial Equipment, Vodafone on Auto, ADP should be Out of ICP |
+| Industry or sub-industry looks wrong | 232 (20 would change strategy) | Amazon on Grocery, Costco on Distributors, Owens Corning on Distributors, P&G on Industrial Equipment, Vodafone on Auto, ADP should be Out of ICP |
 | Country looks wrong | 48 | Volkswagen US, Lilly JP, Lenovo US, Chanel GB, MediaTek US |
 | Unit of a larger group, no parent set | 443 | Walmart Canada, Amazon UAE, Sikorsky, Lexus, Gatorade, Pampers |
 | Revenue is group revenue, not the unit's | 146 | Walmart Canada 572.8B, Amazon UAE 514B, Opel 203B, INEOS Köln 183B |
-| Any flag | 634 accounts | 13 have an open opp |
+| Any flag | 633 accounts | 13 have an open opp |
 
 One more thing shows up: many Wave 1 revenues sit on round placeholder values (10.00B, 5–7B buckets). Separately, 2,274 accounts share exact revenue figures with unrelated companies (422 groups, e.g. Norbrook / Zoox / Calor Gas all at 543,142,000). That points to a bulk enrichment estimate, not real revenue, and it matters for tiering. The data source field doesn't say which load did it.
 
@@ -101,7 +101,7 @@ One more thing shows up: many Wave 1 revenues sit on round placeholder values (1
 | 7 | Book size by owner | `phase1/book_size_by_owner.csv`. You own 9,111 prospects. |
 | 8 | Whale/Orca with no activity ever and no opp | 1,152 |
 | 9 | Target_List__c values in use | One: "High Potential CPG sub-$1B" (171 accounts) |
-| 10 | Whale/Orca on no target list | All 1,928; 1,780 not in the Q3 Modeling campaign either (campaign = 231 accounts) |
+| 10 | Whale/Orca on no target list | All 1,923; 1,775 not in the Q3 Modeling campaign either (campaign = 231 accounts) |
 | 11 | Solution Landscape | 440 rows on 344 accounts, 0 duplicates, **0 renewal dates**, 32 accounts with a modeling-tool row (Coupa/LlamaSoft 25) |
 | 12 | Competitor mentioned but not in Solution Landscape | 94 accounts |
 | 13 | Open opps: no competitor / no next step / close date in the past | 188 / 182 / 7 (of 284) |
@@ -112,7 +112,9 @@ One more thing shows up: many Wave 1 revenues sit on round placeholder values (1
 
 ## 5. Coca-Cola universe (parked)
 
-`phase1/coca_cola_universe.csv` lists 43 accounts: Coca-Cola names and domains, bottlers, fairlife, BodyArmor, Nigerian Bottling and their hierarchy. Each shows Type, owner, parent and revenue as they are today, with Action = Parked: Coca-Cola. They are left out of every proposed-change count. **Please confirm 4 I did not include:** Reyes Holdings, Arca Continental, Niagara Bottling, Pepsi Bottling Ventures.
+`phase1/coca_cola_universe.csv` lists 49 accounts: Coca-Cola names and domains, bottlers, fairlife, BodyArmor, Nigerian Bottling and their hierarchy. Each shows Type, owner, parent and revenue as they are today, with Action = Parked: Coca-Cola. They are left out of every proposed-change count.
+
+**D4 answered (4 Dec): yes.** Reyes Holdings, Arca Continental, Niagara Bottling and Pepsi Bottling Ventures are now parked. Two Reyes children came in through the hierarchy rule: Reyes Beverage Group, and **Martin Brower** (a McDonald's distributor). Tell me if Martin Brower should come out.
 
 ## 6. Field spec
 
@@ -124,10 +126,10 @@ See `phase1/field_spec.md`. Nothing is built. Two things differ from your spec:
 
 | | Decision | My recommendation |
 |---|---|---|
-| D1 | Account writes sync to HubSpot, and HubSpot enrichment may write revenue back. OK to proceed? Should someone pause HubSpot enrichment of revenue/industry first? | Yes, after enrichment is paused for these properties |
+| D1 | ~~HubSpot sync~~ | **Answered: proceed; Salesforce is the source of truth.** It is still worth pausing HubSpot enrichment of revenue and industry so it doesn't overwrite our values. |
 | D2 | Retail sub-industry list (5 subs; Distributors and Food Distribution excluded) [CONFIRM] | As listed |
 | D3 | Wave 2 = Consumer Products only [CONFIRM WITH SEAN] | |
-| D4 | Coca-Cola: include the 4 "please confirm" accounts? | |
+| D4 | ~~Coca-Cola extra 4~~ | **Answered: yes** |
 | D5 | Existing 440 Solution Landscape rows: Confirmed TRUE or FALSE? | FALSE for imported rows, TRUE for rep-made rows |
 | D6 | Which competitors count as a modeling tool (River Logic, FICO Xpress?) and may I create an AnyLogic Competitor record? | Coupa, Optilogic, AIMMS, AnyLogic |
 | D7 | Check 14 titles | Proposal in field_spec.md |

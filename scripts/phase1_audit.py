@@ -99,6 +99,11 @@ CC_NAME = re.compile(r"coca[\s\-]*cola|\bcoke\b|\btccc\b|\bcona\b|fairlife|bodya
 CC_DOM = re.compile(r"coca-?cola|(^|\.)coke|ccbcc|ccep\.|swirecc|cchbc|ccbj|ccbagroup|hccb|eccbc|cokecanada|libertycoke", re.I)
 CC_MANUAL = {  # bottlers whose name/domain does not say Coca-Cola
     "Nigerian Bottling": "Coca-Cola HBC bottler in Nigeria",
+    # D4, confirmed by Floris on 4 Dec 2026:
+    "Reyes Holdings": "added on Floris's instruction (D4)",
+    "Arca Continental": "added on Floris's instruction (D4)",
+    "Niagara Bottling": "added on Floris's instruction (D4)",
+    "Pepsi Bottling Ventures": "added on Floris's instruction (D4)",
 }
 CC_POSSIBLE = re.compile(r"arca continental|embotelladora andina|coca-cola icecek|reyes holdings|bottling", re.I)
 

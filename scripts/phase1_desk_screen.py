@@ -11,9 +11,11 @@ from common import load_accounts, load_records, strategy, SUB_TO_IND, norm_count
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 accs = {a["Id"]: a for a in load_accounts()}
 open_opp = {o["AccountId"] for o in load_records("opp.json") if not o["IsClosed"]}
+parked = {r["Id"] for r in csv.DictReader(open(os.path.join(ROOT, "phase1/coca_cola_universe.csv")))
+          if r["Status"] == "Parked: Coca-Cola"}
 rows = []
 for f in sorted(glob.glob(os.path.join(ROOT, "phase1/desk_screen_raw/out_*.csv"))):
-    rows += list(csv.DictReader(open(f)))
+    rows += [r for r in csv.DictReader(open(f)) if r["Id"] not in parked]
 
 out, C, bad_pair = [], Counter(), []
 Y = lambda r, k: (r.get(k) or "").strip().upper() == "Y"

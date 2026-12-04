@@ -270,7 +270,6 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000015aBgtQAE,Aramark,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),10000000000,"shared with: Ashley Furniture Industries; Northwestern University; Goodwin Procter LLP; Georgia Institute of Technology; Andersen Corporation; University of Tennessee, Knoxville ...",Salesforce,,Surround,,Hygiene: report
 001bV000018yJ3lQAE,Arata,Prospect,No,1,Hygiene: Whale/Orca with zero contacts,,,Salesforce,,Surround,,Hygiene: report
 001bV000018yJ3lQAE,Arata,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
-001bV000015aNwgQAE,Arca Continental,Prospect,No,1,BillingCountry (format),MX,Mexico,Country code mapping,High,Surround,,Apply
 001bV000018yJ8jQAE,ArcelorMittal,Prospect,No,1,Hygiene: Whale/Orca with zero contacts,,,Salesforce,,Surround,,Hygiene: report
 001bV000018yJ8jQAE,ArcelorMittal,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Senthil Kalairaja,,Salesforce,,Surround,,Hygiene: report
 001bV000017Gd8YQAS,Ardagh Group,Prospect,No,1,Hygiene: Whale/Orca with zero contacts,,,Salesforce,,Surround,,Hygiene: report
@@ -529,7 +528,7 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000015aNy2QAE,Breakthru Beverage Group,Prospect,Yes,1,"Hygiene: Open opp, no CIO or IT contact",,,Salesforce,,Surround,,Hygiene: report
 001bV000015aNy2QAE,Breakthru Beverage Group,Prospect,Yes,1,Hygiene: Open opportunity missing competitor on the deal,,,Salesforce,,Surround,,Hygiene: report
 001bV000015aNy2QAE,Breakthru Beverage Group,Prospect,Yes,1,Hygiene: Open opportunity missing next step,,,Salesforce,,Surround,,Hygiene: report
-001bV000015aNy2QAE,Breakthru Beverage Group,Prospect,Yes,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),8500000000,shared with: Breakthru Beverage Group; The Exchange; Kubota Tractor Corporation (USA); Reyes Beverage Group,Salesforce,,Surround,,Hygiene: report
+001bV000015aNy2QAE,Breakthru Beverage Group,Prospect,Yes,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),8500000000,shared with: Breakthru Beverage Group; The Exchange; Kubota Tractor Corporation (USA),Salesforce,,Surround,,Hygiene: report
 001bV000015aNy2QAE,Breakthru Beverage Group,Prospect,Yes,1,"Industry check candidate: name says foods/beverage, industry not CP/Process/Food Distribution/Grocery",Retail & Distribution / Distributors,,Salesforce,,Surround,,Review
 001bV000015aBw7QAE,Brenntag,Prospect,No,1,BillingCountry (format),DE,Germany,Country code mapping,High,Surround,,Apply
 001bV000018yOwuQAE,Brenntag UK & Ireland,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
@@ -1928,7 +1927,7 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000018y8zqQAA,Kubota Corporation (Japan),Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
 001bV000015aNy4QAE,Kubota Tractor Corporation (USA),Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
 001bV000015aNy4QAE,Kubota Tractor Corporation (USA),Prospect,No,1,"Hygiene: Hierarchy (country/division in name, no parent)",Kubota Tractor Corporation (USA),,Salesforce,,Surround,,Hygiene: report
-001bV000015aNy4QAE,Kubota Tractor Corporation (USA),Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),8500000000,shared with: Breakthru Beverage Group; The Exchange; Kubota Tractor Corporation (USA); Reyes Beverage Group,Salesforce,,Surround,,Hygiene: report
+001bV000015aNy4QAE,Kubota Tractor Corporation (USA),Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),8500000000,shared with: Breakthru Beverage Group; The Exchange; Kubota Tractor Corporation (USA),Salesforce,,Surround,,Hygiene: report
 001bV000018xo1kQAA,Kuraray,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
 001bV000018xo21QAA,Kwik Trip,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
 001bV000018y8ymQAA,Kyocera,Prospect,No,1,Hygiene: Whale/Orca with zero contacts,,,Salesforce,,Surround,,Hygiene: report
@@ -2123,11 +2122,6 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000015YHvxQAG,Mars,Prospect,Yes,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
 001bV000015YHvxQAG,Mars,Prospect,Yes,1,Hygiene: Open opportunity missing competitor on the deal,,,Salesforce,,Surround,,Hygiene: report
 001bV000015YHvxQAG,Mars,Prospect,Yes,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),45000000000,shared with: Mars; Pilot Flying J,Salesforce,,Surround,,Hygiene: report
-001bV000015aBhNQAU,Martin Brower,Prospect,Yes,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
-001bV000015aBhNQAU,Martin Brower,Prospect,Yes,1,Hygiene: Competitor on opportunity but not in Solution Landscape,Coupa (formerly LLamasoft),,Salesforce,,Surround,,Hygiene: report
-001bV000015aBhNQAU,Martin Brower,Prospect,Yes,1,Hygiene: Open opportunity missing competitor on the deal,,,Salesforce,,Surround,,Hygiene: report
-001bV000015aBhNQAU,Martin Brower,Prospect,Yes,1,Hygiene: Open opportunity missing next step,,,Salesforce,,Surround,,Hygiene: report
-001bV000015aBhNQAU,Martin Brower,Prospect,Yes,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),10000000000,"shared with: Ashley Furniture Industries; Northwestern University; Goodwin Procter LLP; Georgia Institute of Technology; Andersen Corporation; University of Tennessee, Knoxville ...",Salesforce,,Surround,,Hygiene: report
 001bV000015ZwEpQAK,Martin Marietta,Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
 001bV000015ZwEpQAK,Martin Marietta,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),6150000000,shared with: Martin Marietta; Zygo,Salesforce,,Surround,,Hygiene: report
 001bV000015aNzrQAE,"Martinrea Industries, Inc.",Prospect,No,1,BillingCountry (format),CA,Canada,Country code mapping,High,Surround,,Apply
@@ -2513,7 +2507,6 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000015aNzYQAU,Opella Health,Prospect,Yes,1,Hygiene: Open opportunity missing next step,,,Salesforce,,Surround,,Hygiene: report
 001bV000015YHupQAG,Optum,Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
 001bV000015aKCNQA2,OQ,Prospect,No,1,BillingCountry (format),OM,Oman,Country code mapping,High,Surround,,Apply
-001bV000015aKCNQA2,OQ,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),40000000000,shared with: Reyes Holdings; OQ,Salesforce,,Surround,,Hygiene: report
 001bV000015aKCGQA2,Orange,Prospect,No,1,BillingCountry (format),FR,France,Country code mapping,High,Surround,,Apply
 001bV000015aKCGQA2,Orange,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
 001bV000017GdCFQA0,Orano,Prospect,No,1,Hygiene: Whale/Orca with zero contacts,,,Salesforce,,Surround,,Hygiene: report
@@ -2599,9 +2592,6 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000018y8ydQAA,Pepkor Holdings Limited,Prospect,No,1,Hygiene: Whale/Orca with zero contacts,,,Salesforce,,Surround,,Hygiene: report
 001bV000018y8ydQAA,Pepkor Holdings Limited,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
 001bV000018y8ydQAA,Pepkor Holdings Limited,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),13573180000,shared with: Sleepy's; Pepkor Holdings Limited,Salesforce,,Surround,,Hygiene: report
-001bV000018xo0nQAA,Pepsi Bottling Ventures,Prospect,No,1,Hygiene: Whale/Orca with zero contacts,,,Salesforce,,Surround,,Hygiene: report
-001bV000018xo0nQAA,Pepsi Bottling Ventures,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
-001bV000018xo0nQAA,Pepsi Bottling Ventures,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),5000000000,shared with: GALLO; Ashley Furniture Industries; Future Electronics; Reebok; Al Khayyat Investments (AKI); Daikin Europe ...,Salesforce,,Surround,,Hygiene: report
 001bV000015aNyQQAU,Perdue Farms,Prospect,Yes,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
 001bV000015aNyQQAU,Perdue Farms,Prospect,Yes,1,Hygiene: Competitor on opportunity but not in Solution Landscape,Blue Yonder; Coupa (formerly LLamasoft),,Salesforce,,Surround,,Hygiene: report
 001bV000015aNyQQAU,Perdue Farms,Prospect,Yes,1,Hygiene: Open opportunity missing competitor on the deal,,,Salesforce,,Surround,,Hygiene: report
@@ -2833,10 +2823,6 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000015aNusQAE,Rexel,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
 001bV000015aNyIQAU,Rexel USA,Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
 001bV000015aNyIQAU,Rexel USA,Prospect,No,1,"ParentId (likely child, no parent)",(blank),Rexel (001bV000015aNusQAE),Salesforce: name = parent name + country/division,Low,Surround,,Review
-001bV000015aNznQAE,Reyes Beverage Group,Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
-001bV000015aNznQAE,Reyes Beverage Group,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),8500000000,shared with: Breakthru Beverage Group; The Exchange; Kubota Tractor Corporation (USA); Reyes Beverage Group,Salesforce,,Surround,,Hygiene: report
-001bV000015YHwFQAW,Reyes Holdings,Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
-001bV000015YHwFQAW,Reyes Holdings,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),40000000000,shared with: Reyes Holdings; OQ,Salesforce,,Surround,,Hygiene: report
 001bV000015aOEEQA2,Rheem,Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
 001bV000015aOEEQA2,Rheem,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),6000000000,"shared with: Wonderful Company; Total Wine & More; NWC (National Water Company); Rheem; Shamrock Foods Company; Forest River, Inc. ...",Salesforce,,Surround,,Hygiene: report
 001bV000017Gd81QAC,Rheinmetall,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Surround,,Hygiene: report
@@ -3347,7 +3333,7 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000015aBhLQAU,The Clorox Company,Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
 001bV000015aBhLQAU,The Clorox Company,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),10000000000,"shared with: Ashley Furniture Industries; Northwestern University; Goodwin Procter LLP; Georgia Institute of Technology; Andersen Corporation; University of Tennessee, Knoxville ...",Salesforce,,Surround,,Hygiene: report
 001bV000015aNy3QAE,The Exchange,Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
-001bV000015aNy3QAE,The Exchange,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),8500000000,shared with: Breakthru Beverage Group; The Exchange; Kubota Tractor Corporation (USA); Reyes Beverage Group,Salesforce,,Surround,,Hygiene: report
+001bV000015aNy3QAE,The Exchange,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),8500000000,shared with: Breakthru Beverage Group; The Exchange; Kubota Tractor Corporation (USA),Salesforce,,Surround,,Hygiene: report
 001bV000015aNx2QAE,The Friedkin Group,Prospect,No,1,BillingCountry (format),US,United States,Country code mapping,High,Out of scope,,Apply
 001bV000015aNx2QAE,The Friedkin Group,Prospect,No,1,"Hygiene: Whale/Orca, no activity ever and no opportunity (open pool candidate)",Floris Bakker,,Salesforce,,Out of scope,,Hygiene: report
 001bV000015aNx2QAE,The Friedkin Group,Prospect,No,1,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),11000000000,shared with: The Friedkin Group; Standard Industries; OCP; Luxottica; J.R. Simplot Company; GOCL Corporation Limited ...,Salesforce,,Out of scope,,Hygiene: report
@@ -8587,10 +8573,7 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000019wES5QAM,Native (P&G),,No,Other type,Hygiene: Account Type (empty),(blank),,Salesforce,,None,,Hygiene: report
 001bV000019wES5QAM,Native (P&G),,No,Other type,Hygiene: same revenue to the dollar as unrelated companies (bulk estimate),500000000,shared with: Califia Farms; Sol de Janeiro; Centric Consulting; Koch Engineered Solutions; RELEX; Littler Mendelson ...,Salesforce,,None,,Hygiene: report
 001bV000018R6J4QAK,New Build Ventures,Investor,No,Other type,Hygiene: Names and basics (missing website),(blank),,Salesforce,,,,Hygiene: report
-001bV000015aOEFQA2,Niagara Bottling,Customer,Yes,Other type,BillingCountry (format),US,United States,Country code mapping,High,None,,Apply
-001bV000015aOEFQA2,Niagara Bottling,Customer,Yes,Other type,Hygiene: Competitor on opportunity but not in Solution Landscape,Optilogic; Palantir; Spreadsheet / Excel / Sheets,,Salesforce,,None,,Hygiene: report
-001bV000015aOEFQA2,Niagara Bottling,Customer,Yes,Other type,Hygiene: Open opportunity missing competitor on the deal,,,Salesforce,,None,,Hygiene: report
-001bV000015aOEFQA2,Niagara Bottling,Customer,Yes,Other type,Hygiene: Open opportunity missing next step,,,Salesforce,,None,,Hygiene: report
+001bV000015aOEFQA2,Niagara Bottling,Customer,Yes,Other type,Coca-Cola universe,known bottler: added on Floris's instruction (D4),,Salesforce,,None,,Parked: Coca-Cola
 001bV000015YHvkQAG,Nike,Former Customer,Yes,Other type,BillingCountry (format),US,United States,Country code mapping,High,Surround,,Apply
 001bV000015YHvkQAG,Nike,Former Customer,Yes,Other type,Hygiene: Open opportunity missing competitor on the deal,,,Salesforce,,Surround,,Hygiene: report
 001bV000015YHvkQAG,Nike,Former Customer,Yes,Other type,Hygiene: Open opportunity missing next step,,,Salesforce,,Surround,,Hygiene: report
@@ -8760,6 +8743,7 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV00001Dwt2KQAR,Zebra Technologies,,No,Other type,Hygiene: Account Type (empty),(blank),,Salesforce,,,,Hygiene: report
 001bV000018R6JGQA0,ZS Ventures,Partner,No,Other type,Hygiene: Names and basics (missing website),(blank),,Salesforce,,,,Hygiene: report
 001bV000015aG0xQAE,ABARTA,Prospect,No,Parked,Coca-Cola universe,"name, domain",,Salesforce,,None,,Parked: Coca-Cola
+001bV000015aNwgQAE,Arca Continental,Prospect,No,Parked,Coca-Cola universe,known bottler: added on Floris's instruction (D4),,Salesforce,,Surround,,Parked: Coca-Cola
 001bV000015aG1CQAU,CCBJ,Prospect,No,Parked,Coca-Cola universe,domain,,Salesforce,,None,,Parked: Coca-Cola
 001bV000018xi5eQAA,COCA - COLA NORDIC SERVICES,Prospect,No,Parked,Coca-Cola universe,"name, domain",,Salesforce,,None,,Parked: Coca-Cola
 001bV000015YHw3QAG,Coca Cola,Prospect,No,Parked,Coca-Cola universe,"name, domain",,Salesforce,,Surround,,Parked: Coca-Cola
@@ -8786,7 +8770,11 @@ Id,Name,Type,Has open opp,Wave,Field,Current value,Proposed value,Source link,Co
 001bV000015a1hcQAA,Heartland Coca-Cola,Prospect,No,Parked,Coca-Cola universe,"name, domain",,Salesforce,,None,,Parked: Coca-Cola
 001bV000018yIyZQAU,Hindustan Coca-Cola Beverages,Prospect,No,Parked,Coca-Cola universe,"name, domain",,Salesforce,,Replace,,Parked: Coca-Cola
 001bV000015aO7eQAE,Liberty Coca-Cola Beverages,Prospect,Yes,Parked,Coca-Cola universe,"name, domain",,Salesforce,,Replace,,Parked: Coca-Cola
+001bV000015aBhNQAU,Martin Brower,Prospect,Yes,Parked,Coca-Cola universe,in hierarchy under Reyes Holdings,,Salesforce,,Surround,,Parked: Coca-Cola
 001bV000018yILBQA2,Nigerian Bottling,Prospect,No,Parked,Coca-Cola universe,known bottler: Coca-Cola HBC bottler in Nigeria,,Salesforce,,None,,Parked: Coca-Cola
+001bV000018xo0nQAA,Pepsi Bottling Ventures,Prospect,No,Parked,Coca-Cola universe,known bottler: added on Floris's instruction (D4),,Salesforce,,Surround,,Parked: Coca-Cola
+001bV000015aNznQAE,Reyes Beverage Group,Prospect,No,Parked,Coca-Cola universe,in hierarchy under Reyes Holdings,,Salesforce,,Surround,,Parked: Coca-Cola
+001bV000015YHwFQAW,Reyes Holdings,Prospect,No,Parked,Coca-Cola universe,known bottler: added on Floris's instruction (D4),,Salesforce,,Surround,,Parked: Coca-Cola
 001bV000015aBh0QAE,Solar Coca-Cola,Prospect,No,Parked,Coca-Cola universe,name,,Salesforce,,Surround,,Parked: Coca-Cola
 001bV000015aOAaQAM,Swire Coca-Cola LTD - China,Prospect,No,Parked,Coca-Cola universe,"name, domain",,Salesforce,,None,,Parked: Coca-Cola
 001bV000015ZxAfQAK,"Swire Coca-Cola, USA",Prospect,No,Parked,Coca-Cola universe,"name, domain",,Salesforce,,Replace,,Parked: Coca-Cola
