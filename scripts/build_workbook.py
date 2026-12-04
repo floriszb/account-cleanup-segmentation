@@ -112,8 +112,8 @@ def sheet(title, header, rows, widths=None, decision=True, color_by=None):
 
 PROP_COLS = ["RowKey", "Id", "Name", "Type", "Has open opp", "Wave", "Field", "Current value", "Proposed value",
              "Source link", "Confidence", "Action", "Old strategy", "New strategy (all changes on this account)", "Note"]
-OUT_COLS = ["Recommended", "Reviewer verdict", "Reviewer reason", "Reviewer suggested value", "Auto-check"] + PROP_COLS
-W = {"Name": 30, "Field": 24, "Current value": 22, "Proposed value": 26, "Source link": 40, "Note": 60,
+OUT_COLS = ["Recommended", "Proposed fix", "Reviewer verdict", "Reviewer reason", "Reviewer suggested value", "Auto-check"] + PROP_COLS
+W = {"Proposed fix": 45, "Name": 30, "Field": 24, "Current value": 22, "Proposed value": 26, "Source link": 40, "Note": 60,
      "Reviewer reason": 50, "Reviewer suggested value": 22, "Auto-check": 30, "Id": 20, "RowKey": 11}
 
 
@@ -145,7 +145,26 @@ def to_rows(props):
             rev_rec[r["Id"]] = rec
         if r["Field"] == "Revenue_Data_Source__c":
             rec = rev_rec.get(r["Id"], rec)
-        rows.append([rec, vv, v.get("Reason", ""), v.get("Suggested_value", ""), autocheck(r)] + [r.get(c if not c.startswith("New strategy") else "New strategy", "") for c in PROP_COLS])
+        fix = ""
+        if rec == "Reject":
+            sv = (v.get("Suggested_value") or "").strip()
+            f0 = r["Field"]
+            if sv:
+                fix = f"Use reviewer value instead: {sv}"
+            elif f0 == "AnnualRevenue":
+                fix = ("Do not use this figure. If the account is a unit/brand of a group: clear revenue and link it to the parent "
+                       "(strategy then follows the parent). Otherwise keep the current value until a current-year figure is found.")
+            elif f0.startswith("ParentId"):
+                fix = "Do not set this parent. Leave the parent empty, or use the owner named in the reviewer reason."
+            elif f0 == "BillingCountry":
+                fix = "Keep the current country."
+            elif f0.startswith("Lyric_Industry"):
+                fix = "Keep the current industry, or use the one named in the reviewer reason."
+            else:
+                fix = "Do not apply; see reviewer reason."
+        elif r["Field"].startswith("AnnualRevenue (clear"):
+            fix = "Clear revenue; the unit's size shows through its parent (Parent Tier / strategy from parent)."
+        rows.append([rec, fix, vv, v.get("Reason", ""), v.get("Suggested_value", ""), autocheck(r)] + [r.get(c if not c.startswith("New strategy") else "New strategy", "") for c in PROP_COLS])
     return rows
 
 
@@ -157,15 +176,15 @@ w1_main = [r for r in w1 if r["Action"] != "Proposal: create parent"]
 d9_main = [r for r in d9 if r["Action"] != "Proposal: create parent"]
 
 all_rows = to_rows(w1_main) + to_rows(d9_main) + to_rows(create) + to_rows(fx)
-first = [r for r in all_rows if r[1].startswith(("WRONG", "CHECK")) or r[4]]
-first.sort(key=lambda r: (not r[1].startswith("WRONG"), not r[1].startswith("CHECK")))
+first = [r for r in all_rows if r[2].startswith(("WRONG", "CHECK")) or r[5]]
+first.sort(key=lambda r: (not r[2].startswith("WRONG"), not r[2].startswith("CHECK")))
 
 # ---- README -----------------------------------------------------------------
 ws = wb.active
 ws.title = "README"
-vc = Counter(r[1].split(" (")[0] for r in all_rows if r[1] and r[1] != "follows revenue row" and not r[1].startswith("n/a"))
-ac = sum(1 for r in all_rows if r[4])
-rc = Counter(r[0] for r in all_rows if r[1] not in ("follows revenue row",) and not r[1].startswith("n/a"))
+vc = Counter(r[2].split(" (")[0] for r in all_rows if r[2] and r[2] != "follows revenue row" and not r[2].startswith("n/a"))
+ac = sum(1 for r in all_rows if r[5])
+rc = Counter(r[0] for r in all_rows if r[2] not in ("follows revenue row",) and not r[2].startswith("n/a"))
 lines = [
     ["Account segmentation cleanup: review workbook", ""],
     ["Built", "4 Dec 2026. Nothing in this workbook has been written to Salesforce."],
