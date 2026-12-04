@@ -19,3 +19,4 @@
 | D15 | Delete list | Propose one | `phase2/cleanup_delete_merge_proposals.csv` |
 | D16 | Wrong-company records | Propose fixes | `phase2/wrong_company_fixes.csv` |
 | W1 | Mark Apply rows in `phase2/wave1_proposals.csv` | Later, when the rest is done | — |
+| D17 | Units carrying their group's revenue (e.g. Opel with Stellantis's) | A unit must not carry its parent's revenue, and clearing it is the worst option because the account then gets no tier | Unit-level research done for 571 units in 4 rounds. 220 now have a unit figure of their own, and 351 still publish none. Those 351 are marked `Needs unit estimate` with the current value kept. **Fallback for the 351: your decision is pending.** |

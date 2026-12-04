@@ -138,7 +138,8 @@ def to_rows(props):
         elif r["Action"] == "Needs research":
             vv = "n/a (no proposal)"
         a = r.get("Action", "")
-        rec = ("Reject" if vv.startswith("WRONG") else "Review" if vv.startswith("CHECK") or autocheck(r) else a)
+        changed = vv.endswith("(value changed since review)")
+        rec = ("Review" if changed else "Reject" if vv.startswith("WRONG") else "Review" if vv.startswith("CHECK") or autocheck(r) else a)
         if rec == "Review" and vv == "OK":
             rec = "Review - reviewer OK"
         if r["Field"] == "AnnualRevenue":
@@ -152,8 +153,8 @@ def to_rows(props):
             if sv:
                 fix = f"Use reviewer value instead: {sv}"
             elif f0 == "AnnualRevenue":
-                fix = ("Do not use this figure. If the account is a unit/brand of a group: clear revenue and link it to the parent "
-                       "(strategy then follows the parent). Otherwise keep the current value until a current-year figure is found.")
+                fix = ("Do not use this figure. Keep the current value until a unit-level, current-year figure is found "
+                       "(never the group's revenue on a unit), and link the account to its parent.")
             elif f0.startswith("ParentId"):
                 fix = "Do not set this parent. Leave the parent empty, or use the owner named in the reviewer reason."
             elif f0 == "BillingCountry":
@@ -162,8 +163,12 @@ def to_rows(props):
                 fix = "Keep the current industry, or use the one named in the reviewer reason."
             else:
                 fix = "Do not apply; see reviewer reason."
-        elif r["Field"].startswith("AnnualRevenue (clear"):
-            fix = "Clear revenue; the unit's size shows through its parent (Parent Tier / strategy from parent)."
+        elif changed:
+            fix = ("The reviewer's verdict was on an earlier value. The value was re-researched since; check the new "
+                   "figure and its source link (Note column).")
+        elif a == "Needs unit estimate":
+            fix = ("No unit-level figure published. Current value kept for now (it is not cleared, so the tier stays). "
+                   "Fallback still to be decided: see Decisions tab.")
         rows.append([rec, fix, vv, v.get("Reason", ""), v.get("Suggested_value", ""), autocheck(r)] + [r.get(c if not c.startswith("New strategy") else "New strategy", "") for c in PROP_COLS])
     return rows
 
