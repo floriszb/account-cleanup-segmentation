@@ -1,0 +1,86 @@
+Id,Name,is_unit,parent_name,parent_conf,parent_url,revenue_usd_bn,revenue_fy,revenue_conf,revenue_url,hq_country,country_conf,country_url,lyric_industry,lyric_sub_industry,industry_conf,industry_url,note
+001bV000015aKBOQA2,AmerisourceBergen,N,,,,321.3,FY2025 (Sep),H,https://www.sec.gov/Archives/edgar/data/1140859/000114085925000128/exhibit991-q42025.htm,United States,L,,Retail & Distribution,Distributors,L,,Now named Cencora; USD 321.3bn FY2025 per company 8-K
+001bV000015aKBcQAM,Honda,Y,"Honda Motor Co., Ltd.",L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,"Revenue blank: group only (Honda Motor Co JPY 21,688bn FYMar2025); this is the US sales arm (American Honda)"
+001bV000018yJ8zQAE,Data Domain,Y,Dell Technologies (via Dell EMC),L,,,,L,,United States,L,,High-tech & Electronics,Data Center & AI Infrastructure,L,,Storage brand; group revenue not applied
+001bV000015aO6oQAE,Siemens,N,,,,86.8,FY2025 (Sep),H,https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2025,Germany,M,https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2025,Discrete Manufacturing,Industrial & Heavy Equipment,L,,"EUR 78.9bn FY2025 at ~1.10 avg rate (approx conversion); diversified tech group, industry judgement"
+001bV000015aKC1QAM,Sikorsky,Y,Lockheed Martin,M,,,,L,,United States,L,,Discrete Manufacturing,Aerospace & Defense,L,,Revenue blank: Lockheed does not publish Sikorsky separately (parent RMS segment only)
+001bV000018yJ8hQAE,SoftLayer Technologies,Y,IBM,L,,,,L,,United States,L,,High-tech & Electronics,Data Center & AI Infrastructure,L,,Revenue blank: group only; IBM cloud unit
+001bV000018yOx5QAE,Thales Australia,Y,Thales Group,L,,1.09,FY2024,L,https://www.ibisworld.com/au/company/thales-australia-holdings-pty-limited/8801/,Australia,L,,Discrete Manufacturing,Aerospace & Defense,L,,IBISWorld estimate approx AUD 1.66bn (2024) at ~0.66; CRM figure 55.0 looks like group; estimate only
+001bV000017FisWQAS,Porsche Holding,Y,Volkswagen AG,L,,31.0,FY2024,M,https://www.porsche-holding.com/en/news/in-2024-we-demonstrated-our-capacity-to-deliver-and-our-resilience-in-a-demanding-competitive-environment,Austria,M,https://www.porsche-holding.com/en/news/in-2024-we-demonstrated-our-capacity-to-deliver-and-our-resilience-in-a-demanding-competitive-environment,Retail & Distribution,Distributors,L,,EUR 28.66bn 2024 at ~1.082; FY2025 results published but figure not retrieved; auto importer/dealer
+001bV000015YHwNQAW,Migros Supermarkt,Y,Migros Group (Migros-Genossenschafts-Bund),L,,15.2,FY2025,M,https://www.moneycab.com/?p=2037569,Switzerland,M,https://www.moneycab.com/?p=2037569,Retail & Distribution,Grocery & Food Retail,M,,"CHF 12.7bn supermarkets incl. online FY2025 at ~1.20 (segment figure, approx); group CHF 31.9bn not applied"
+001bV000018yJ8MQAU,Lactalis Iberia,Y,Lactalis Group,L,,1.81,FY2024,M,https://www.alimarket.es/alimentacion/noticia/410876/lactalis-espana-cierra-un-2024-estable-e-inicia-etapa-con-nueva-estructura-organizativa,Spain,M,https://www.alimarket.es/alimentacion/noticia/410876/lactalis-espana-cierra-un-2024-estable-e-inicia-etapa-con-nueva-estructura-organizativa,Consumer Products,Food & Beverages,L,,EUR 1.676bn 2024 (Alimarket via Mercasa) at ~1.082; group EUR 30.3bn not applied
+001bV000015YHwBQAW,LyondellBasell EMEA,Y,LyondellBasell Industries N.V.,M,,,,L,,Netherlands,L,,Process Manufacturing,Chemicals & Materials,L,,"Revenue blank: regional unit, group USD 30.15bn FY2025 not applied; HQ of group Rotterdam/Houston"
+001bV000015aKCWQA2,OMV,N,,,,27.5,FY2025,H,https://www.omv.com/en/investors/news/2025/q4-2025,Austria,H,https://www.omv.com/en/investors/news/2025/q4-2025,Energy & Utilities,Oil & Gas,M,,EUR 24.31bn FY2025 at ~1.13 (approx conversion)
+001bV000015aFnhQAE,Siemens Medical Solutions,Y,Siemens Healthineers AG,M,,,,L,,United States,L,,Pharma & Life Sciences,Medical Devices & Supply,L,,Revenue blank: unit; Healthineers group EUR 23.4bn FY2025 not applied
+001bV000018yJ7jQAE,EDF Energy,Y,EDF Group,L,,,,L,,United Kingdom,L,,Energy & Utilities,Conventional Power & Utilities,L,,Revenue blank: only supply-arm figure found (EDF Energy Customers GBP 13.5bn 2024); group-level UK not found
+001bV000017Fit4QAC,Amphenol,N,,,,23.09,FY2025,H,https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx,United States,M,https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx,High-tech & Electronics,Electronics Manufacturing,M,,USD 23.09bn FY2025
+001bV000015aNueQAE,Safeway,Y,Albertsons Companies,M,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,"Revenue blank: banner of Albertsons Companies, no own figure"
+001bV000015ZwEHQA0,Japan Tobacco International,Y,Japan Tobacco Inc.,M,,,,L,,Switzerland,L,,Consumer Products,Food & Beverages,L,,"Revenue blank: JTI figure not found, JT Group JPY 3,467.7bn 2025 not applied; tobacco has no exact sub-industry, closest used"
+001bV000018y8zwQAA,JSW Steel India,N,,,,19.96,FY2025 (Mar),M,https://www.indiainfoline.com/company/jsw-steel-ltd/directors-report/4764,India,L,,Process Manufacturing,Metals & Mining,L,,"Consolidated INR 168,824cr at ~84.6; standalone INR 127,702cr; legal entity JSW Steel Ltd, member of JSW Group"
+001bV000015aBwNQAU,Alstom,N,,,,19.98,FY2024/25 (Mar),H,https://www.alstom.com/press-releases-news/2025/5/fy-202425-alstom-delivers-solid-profit-and-cash-medium-term-ambitions-confirmed,France,M,https://www.alstom.com/press-releases-news/2025/5/fy-202425-alstom-delivers-solid-profit-and-cash-medium-term-ambitions-confirmed,Discrete Manufacturing,Industrial & Heavy Equipment,M,,EUR 18.5bn at ~1.08; rolling stock maker; FY2025/26 may now exist but not retrieved
+001bV000017FitNQAS,Southern California Edison (SCE),Y,Edison International,M,,,,L,,United States,L,,Energy & Utilities,Conventional Power & Utilities,L,,"Revenue blank: subsidiary of Edison International, no own figure retrieved"
+001bV000015aBw8QAE,SpaceX,N,,,,18.7,FY2025,M,https://www.inquirer.com/business/technology/elon-musk-space-x-finances-ipo-20260521.html,United States,M,https://www.inquirer.com/business/technology/elon-musk-space-x-finances-ipo-20260521.html,Discrete Manufacturing,Aerospace & Defense,L,,USD 18.7bn 2025 per company disclosure reported by press (includes xAI per reports)
+001bV000017FitTQAS,Enedis,Y,EDF Group,M,,,,L,,France,L,,Energy & Utilities,Conventional Power & Utilities,L,,Revenue blank: not researched
+001bV000017FitaQAC,"Nippon Express de España, S.A.",Y,NX Holdings (Nippon Express Holdings),M,,,,L,,Spain,L,,Logistics & 3PL,Freight Forwarding & 3PL,L,,Revenue blank: group only
+001bV000017FitgQAC,Tokyo Electron US,Y,Tokyo Electron Ltd,M,,,,L,,United States,L,,High-tech & Electronics,Semiconductors,L,,Revenue blank: group only (equipment maker)
+001bV000015aBx2QAE,JD Sports Fashion,N,,,,,,L,,United Kingdom,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,revenue not found (not sourced)
+001bV000018y8z0QAA,Continental Tire,Y,Continental AG,M,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,"Revenue blank: tire unit, group not applied"
+001bV000015aBxWQAU,Tetra Pak,Y,Tetra Laval Group,M,,13.85,FY2024,H,https://www.tetralaval.com/annual-report/tetra-pak/comments-by-the-ceo,Switzerland,M,https://www.tetralaval.com/annual-report/tetra-pak/comments-by-the-ceo,Process Manufacturing,Packaging & Paper,M,,EUR 12.8bn 2024 at ~1.082; later year may exist
+001bV000015aNveQAE,Calpine,Y,Constellation Energy (unverified),L,,,,L,,United States,L,,Energy & Utilities,Conventional Power & Utilities,L,,Revenue blank: not researched; believed acquired by Constellation Energy (unverified)
+001bV000018yJ5vQAE,Allergan Plc,Y,AbbVie,L,,,,L,,Ireland,L,,Pharma & Life Sciences,Pharmaceutical & Biotech,L,,Revenue blank: Allergan acquired by AbbVie 2020 (unverified); no standalone figure
+001bV000018yJ5mQAE,Tongwei Solar,Y,"Tongwei Co., Ltd.",M,,,,L,,China,L,,Energy & Utilities,Renewables,L,,Revenue blank: group Tongwei Co. only
+001bV000015aNwCQAU,Solvay,N,,,,,,L,,Belgium,L,,Process Manufacturing,Chemicals & Materials,L,,revenue not found (not sourced)
+001bV000015aNxhQAE,Kingspan,N,,,,10.4,FY2025,H,https://www.kingspangroup.com/content/dam/kingspan-group-website/documents/2026-reports---presentations/kgr-full-year-results-2025-press-release.pdf,Ireland,M,https://www.kingspangroup.com/content/dam/kingspan-group-website/documents/2026-reports---presentations/kgr-full-year-results-2025-press-release.pdf,Process Manufacturing,Cement & Building Materials,M,,EUR 9.2bn FY2025 at ~1.13 (approx)
+001bV000017Gd7sQAC,Jumbo Amsterdam Zakelijk,Y,Jumbo Supermarkten,L,,,,L,,Netherlands,L,,Retail & Distribution,Grocery & Food Retail,L,,Revenue blank: B2B arm of Jumbo; group-level only; Zakelijk may be foodservice
+001bV000015aNwhQAE,Philips,N,,,,,,L,,Netherlands,L,,High-tech & Electronics,Electronics Manufacturing,L,,Name Philips but website lighting.com (Signify); ambiguous record; revenue not researched
+001bV000015aNwwQAE,Trimac,N,,,,,,L,,Canada,L,,Logistics & 3PL,Asset-Based Carriers,L,,Trimac Transportation (bulk trucking); CRM country US differs; revenue not found (not sourced)
+001bV000018yJ5MQAU,Morgan Auto Group,N,,,,,,L,,United States,L,,Retail & Distribution,Hardlines & Home Improvement,L,,"Auto dealer group, no exact sub-industry; revenue not found (not sourced)"
+001bV000015aNxXQAU,Republic National Distributing Company,N,,,,,,L,,United States,L,,Retail & Distribution,Distributors,L,,revenue not found (not sourced)
+001bV000015aBgLQAU,Family Dollar,N,,,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,"Ownership changed 2025 (sold by Dollar Tree, unverified); dollar-store mix, closest sub-industry; revenue not found (not sourced)"
+001bV000015aAAQQA2,Northwestern University,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,University; revenue not found (not sourced)
+001bV000015aBgZQAU,Self,,,,,,,,,,,,,,,,junk record
+001bV000015aBgmQAE,Pilot Travel Centers,Y,Pilot Company,L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Fuel/convenience retailer; revenue not found (not sourced)
+001bV000015aBgwQAE,City of Los Angeles,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Government; revenue not found
+001bV000015aBhAQAU,Indiana University,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,University; revenue not found (not sourced)
+001bV000015aBhMQAU,Kohler Co.,N,,,,,,L,,United States,L,,Consumer Products,Home & Furnishings,L,,revenue not found (not sourced)
+001bV000018yJ4bQAE,"Coupang, Inc.",N,,,,,,L,,United States,L,,Retail & Distribution,E-commerce & Marketplace,L,,"HQ Seattle (Delaware-incorporated), operations Korea; revenue not found (not sourced)"
+001bV000018yJ4lQAE,Orica,N,,,,,,L,,Australia,L,,Process Manufacturing,Chemicals & Materials,L,,revenue not found (not sourced)
+001bV000018yJ4vQAE,mdvnf.com,,,,,,,L,,,L,,,,L,,not found
+001bV000018yJ4PQAU,L3 Technologies,Y,L3Harris Technologies,L,,,,L,,United States,L,,Discrete Manufacturing,Aerospace & Defense,L,,"Now part of L3Harris Technologies (2019 merger, unverified); revenue not applied"
+001bV000015aNxSQAU,"Chick-fil-A, Inc",N,,,,,,L,,United States,L,,Retail & Distribution,Restaurants/QSR,L,,revenue not found (not sourced)
+001bV000017Gd8WQAS,Midea America,Y,Midea Group,M,,,,L,,United States,L,,Consumer Products,Consumer Electronics,L,,Revenue blank: group only
+001bV000015aNxmQAE,Stanford Health Care,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Healthcare provider; revenue not found (not sourced)
+001bV000017Gd8nQAC,The Winn-Dixie Company,Y,Southeastern Grocers (unverified),L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Banner; ownership changed 2023-24 (unverified); revenue blank
+001bV000015aNznQAE,Reyes Beverage Group,,,,,,,,,,,,,,,,parked: excluded
+001bV000017Gd8vQAC,DKV Mobility,N,,,,,,L,,Germany,L,,Out of ICP,Out of ICP,L,,"Fuel card and payments services, no physical supply chain; revenue not found (not sourced)"
+001bV000015aOE2QAM,XPO Logistics,N,,,,,,L,,United States,L,,Logistics & 3PL,Asset-Based Carriers,L,,revenue not found (not sourced)
+001bV000015aNyOQAU,Harbor Freight Tools,N,,,,,,L,,United States,L,,Retail & Distribution,Hardlines & Home Improvement,L,,revenue not found (not sourced)
+001bV000017G5qdQAC,Vulcan Materials Company,N,,,,,,L,,United States,L,,Process Manufacturing,Cement & Building Materials,L,,revenue not found (not sourced)
+001bV000018xv99QAA,Goldwind,N,,,,,,L,,China,L,,Energy & Utilities,Renewables,L,,Xinjiang Goldwind (wind turbines); CRM country US is likely the US office; revenue not found (not sourced)
+001bV000018xv92QAA,Sanderson Farms,Y,Wayne-Sanderson Farms,L,,,,L,,United States,L,,Process Manufacturing,Food & Ingredients,L,,"Now Wayne-Sanderson Farms (Cargill/Continental Grain, unverified); revenue not applied"
+001bV000018xv8uQAA,Chevrolet,Y,General Motors,M,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,"Brand; revenue blank, group only"
+001bV000018xv8oQAA,E-Z-Go,Y,Textron,M,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,"Golf carts, brand; revenue blank"
+001bV000017G5r6QAC,YANMAR Europe,Y,Yanmar Holdings,M,,,,L,,Netherlands,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,"Regional unit; revenue blank, group only"
+001bV000017G5rHQAS,Drax Group Canada,Y,Drax Group plc,M,,,,L,,Canada,L,,Energy & Utilities,Renewables,L,,"Biomass; revenue blank, group only"
+001bV000015ZwERQA0,Winsupply,N,,,,,,L,,United States,L,,Retail & Distribution,Distributors,L,,revenue not found (not sourced)
+001bV000018yJ48QAE,MOM Brands,Y,Post Holdings,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,"Cereal maker, believed owned by Post Holdings (unverified); revenue blank"
+001bV000015ZwEdQAK,Saks Fifth Avenue,Y,Saks Global,M,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Revenue blank: banner of Saks Global
+001bV000017G5rZQAS,Teijin Automotive Technologies,Y,Teijin Limited,M,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Revenue blank: group only
+001bV000015ZwF0QAK,O-I,N,,,,,,L,,United States,L,,Process Manufacturing,Packaging & Paper,L,,revenue not found (not sourced)
+001bV000015ZwFDQA0,UNC Health,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Healthcare provider; revenue not found (not sourced)
+001bV000018yJ3GQAU,E.ON Energy,Y,E.ON SE,M,,,,L,,United Kingdom,L,,Energy & Utilities,Conventional Power & Utilities,L,,"Revenue blank: UK arm, not researched"
+001bV000015ZwFQQA0,Cytiva,Y,Danaher Corporation,M,,,,L,,United States,L,,Pharma & Life Sciences,Medical Devices & Supply,L,,Bioprocess tools; closest sub-industry; revenue blank (unit)
+001bV000017G5rxQAC,"Forest River, Inc.",Y,Berkshire Hathaway,M,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,RV maker; revenue not found (not sourced)
+001bV000015aNzPQAU,Hubbell Incorporated,N,,,,,,L,,United States,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,revenue not found (not sourced)
+001bV000015aFnUQAU,Tiffany & Co.,Y,LVMH,M,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Jewelry brand; revenue blank (unit)
+001bV000015aNzJQAU,Apache Corporation,Y,APA Corporation,M,,,,L,,United States,L,,Energy & Utilities,Oil & Gas,L,,Revenue blank: subsidiary of APA Corporation
+001bV000018xo1hQAA,Transgourmet Deutschland,Y,Transgourmet (Coop Group),M,,,,L,,Germany,L,,Retail & Distribution,Food Distribution,L,,Revenue blank: not researched
+001bV000015aO18QAE,Koch Foods,N,,,,,,L,,United States,L,,Process Manufacturing,Food & Ingredients,L,,revenue not found (not sourced)
+001bV000018yOx1QAE,Mecca Australia,N,,,,,,L,,Australia,L,,Consumer Products,Home & Personal Care & Beauty,L,,"Beauty retailer/brand owner, ambiguous classification; revenue not found (not sourced)"
+001bV000015aO69QAE,Cornerstone Building Brands,N,,,,,,L,,United States,L,,Process Manufacturing,Cement & Building Materials,L,,revenue not found (not sourced)
+001bV000015aNzqQAE,Airgas,Y,Air Liquide,M,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,Industrial gases distributor; revenue blank (unit)
+001bV000018xo17QAA,Journeys,Y,Genesco Inc.,M,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Revenue blank: banner of Genesco
+001bV000018xo12QAA,Lancome Paris,Y,L'Oreal,M,,,,L,,France,L,,Consumer Products,Home & Personal Care & Beauty,L,,"Brand; revenue blank, group only; billing US is US site"
+001bV000017GdD4QAK,bpostgroup,N,,,,,,L,,Belgium,L,,Logistics & 3PL,Parcel & Post,L,,revenue not found (not sourced)
+001bV000015aO0HQAU,Ashley Furniture Industries,N,,,,,,L,,United States,L,,Consumer Products,Home & Furnishings,L,,revenue not found (not sourced)
+001bV000017GdDJQA0,WWEX Group,N,,,,,,L,,United States,L,,Logistics & 3PL,Freight Forwarding & 3PL,L,,revenue not found (not sourced)

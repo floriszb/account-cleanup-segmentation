@@ -1,0 +1,86 @@
+Id,Name,is_unit,parent_name,parent_conf,parent_url,revenue_usd_bn,revenue_fy,revenue_conf,revenue_url,hq_country,country_conf,country_url,lyric_industry,lyric_sub_industry,industry_conf,industry_url,note
+001bV000015YHujQAG,Volkswagen,N,,,,363.7,FY2025,H,https://annualreport2025.volkswagen-group.com/additional-information/key-figures.html,Germany,M,https://www.volkswagen-group.com/en/annual-report-and-full-year-results-2025-20174,Discrete Manufacturing,Auto & Auto Suppliers,L,,"EUR 321.9bn FY2025 at ~1.13 USD/EUR; group (Volkswagen AG, Wolfsburg)"
+001bV000018yJ93QAE,The Home Depot Pro,Y,The Home Depot,L,,,,L,,United States,L,,Retail & Distribution,Distributors,L,,"Pro/MRO distribution unit (Interline/HD Supply); group revenue only, left blank; unverified, from general knowledge"
+001bV000015aKBiQAM,Comcast,N,,,,123.71,FY2025,H,https://www.businesswire.com/news/home/20260129833192/en/Comcast-Reports-4th-Quarter-2025-Results,United States,L,,Telecommunications,Wireline/Cable & Broadband,L,,USD 123.7bn FY2025 incl. Versant (spun Jan 2026); CRM pharma industry wrong
+001bV000018yJ8uQAE,Johnson & Johnson Schaffhausen,Y,Johnson & Johnson,L,,,,L,,Switzerland,L,,Pharma & Life Sciences,Pharmaceutical & Biotech,L,,"Cilag AG site; own revenue not found, group revenue not used; unverified, from general knowledge"
+001bV000015YHvMQAW,Alimentation Couche-Tard,N,,,,72.86,FY2025 (Apr 2025),M,https://stockanalysis.com/quote/otc/ANCTF/revenue,Canada,L,,Retail & Distribution,Grocery & Food Retail,L,,"USD 72.86bn per aggregator, not checked vs filing; convenience/fuel retail"
+001bV000018yJ8mQAE,United Technologies,N,,,,88.6,FY2025,H,https://www.rtx.com/news/news-center/2026/01/27/rtx-reports-2025-results-and-announces-2026-outlook,United States,L,,Discrete Manufacturing,Aerospace & Defense,L,,United Technologies is now RTX Corp; website pw.utc.com is Pratt & Whitney (USD 32.9bn FY2025). Revenue shown is RTX group
+001bV000018yJ8fQAE,Shaw's,Y,Albertsons Companies,M,https://en.wikipedia.org/wiki/Shaw%27s_and_Star_Market,,,L,,United States,M,https://en.wikipedia.org/wiki/Shaw%27s_and_Star_Market,Retail & Distribution,Grocery & Food Retail,L,,Banner of Albertsons (Wikipedia); own revenue not published
+001bV000015aKCEQA2,Sanofi Pasteur,Y,Sanofi,L,,8.97,FY2025,H,https://www.sec.gov/Archives/edgar/data/0001121404/000162828026008403/sny-20251231.htm,France,L,,Pharma & Life Sciences,Vaccines,L,,Sanofi vaccines sales EUR 7.936bn FY2025 at ~1.13; vaccines franchise = Sanofi Pasteur
+001bV000018yJ8XQAU,No Frills,Y,Loblaw Companies,L,,,,L,,Canada,L,,Retail & Distribution,Grocery & Food Retail,L,,Banner of Loblaw; banner revenue not published (Loblaw CAD 63.9bn FY2025 not used)
+001bV000018yJ8QQAU,Imperial,Y,Exxon Mobil Corporation,L,,33.6,FY2025,M,https://stockanalysis.com/stocks/imo/financials/,Canada,L,,Energy & Utilities,Oil & Gas,L,,CAD 47.08bn total revenues FY2025 at ~1.40 CAD/USD per aggregator; listed company majority-owned by ExxonMobil
+001bV000017FisiQAC,"LG Chem America, Inc.",Y,LG Chem,L,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,US subsidiary; own revenue not found (LG Chem KRW 45.9tn not used)
+001bV000015aKCgQAM,Intermountain Health,N,,,,18.5,FY2025,M,https://www.beckershospitalreview.com/finance/intermountain-raises-operating-margin-to-2-8-in-2025-5-notes/,United States,L,,Out of ICP,Out of ICP,L,,USD 18.5bn operating revenue per Becker's; hospital system
+001bV000015aNu1QAE,Komatsu,N,,,,27.55,FY2025 (Mar 2026),H,https://www.komatsu.jp/en/newsroom/2026/20260428_1,Japan,M,https://www.komatsu.jp/en/newsroom/2026/20260428_1,Discrete Manufacturing,Industrial & Heavy Equipment,L,,"JPY 4,132.8bn at ~150 JPY/USD; construction & mining equipment"
+001bV000018yJ7pQAE,JD Logistics (Jingdong Logistics),Y,JD.com,L,,30.2,FY2025,H,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0305/2026030500918.pdf,China,L,,Logistics & 3PL,Freight Forwarding & 3PL,L,,"RMB 217.1bn at ~7.18; HKEX-listed subsidiary of JD.com, own revenue published"
+001bV000017FiszQAC,FCL Components Europe B.V.,Y,Fujitsu,L,,,,L,,Netherlands,L,,High-tech & Electronics,Electronics Manufacturing,L,,"Likely Fujitsu Components Europe (relays, connectors); exact entity not confirmed; revenue not found (search budget exhausted)"
+001bV000018yJ7dQAE,Cox Enterprises,N,,,,23.5,FY2024,L,https://builtin.com/company/cox-enterprises/faq/stability-growth,United States,L,,Telecommunications,Wireline/Cable & Broadband,L,,"Secondary estimates range USD 20-23.5bn; diversified (Cox Communications, Cox Automotive, Cox Media)"
+001bV000015aNumQAE,Meijer,N,,,,22.0,unclear,L,https://www.wikiwand.com/en/articles/Meijer,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Forbes-based figures conflict (19.6 to 22.0bn); year unclear
+001bV000015aRBEQA2,Gordon Food Service,N,,,,23.0,FY2024,M,https://www.mdm.com/article/featured/featured-blog/heres-which-distributors-are-on-forbes-2025-top-private-companies-list/,United States,L,,Retail & Distribution,Food Distribution,L,,"Forbes 2025 private list via MDM, ~USD 23bn"
+001bV000018y8ztQAA,Alfresa Holdings,N,,,,20.7,FY2025 (Mar 2026),L,https://stockanalysis.com/quote/tyo/2784/financials/income-statement/,Japan,L,,Retail & Distribution,Distributors,L,,"JPY 3,104bn at ~150 per aggregator; pharma wholesaler"
+001bV000015aNvLQAU,Pilot Company,N,,,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Travel centers/fuel; revenue not found (search budget exhausted)
+001bV000017FitPQAS,MediaTek,N,,,,,,L,,Taiwan,L,,High-tech & Electronics,Semiconductors,L,,"Fabless chip maker, HQ Hsinchu; revenue not found (search budget exhausted)"
+001bV000018y8zZQAQ,Airtel,N,,,,,,L,,India,L,,Telecommunications,Wireless/Mobile Network,L,,Bharti Airtel; revenue not found (search budget exhausted)
+001bV000015aBwaQAE,Corteva Agriscience,N,,,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,Seeds and crop protection; revenue not found (search budget exhausted)
+001bV000018y8zKQAQ,Leidos,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Government IT/services; revenue not found (search budget exhausted)
+001bV000017FithQAC,SEAT S.A.,Y,Volkswagen Group,L,,,,L,,Spain,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Own revenue not found
+001bV000018y8z2QAA,Argos,Y,J Sainsbury plc,L,,,,L,,United Kingdom,L,,Retail & Distribution,Hardlines & Home Improvement,L,,General merchandise retailer owned by Sainsbury's; own revenue not found
+001bV000015aBxRQAU,Teva Pharmaceuticals - Netherlands,Y,Teva Pharmaceutical Industries,L,,,,L,,Netherlands,L,,Pharma & Life Sciences,Pharmaceutical & Biotech,L,,Country subsidiary; revenue not published
+001bV000015aG0pQAE,Essity,N,,,,,,L,,Sweden,L,,Consumer Products,Home & Personal Care & Beauty,L,,revenue not found (search budget exhausted)
+001bV000015aNvkQAE,Kellogg,N,,,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,"Now Kellanova, reportedly acquired by Mars (not verified); revenue not found (search budget exhausted)"
+001bV000018yJ5tQAE,Entergy New Orleans,Y,Entergy,L,,,,L,,United States,L,,Energy & Utilities,Conventional Power & Utilities,L,,Utility subsidiary; own revenue not found
+001bV000015aRBIQA2,Shopee,Y,Sea Limited,L,,,,L,,Singapore,L,,Retail & Distribution,E-commerce & Marketplace,L,,Own revenue not published separately
+001bV000015aRBJQA2,ofi Vietnam,Y,Olam Group,L,,,,L,,Vietnam,L,,Process Manufacturing,Food & Ingredients,L,,Country unit of ofi (Olam Food Ingredients)
+001bV000015aNwTQAU,RaceTrac,N,,,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Convenience/fuel retail; revenue not found (search budget exhausted)
+001bV000017Gd7wQAC,SPIE Nucléaire,Y,SPIE,L,,,,L,,France,L,,Out of ICP,Out of ICP,L,,Technical/nuclear services unit; group revenue not used; classification ambiguous
+001bV000015aNwoQAE,Red Bull NA,Y,Red Bull GmbH,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,Regional unit; group revenue not used
+001bV000015aNx3QAE,Standard Industries,N,,,,,,L,,United States,L,,Process Manufacturing,Cement & Building Materials,L,,Building materials (roofing); revenue not found (search budget exhausted)
+001bV000015aBhTQAU,the LEGO Group,N,,,,,,L,,Denmark,L,,Consumer Products,Home & Furnishings,L,,Toy maker; no exact category; revenue not found (search budget exhausted)
+001bV000015aBgKQAU,Cintas,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Uniform rental/facility services; classification ambiguous; revenue not found (search budget exhausted)
+001bV000015aBgNQAU,Intuitive,N,,,,,,L,,United States,L,,Pharma & Life Sciences,Medical Devices & Supply,L,,Intuitive Surgical; revenue not found (search budget exhausted)
+001bV000015aBgUQAU,DLA Piper,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,"Law firm; website is US arm; revenue 10.0 is a placeholder, not found"
+001bV000015aBggQAE,Chicago Athletic Association,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,"Hotel; revenue 10.0 implausible, not found"
+001bV000015aBgrQAE,Pottery Barn,Y,"Williams-Sonoma, Inc.",L,,,,L,,United States,L,,Retail & Distribution,Hardlines & Home Improvement,L,,Brand of Williams-Sonoma; brand revenue not published
+001bV000015aBh4QAE,Nash Finch,Y,SpartanNash,L,,,,L,,United States,L,,Retail & Distribution,Food Distribution,L,,Merged into SpartanNash 2013; revenue not found
+001bV000015aBhGQAU,Post Foods,Y,Post Holdings,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,Brand/segment of Post Holdings; own revenue not found
+001bV000015aRBMQA2,Bobbie,N,,,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,Infant formula company; website georgetown.edu looks wrong; revenue not found
+001bV000018yJ4gQAE,Integrated DNA Technologies,Y,Danaher,L,,,,L,,United States,L,,Pharma & Life Sciences,Pharmaceutical & Biotech,L,,Genomics reagents; revenue not found
+001bV000018yJ4qQAE,RRD,N,,,,,,L,,United States,L,,Process Manufacturing,Packaging & Paper,L,,Commercial printing/marketing services; classification ambiguous
+001bV000018yJ4WQAU,Tata Steel Europe,Y,Tata Steel,L,,,,L,,United Kingdom,L,,Process Manufacturing,Metals & Mining,L,,Own revenue not found
+001bV000015aNxOQAU,Air Liquide USA,Y,Air Liquide,L,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,Own revenue not found
+001bV000015aNxWQAU,Volvo Construction Equipment,Y,Volvo Group,L,,,,L,,Sweden,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Own revenue not found
+001bV000017Gd8dQAC,EV Battery Solutions by Cox Automotive,Y,Cox Automotive,L,,,,L,,United States,L,,Energy & Utilities,Renewables,L,,Battery reuse/second-life unit; classification ambiguous; revenue not found
+001bV000015aNxqQAE,TTI,Y,Berkshire Hathaway,L,,,,L,,United States,L,,Retail & Distribution,Distributors,L,,Electronic components distributor (TTI Inc.); own revenue not found
+001bV000015aNy0QAE,Ace Hardware Corporation,N,,,,,,L,,United States,L,,Retail & Distribution,Hardlines & Home Improvement,L,,Dealer-owned cooperative (wholesale plus stores); revenue not found
+001bV000018xv9WQAQ,Bausch Health,N,,,,,,L,,Canada,L,,Pharma & Life Sciences,Pharmaceutical & Biotech,L,,"HQ Laval, Quebec; revenue not found"
+001bV000015aNy6QAE,"McDermott International, Ltd",N,,,,,,L,,United States,L,,Energy & Utilities,Oil & Gas,L,,Offshore engineering/construction; revenue not found
+001bV000017G5qWQAS,Sumitomo Rubber USA,Y,Sumitomo Rubber Industries,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Tyre maker US unit; own revenue not found
+001bV000018xv9JQAQ,Soriana,N,,,,,,L,,Mexico,L,,Retail & Distribution,Grocery & Food Retail,L,,revenue not found (search budget exhausted)
+001bV000015aNycQAE,Hitachi Rail,Y,"Hitachi, Ltd.",L,,,,L,,United Kingdom,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Rolling stock/signalling; own revenue not found
+001bV000017G5qjQAC,"Demoulas Super Markets, Inc.",N,,,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Market Basket; revenue not found (search budget exhausted)
+001bV000015aO3qQAE,KeHE Distributors,N,,,,,,L,,United States,L,,Retail & Distribution,Food Distribution,L,,Natural/specialty food distributor; revenue not found (search budget exhausted)
+001bV000017G5qyQAC,AMETEK Inc.,N,,,,,,L,,United States,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,"HQ Berwyn, PA; CRM country Italy looks wrong; revenue not found (search budget exhausted)"
+001bV000017G5r3QAC,Linamar Innovation Hub (iHub),Y,Linamar Corporation,L,,,,L,,Canada,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Innovation unit; group revenue not used
+001bV000018xv8dQAA,Lufthansa Technik,Y,Lufthansa Group,L,,,,L,,Germany,L,,Discrete Manufacturing,Aerospace & Defense,L,,Aircraft MRO unit; own revenue not found
+001bV000015ZwENQA0,"The TJX Companies, Inc.",N,,,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Website is TJX Canada but name is group; revenue not found (search budget exhausted)
+001bV000017G5rNQAS,Sun Chemical,Y,DIC Corporation,L,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,Inks/pigments; own revenue not found
+001bV000015ZwEWQA0,Burns & McDonnell,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Engineering/design firm; revenue not found (search budget exhausted)
+001bV000018yJ3uQAE,Shiseido Japan,Y,"Shiseido Co., Ltd.",L,,,,L,,Japan,L,,Consumer Products,Home & Personal Care & Beauty,L,,Own revenue not found
+001bV000015ZwF2QAK,New Balance,N,,,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Footwear brand owner; category ambiguous; revenue not found (search budget exhausted)
+001bV000017G5rlQAC,Babcock France,Y,Babcock International Group,L,,,,L,,France,L,,Discrete Manufacturing,Aerospace & Defense,L,,Own revenue not found
+001bV000017G5rqQAC,HELM AG,N,,,,,,L,,Germany,L,,Retail & Distribution,Distributors,L,,Chemical trading/distribution; revenue not found (search budget exhausted)
+001bV000017G5rtQAC,Darling Ingredients,N,,,,,,L,,United States,L,,Process Manufacturing,Food & Ingredients,L,,revenue not found (search budget exhausted)
+001bV000015aFo6QAE,Wonderful Company,N,,,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,revenue not found (search budget exhausted)
+001bV000017G5s0QAC,UNIVEG,Y,Greenyard,L,,,,L,,Belgium,L,,Retail & Distribution,Food Distribution,L,,Fresh produce unit of Greenyard; own revenue not found
+001bV000018yJ2iQAE,Zodiac Aerospace,Y,Safran,L,,,,L,,France,L,,Discrete Manufacturing,Aerospace & Defense,L,,Acquired by Safran 2018; revenue not found
+001bV000017GdCIQA0,Hunter Douglas Architectural DACH,Y,Hunter Douglas,L,,,,L,,Germany,L,,Process Manufacturing,Cement & Building Materials,L,,Architectural products unit; revenue not found
+001bV000017GdCOQA0,Old Dominion Freight Line,N,,,,,,L,,United States,L,,Logistics & 3PL,Asset-Based Carriers,L,,revenue not found (search budget exhausted)
+001bV000015aNzxQAE,Symrise AG,N,,,,,,L,,Germany,L,,Process Manufacturing,Food & Ingredients,L,,Flavors/fragrances; revenue not found (search budget exhausted)
+001bV000018yOwwQAE,Hershey Business Systems,Y,The Hershey Company,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,Internal/business-systems entity of Hershey; revenue not found
+001bV000015aNzaQAE,Hunter Douglas Europe,Y,Hunter Douglas,L,,,,L,,Netherlands,L,,Consumer Products,Home & Furnishings,L,,"Window coverings; regional unit, revenue not found"
+001bV000017GdCgQAK,Premium Brands Holdings Corporation,N,,,,,,L,,Canada,L,,Consumer Products,Food & Beverages,L,,revenue not found (search budget exhausted)
+001bV000017GdClQAK,Joyson Safety Systems,Y,Joyson Electronics,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,"HQ Auburn Hills, MI; revenue not found"
+001bV000018yOwsQAE,Castel Afrique,Y,Castel Group,L,,,,L,,France,L,,Consumer Products,Food & Beverages,L,,Beverages Africa unit; HQ country uncertain; revenue not found
+001bV000017GdD1QAK,Weatherford,N,,,,,,L,,United States,L,,Energy & Utilities,Oil & Gas,L,,"Irish-incorporated, HQ Houston; revenue not found (search budget exhausted)"
+001bV000018xo0tQAA,Eberspaecher Vecture,Y,Eberspächer Group,L,,,,L,,Canada,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Own revenue not found
+001bV000017GdDEQA0,Leprino,N,,,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,Cheese maker; revenue not found (search budget exhausted)

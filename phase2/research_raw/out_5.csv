@@ -1,0 +1,86 @@
+Id,Name,is_unit,parent_name,parent_conf,parent_url,revenue_usd_bn,revenue_fy,revenue_conf,revenue_url,hq_country,country_conf,country_url,lyric_industry,lyric_sub_industry,industry_conf,industry_url,note
+001bV000015YHulQAG,Costco Wholesale,,,,,275.24,FY2025 (Aug 2025),H,https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Operating-Results/default.aspx,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Total revenue incl membership fees USD 275.2bn (net sales 269.9bn); country/industry inferred
+001bV000015aKBYQA2,Kroger,,,,,147.6,FY2025 (Jan 2026),H,https://ir.kroger.com/news/news-details/2026/Kroger-Reports-Fourth-Quarter-and-Full-Year-2025-Results-andAnnounces-Guidance-for-2026/default.aspx,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Total sales USD 147.6bn; country/industry inferred
+001bV000015aKBmQAM,Carrefour France,Y,Carrefour,L,,,,L,,France,L,,Retail & Distribution,Grocery & Food Retail,L,,"Revenue blank: only group revenue (EUR 82.1bn net sales 2025) found, France alone not published in results; parent inferred; revenue blank"
+001bV000018yJ8tQAE,Retail Business Services,Y,Ahold Delhaize USA,M,https://www.supermarketnews.com/executive-moves/wheeler-to-lead-ahold-delhaize-s-shared-services-group,,,L,,United States,M,https://www.supermarketnews.com/executive-moves/wheeler-to-lead-ahold-delhaize-s-shared-services-group,Retail & Distribution,Grocery & Food Retail,L,,Shared-services company of Ahold Delhaize USA (HQ Salisbury NC); no own revenue published; industry is a weak fit (shared services for grocery banners); revenue blank
+001bV000015aKByQAM,Lidl,Y,Schwarz Group,M,https://gruppe.schwarz/en/press/archive/2025/the-companies-of-schwarz-group-report-positive-growth-in-the-2024-fiscal-year-and-increase-their-investments,142.9,FY2024,M,https://www.meininger.de/handel/lebensmitteleinzelhandel-leh/schwarz-gruppe-im-plus,Germany,L,,Retail & Distribution,Grocery & Food Retail,L,,Lidl store sales EUR 132.1bn FY2024 at 1.082; FY2025 reportedly ~EUR 140bn not verified; website lidl.com/US billing may mean Lidl US (revenue not published) - record treated as Lidl group
+001bV000015aKC4QAM,Christian Dior,Y,LVMH,L,,,,L,,France,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Dior revenue not separately published by LVMH (Fashion & Leather Goods segment EUR 37.8bn 2025); revenue blank. Billing country BR looks wrong; revenue blank
+001bV000017FisPQAS,Dacia,Y,Renault Group,L,,,,L,,Romania,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Dacia brand revenue not published separately (Renault Group EUR 57.9bn 2025); revenue blank; revenue blank
+001bV000017FisUQAS,DENSO Europe,Y,DENSO Corporation,L,,,,L,,Netherlands,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,"DENSO Europe B.V., Weesp; standalone revenue not found (an unconfirmed EUR 323m seen on aftermarket site)"
+001bV000015aKCSQA2,Vodafone Group,,,,,46.5,FY2026 (Mar 2026),H,https://vodafone.com/news/newsroom/corporate-and-financial/vodafone-group-announces-fy26-preliminary-results,United Kingdom,L,,Telecommunications,Wireless/Mobile Network,L,,EUR 40.5bn FY2026 converted at ~1.15 USD/EUR (approx avg); industry/country inferred
+001bV000017FisfQAC,Safran Engineering Services,Y,Safran,L,,,,L,,France,L,,Discrete Manufacturing,Aerospace & Defense,L,,Unit revenue not found; Safran group EUR 31.3bn 2025 not applied
+001bV000015aBwnQAE,EssilorLuxottica,,,,,32.2,FY2025,H,https://www.essilorluxottica.com/en/newsroom/press-releases/q4-full-year-2025-results,France,L,,Pharma & Life Sciences,Medical Devices & Supply,L,,EUR 28.491bn at ~1.13; industry is judgement (ophthalmic lenses plus eyewear brands)
+001bV000018yJ89QAE,Speedway,Y,"7-Eleven, Inc.",L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Convenience/fuel retail; revenue not found; no search budget left
+001bV000018yJ7zQAE,Priceline,Y,Booking Holdings,L,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Online travel agency; unit revenue not found
+001bV000015aNuDQAU,Panasonic,Y,Panasonic Holdings Corporation,L,,,,L,,United States,L,,Consumer Products,Consumer Electronics,L,,us.panasonic.com = US arm; unit revenue not found
+001bV000015aNv1QAE,BNSF Railway,Y,Berkshire Hathaway,L,,23.3,FY2025,M,https://www.railwayage.com/freight/class-i/for-bnsf-2025-revenue-volume-flat/,United States,L,,Logistics & 3PL,Asset-Based Carriers,L,,Revenue ~USD 23.3bn per trade press (another source 23.5bn); 10-K not checked
+001bV000017FitAQAS,Würth Italia,Y,Würth Group,L,,,,L,,Italy,L,,Retail & Distribution,Distributors,L,,revenue not found; no search budget left
+001bV000018y8zzQAA,Lufthansa,,,,,44.7,FY2025,H,https://report.lufthansagroup.com/2025/annual-report/en/company/key-figures-lufthansa-group/,Germany,L,,Logistics & 3PL,Asset-Based Carriers,L,,"EUR 39.6bn at ~1.13. Mostly passenger airline plus Lufthansa Cargo; sub-industry kept from CRM, judgement"
+001bV000015aNv5QAE,ABC Supply Co. Inc.,,,,,20.2,FY2025,M,https://www.mdm.com/top_distributors/abc-supply-co/,United States,L,,Retail & Distribution,Distributors,L,,"Private; trade-press (MDM) figure, single source"
+001bV000015aNuhQAE,Hitachi Energy,Y,"Hitachi, Ltd.",L,,,,L,,Switzerland,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,revenue not found; no search budget left (CRM 20.0 is a round bulk value)
+001bV000015aNvOQAU,CareFusion,Y,Becton Dickinson,L,,,,L,,United States,L,,Pharma & Life Sciences,Medical Devices & Supply,L,,revenue not found; no search budget left
+001bV000015aBw5QAE,"HGST,",Y,Western Digital,L,,,,L,,United States,L,,High-tech & Electronics,Electronics Manufacturing,L,,HGST brand (storage); revenue not found; no search budget left
+001bV000018y8zXQAQ,Airtel India,Y,Bharti Airtel,L,,,,L,,India,L,,Telecommunications,Wireless/Mobile Network,L,,Group revenue not applied; revenue not found; no search budget left
+001bV000017FitYQAS,Nidec Mobility America Corporation,Y,Nidec Corporation,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,revenue not found; no search budget left
+001bV000015aBwzQAE,U.S. Steel,Y,Nippon Steel Corporation,L,,,,L,,United States,L,,Process Manufacturing,Metals & Mining,L,,"Believed acquired by Nippon Steel in 2025 (from memory, unverified); revenue not found; no search budget left"
+001bV000015aNvhQAE,Corning Incorporated,,,,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,Specialty glass/optical; industry judgement; revenue not found; no search budget left
+001bV000017FitmQAC,"Impact Biomedicines, Inc.",,,,,,,L,,United States,L,,Pharma & Life Sciences,Pharmaceutical & Biotech,L,,Parent unverified (website celgene.com); revenue not found; no search budget left
+001bV000018y8yrQAA,Mitsubishi Shokuhin,Y,Mitsubishi Corporation,L,,,,L,,Japan,L,,Retail & Distribution,Food Distribution,L,,revenue not found; no search budget left
+001bV000018y8yjQAA,Penske Truck Leasing,,,,,,,L,,United States,L,,Logistics & 3PL,Asset-Based Carriers,L,,Truck leasing/logistics; revenue not found; no search budget left
+001bV000017Gd7WQAS,ZEISS Medical Technology,Y,Carl Zeiss AG,L,,,,L,,Germany,L,,Pharma & Life Sciences,Medical Devices & Supply,L,,revenue not found; no search budget left
+001bV000018yJ5pQAE,Stop & Shop,Y,Ahold Delhaize USA,L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,revenue not found; no search budget left
+001bV000017Gd7hQAC,Clayton Supply,Y,Clayton Homes,L,,,,L,,United States,L,,,,L,,"Unclear entity (website claytonhomes.com, manufactured housing); industry not determined; revenue not found; no search budget left"
+001bV000017Gd7oQAC,"Marmon Holdings, Inc.",Y,Berkshire Hathaway,L,,,,L,,United States,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,revenue not found; no search budget left
+001bV000015aNwXQAU,DSM,,,,,,,L,,Switzerland,L,,Process Manufacturing,Food & Ingredients,L,,"DSM now DSM-Firmenich (HQ Kaiseraugst CH, operational Maastricht NL) - unverified; revenue not found; no search budget left"
+001bV000015aNwdQAE,Dr Pepper Snapple Group,Y,Keurig Dr Pepper,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,revenue not found; no search budget left
+001bV000017Gd80QAC,"Praxair, Inc - a Linde Company",Y,Linde plc,L,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,revenue not found; no search budget left
+001bV000015aNx7QAE,Luxottica,Y,EssilorLuxottica,L,,,,L,,Italy,L,,Pharma & Life Sciences,Medical Devices & Supply,L,,revenue not found; no search budget left
+001bV000018yJ5EQAU,Sumitomo Electric Bordnetze,Y,Sumitomo Electric Industries,L,,,,L,,Germany,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,revenue not found; no search budget left
+001bV000015aBgIQAU,The Campbell's Company,,,,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,revenue not found; no search budget left
+001bV000015aBgbQAE,Trimble,,,,,,,L,,United States,L,,High-tech & Electronics,Technology & IT,L,,revenue not found; no search budget left
+001bV000015aBgWQAU,Arizona State University,,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,revenue not found; no search budget left
+001bV000015aBgjQAE,AlphaGraphics,,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Printing franchisor; revenue not found; no search budget left
+001bV000015aBgtQAE,Aramark,,,,,,,L,,United States,L,,Retail & Distribution,Restaurants/QSR,L,,Food service; revenue not found; no search budget left
+001bV000015aBh7QAE,HCA Healthcare,,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,revenue not found; no search budget left
+001bV000015aBhIQAU,Pattison Food Group,Y,Jim Pattison Group,L,,,,L,,Canada,L,,Retail & Distribution,Grocery & Food Retail,L,,revenue not found; no search budget left
+001bV000018yJ4XQAU,Ahold Nederland,Y,Ahold Delhaize,L,,,,L,,Netherlands,L,,Retail & Distribution,Grocery & Food Retail,L,,revenue not found; no search budget left
+001bV000018yJ4iQAE,Marmot,,,,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Parent unverified; revenue not found; no search budget left
+001bV000018yJ4sQAE,Terremark Worldwide,Y,Verizon,L,,,,L,,United States,L,,High-tech & Electronics,Data Center & AI Infrastructure,L,,revenue not found; no search budget left
+001bV000017Gd8HQAS,The Roof Center,Y,Beacon (QXO),L,,,,L,,United States,L,,Retail & Distribution,Distributors,L,,revenue not found; no search budget left
+001bV000018yJ4KQAU,Honda Trading,Y,Honda Motor Co.,L,,,,L,,Japan,L,,Retail & Distribution,Distributors,L,,Trading company; revenue not found; no search budget left
+001bV000018xv9xQAA,JetBlue,,,,,,,L,,United States,L,,Logistics & 3PL,Asset-Based Carriers,L,,Airline; revenue not found; no search budget left
+001bV000017Gd8eQAC,Arconic,,,,,,,L,,United States,L,,Process Manufacturing,Metals & Mining,L,,Aluminum products; revenue not found; no search budget left
+001bV000018xv9mQAA,Canon U.S.A.,Y,Canon Inc.,L,,,,L,,United States,L,,High-tech & Electronics,Electronics Manufacturing,L,,revenue not found; no search budget left
+001bV000015aNy2QAE,Breakthru Beverage Group,,,,,,,L,,United States,L,,Retail & Distribution,Distributors,L,,revenue not found; no search budget left
+001bV000018xv9UQAQ,Tim Hortons México,Y,Restaurant Brands International,L,,,,L,,Mexico,L,,Retail & Distribution,Restaurants/QSR,L,,revenue not found; no search budget left
+001bV000015aNyXQAU,OSI Group,,,,,,,L,,United States,L,,Process Manufacturing,Food & Ingredients,L,,revenue not found; no search budget left
+001bV000018xv9LQAQ,Kintetsu World Express,Y,Kintetsu Group Holdings,L,,,,L,,Japan,L,,Logistics & 3PL,Freight Forwarding & 3PL,L,,revenue not found; no search budget left
+001bV000018xv9HQAQ,Lagardère Travel Retail,Y,Lagardère,L,,,,L,,France,L,,Retail & Distribution,Restaurants/QSR,L,,"Travel retail; sub-industry kept from CRM, weak fit; revenue not found; no search budget left"
+001bV000015aNydQAE,Texas Health Resources,,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,revenue not found; no search budget left
+001bV000018xv96QAA,Fuji Electric Global,,,,,,,L,,Japan,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,revenue not found; no search budget left
+001bV00001DhSfQQAV,Louis Dreyfus Company Brasil,Y,Louis Dreyfus Company,L,,,,L,,Brazil,L,,Process Manufacturing,Food & Ingredients,L,,revenue not found; no search budget left
+001bV000015aFo5QAE,Solenis,,,,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,revenue not found; no search budget left
+001bV000017G5r4QAC,Scoular,,,,,,,L,,United States,L,,Process Manufacturing,Food & Ingredients,L,,Agricultural merchandiser; revenue not found; no search budget left
+001bV000018xv8cQAA,Reliance Digital,Y,Reliance Retail,L,,,,L,,India,L,,Retail & Distribution,Hardlines & Home Improvement,L,,Electronics retail; revenue not found; no search budget left
+001bV000015ZwE1QAK,Nestlé Health Science,Y,Nestlé,L,,,,L,,Switzerland,L,,Consumer Products,Consumer Health,L,,revenue not found; no search budget left
+001bV000018yJ49QAE,Empresas Polar,,,,,,,L,,Venezuela,L,,Consumer Products,Food & Beverages,L,,revenue not found; no search budget left
+001bV000018yJ42QAE,Oliver Peoples,Y,EssilorLuxottica,L,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Eyewear brand; revenue not found; no search budget left
+001bV000015ZwEhQAK,"Amkor Technology, Inc.",,,,,,,L,,United States,L,,High-tech & Electronics,Semiconductors,L,,revenue not found; no search budget left
+001bV000015aO5YQAU,Momentive,,,,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,Assumed Momentive Performance Materials (silicones); revenue not found; no search budget left
+001bV000015ZwF9QAK,Leroy Merlin,Y,Adeo,L,,,,L,,France,L,,Retail & Distribution,Hardlines & Home Improvement,L,,revenue not found; no search budget left
+001bV000018yJ3QQAU,The UPS Store,Y,UPS,L,,,,L,,United States,L,,Logistics & 3PL,Parcel & Post,L,,Franchise network; revenue not found; no search budget left
+001bV000015ZwFNQA0,Windstream Intellectual Property Services,Y,Windstream (Uniti),L,,,,L,,United States,L,,Telecommunications,Wireline/Cable & Broadband,L,,revenue not found; no search budget left
+001bV000015aNyrQAE,NWC (National Water Company),,,,,,,L,,Saudi Arabia,L,,Energy & Utilities,Conventional Power & Utilities,L,,Water utility; revenue not found; no search budget left
+001bV000017GdC9QAK,Luminant,Y,Vistra,L,,,,L,,United States,L,,Energy & Utilities,Conventional Power & Utilities,L,,revenue not found; no search budget left
+001bV000018yJ2fQAE,NTN,,,,,,,L,,Japan,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,NTN Corporation (bearings); revenue not found; no search budget left
+001bV000018xo1vQAA,GoTo Foods,,,,,,,L,,United States,L,,Retail & Distribution,Restaurants/QSR,L,,revenue not found; no search budget left
+001bV000017GdCQQA0,Miele,,,,,,,L,,Germany,L,,Consumer Products,Home & Furnishings,L,,Household appliances; revenue not found; no search budget left
+001bV000015aNzRQAU,SharkNinja,,,,,,,L,,United States,L,,Consumer Products,Home & Furnishings,L,,Small home appliances; revenue not found; no search budget left
+001bV000018yOwyQAE,IKEA - Al Homaizi Limited,,,,,,,L,,Kuwait,L,,Retail & Distribution,Hardlines & Home Improvement,L,,IKEA franchisee; parent not verified; revenue not found; no search budget left
+001bV000015aNzcQAE,Robert Bosch,Y,Robert Bosch GmbH,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Bosch US arm; revenue not found; no search budget left
+001bV000018xo1DQAQ,Manheim,Y,Cox Automotive,L,,,,L,,United States,L,,Retail & Distribution,E-commerce & Marketplace,L,,Auto auctions; revenue not found; no search budget left
+001bV000017GdCnQAK,Crown Equipment Latinoamérica,Y,Crown Equipment Corporation,L,,,,L,,,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,HQ country of Latin America entity not found; revenue not found; no search budget left
+001bV000017GdCxQAK,Yazaki North America,Y,Yazaki Corporation,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,revenue not found; no search budget left
+001bV000015aNz9QAE,Nouryon,,,,,,,L,,Netherlands,L,,Process Manufacturing,Chemicals & Materials,L,,revenue not found; no search budget left
+001bV000015aO0EQAU,Cabela's,Y,Bass Pro Shops,L,,,,L,,United States,L,,Retail & Distribution,Hardlines & Home Improvement,L,,revenue not found; no search budget left
+001bV000017GdDGQA0,"Colonial Group, Inc.",,,,,,,L,,United States,L,,Energy & Utilities,Oil & Gas,L,,Fuel pipeline/terminals; revenue not found; no search budget left

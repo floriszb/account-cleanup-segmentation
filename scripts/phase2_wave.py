@@ -115,10 +115,17 @@ for r in rows:
         if not rev or abs(new - rev) / rev > 0.10:
             n_rev = new
             fy = r.get("revenue_fy") or ""
+            ra = act(rc)
+            fx = bool(re.search(r"\b(EUR|GBP|JPY|INR|SGD|RMB|CNY|CAD|SEK|ZAR|KRW|CHF|AUD|DKK|NOK|BRL|MXN|HKD|TWD)\b", note))
+            near = any(abs(new - b) / b < 0.15 for b in (1e9, 5e9, 1e10))
+            extra = ""
+            if fx and near and ra == "Apply":
+                ra, extra = "Review", " [converted at an approximate rate and within 15% of a tier line: check the rate]"
+                C["revenue_fx_near_boundary"] += 1
             props.append(("AnnualRevenue", f"{rev:.0f}" if rev else "", str(new), r.get("revenue_url"), rc,
-                          act(rc), f"FY {fy}; tier {tier(rev)} -> {tier(new)}. {note}".strip()))
+                          ra, f"FY {fy}; tier {tier(rev)} -> {tier(new)}. {note}".strip() + extra))
             props.append(("Revenue_Data_Source__c", a.get("Revenue_Data_Source__c") or "",
-                          "Estimate" if rc == "Low" else "Reported", r.get("revenue_url"), rc, act(rc),
+                          "Estimate" if rc == "Low" else "Reported", r.get("revenue_url"), rc, ra,
                           "goes with the revenue change"))
             C["revenue_change"] += 1
             if tier(new) != tier(rev):

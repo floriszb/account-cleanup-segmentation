@@ -1,0 +1,86 @@
+Id,Name,Website,BillingCountry,Revenue_USD_bn,Lyric_Industry,Lyric_Sub_Industry,Parent,Why_checked,Desk_screen_hint
+001bV000015YHulQAG,Costco Wholesale,costco.com,US,293.59,Retail & Distribution,Distributors,,industry?,screen industry: Retail & Distribution / Grocery & Food Retail
+001bV000015aKBYQA2,Kroger,kroger.com,US,148.65,Retail & Distribution,Grocery & Food Retail,,shared bulk revenue,
+001bV000015aKBmQAM,Carrefour France,carrefour.fr,FR,107.61,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?",screen parent: Carrefour
+001bV000018yJ8tQAE,Retail Business Services,retailbusinessservices.com,United States,92.72,Retail & Distribution,Grocery & Food Retail,,"unit?, group revenue?",screen parent: Ahold Delhaize
+001bV000015aKByQAM,Lidl,lidl.com,US,71.99,Retail & Distribution,Hardlines & Home Improvement,Schwarz Group,"industry?, group revenue?",screen industry: Retail & Distribution / Grocery & Food Retail
+001bV000015aKC4QAM,Christian Dior,christiandior.com,BR,61.68,Retail & Distribution,"Fashion, Apparel & Footwear",,"country?, unit?, group revenue?",screen country: France; screen parent: LVMH
+001bV000017FisPQAS,Dacia,renault.com,Romania,55.38,Discrete Manufacturing,Auto & Auto Suppliers,,"unit?, group revenue?",screen parent: Renault Group
+001bV000017FisUQAS,DENSO Europe,denso.com,Netherlands,48.23,Discrete Manufacturing,Auto & Auto Suppliers,,"unit?, group revenue?",screen parent: DENSO
+001bV000015aKCSQA2,Vodafone Group,vodafone.com,GB,42.10,Discrete Manufacturing,Auto & Auto Suppliers,,industry?,screen industry: Telecommunications / Wireless/Mobile Network
+001bV000017FisfQAC,Safran Engineering Services,safran-group.com,France,35.22,Discrete Manufacturing,Aerospace & Defense,,"unit?, group revenue?",screen parent: Safran
+001bV000015aBwnQAE,EssilorLuxottica,essilorluxottica.com,FR,32.03,Discrete Manufacturing,Industrial & Heavy Equipment,,industry?,screen industry: Pharma & Life Sciences / Medical Devices & Supply
+001bV000018yJ89QAE,Speedway,speedway.com,United States,28.89,Retail & Distribution,Grocery & Food Retail,,unit?,screen parent: 7-Eleven
+001bV000018yJ7zQAE,Priceline,bookingholdings.com,United States,26.92,Retail & Distribution,E-commerce & Marketplace,,"unit?, group revenue?",screen parent: Booking Holdings
+001bV000015aNuDQAU,Panasonic,us.panasonic.com,JP,24.90,Consumer Products,Consumer Electronics,,"country?, unit?",screen country: United States; screen parent: Panasonic
+001bV000015aNv1QAE,BNSF Railway,bnsf.com,US,23.42,Logistics & 3PL,Parcel & Post,,"industry?, unit?",screen industry: Logistics & 3PL / Asset-Based Carriers; screen parent: Berkshire Hathaway
+001bV000017FitAQAS,Würth Italia,wuerth.it,Italy,22.59,Retail & Distribution,Distributors,,"unit?, group revenue?",screen parent: Wurth Group
+001bV000018y8zzQAA,Lufthansa,lufthansa.com,Germany,21.42,Logistics & 3PL,Asset-Based Carriers,,industry?,screen industry: Out of ICP / Out of ICP
+001bV000015aNv5QAE,ABC Supply Co. Inc.,abcsupply.com,US,20.70,Retail & Distribution,Distributors,,shared bulk revenue,
+001bV000015aNuhQAE,Hitachi Energy,hitachienergy.com,CH,20.00,Energy & Utilities,Conventional Power & Utilities,,"industry?, unit?, shared bulk revenue, round revenue",screen industry: Discrete Manufacturing / Industrial & Heavy Equipment; screen parent: Hitachi
+001bV000015aNvOQAU,CareFusion,carefusion.com,US,19.46,Pharma & Life Sciences,Medical Devices & Supply,,"unit?, group revenue?",screen parent: Becton Dickinson
+001bV000015aBw5QAE,"HGST,",hgst.com,US,18.79,High-tech & Electronics,Technology & IT,,"unit?, group revenue?",screen parent: Western Digital
+001bV000018y8zXQAQ,Airtel India,airtel.in,India,18.00,Telecommunications,Wireless/Mobile Network,,"unit?, group revenue?",screen parent: Bharti Airtel
+001bV000017FitYQAS,Nidec Mobility America Corporation,nidec.com,United States,17.33,Consumer Products,Consumer Electronics,,"industry?, unit?, group revenue?",screen industry: Discrete Manufacturing / Auto & Auto Suppliers; screen parent: Nidec Corporation
+001bV000015aBwzQAE,U.S. Steel,ussteel.com,US,16.51,Discrete Manufacturing,Industrial & Heavy Equipment,,industry?,screen industry: Process Manufacturing / Metals & Mining
+001bV000015aNvhQAE,Corning Incorporated,corning.com,US,15.63,Pharma & Life Sciences,Pharmaceutical & Biotech,,industry?,screen industry: Process Manufacturing / Chemicals & Materials
+001bV000017FitmQAC,"Impact Biomedicines, Inc.",celgene.com,United States,15.28,Pharma & Life Sciences,Pharmaceutical & Biotech,,"unit?, group revenue?",screen parent: Bristol Myers Squibb
+001bV000018y8yrQAA,Mitsubishi Shokuhin,mitsubishi-shokuhin.com,Japan,14.48,Retail & Distribution,Food Distribution,,unit?,screen parent: Mitsubishi Corporation
+001bV000018y8yjQAA,Penske Truck Leasing,pensketruckleasing.com,United States,13.80,Logistics & 3PL,Asset-Based Carriers,,shared bulk revenue,
+001bV000017Gd7WQAS,ZEISS Medical Technology,zeiss.com,Germany,13.37,Pharma & Life Sciences,Medical Devices & Supply,,"unit?, group revenue?",screen parent: Carl Zeiss AG
+001bV000018yJ5pQAE,Stop & Shop,stopandshop.com,United States,12.76,Retail & Distribution,Grocery & Food Retail,,unit?,screen parent: Ahold Delhaize
+001bV000017Gd7hQAC,Clayton Supply,claytonhomes.com,United States,12.40,Logistics & 3PL,Freight Forwarding & 3PL,,"industry?, unit?, shared bulk revenue",screen industry: Out of ICP / Out of ICP; screen parent: Berkshire Hathaway
+001bV000017Gd7oQAC,"Marmon Holdings, Inc.",marmon.com,United States,12.20,Discrete Manufacturing,Industrial & Heavy Equipment,,unit?,screen parent: Berkshire Hathaway
+001bV000015aNwXQAU,DSM,dsm.com,NL,11.92,Pharma & Life Sciences,Pharmaceutical & Biotech,,industry?,screen industry: Process Manufacturing / Food & Ingredients
+001bV000015aNwdQAE,Dr Pepper Snapple Group,drpeppersnapplegroup.com,US,11.62,Consumer Products,Food & Beverages,,unit?,screen parent: Keurig Dr Pepper
+001bV000017Gd80QAC,"Praxair, Inc - a Linde Company",lindeus.com,United States,11.23,Process Manufacturing,Chemicals & Materials,,unit?,screen parent: Linde
+001bV000015aNx7QAE,Luxottica,luxottica.com,IT,11.00,Retail & Distribution,"Fashion, Apparel & Footwear",,"unit?, shared bulk revenue, round revenue",screen parent: EssilorLuxottica
+001bV000018yJ5EQAU,Sumitomo Electric Bordnetze,sebn.com,Germany,10.59,Discrete Manufacturing,Auto & Auto Suppliers,,unit?,screen parent: Sumitomo Electric Industries
+001bV000015aBgIQAU,The Campbell's Company,campbells.com,US,10.30,Consumer Products,Food & Beverages,,shared bulk revenue,
+001bV000015aBgbQAE,Trimble,trimble.com,US,10.03,Logistics & 3PL,Asset-Based Carriers,,industry?,screen industry: High-tech & Electronics / Technology & IT
+001bV000015aBgWQAU,Arizona State University,asu.edu,US,10.00,Out of ICP,Out of ICP,,"shared bulk revenue, round revenue",
+001bV000015aBgjQAE,AlphaGraphics,alphagraphics.com,US,10.00,Out of ICP,Out of ICP,,"shared bulk revenue, round revenue",
+001bV000015aBgtQAE,Aramark,aramark.com,US,10.00,Retail & Distribution,Restaurants/QSR,,"shared bulk revenue, round revenue",
+001bV000015aBh7QAE,HCA Healthcare,hcahealthcare.com,US,10.00,Out of ICP,Out of ICP,,"shared bulk revenue, round revenue",
+001bV000015aBhIQAU,Pattison Food Group,pattisonfoodgroup.com,CA,10.00,Retail & Distribution,Hardlines & Home Improvement,,"industry?, unit?, shared bulk revenue, round revenue",screen industry: Retail & Distribution / Grocery & Food Retail; screen parent: Jim Pattison Group
+001bV000018yJ4XQAU,Ahold Nederland,ahold.com,Netherlands,10.00,Retail & Distribution,Grocery & Food Retail,,"unit?, shared bulk revenue, round revenue",screen parent: Ahold Delhaize
+001bV000018yJ4iQAE,Marmot,marmot.com,United States,10.00,Retail & Distribution,"Fashion, Apparel & Footwear",,"shared bulk revenue, round revenue",
+001bV000018yJ4sQAE,Terremark Worldwide,terremark.com,United States,10.00,High-tech & Electronics,Data Center & AI Infrastructure,,"unit?, shared bulk revenue, round revenue",screen parent: Verizon
+001bV000017Gd8HQAS,The Roof Center,becn.com,United States,9.76,Retail & Distribution,Distributors,,unit?,screen parent: Beacon (QXO)
+001bV000018yJ4KQAU,Honda Trading,hondatrading.com,Japan,9.39,Discrete Manufacturing,Auto & Auto Suppliers,,unit?,screen parent: Honda Motor Co.
+001bV000018xv9xQAA,JetBlue,jetblue.com,United States,9.21,Logistics & 3PL,Asset-Based Carriers,,industry?,screen industry: Out of ICP / Out of ICP
+001bV000017Gd8eQAC,Arconic,arconic.com,United States,8.96,Discrete Manufacturing,Industrial & Heavy Equipment,,industry?,screen industry: Process Manufacturing / Metals & Mining
+001bV000018xv9mQAA,Canon U.S.A.,usa.canon.com,United States,8.78,High-tech & Electronics,Electronics Manufacturing,,unit?,screen parent: Canon Inc.
+001bV000015aNy2QAE,Breakthru Beverage Group,breakthrubev.com,US,8.50,Retail & Distribution,Distributors,,shared bulk revenue,
+001bV000018xv9UQAQ,Tim Hortons México,timhortonsmx.com,Mexico,8.40,Retail & Distribution,Restaurants/QSR,,"unit?, group revenue?",screen parent: Restaurant Brands International
+001bV000015aNyXQAU,OSI Group,osigroup.com,US,8.20,Process Manufacturing,Food & Ingredients,,shared bulk revenue,
+001bV000018xv9LQAQ,Kintetsu World Express,kwe.com,Japan,8.10,Logistics & 3PL,Freight Forwarding & 3PL,,unit?,screen parent: Kintetsu Group Holdings
+001bV000018xv9HQAQ,Lagardère Travel Retail,lagardere-tr.com,France,7.98,Retail & Distribution,Restaurants/QSR,,unit?,screen parent: Lagardère
+001bV000015aNydQAE,Texas Health Resources,texashealth.org,US,7.80,Out of ICP,Out of ICP,,shared bulk revenue,
+001bV000018xv96QAA,Fuji Electric Global,fujielectric.com,Japan,7.67,High-tech & Electronics,Semiconductors,,industry?,screen industry: Discrete Manufacturing / Industrial & Heavy Equipment
+001bV00001DhSfQQAV,Louis Dreyfus Company Brasil,www.ldc.com,Brazil,7.50,Consumer Products,Food & Beverages,Louis Dreyfus,shared bulk revenue,
+001bV000015aFo5QAE,Solenis,solenis.com,US,7.40,Process Manufacturing,Chemicals & Materials,,shared bulk revenue,
+001bV000017G5r4QAC,Scoular,scoular.com,United States,7.30,Logistics & 3PL,Freight Forwarding & 3PL,,"industry?, shared bulk revenue",screen industry: Process Manufacturing / Food & Ingredients
+001bV000018xv8cQAA,Reliance Digital,reliancedigital.in,India,7.17,Consumer Products,Consumer Electronics,,"industry?, unit?",screen industry: Retail & Distribution / Hardlines & Home Improvement; screen parent: Reliance Retail
+001bV000015ZwE1QAK,Nestlé Health Science,nestlehealthscience.com,CH,7.00,Consumer Products,Consumer Health,,"unit?, shared bulk revenue, round revenue",screen parent: Nestlé
+001bV000018yJ49QAE,Empresas Polar,empresaspolar.com,Venezuela,7.00,Consumer Products,Food & Beverages,,"shared bulk revenue, round revenue",
+001bV000018yJ42QAE,Oliver Peoples,oliverpeoples.com,United States,6.88,Retail & Distribution,"Fashion, Apparel & Footwear",,unit?,screen parent: EssilorLuxottica
+001bV000015ZwEhQAK,"Amkor Technology, Inc.",amkor.com,US,6.71,Consumer Products,Consumer Electronics,,industry?,screen industry: High-tech & Electronics / Semiconductors
+001bV000015aO5YQAU,Momentive,momentive.com,US,6.50,Process Manufacturing,Chemicals & Materials,,shared bulk revenue,
+001bV000015ZwF9QAK,Leroy Merlin,leroymerlin.com,FR,6.33,Retail & Distribution,Hardlines & Home Improvement,,unit?,screen parent: Adeo
+001bV000018yJ3QQAU,The UPS Store,theupsstore.com,United States,6.26,Logistics & 3PL,Parcel & Post,,unit?,screen parent: UPS
+001bV000015ZwFNQA0,Windstream Intellectual Property Services,windstreamenterprise.com,US,6.11,Telecommunications,Wireless/Mobile Network,,"industry?, unit?, group revenue?",screen industry: Telecommunications / Wireline/Cable & Broadband; screen parent: Windstream (Uniti)
+001bV000015aNyrQAE,NWC (National Water Company),nwc.com.sa,SA,6.00,Energy & Utilities,Conventional Power & Utilities,,"shared bulk revenue, round revenue",
+001bV000017GdC9QAK,Luminant,luminant.com,United States,5.93,Energy & Utilities,Conventional Power & Utilities,,unit?,screen parent: Vistra
+001bV000018yJ2fQAE,NTN,ntn.co.jp,United States,5.81,Discrete Manufacturing,Industrial & Heavy Equipment,,country?,screen country: Japan
+001bV000018xo1vQAA,GoTo Foods,gotofoods.com,United States,5.70,Retail & Distribution,Restaurants/QSR,,shared bulk revenue,
+001bV000017GdCQQA0,Miele,miele.com,Germany,5.60,Discrete Manufacturing,Industrial & Heavy Equipment,,industry?,screen industry: Consumer Products / Home & Furnishings
+001bV000015aNzRQAU,SharkNinja,sharkninja.com,US,5.50,Consumer Products,Consumer Electronics,,shared bulk revenue,
+001bV000018yOwyQAE,IKEA - Al Homaizi Limited,ikea.com.kw,Kuwait,5.50,Retail & Distribution,Hardlines & Home Improvement,,"unit?, shared bulk revenue",screen parent: IKEA (Ingka Group)
+001bV000015aNzcQAE,Robert Bosch,us.bosch.com,US,5.43,Discrete Manufacturing,Industrial & Heavy Equipment,,"industry?, country?, shared bulk revenue",screen industry: Discrete Manufacturing / Auto & Auto Suppliers; screen country: Germany
+001bV000018xo1DQAQ,Manheim,site.manheim.com,United States,5.33,Retail & Distribution,E-commerce & Marketplace,,"unit?, shared bulk revenue",screen parent: Cox Automotive
+001bV000017GdCnQAK,Crown Equipment Latinoamérica,crown.com,United States,5.30,Discrete Manufacturing,Industrial & Heavy Equipment,,"unit?, shared bulk revenue",screen parent: Crown Equipment
+001bV000017GdCxQAK,Yazaki North America,yazaki-na.com,United States,5.21,Discrete Manufacturing,Auto & Auto Suppliers,,unit?,screen parent: Yazaki Corporation
+001bV000015aNz9QAE,Nouryon,nouryon.com,NL,5.13,Process Manufacturing,Chemicals & Materials,,shared bulk revenue,
+001bV000015aO0EQAU,Cabela's,cabelas.com,US,5.01,Retail & Distribution,Hardlines & Home Improvement,,unit?,screen parent: Bass Pro Shops
+001bV000017GdDGQA0,"Colonial Group, Inc.",colonialgroupinc.com,United States,5.00,Energy & Utilities,Oil & Gas,,"shared bulk revenue, round revenue",

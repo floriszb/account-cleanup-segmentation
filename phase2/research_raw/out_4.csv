@@ -1,0 +1,86 @@
+Id,Name,is_unit,parent_name,parent_conf,parent_url,revenue_usd_bn,revenue_fy,revenue_conf,revenue_url,hq_country,country_conf,country_url,lyric_industry,lyric_sub_industry,industry_conf,industry_url,note
+001bV000017FisFQAS,Vitol,N,,L,,331.0,FY2024,H,https://www.vitol.com/vitol-2024-volumes-and-review/,Switzerland,L,,Energy & Utilities,Oil & Gas,M,,"USD 331bn turnover FY2024; HQ dual Geneva/Rotterdam, not confirmed"
+001bV000015YHusQAG,Cargill,N,,L,,154.0,FY2025,H,https://www.cargill.com/doc/1432279934974/2025-cargill-annual-report.pdf,United States,L,,Process Manufacturing,Food & Ingredients,M,,USD 154bn FY2025 (May 2025); agri trader/processor
+001bV000015aKBjQAM,ALDI USA,Y,ALDI Süd,L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,M,,"ALDI US sales not published, only estimates; CRM figure is group-level, left blank"
+001bV000017FisLQAS,Eni Energies et Services,Y,Eni,L,https://eni.com/en-IT/media/press-release/2025/02/2024-fourth-quarter-results.html,,,L,,France,L,,Energy & Utilities,Oil & Gas,L,,"Unit revenue not found; CRM figure is Eni group (EUR 91.2bn FY2024), left blank. Sector may be energy services/retail"
+001bV000015YHvNQAW,Sam's Club,Y,Walmart Inc.,H,https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000032/earningsreleasefy26q4.htm,93.0,FY2026 (Jan 2026),H,https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000032/earningsreleasefy26q4.htm,United States,M,,Retail & Distribution,Grocery & Food Retail,M,,Sam's Club US segment net sales USD 93.0bn FY2026 (Jan 2026) incl. fuel; ~70% grocery
+001bV000018yJ8kQAE,TD SYNNEX North America,Y,TD SYNNEX Corporation,M,https://www.businesswire.com/news/home/20260108139718/en/TD-SYNNEX-Reports-Record-Fiscal-2025-Fourth-Quarter-Results/,,,L,,United States,M,https://www.businesswire.com/news/home/20260108139718/en/TD-SYNNEX-Reports-Record-Fiscal-2025-Fourth-Quarter-Results/,Retail & Distribution,Distributors,M,,Full-year Americas revenue not found (Q4 FY25 Americas ~USD 9.5bn); left blank
+001bV000017FisOQAS,Saint-Gobain North America,Y,Saint-Gobain,M,https://www.saint-gobain-northamerica.com,,,L,,United States,M,,Process Manufacturing,Cement & Building Materials,M,,North America revenue not found (group EUR 46.6bn 2024; CertainTeed ~USD 5.6bn 2021); left blank
+001bV000017FisTQAS,Iberdrola Power,Y,Iberdrola,L,https://www.iberdrola.com/documents/20125/5693233/PR25FY-infograph.pdf,,,L,,Spain,L,,Energy & Utilities,Conventional Power & Utilities,L,,"Unit revenue not found; group EUR 45.55bn 2025 only, left blank"
+001bV000015YHw2QAG,Imperial Brands PLC,N,,L,,42.1,FY2025 (Sep 2025),H,https://www.lse.co.uk/rns/IMB/final-results-3qru1vl91b5cqzz.html,United Kingdom,M,https://www.imperialbrandsplc.com/FY25,Consumer Products,Food & Beverages,L,,"GBP 32.171bn revenue FY2025 (Sep 2025) incl. duty, net revenue GBP 8.3bn; converted ~1.31; tobacco has no exact sub-industry"
+001bV000015YHwRQAW,Olam,N,,L,,41.75,FY2024,H,https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2024/olam_annual_report_2024_strategic_report.pdf,Singapore,H,https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2024/olam_annual_report_2024_strategic_report.pdf,Process Manufacturing,Food & Ingredients,M,,Group revenue SGD 56.157bn FY2024 converted ~0.7435
+001bV000018yJ8HQAU,Toshiba Innovation,Y,Toshiba TEC Corporation,M,https://tbs.toshiba.com/usa/about/corporate-overview.html,,,L,,United States,M,https://tbs.toshiba.com/usa/about/corporate-overview.html,High-tech & Electronics,Technology & IT,L,,"Record is Toshiba America Business Solutions (Irvine CA, printers/MFPs); unit revenue not found"
+001bV000015aKChQAM,ABB USA,Y,ABB Ltd,L,,,,L,,United States,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yJ81QAE,JFE Steel,Y,JFE Holdings,L,,,,L,,Japan,L,,Process Manufacturing,Metals & Mining,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aRBCQA2,HJ Heinz France SAS,Y,The Kraft Heinz Company,L,,,,L,,France,L,,Consumer Products,Food & Beverages,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017Fit1QAC,JBS USA,Y,JBS N.V.,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yJ7cQAE,Lactalis,Y,Lactalis Group,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,"not verified: web search budget exhausted; US website so unit assumed, ambiguous; revenue not found"
+001bV000018y904QAA,Whole Foods Market,Y,Amazon,L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aNuCQAU,DB Schenker,Y,DSV,L,,,,L,,Germany,L,,Logistics & 3PL,Freight Forwarding & 3PL,L,,not verified: web search budget exhausted; DSV acquisition of DB Schenker from memory; revenue not found
+001bV000015a9YiQAI,C&S Wholesale Grocers,N,,L,,,,L,,United States,L,,Retail & Distribution,Food Distribution,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aNvMQAU,General Mills,N,,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018y8ziQAA,British Gas,Y,Centrica,L,,,,L,,United Kingdom,L,,Energy & Utilities,Conventional Power & Utilities,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018y8zYQAQ,AUDI,Y,Volkswagen Group,L,,,,L,,Germany,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018y8zQQAQ,DSV A/S,N,,L,,,,L,,Denmark,L,,Logistics & 3PL,Freight Forwarding & 3PL,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aBx9QAE,Keurig Dr Pepper Emerging Brands,Y,Keurig Dr Pepper,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aBxcQAE,Yara International,N,,L,,,,L,,Norway,L,,Process Manufacturing,Chemicals & Materials,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aBxAQAU,Ball Aerospace,Y,BAE Systems,L,,,,L,,United States,L,,Discrete Manufacturing,Aerospace & Defense,L,,not verified: web search budget exhausted; parent from memory (acquired 2024); revenue not found
+001bV000017Gd7MQAS,AGC Flat Glass Czech,Y,AGC Inc.,L,,,,L,,Czechia,L,,Process Manufacturing,Cement & Building Materials,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017Gd7SQAS,Sonepar USA,Y,Sonepar,L,,,,L,,United States,L,,Retail & Distribution,Distributors,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018y8ybQAA,First Student,Y,,L,,,,L,,United States,L,,Logistics & 3PL,Asset-Based Carriers,L,,not verified: web search budget exhausted; parent uncertain (FirstGroup sold it in 2021); revenue not found
+001bV000018yJ5qQAE,CenturyLink,Y,Lumen Technologies,L,,,,L,,United States,L,,Telecommunications,Wireline/Cable & Broadband,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017Gd7gQAC,LKQ Europe,Y,LKQ Corporation,L,,,,L,,Switzerland,L,,Retail & Distribution,Distributors,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aNwIQAU,Nintendo of America,Y,"Nintendo Co., Ltd.",L,,,,L,,United States,L,,Consumer Products,Consumer Electronics,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017Gd7pQAC,TMK IPSCO,Y,,L,,,,L,,United States,L,,Process Manufacturing,Metals & Mining,L,,not verified: web search budget exhausted; steel pipe maker; parent unclear; revenue not found
+001bV000017Gd7xQAC,Murata Power Solutions,Y,Murata Manufacturing,L,,,,L,,United States,L,,High-tech & Electronics,Electronics Manufacturing,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017Gd7zQAC,Plenitude,Y,Eni,L,,,,L,,Italy,L,,Energy & Utilities,Renewables,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aNx4QAE,OCP,N,,L,,,,L,,Morocco,L,,Process Manufacturing,Chemicals & Materials,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aBfzQAE,Mohawk Industries,N,,L,,,,L,,United States,L,,Consumer Products,Home & Furnishings,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yJ58QAE,Gatorade,Y,PepsiCo,L,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aBgOQAU,J.D. Irving,N,,L,,,,L,,Canada,L,,Process Manufacturing,Packaging & Paper,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aBgVQAU,Dollar Shave Club,Y,,L,,,,L,,United States,L,,Consumer Products,Home & Personal Care & Beauty,L,,not verified: web search budget exhausted; parent uncertain (Unilever sold it in 2023); revenue not found
+001bV000015aBghQAE,Student,,,,,,,,,,,,,,,,junk record
+001bV000015aBgsQAE,Honda,Y,Honda Motor Co.,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aBh5QAE,UPS,N,,L,,,,L,,United States,L,,Logistics & 3PL,Parcel & Post,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aBhHQAU,Sunbelt Rentals,Y,Ashtead Group,L,,,,L,,United States,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017Gd8FQAS,WinCo Foods,N,,L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yJ4hQAE,Intermac Technologies,Y,Honeywell,L,,,,L,,United States,L,,High-tech & Electronics,Electronics Manufacturing,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yJ4rQAE,TK Group,N,,L,,,,L,,Bangladesh,L,,Consumer Products,Food & Beverages,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yJ4UQAU,MAN Truck & Bus,Y,Traton SE,L,,,,L,,Germany,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017Gd8NQAS,Kingspan Group,N,,L,,,,L,,Ireland,L,,Process Manufacturing,Cement & Building Materials,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aODOQA2,Molex,Y,Koch Industries,L,,,,L,,United States,L,,High-tech & Electronics,Electronics Manufacturing,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018xv9tQAA,Catalyst Brands LLC,N,,L,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018xv9nQAA,Russell Athletic,Y,Fruit of the Loom,L,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018xv9gQAA,Pampers,Y,Procter & Gamble,L,,,,L,,United States,L,,Consumer Products,Home & Personal Care & Beauty,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017Gd8tQAC,The SYGMA Network,Y,Sysco,L,,,,L,,United States,L,,Retail & Distribution,Food Distribution,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aNyHQAU,Emirates Global Aluminium (EGA),N,,L,,,,L,,United Arab Emirates,L,,Process Manufacturing,Metals & Mining,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018xv9MQAQ,Ito-Yokado,Y,Seven & i Holdings,L,,,,L,,Japan,L,,Retail & Distribution,Grocery & Food Retail,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017G5qaQAC,HOYER,N,,L,,,,L,,Germany,L,,Logistics & 3PL,Freight Forwarding & 3PL,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aNyGQAU,U.S. LBM,N,,L,,,,L,,United States,L,,Retail & Distribution,Distributors,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aNyiQAE,Kmart Australia,Y,Wesfarmers,L,,,,L,,Australia,L,,Retail & Distribution,Hardlines & Home Improvement,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017G5qrQAC,Dana Incorporated,N,,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015ZwE5QAK,Amway,N,,L,,,,L,,United States,L,,Consumer Products,Home & Personal Care & Beauty,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018xv8gQAA,O2 (Telefónica UK),Y,Virgin Media O2,L,,,,L,,United Kingdom,L,,Telecommunications,Wireless/Mobile Network,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017G5rAQAS,Dalkia EN,Y,Dalkia (EDF),L,,,,L,,France,L,,Energy & Utilities,Conventional Power & Utilities,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aO0IQAU,TBC Corporation,N,,L,,,,L,,United States,L,,Retail & Distribution,Distributors,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017G5rOQAS,DITH,,,L,,,,L,,,L,,,,L,,not found
+001bV000015ZwEXQA0,UC Health,N,,L,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yJ3tQAE,Itochu Enex,Y,ITOCHU Corporation,L,,,,L,,Japan,L,,Energy & Utilities,Oil & Gas,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015ZwF3QAK,USAID,N,,L,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aG03QAE,GAF,Y,Standard Industries,L,,,,L,,United States,L,,Process Manufacturing,Cement & Building Materials,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015ZwFBQA0,SoCalGas,Y,Sempra,L,,,,L,,United States,L,,Energy & Utilities,Conventional Power & Utilities,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yJ36QAE,General Dynamics Electric Boat,Y,General Dynamics,L,,,,L,,United States,L,,Discrete Manufacturing,Aerospace & Defense,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aNypQAE,Total Wine & More,N,,L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000015aNyxQAE,Regal Rexnord,N,,L,,,,L,,United States,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yJ2hQAE,Ford India Private,Y,Ford Motor Company,L,,,,L,,India,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018xo1uQAA,Armada Sunset Holdings,,,L,,,,L,,,L,,,,L,,not found
+001bV000017GdCPQA0,Saltchuk,N,,L,,,,L,,United States,L,,Logistics & 3PL,Asset-Based Carriers,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017GdCWQA0,Roquette,N,,L,,,,L,,France,L,,Process Manufacturing,Food & Ingredients,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018yOwxQAE,Hochland - Outdoor Lifestyle,N,,L,,,,L,,Germany,L,,Process Manufacturing,Food & Ingredients,L,,"not verified: web search budget exhausted; name odd, check record; revenue not found"
+001bV000015aNzbQAE,Chiquita,N,,L,,,,L,,Switzerland,L,,Process Manufacturing,Food & Ingredients,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000018xo1CQAQ,IAC Group,N,,L,,,,L,,Luxembourg,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017GdCmQAK,W. L. Gore & Associates,N,,L,,,,L,,United States,L,,Process Manufacturing,Chemicals & Materials,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017GdCwQAK,Baltimore Gas and Electric,Y,Exelon,L,,,,L,,United States,L,,Energy & Utilities,Conventional Power & Utilities,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017GdD2QAK,American Water,N,,L,,,,L,,United States,L,,Energy & Utilities,Conventional Power & Utilities,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017GdDBQA0,Bpost,N,,L,,,,L,,Belgium,L,,Logistics & 3PL,Parcel & Post,L,,not verified: web search budget exhausted; inference; revenue not found
+001bV000017GdDFQA0,DRÄXLMAIER Group,N,,L,,,,L,,Germany,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,not verified: web search budget exhausted; inference; revenue not found

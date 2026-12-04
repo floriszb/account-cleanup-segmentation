@@ -1,0 +1,86 @@
+Id,Name,is_unit,parent_name,parent_conf,parent_url,revenue_usd_bn,revenue_fy,revenue_conf,revenue_url,hq_country,country_conf,country_url,lyric_industry,lyric_sub_industry,industry_conf,industry_url,note
+001bV000015YHunQAG,RelayHealth,Y,McKesson,M,https://www.mckesson.com,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Health IT/connectivity unit of McKesson; HQ per sources conflicting (Emeryville/Atlanta); group revenue only (McKesson ~USD 309bn FY2024) so left blank
+001bV000015aKBaQAM,Netscape,Y,AOL (Verizon),L,https://www.npr.org/sections/alltechconsidered/2016/07/25/487097344/the-big-internet-brands-of-the-90s-where-are-they-now,,,L,,United States,L,,Out of ICP,Out of ICP,L,,"Netscape is a legacy brand; ownership via Verizon Media/AOL per 2015-2019 sources, possibly sold to Apollo 2021 - unverified; no standalone revenue"
+001bV000015YHuyQAG,Bosch,N,,,,102.8,FY2025,H,https://www.bosch-presse.de/pressportal/de/en/key-data-for-the-2025-business-year-281862.html,Germany,H,https://www.bosch-presse.de/pressportal/de/en/key-data-for-the-2025-business-year-281862.html,Discrete Manufacturing,Auto & Auto Suppliers,M,https://www.bosch-presse.de/pressportal/de/en/business-year-2025-sales-by-business-sector-281869.html,EUR 91bn FY2025 converted at ~1.13; Mobility is largest sector (EUR 55.8bn)
+001bV000015aKBvQAM,Christian Dior Couture,Y,LVMH,L,,,,L,,France,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Dior unit revenue not published separately (EUR 37.8bn in LVMH letter is the whole Fashion & Leather Goods segment); left blank
+001bV000015aKC0QAM,Collins Aerospace,Y,RTX,H,https://www.rtx.com/news/news-center/2026/01/27/rtx-reports-2025-results-and-announces-2026-outlook,30.196,FY2025,H,https://www.rtx.com/news/news-center/2026/01/27/rtx-reports-2025-results-and-announces-2026-outlook,United States,L,,Discrete Manufacturing,Aerospace & Defense,L,,Collins Aerospace segment sales USD 30.196bn FY2025 (RTX release); RTX group USD 88.6bn
+001bV000018yJ8iQAE,John Deere Germany,Y,Deere & Company,L,,,,L,,Germany,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Unit revenue not found for FY2025; John Deere GmbH & Co. KG Mannheim EUR 11.18bn FY2022/23 is stale; left blank
+001bV000015aKCAQA2,Spectrum,Y,Charter Communications,L,https://corporate.charter.com/newsroom/charter-announces-fourth-quarter-and-full-year-2025-results,,,L,,United States,L,,Telecommunications,Wireline/Cable & Broadband,L,,Spectrum is Charter brand; only group revenue (USD 54.8bn FY2025) so blank
+001bV000015aKCIQA2,GE Aerospace,N,,,,45.9,FY2025,H,https://www.geaerospace.com/news/press-releases/ge-aerospace-announces-fourth-quarter-2025-results,United States,L,,Discrete Manufacturing,Aerospace & Defense,L,,GAAP total revenue USD 45.9bn FY2025 (adjusted 42.3bn excl run-off insurance)
+001bV00001Cb2eeQAB,Microsoft - Azure Silicon (SCHIE),Y,Microsoft,L,,,,L,,United States,L,,High-tech & Electronics,Semiconductors,L,,"Microsoft internal silicon team; no unit revenue published, CRM 39.00 not supported"
+001bV000018yJ8NQAU,Eli Lilly Holdings,Y,Eli Lilly and Company,L,,,,L,,United Kingdom,L,,Pharma & Life Sciences,Pharmaceutical & Biotech,L,,Record likely UK affiliate (lilly.co.uk); group revenue USD 65.2bn FY2025 not applied to unit
+001bV000015aRBBQA2,Sky UK,Y,Sky Group (Comcast),M,https://reports.ticker.app/2138003TS48MQKF4BZ29/2026-06-25/NI-000147448_2138003TS48MQKF4BZ29-2025-12-31.html,13.89,FY2025,M,https://reports.ticker.app/2138003TS48MQKF4BZ29/2026-06-25/NI-000147448_2138003TS48MQKF4BZ29-2025-12-31.html,United Kingdom,L,,Telecommunications,Wireline/Cable & Broadband,L,,Sky UK Limited GBP 10.541bn FY2025 at ~1.318
+001bV000017FisoQAC,Petroineos Ineos Lavéra,Y,Petroineos,M,https://www.ineos.com/news/petrochina-and-ineos-complete-transaction-to-form-trading-and-refining-joint-ventures-related-to-the-refining-operations,,,L,,France,L,,Energy & Utilities,Oil & Gas,L,,Lavera refinery operated by Petroineos (INEOS/PetroChina JV; ownership status unclear); no site revenue
+001bV000017FisrQAC,Lafarge France,Y,Holcim,M,https://www.lafarge.fr/sites/france/files/docs/cp-holcim-france-alkern-rejoint-le-groupe-holcim.pdf,,,L,,France,L,,Process Manufacturing,Cement & Building Materials,L,,No standalone revenue found; Holcim group CHF 15.7bn 2025
+001bV000018yJ7kQAE,Compass Group,Y,Compass Group PLC,L,,,,L,,United States,L,,Retail & Distribution,Restaurants/QSR,L,,"Compass Group USA unit; contract catering, sub-industry best fit; no unit revenue found"
+001bV000018yJ7fQAE,MediaMarktSaturn Retail Group,Y,Ceconomy AG,L,,,,L,,Germany,L,,Retail & Distribution,Hardlines & Home Improvement,L,,Electronics retailer; unit revenue not searched (budget exhausted); not found
+001bV000015aNufQAE,Louis Vuitton,Y,LVMH,L,,,,L,,France,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Louis Vuitton revenue not published; blank
+001bV000015ZwEgQAK,FUJIFILM Business Innovation,Y,Fujifilm Holdings,L,,,,L,,Japan,L,,High-tech & Electronics,Electronics Manufacturing,L,,Office printing/MFP maker; revenue not found
+001bV000017FitIQAS,Parkland Corporation,N,,,,,,L,,Canada,L,,Energy & Utilities,Oil & Gas,L,,Revenue not found (search budget exhausted)
+001bV000018y8zsQAA,OXXO,Y,FEMSA,L,,,,L,,Mexico,L,,Retail & Distribution,Grocery & Food Retail,L,,Convenience store chain; unit revenue not found
+001bV000018y8zmQAA,ZTE,N,,,,,,L,,China,L,,High-tech & Electronics,Technology & IT,L,,Telecom equipment vendor; revenue not found
+001bV000015aBwAQAU,CEVA Logistics,Y,CMA CGM,L,,,,L,,France,L,,Logistics & 3PL,Freight Forwarding & 3PL,L,,Revenue not found
+001bV000018y8zWQAQ,El Corte Inglés,N,,,,,,L,,Spain,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Department store group; revenue not found
+001bV000015ZwEwQAK,Novelis,Y,Hindalco Industries,L,,,,L,,United States,L,,Process Manufacturing,Metals & Mining,L,,Aluminium rolling; revenue not found
+001bV000015aBwhQAE,Otto Group,N,,,,,,L,,Germany,L,,Retail & Distribution,E-commerce & Marketplace,L,,Revenue not found
+001bV000017FitkQAC,Direct Energy,Y,NRG Energy,L,,,,L,,United States,L,,Energy & Utilities,Conventional Power & Utilities,L,,Retail energy unit; revenue not found
+001bV000015aBxHQAU,Inchcape,N,,,,,,L,,United Kingdom,L,,Retail & Distribution,Distributors,L,,Automotive distribution/retail; revenue not found
+001bV000015aBxbQAE,American Honda Motor Co,Y,Honda Motor Co.,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,US sales subsidiary; unit revenue not found
+001bV000017Gd7TQAS,Motherson SAS,Y,Samvardhana Motherson Group,L,,,,L,,Germany,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Unit revenue not found
+001bV000017Gd7YQAS,Gulfstream Aerospace,Y,General Dynamics,L,,,,L,,United States,L,,Discrete Manufacturing,Aerospace & Defense,L,,Business jet maker; Gulfstream revenue not published separately in this research; blank
+001bV000015aNw7QAE,Beko,Y,Arcelik,L,,,,L,,Turkey,L,,Consumer Products,Consumer Electronics,L,,Home appliance brand; revenue not found
+001bV000015aNwBQAU,"Crown Holdings, Inc.",N,,,,,,L,,United States,L,,Process Manufacturing,Packaging & Paper,L,,Revenue not found
+001bV000015aNwNQAU,Chewy,N,,,,,,L,,United States,L,,Retail & Distribution,E-commerce & Marketplace,L,,Pet products e-commerce; revenue not found
+001bV000017Gd7rQAC,Kirkland Lake Gold (KL),Y,Agnico Eagle Mines,L,,,,L,,Canada,L,,Process Manufacturing,Metals & Mining,L,,Kirkland Lake acquired by Agnico Eagle; unit revenue not found
+001bV000015aO0mQAE,Beckman Coulter Life Sciences,Y,Danaher,L,,,,L,,United States,L,,Pharma & Life Sciences,Medical Devices & Supply,L,,Life sciences instruments; unit revenue not found
+001bV000015aNxpQAE,HARMAN International,Y,Samsung Electronics,L,,,,L,,United States,L,,Consumer Products,Consumer Electronics,L,,Revenue not found
+001bV000018yJ5LQAU,GOCL Corporation Limited,N,,,,,,L,,India,L,,Process Manufacturing,Chemicals & Materials,L,,Hinduja Group company (explosives); revenue not found
+001bV000015aBgEQAU,Wabtec Corporation,N,,,,,,L,,United States,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Revenue not found
+001bV000018yJ56QAE,Toho Holdings,N,,,,,,L,,Japan,L,,Retail & Distribution,Distributors,L,,Pharma wholesaler; revenue not found
+001bV000015ZwE7QAK,Ashley Furniture Industries,N,,,,,,L,,United States,L,,Consumer Products,Home & Furnishings,L,,Private; revenue not found
+001bV000015aBgYQAU,Goldman Sachs,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Revenue not found
+001bV000015aBglQAE,Phillips 66,N,,,,,,L,,United States,L,,Energy & Utilities,Oil & Gas,L,,"Name Phillips 66 but website is dcpmidstream.com (DCP Midstream, Phillips 66 subsidiary) - mismatch; revenue not found"
+001bV000015aBgvQAE,University of Rochester,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,University; revenue not found
+001bV000015aBh9QAE,Laing O'Rourke,N,,,,,,L,,United Kingdom,L,,Out of ICP,Out of ICP,L,,Construction contractor HQ believed UK despite .au site; revenue not found
+001bV000015aBhLQAU,The Clorox Company,N,,,,,,L,,United States,L,,Consumer Products,Home & Personal Care & Beauty,L,,Revenue not found
+001bV000018yJ4ZQAU,BSN medical,Y,Essity,L,,,,L,,Germany,L,,Pharma & Life Sciences,Medical Devices & Supply,L,,Revenue not found
+001bV000018yJ4kQAE,Oldcastle,Y,CRH,L,,,,L,,,L,,Process Manufacturing,Cement & Building Materials,L,,"Country uncertain (CRM says Canada, site is US-oriented); revenue not found"
+001bV000018yJ4uQAE,The Home Depot México,Y,The Home Depot,L,,,,L,,Mexico,L,,Retail & Distribution,Hardlines & Home Improvement,L,,Revenue not found
+001bV000018yJ4RQAU,Telefónica Germany,Y,Telefonica S.A.,L,,,,L,,Germany,L,,Telecommunications,Wireless/Mobile Network,L,,Revenue not found
+001bV000018yJ4IQAU,B&Q,Y,Kingfisher,L,,,,L,,United Kingdom,L,,Retail & Distribution,Hardlines & Home Improvement,L,,Revenue not found
+001bV000015aNxaQAE,DRiV,Y,Tenneco,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Revenue not found
+001bV000017Gd8fQAC,Hitachi Construction Machinery (Europe) NV (HCME),Y,Hitachi Construction Machinery,L,,,,L,,Netherlands,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Revenue not found
+001bV000015aNxwQAE,Bombardier,N,,,,,,L,,Canada,L,,Discrete Manufacturing,Aerospace & Defense,L,,Revenue not found
+001bV000015aNy4QAE,Kubota Tractor Corporation (USA),Y,Kubota Corporation,L,,,,L,,United States,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Revenue not found
+001bV000018xv9TQAQ,Fred Meyer,Y,Kroger,L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Revenue not found
+001bV000018xv9RQAQ,Nippon Sanso Europe (Nippon Gases),Y,Nippon Sanso Holdings,L,,,,L,,Spain,L,,Process Manufacturing,Chemicals & Materials,L,,Revenue not found
+001bV000015aNyNQAU,Staples,N,,,,,,L,,United States,L,,Retail & Distribution,Hardlines & Home Improvement,L,,Revenue not found
+001bV000017G5qbQAC,Europac Group,Y,DS Smith,L,,,,L,,Spain,L,,Process Manufacturing,Packaging & Paper,L,,Revenue not found
+001bV000017G5qgQAC,Stinger Ghaffarian Technologies (SGT),Y,KBR,L,,,,L,,United States,L,,Discrete Manufacturing,Aerospace & Defense,L,,Parent may have changed (SGT moved with KBR Mission Technology to Centauri/Amentum) - unverified; revenue not found
+001bV000015ZwDzQAK,JCPenney,Y,Catalyst Brands,L,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Department store; revenue not found
+001bV000017G5quQAC,Knight-Swift Transportation,N,,,,,,L,,United States,L,,Logistics & 3PL,Asset-Based Carriers,L,,Revenue not found
+001bV000015ZwE6QAK,Southeastern Grocers,Y,Aldi,L,,,,L,,United States,L,,Retail & Distribution,Grocery & Food Retail,L,,Parent per memory (Aldi acquired in 2023) - unverified; revenue not found
+001bV000015aOEiQAM,Brake Parts,Y,First Brands Group,L,,,,L,,United States,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Revenue not found
+001bV000018xv8XQAQ,Vans,Y,VF Corporation,L,,,,L,,United States,L,,Retail & Distribution,"Fashion, Apparel & Footwear",L,,Revenue not found
+001bV000015ZwEQQA0,Taylor Farms,N,,,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,Private; revenue not found
+001bV000015ZwETQA0,Post Holdings,N,,,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,Revenue not found
+001bV000017G5rTQAS,Aperam,N,,,,,,L,,Luxembourg,L,,Process Manufacturing,Metals & Mining,L,,Stainless steel; revenue not found
+001bV000018yJ3sQAE,Tauber Oil Company,N,,,,,,L,,United States,L,,Energy & Utilities,Oil & Gas,L,,Revenue not found
+001bV000015ZwF6QAK,Epiroc,N,,,,,,L,,Sweden,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Mining/infrastructure equipment; revenue not found
+001bV000015ZwFCQA0,BJC HealthCare,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Healthcare system; revenue not found
+001bV000018yJ3LQAU,Parmalat,Y,Lactalis,L,,,,L,,Italy,L,,Consumer Products,Food & Beverages,L,,Revenue not found
+001bV000015aFnEQAU,Framatome,Y,EDF,L,,,,L,,France,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Nuclear equipment/fuel maker; revenue not found
+001bV000015aRBRQA2,Shamrock Foods Company,N,,,,,,L,,United States,L,,Retail & Distribution,Food Distribution,L,,Revenue not found
+001bV000015aNz1QAE,Hensel Phelps,N,,,,,,L,,United States,L,,Out of ICP,Out of ICP,L,,Construction contractor; revenue not found
+001bV000015ZwF8QAK,Signify,N,,,,,,L,,Netherlands,L,,Consumer Products,Consumer Electronics,L,,Lighting; revenue not found
+001bV000018xo1pQAA,GKN Automotive,Y,Dowlais Group,L,,,,L,,United Kingdom,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Parent may have changed after Dowlais acquisition by American Axle (Dauch) - unverified; revenue not found
+001bV000017GdCSQA0,DB Cargo,Y,Deutsche Bahn,L,,,,L,,Germany,L,,Logistics & 3PL,Asset-Based Carriers,L,,Revenue not found
+001bV000015aNzWQAU,MCC Label,Y,Constantia Flexibles,L,,,,L,,,L,,Process Manufacturing,Packaging & Paper,L,,HQ country not found; revenue not found
+001bV000018yOx0QAE,Jaguar Land Rover,Y,Tata Motors,L,,,,L,,United Kingdom,L,,Discrete Manufacturing,Auto & Auto Suppliers,L,,Revenue not found
+001bV000015aNysQAE,GEA United States,Y,GEA Group,L,,,,L,,United States,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Revenue not found
+001bV000015aFniQAE,MBDA UK,Y,MBDA,L,,,,L,,United Kingdom,L,,Discrete Manufacturing,Aerospace & Defense,L,,Revenue not found
+001bV000017GdCpQAK,NSK,N,,,,,,L,,Japan,L,,Discrete Manufacturing,Industrial & Heavy Equipment,L,,Bearings maker; revenue not found
+001bV000015aRBVQA2,Ben E. Keith,N,,,,,,L,,United States,L,,Retail & Distribution,Food Distribution,L,,Revenue not found
+001bV000017GdD3QAK,Arizona Public Service - APS,Y,Pinnacle West Capital,L,,,,L,,United States,L,,Energy & Utilities,Conventional Power & Utilities,L,,Revenue not found
+001bV000015aO0GQAU,GALLO,N,,,,,,L,,United States,L,,Consumer Products,Food & Beverages,L,,Private winery; revenue not found
+001bV000017GdDIQA0,Unishippers,Y,WWEX Group,L,,,,L,,United States,L,,Logistics & 3PL,Freight Forwarding & 3PL,L,,Revenue not found
