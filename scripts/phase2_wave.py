@@ -121,7 +121,8 @@ for r in rows:
     props = []  # (field, current, proposed, url, conf, action, note)
 
     # the record's website points elsewhere -> identity unclear -> never Apply
-    web_mismatch = bool(re.search(r"website", note, re.I))
+    # also: agent says a source link was guessed or needs checking
+    web_mismatch = bool(re.search(r"website|guess|verify|without opening", note, re.I))
     if web_mismatch:
         C["website_identity_unclear"] += 1
 
