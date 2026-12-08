@@ -9,9 +9,12 @@ for f in sorted(glob.glob(S + '/r3/units_out_[0-9].csv')) + [S + '/r3/units_out_
         if r.get('estimate_usd') and r.get('method') not in ('none', ''):
             rows[r['Id']] = r          # retry file overrides first pass
 plan = {}; review = []
+EXCLUDE = {'liberty steel': 'pre-collapse 2020 company claim; current figure far lower'}
 for i, r in rows.items():
     c = cur.get(i)
     if not c: continue
+    ex = [v for k, v in EXCLUDE.items() if k in r['Name'].lower()]
+    if ex: review.append((i, r['Name'], ex[0])); continue
     try: est = float(r['estimate_usd'])
     except: review.append((i, r['Name'], 'unparseable estimate')); continue
     if est < 1e5: review.append((i, r['Name'], 'estimate below 100k')); continue

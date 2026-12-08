@@ -17712,6 +17712,266 @@
 "AnnualRevenue": "32500000",
 "Revenue_Data_Source__c": "Estimate",
 "_basis": "method 1 L: Infoempresa (Spanish Registro Mercantil data) for JCB Maquinaria SA: more than 50 employees and annual turnover between EUR 10m and 50m. Midpoint EUR 30m / 0.9241 = ~$32.5m. | https://www.infoempresa.com/es-es/es/empresa/jcb-maquinaria-sa"
+},
+"001bV000018yIGYQA2": {
+"AnnualRevenue": "456000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Reggionline (15 Jul 2021, on the Comer deal): Walterscheid ha fatturato quasi 400 milioni di euro (2020), 9 plants, 2,200 employees. EUR ~400m / 0.877 (2020 avg EUR per USD) = ~$456m. | https://www.reggionline.com/comer-industries-si-espande-germania-acquisizione-203-milioni/"
+},
+"001bV000017G5qUQAS": {
+"AnnualRevenue": "1858000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: ausbildung.de (Rhenus Automotive careers page): over 8,000 employees at 60+ sites x Rhenus Group factsheet: turnover EUR 8.6bn (2022) / 39,000 employees = EUR 220k each -> EUR 1.76bn / 0.95 (2022 avg) | https://www.ausbildung.de/unternehmen/rhenus-automotive-services-gmbh-co-kg/stellen/ ; https://rhenus.group/fileadmin/Landingpages/Transport_Logistic/Press/2023_05_09_Factsheet_Rhenus_Group_English.pdf"
+},
+"001bV000018yJ3CQAU": {
+"AnnualRevenue": "149400000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Zygo Corp FY2013 results (last as a listed company before AMETEK bought it in 2014): revenue $149.4m. Found by Clay research on entity 15411651, citing ADVFN copy of the results release. | https://www.advfn.com/stock-market/NASDAQ/ZIGO/stock-news/58839258/zygo-reports-results-for-fourth-quarter-and-full-y (via Clay entity 15411651)"
+},
+"001bV000015aOBhQAM": {
+"AnnualRevenue": "40500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay research on entity 24953147 (LiquidPower Specialty Products Inc.) returned $40.5m (2024) from Zippia; Clay bucket for the entity is $75-200m. Not group revenue (Berkshire). | Clay entity 24953147; https://www.zippia.com/liquidpower-specialty-products-careers-1571094/revenue/"
+},
+"001bV000017Gd8WQAS": {
+"AnnualRevenue": "174600000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay research on entity 37920121 (Midea America Corp., Parsippany) returned an estimated annual revenue of $174.6m from Growjo. Clay firmographic bucket (10B-100B) is the group and was rejected. | Clay entity 37920121; https://growjo.com/company/Midea_America_Corp#revenue-financials"
+},
+"001bV000018yI0nQAE": {
+"AnnualRevenue": "50000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic revenue bucket for entity 4371454 (ace Apparatebau construction & engineering GmbH, Lieboch): $25-75m, midpoint used. Its FY2025 Lagebericht (firmenatlas) gives EBIT EUR 4.57m and, p | Clay entity 4371454; https://firmenatlas.com/firma/188824h/lagebericht/2025-12-31/original.pdf"
+},
+"001bV000018yIFDQA2": {
+"AnnualRevenue": "766000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Interfor 2022 audited financial statements, note 4(b) Acquisition of Eastern Canada Operations (EACOM): acquired operations contributed sales of C$997.2m from 22 Feb to 31 Dec 2022. C$997.2m / 1.301 ( | https://interfor.com/wp-content/uploads/2023/02/Annual-Financial-Statements.pdf"
+},
+"001bV000015aRBJQA2": {
+"AnnualRevenue": "4083000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: VnEconomy (Jun 2026): ofi Vietnam network has more than 4,500 employees x Olam Group AR 2024: ofi segment revenue S$21,825.7m / ~18,000 ofi employees (primary workforce) = S$1.21m each -> S$5.46bn / 1 | https://en.vneconomy.vn/nearly-30-years-of-olam-food-ingredients-in-vietnam.htm ; https://www.olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2024/olam_annual_report_2024_strategic_report.pdf"
+},
+"001bV000015aBxRQAU": {
+"AnnualRevenue": "300000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Liza.nl (KvK filing data) for Pharmachemie B.V. (Teva Pharmachemie, Haarlem, KvK 34016881): omzet 2024 EUR 277.2m (2023 EUR 267.6m), 455 FTE. EUR 277.2m / 0.9241 = ~$300m. Teva Nederland B.V. (KvK 340 | https://www.liza.nl/nl/34016881/pharmachemie ; https://www.liza.nl/nl/34096191/teva-nederland"
+},
+"001bV000018yITzQAM": {
+"AnnualRevenue": "24600000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Liza.nl (KvK 23081171 filing data) Videojet Technologies B.V., Leerdam: 76 FTE, gross margin EUR 9.15m (2025), no revenue disclosed. 76 x Veralto 10-K 2025: $5.5bn sales / nearly 17,000 associates ($3 | https://www.liza.nl/nl/23081171/videojet-technologies ; https://www.sec.gov/Archives/edgar/data/1967680/000196768026000011/vlto-20251231.htm"
+},
+"001bV000018yIw4QAE": {
+"AnnualRevenue": "137500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 779637 (matched on the unit's own domain/LinkedIn page, not the group): $75M-200M; midpoint used. | Clay entity 779637"
+},
+"001bV000015aBhSQAU": {
+"AnnualRevenue": "350000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 2255919 (matched on the unit's own domain/LinkedIn page, not the group): $200M-500M; midpoint used. | Clay entity 2255919"
+},
+"001bV000018yHt9QAE": {
+"AnnualRevenue": "137500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 17272749 (matched on the unit's own domain/LinkedIn page, not the group): $75M-200M; midpoint used. | Clay entity 17272749"
+},
+"001bV000018yHt8QAE": {
+"AnnualRevenue": "137500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 17386522 (matched on the unit's own domain/LinkedIn page, not the group): $75M-200M; midpoint used. | Clay entity 17386522"
+},
+"001bV000015aBgVQAU": {
+"AnnualRevenue": "137500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 17710366 (matched on the unit's own domain/LinkedIn page, not the group): $75M-200M; midpoint used. | Clay entity 17710366"
+},
+"001bV000017GdUoQAK": {
+"AnnualRevenue": "750000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 24676627 (matched on the unit's own domain/LinkedIn page, not the group): $500M-1B; midpoint used. | Clay entity 24676627"
+},
+"001bV000015aNvHQAU": {
+"AnnualRevenue": "750000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 25608652 (matched on the unit's own domain/LinkedIn page, not the group): $500M-1B; midpoint used. | Clay entity 25608652"
+},
+"001bV000018yIGKQA2": {
+"AnnualRevenue": "750000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 1028409 (matched on the unit's own domain/LinkedIn page, not the group): $500M-1B; midpoint used. | Clay entity 1028409"
+},
+"001bV000018yHwVQAU": {
+"AnnualRevenue": "750000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 764818 (matched on the unit's own domain/LinkedIn page, not the group): $500M-1B; midpoint used. | Clay entity 764818"
+},
+"001bV000017GdpGQAS": {
+"AnnualRevenue": "350000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 20360836 (matched on the unit's own domain/LinkedIn page, not the group): $200M-500M; midpoint used. | Clay entity 20360836"
+},
+"001bV000018xVpIQAU": {
+"AnnualRevenue": "7500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 25845180 (matched on the unit's own domain/LinkedIn page, not the group): $5M-10M; midpoint used. | Clay entity 25845180"
+},
+"001bV000018yHy2QAE": {
+"AnnualRevenue": "350000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 34574133 (matched on the unit's own domain/LinkedIn page, not the group): $200M-500M; midpoint used. | Clay entity 34574133"
+},
+"001bV000018xVpKQAU": {
+"AnnualRevenue": "50000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 1098333 (matched on the unit's own domain/LinkedIn page, not the group): $25M-75M; midpoint used. | Clay entity 1098333"
+},
+"001bV000018xVpUQAU": {
+"AnnualRevenue": "137500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 25713959 (matched on the unit's own domain/LinkedIn page, not the group): $75M-200M; midpoint used. | Clay entity 25713959"
+},
+"001bV000018xo0tQAA": {
+"AnnualRevenue": "3000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 13710509 (matched on the unit's own domain/LinkedIn page, not the group): $1M-5M; midpoint used. | Clay entity 13710509"
+},
+"001bV000018yIPSQA2": {
+"AnnualRevenue": "350000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 11969680 (matched on the unit's own domain/LinkedIn page, not the group): $200M-500M; midpoint used. | Clay entity 11969680"
+},
+"001bV000015a1hUQAQ": {
+"AnnualRevenue": "350000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 19468406 (matched on the unit's own domain/LinkedIn page, not the group): $200M-500M; midpoint used. | Clay entity 19468406"
+},
+"001bV000017FitFQAS": {
+"AnnualRevenue": "750000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic annual-revenue bucket for entity 33307721 (matched on the unit's own domain/LinkedIn page, not the group): $500M-1B; midpoint used. | Clay entity 33307721"
+},
+"001bV000017Gd7MQAS": {
+"AnnualRevenue": "325000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Czech statistical register (via podnikatel.cz, ICO 14864576): size category 1,000-1,499 employees, midpoint 1,250 x AGC Financial Review 2025: net sales JPY 2,058,832m / 52,896 employees (JPY 38.9m ea | https://www.podnikatel.cz/rejstrik/agc-flat-glass-czech-a-s-clen-agc-group-14864576/ ; https://www.agc.com/en/ir/library/financial/pdf/financial2025e.pdf"
+},
+"001bV000015aG03QAE": {
+"AnnualRevenue": "3000000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: GAF manufacturer profile (company-supplied text on JLC Online / Architect Magazine): Our success in growing the company to nearly $3 billion in sales. | https://www.jlconline.com/manufacturer/gaf"
+},
+"001bV000018xVqHQAU": {
+"AnnualRevenue": "106000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Stockanalysis (DSE filing data) Keya Cosmetics Limited, the listed flagship of Keya Group: revenue BDT 9.01bn FY Jun 2020, 8,735 employees. BDT 9.01bn / ~85 (2020 avg BDT per USD) = ~$106m. | https://stockanalysis.com/quote/dse/KEYACOSMET/revenue/"
+},
+"001bV000018xv9nQAA": {
+"AnnualRevenue": "1000000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay firmographic revenue bucket for entity 446266 (Russell Athletic, Fruit of the Loom company): $1B-10B; bucket floor used because the midpoint is implausible. Claygent found no brand-level figure. | Clay entity 446266"
+},
+"001bV000017GdCIQA0": {
+"AnnualRevenue": "283000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Hunter Douglas results 2020 press release: Architectural products were 8% of USD 3,543m group sales = ~$283m worldwide. DACH is only part of that, so this is an upper bound. | https://ml-eu.globenewswire.com/Resource/Download/7278edcf-adb2-4f31-b33b-d4fb1a57b0a9"
+},
+"001bV000018yI0MQAU": {
+"AnnualRevenue": "963000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Hitachi Construction Machinery FY Mar-2026 results (Kessan Tanshin): Specialized Parts & Service segment revenue JPY 145,226m, made up of Bradken and H-E Parts International (incl. Brake Supply acquir | https://www2.jpx.co.jp/disc/63050/140120260424510084.pdf"
+},
+"001bV000018yHyLQAU": {
+"AnnualRevenue": "376000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Acument company description (LinkedIn about text, read via Clay entity 18734939): more than 1,500 employees, 10 plants x Fontana Group per Il Sole 24 Ore (14 Apr 2026): ~EUR 2bn turnover with 9,000 em | https://en.ilsole24ore.com/art/fontana-group-doubles-dimensions-acquisition-german-giant-kamax-AIzWLDJC ; Clay entity 18734939"
+},
+"001bV000018yIXpQAM": {
+"AnnualRevenue": "1882000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: AD Ports Group acquisition release (18 Nov 2022): Noatum LTM revenue AED 6.91bn (EUR 1.80bn); AED 6.91bn / 3.6725 = USD 1.88bn. Covers Noatum's logistics, maritime and port terminals. | https://www.adportsgroup.com/en/news-and-media/2022/11/18/acquisition-of-noatum-propels-ad-ports-group-to-become-a-global-logistics-platform"
+},
+"001bV000018yIagQAE": {
+"AnnualRevenue": "3300000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Henkel's own spotlight page (8 Jul 2020): Loctite is Henkel's biggest brand with turnover of just under EUR 3bn in 2020. ~EUR 2.9bn x ~1.14 USD/EUR = ~USD 3.3bn. | https://www.henkel.com/spotlight/2020-07-08-the-loctite-story-1100296"
+},
+"001bV000018yIb4QAE": {
+"AnnualRevenue": "169400000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: French register (recherche-entreprises API): MOTHERSON AEROSPACE TOP HOLDING COMPANY SAS (SIREN 821788148, ex-AD Industries top holding) chiffre d'affaires 2023 EUR 156.637m x 1.0813 (2023 avg) = USD  | https://recherche-entreprises.api.gouv.fr/search?q=MOTHERSON%20AEROSPACE"
+},
+"001bV000018xmOxQAI": {
+"AnnualRevenue": "74300000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Statutory results notice (kessan koukoku) of ARRK Corporation (Kabushiki Kaisha Aaku, corporate no. 9120001125197) via PR TIMES: net sales JPY 10,742m for FY ended 31 Mar 2024; / 144.61 JPY/USD (Apr23 | https://prtimes.com/finance/9120001125197/settlement"
+},
+"001bV000018yIahQAE": {
+"AnnualRevenue": "2000000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: PPG release on sale of its U.S. & Canada architectural coatings business (closed 2 Dec 2024, to American Industrial Partners; renamed The Pittsburgh Paints Company): business represented ~USD 2bn of P | https://investor.ppg.com/news/news-details/2024/PPG-completes-sale-of-architectural-coatings-U.S.-and-Canada-business-to-American-Industrial-Partners/default.aspx"
+},
+"001bV000018y6ocQAA": {
+"AnnualRevenue": "750000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay entity 36435984 (HOLT CAT, holtcat.com, San Antonio): Clay annual_revenue bracket USD 500M-1B; midpoint used. Clay's custom revenue data point returned Zippia USD 106.8m (2025), rejected as impla | Clay entity 36435984"
+},
+"001bV000018yIgIQAU": {
+"AnnualRevenue": "50000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay entity 13838257 (Handtmann Inc., handtmann.us, Lake Forest IL; described as wholly-owned sales & service subsidiary of Handtmann Group): Clay annual_revenue bracket USD 25M-75M; midpoint used. Cl | Clay entity 13838257"
+},
+"001bV000018yIk5QAE": {
+"AnnualRevenue": "750000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay entity 637632 (Keystone RV, keystonerv.com, Goshen IN): Clay annual_revenue bracket USD 500M-1B; midpoint used. Clay custom data point gave Zippia USD 461.5m (2024), just below its own bracket. | Clay entity 637632"
+},
+"001bV000018yITRQA2": {
+"AnnualRevenue": "100000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay entity 33579046 (ARDEX Americas, Aliquippa PA): custom revenue data point USD 100.0m (2024, Clay citing Zippia); consistent with Clay bracket USD 75M-200M. | Clay entity 33579046"
+},
+"001bV000018xWhfQAE": {
+"AnnualRevenue": "446500000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: UK Companies House, MARKEN LIMITED (01485138) full accounts FY to 31 Dec 2025 (filed 14 Jul 2026, OCR'd): revenue GBP 339.022m (2024: GBP 284.473m); / 0.7593 GBP per USD (2025 avg) = USD 446.5m. Entit | https://find-and-update.company-information.service.gov.uk/company/01485138/filing-history"
+},
+"001bV000015aO6fQAE": {
+"AnnualRevenue": "679200000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: UK Companies House, ASR GROUP EUROPE LIMITED (09571301) group accounts FY to 28 Sep 2025 (OCR'd): revenues EUR 615.37m (FY2024: EUR 814.11m); / 0.9060 EUR per USD (Oct24-Sep25 avg) = USD 679m. Parent: | https://find-and-update.company-information.service.gov.uk/company/09571301/filing-history"
+},
+"001bV000018yIb9QAE": {
+"AnnualRevenue": "19700000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Swedish register data via allabolag.se: COBOLT Aktiebolag (org 556505-0266, Solna; the laser company of HUBNER Photonics) omsattning TSEK 193,859 for FY2025, 63 employees; / 9.821 SEK per USD (2025 av | https://www.allabolag.se/foretag/cobolt-aktiebolag/solna/optik-och-optisk-utrustning-produktion/2K1AC9MI63IJS"
+},
+"001bV000018xiQDQAY": {
+"AnnualRevenue": "362400000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Uniphar plc 2025 preliminary results (RNS 24 Feb 2026): Uniphar Pharma division revenue EUR 690.8m; geographic revenue 'Rest of the World' (outside Ireland/NL/UK, i.e. incl. the US) EUR 321.4m. US-bas | https://www.investegate.co.uk/announcement/rns/uniphar-cdi---upr/2025-preliminary-results/9443349"
+},
+"001bV000018yItWQAU": {
+"AnnualRevenue": "4205000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Estee Lauder Q4/FY2025 results (8-K EX-99.1): Makeup product-category net sales USD 4,205m FY2025 (FY2024 4,470m); release says the Makeup decline was driven primarily by M\u00b7A\u00b7C. M\u00b7A\u00b7C sits inside this | https://www.sec.gov/Archives/edgar/data/0001001250/000100125025000097/elq4fy2025exhibit991.htm"
+},
+"001bV000018yIb5QAE": {
+"AnnualRevenue": "1764500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Aalberts N.V. FY2025 results publication: segment 'building' revenue EUR 1,565.1m (2024: 1,602.5m), 50% of group; / 0.887 EUR per USD (2025 avg) = USD 1.76bn. Integrated piping systems is the core of  | https://s3.eu-west-1.amazonaws.com/aalberts-website-myu/media/App/Models/Download/000/000/574/attachment/original/FY2025%20(3).pdf"
+},
+"001bV000018yIitQAE": {
+"AnnualRevenue": "750000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay entity 47578659 (Mitsubishi Chemical Advanced Materials, mcam.com, Lenzburg CH = former Quadrant): Clay annual_revenue bracket USD 500M-1B; midpoint used. Clay custom data point gave RocketReach  | Clay entity 47578659"
+},
+"001bV000017GdgmQAC": {
+"AnnualRevenue": "350000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay entity 38775333 (Fluke Reliability, Everett WA; brands Pruftechnik, eMaint, Fluke Connect): Clay annual_revenue bracket USD 200M-500M; midpoint used. Clay custom data point found no figure. | Clay entity 38775333"
 }
 }
 }
