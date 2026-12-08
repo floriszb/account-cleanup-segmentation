@@ -8,7 +8,8 @@ Every proposal row gets:
   - Reviewer verdict / reason / suggested value: from the independent line-by-line review
   - Your decision: dropdown (Apply / Reject / Edit / Skip)
 """
-import csv, glob, os, sys
+import csv
+import os, glob, os, sys
 from collections import Counter
 sys.path.insert(0, os.path.dirname(__file__))
 from common import strategy, SUB_TO_IND
@@ -125,6 +126,13 @@ def load_props(prefix, fn):
     return out
 
 
+APPLIED = json.load(open(P("phase3/direct/applied.json"))) if os.path.exists(P("phase3/direct/applied.json")) else {}
+APPLIED_KEYS = set(APPLIED.get("rowkeys", []))
+APPLIED_D8 = set(APPLIED.get("step2", []))
+APPLIED_EST = set(APPLIED.get("estimate", []))
+D8_DROPPED = {d[0]: d[1] for d in APPLIED.get("step2_dropped", [])}
+
+
 def to_rows(props):
     rows = []
     rev_rec = {}
@@ -169,6 +177,11 @@ def to_rows(props):
         elif a == "Needs unit estimate":
             fix = ("No unit-level figure published. Current value kept for now (it is not cleared, so the tier stays). "
                    "Fallback still to be decided: see Decisions tab.")
+        if r["RowKey"] in APPLIED_KEYS:
+            rec = "APPLIED 8 Dec"
+            fix = "Written to Salesforce on 8 Dec 2026 and verified by read-back."
+        elif a == "Needs unit estimate" and r["Id"] in APPLIED_EST:
+            fix += " Revenue_Data_Source__c set to 'Estimate' on 8 Dec 2026."
         rows.append([rec, fix, vv, v.get("Reason", ""), v.get("Suggested_value", ""), autocheck(r)] + [r.get(c if not c.startswith("New strategy") else "New strategy", "") for c in PROP_COLS])
     return rows
 
@@ -176,6 +189,7 @@ def to_rows(props):
 w1 = load_props("W1", "phase2/wave1_proposals.csv")
 d9 = load_props("D9", "phase2/waveD9_proposals.csv")
 fx = load_props("FX", "phase2/wrong_company_fixes.csv")
+d17 = load_props("U17", "phase2/d17_clay_range_proposals.csv")
 create = [r for r in w1 + d9 if r["Action"] == "Proposal: create parent"]
 w1_main = [r for r in w1 if r["Action"] != "Proposal: create parent"]
 d9_main = [r for r in d9 if r["Action"] != "Proposal: create parent"]
@@ -235,6 +249,7 @@ crow = [[gi[r[OUT_COLS.index("RowKey")]][0], gi[r[OUT_COLS.index("RowKey")]][1]]
 crow.sort(key=lambda r: (-r[1], r[0]))
 sheet("Create parents (D12)", CREATE_COLS, crow, W, color_by=("Reviewer verdict", "Auto-check"))
 sheet("Wrong company (D16)", OUT_COLS, to_rows(fx), W, color_by=("Reviewer verdict", "Auto-check"))
+sheet("Unit estimates (D17)", OUT_COLS, to_rows(d17), W, color_by=("Reviewer verdict", "Auto-check"))
 
 cl = list(csv.DictReader(open(P("phase2/cleanup_delete_merge_proposals.csv"))))
 sheet("Cleanup (D15)", list(cl[0].keys()), [list(r.values()) for r in cl], {"Name": 30, "Target": 36, "Reason": 70})
@@ -242,7 +257,8 @@ sheet("Cleanup (D15)", list(cl[0].keys()), [list(r.values()) for r in cl], {"Nam
 d8 = [r for r in csv.DictReader(open(P("phase1/phase1_findings.csv"))) if r["Field"] == "BillingCountry (format)"]
 d8_hdr = ["Id", "Name", "Type", "Has open opp", "Current value", "Proposed value", "Load status"]
 d8_rows = [[r["Id"], r["Name"], r["Type"], r["Has open opp"], r["Current value"], r["Proposed value"],
-            "approved (D8), in phase3/d8_country_format" if r["Has open opp"] == "No" else "open opp: needs your OK"] for r in d8]
+            ("APPLIED 8 Dec" if r["Id"] in APPLIED_D8 else ("not written: " + D8_DROPPED[r["Id"]]) if r["Id"] in D8_DROPPED
+             else "approved (D8), in phase3/d8_country_format" if r["Has open opp"] == "No" else "open opp: needs your OK")] for r in d8]
 sheet("Country format (D8)", d8_hdr, d8_rows, {"Name": 30, "Load status": 40})
 
 cc = list(csv.DictReader(open(P("phase1/coca_cola_universe.csv"))))
