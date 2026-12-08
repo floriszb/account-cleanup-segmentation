@@ -130,6 +130,8 @@ APPLIED = json.load(open(P("phase3/direct/applied.json"))) if os.path.exists(P("
 APPLIED_KEYS = set(APPLIED.get("rowkeys", []))
 APPLIED_D8 = set(APPLIED.get("step2", []))
 APPLIED_EST = set(APPLIED.get("estimate", []))
+APPLIED_UE = set(APPLIED.get("unitest", []))
+APPLIED_LINK = set(APPLIED.get("links", []))
 D8_DROPPED = {d[0]: d[1] for d in APPLIED.get("step2_dropped", [])}
 
 
@@ -180,6 +182,12 @@ def to_rows(props):
         if r["RowKey"] in APPLIED_KEYS:
             rec = "APPLIED 8 Dec"
             fix = "Written to Salesforce on 8 Dec 2026 and verified by read-back."
+        elif a == "Needs unit estimate" and r["Id"] in APPLIED_UE:
+            rec = "APPLIED 8 Dec"
+            fix = "Best unit-level estimate written on 8 Dec 2026 (see phase2/research_raw/r3/units_out_*.csv for method and source)."
+        elif r["Field"].startswith("ParentId (create") and r["Id"] in APPLIED_LINK:
+            rec = "APPLIED 8 Dec"
+            fix = "Parent account created (or existing parent found) and unit linked on 8 Dec 2026."
         elif a == "Needs unit estimate" and r["Id"] in APPLIED_EST:
             fix += " Revenue_Data_Source__c set to 'Estimate' on 8 Dec 2026."
         rows.append([rec, fix, vv, v.get("Reason", ""), v.get("Suggested_value", ""), autocheck(r)] + [r.get(c if not c.startswith("New strategy") else "New strategy", "") for c in PROP_COLS])

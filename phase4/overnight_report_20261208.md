@@ -84,3 +84,38 @@ The full list is in `phase3/direct/reviewok_strategy_changes.json`.
 **Flow:** `Solution_Landscape_Stamp_Tool_Fields` is saved as an inactive draft (version 1, 301bV00001VoSxpQAF). Its definition is in `fieldbuild/20_Flow.Solution_Landscape_Stamp_Tool_Fields.json`. To turn it on, open it in Flow Builder and activate version 1.
 
 **Data issue found:** the Nestlé parent account has a revenue of 9.8M, which is wrong, so the Parent Tier of its units is wrong too.
+
+---
+# Round 3 (8 Dec, later): your 5 marks, parent fixes, new parents, unit estimates
+
+Every write had a rollback file made from the pre-write state and was checked by reading it back. **Result: 0 mismatches across all steps.**
+
+| Step | Written | Read-back | Rollback file |
+|---|---|---|---|
+| Your 5 marks, using the reviewer value | Opel 17.14bn (re-researched unit figure; the reviewer gave no value), Fonterra 15.3bn, Salzgitter 10.15bn. Cognizant LS Manufacturing and INEOS Aromatics stay as they were, per the reviewer. | OK | `rollback_marks_20261208.csv` |
+| Parent revenue fixes | 21 parents, e.g. Nestlé 107.8bn (was 9.8M), Exelon 24.3bn (was 24M), SLB 35.7bn, TDK 16.7bn, Bosch 102.9bn, JD.com 182bn, Louis Dreyfus 53.2bn, Koch 125bn (Low, Forbes). Magnum Ice Cream and Dow Chemical have open opps, so they are proposals only. | OK | `rollback_parentfix_20261208.csv` |
+| New parent accounts | 176 created with name, website, HQ country, Lyric industry and sub-industry, and group revenue where published. Tiers: 71 Whale, 38 Orca, 31 Swordfish, 9 Plankton, 27 Unclassified (no published revenue). | OK | `rollback_links_20261208.csv` (the created Ids, if you want them deleted) |
+| Units linked to a parent | 288: 217 to new parents, 71 to parents that already existed. 4 units with an open opp are proposals only. | OK | same file |
+| Best unit-level revenue | 211 units: 32 Reported (the legal entity's own filing), 179 Estimate (segment share, headcount × revenue per employee, or third-party/Clay). Method and source for each are in `phase2/research_raw/r3/units_out_*.csv`. | OK | `rollback_unitest_20261208.csv` |
+
+**Effect of the unit estimates:** 124 tier changes and 105 strategy changes.
+- Surround → Replace: 28
+- None → Replace: 26
+- Surround → None: 19
+- Replace → None: 16
+- Replace → Surround: 7
+
+**Not done, on purpose (your call):**
+- **Owners skipped because they are private-equity funds:** 11, e.g. Sycamore Partners (Boots), Mubadala Capital, IFM, Balmoral, Stone Canyon, SALIC (Olam Agri). Their units have no parent link.
+- **Defunct units to archive:** Netscape, The Source, Brake Parts (First Brands), plus about 60 units the research flagged as retired brands, internal cost centres or merged entities.
+- **19 unit estimates left out for review:**
+  - The estimate is about the size of the parent: Circle K, Spectrum, Sobeys, American Honda, Utility Warehouse.
+  - The parent's own revenue is wrong: R.J. Reynolds under Reynolds American 4.8bn, Cabela's under Bass Pro 7M, Tropicana, Splenda.
+  - Upper or lower bounds: MAC, Pepperidge Farm, Case IH, Uniphar Clinical, ASR Group.
+  - Bad data: LIBERTY Steel (stale claim), Quadrant (wrong company behind the record), PQ Corporation (wrong parent: sold in 2021).
+- **6 parents still need review:** Bass Pro, Tropicana, Fruit of the Loom, Heartland, ARDEX and Système U, plus U.S. DoD (a government body, no revenue).
+- **Units still with no figure of their own:** about 140, mostly brands their parent does not report, or private companies. Their revenue is unchanged and marked Estimate.
+- **Data issues found:**
+  - Duplicate accounts: Comcast ×3, Tempur Sealy/Somnigroup, GE Appliances ×2, U.S. Steel ×2, Lippert ×2, ALDI SÜD and Casey's (encoding).
+  - Wrong country: Royal Canin Japon (shows Canada), Goldwind, Blue Water Shipping.
+  - Identity: Hitachi Construction Machinery is no longer Hitachi.
