@@ -1,0 +1,1621 @@
+step,object,Id,Field,Restore_value,Written_value
+reviewok,Account,001bV000015aKBKQA2,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aKBKQA2,Lyric_Sub_Industry__c,Grocery & Food Retail,E-commerce & Marketplace
+reviewok,Account,001bV000018y5r1QAA,ParentId,,001bV000015YHuqQAG
+reviewok,Account,001bV000017FisJQAS,Lyric_Industry__c,Energy & Utilities,Energy & Utilities
+reviewok,Account,001bV000017FisJQAS,Lyric_Sub_Industry__c,Oil & Gas,Conventional Power & Utilities
+reviewok,Account,001bV000015a9XkQAI,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015a9XkQAI,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Home & Personal Care & Beauty
+reviewok,Account,001bV000015YHvjQAG,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015YHvjQAG,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Food & Beverages
+reviewok,Account,001bV000015aBhJQAU,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+reviewok,Account,001bV000015aBhJQAU,Lyric_Sub_Industry__c,Asset-Based Carriers,Food Distribution
+reviewok,Account,001bV000015aKCRQA2,AnnualRevenue,36866000000,25670000000.0
+reviewok,Account,001bV000015aKCRQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aKCRQA2,BillingCountry,United States,Ireland
+reviewok,Account,001bV000015aKCiQAM,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+reviewok,Account,001bV000015aKCiQAM,Lyric_Sub_Industry__c,Consumer Electronics,Industrial & Heavy Equipment
+reviewok,Account,001bV000015aKClQAM,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000015aKClQAM,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+reviewok,Account,001bV000015aNuNQAU,ParentId,,001bV000015YHvZQAW
+reviewok,Account,001bV000015aNv3QAE,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aNv3QAE,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Grocery & Food Retail
+reviewok,Account,001bV000015aNvDQAU,Lyric_Industry__c,Discrete Manufacturing,Discrete Manufacturing
+reviewok,Account,001bV000015aNvDQAU,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Aerospace & Defense
+reviewok,Account,001bV000015aNvQQAU,AnnualRevenue,19138086000,42200000000.0
+reviewok,Account,001bV000015aNvQQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNvQQAU,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aNvQQAU,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Grocery & Food Retail
+reviewok,Account,001bV000015aNvBQAU,Lyric_Industry__c,Process Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNvBQAU,Lyric_Sub_Industry__c,Food & Ingredients,Chemicals & Materials
+reviewok,Account,001bV000015aFn3QAE,Lyric_Industry__c,Retail & Distribution,Discrete Manufacturing
+reviewok,Account,001bV000015aFn3QAE,Lyric_Sub_Industry__c,Distributors,Industrial & Heavy Equipment
+reviewok,Account,001bV000015aBxZQAU,Lyric_Industry__c,Telecommunications,Telecommunications
+reviewok,Account,001bV000015aBxZQAU,Lyric_Sub_Industry__c,Wireless/Mobile Network,Wireline/Cable & Broadband
+reviewok,Account,001bV000015aBxZQAU,ParentId,,001bV000018y8yyQAA
+reviewok,Account,001bV000015aNwDQAU,Lyric_Industry__c,Process Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNwDQAU,Lyric_Sub_Industry__c,Chemicals & Materials,Packaging & Paper
+reviewok,Account,001bV000015aNwDQAU,ParentId,,001bV000015aNvlQAE
+reviewok,Account,001bV000018yJ5dQAE,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000018yJ5dQAE,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Metals & Mining
+reviewok,Account,001bV000015aNxzQAE,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+reviewok,Account,001bV000015aNxzQAE,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Food Distribution
+reviewok,Account,001bV000015aNwjQAE,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNwjQAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Packaging & Paper
+reviewok,Account,001bV000017Gd87QAC,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000017Gd87QAC,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Metals & Mining
+reviewok,Account,001bV000015aBgdQAE,AnnualRevenue,10000000000,16100000000.0
+reviewok,Account,001bV000015aBgdQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBgdQAE,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000015aBgdQAE,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000015aBgyQAE,AnnualRevenue,10000000000,5000000000.0
+reviewok,Account,001bV000015aBgyQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aBgyQAE,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aBgyQAE,Lyric_Sub_Industry__c,Contract & Outsourced Manufacturing,Home & Furnishings
+reviewok,Account,001bV000018yJ4dQAE,BillingCountry,United States,New Zealand
+reviewok,Account,001bV000018yJ4nQAE,ParentId,,001bV000015YHv3QAG
+reviewok,Account,001bV000018yJ4OQAU,AnnualRevenue,9504985000,2710000000.0
+reviewok,Account,001bV000018yJ4OQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yJ4OQAU,ParentId,,001bV000018yJ7vQAE
+reviewok,Account,001bV000015aRBNQA2,ParentId,,001bV000015aNwZQAU
+reviewok,Account,001bV000015ZwE3QAK,Lyric_Industry__c,Discrete Manufacturing,Discrete Manufacturing
+reviewok,Account,001bV000015ZwE3QAK,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Aerospace & Defense
+reviewok,Account,001bV000017G5qUQAS,Lyric_Industry__c,Discrete Manufacturing,Logistics & 3PL
+reviewok,Account,001bV000017G5qUQAS,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Freight Forwarding & 3PL
+reviewok,Account,001bV000018xv98QAA,AnnualRevenue,7704954000,9320000000.0
+reviewok,Account,001bV000018xv98QAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv98QAA,ParentId,,001bV000015YHwcQAG
+reviewok,Account,001bV000017G5qwQAC,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+reviewok,Account,001bV000017G5qwQAC,Lyric_Sub_Industry__c,Asset-Based Carriers,Distributors
+reviewok,Account,001bV000017G5qzQAC,ParentId,,001bV000017FissQAC
+reviewok,Account,001bV000015ZwEsQAK,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV000015ZwEsQAK,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV000018xv8VQAQ,AnnualRevenue,7070545000,427000000.0
+reviewok,Account,001bV000018xv8VQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yJ2zQAE,ParentId,,001bV000015YHuqQAG
+reviewok,Account,001bV000017GdCCQA0,AnnualRevenue,5880000000,2700000000.0
+reviewok,Account,001bV000017GdCCQA0,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdCCQA0,ParentId,,001bV000018yIAsQAM
+reviewok,Account,001bV000018xo23QAA,BillingCountry,Switzerland,Brazil
+reviewok,Account,001bV000018xo23QAA,ParentId,,001bV000015aNvCQAU
+reviewok,Account,001bV000018xo1fQAA,AnnualRevenue,5551794000,1650000000.0
+reviewok,Account,001bV000018xo1fQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yOx3QAE,ParentId,,001bV000015YHvxQAG
+reviewok,Account,001bV000017GdCtQAK,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000017GdCtQAK,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Asset-Based Carriers
+reviewok,Account,001bV000015aO8wQAE,Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+reviewok,Account,001bV000015aO8wQAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,"Fashion, Apparel & Footwear"
+reviewok,Account,001bV000018y5r4QAA,ParentId,,001bV000015aKBLQA2
+reviewok,Account,001bV000015aKBoQAM,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aKBoQAM,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Food Distribution
+reviewok,Account,001bV000015aKBoQAM,ParentId,,001bV000015aKBpQAM
+reviewok,Account,001bV000015aKBwQAM,Lyric_Industry__c,Discrete Manufacturing,Out of ICP
+reviewok,Account,001bV000015aKBwQAM,Lyric_Sub_Industry__c,Aerospace & Defense,Out of ICP
+reviewok,Account,001bV000015YHvaQAG,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015YHvaQAG,Lyric_Sub_Industry__c,Hardlines & Home Improvement,"Fashion, Apparel & Footwear"
+reviewok,Account,001bV000015aKCDQA2,AnnualRevenue,51760000000,3290000000.0
+reviewok,Account,001bV000015aKCDQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aKCDQA2,ParentId,,001bV000015YHwAQAW
+reviewok,Account,001bV000015aKCaQAM,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aKCaQAM,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Metals & Mining
+reviewok,Account,001bV000015aNu4QAE,AnnualRevenue,26000000000,30200000000.0
+reviewok,Account,001bV000015aNu4QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ7gQAE,AnnualRevenue,23757000000,62500000000.0
+reviewok,Account,001bV000018yJ7gQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017Fit5QAC,AnnualRevenue,23000000000,10101000000.0
+reviewok,Account,001bV000017Fit5QAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aNujQAE,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aNujQAE,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Grocery & Food Retail
+reviewok,Account,001bV000015aNujQAE,ParentId,,001bV000018yJ7ZQAU
+reviewok,Account,001bV000017FitFQAS,Lyric_Industry__c,Discrete Manufacturing,Out of ICP
+reviewok,Account,001bV000017FitFQAS,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Out of ICP
+reviewok,Account,001bV000015aNv8QAE,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNv8QAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Metals & Mining
+reviewok,Account,001bV000018y8zjQAA,ParentId,,001bV000015aNvFQAU
+reviewok,Account,001bV000015aBwRQAU,Lyric_Industry__c,Discrete Manufacturing,Out of ICP
+reviewok,Account,001bV000015aBwRQAU,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Out of ICP
+reviewok,Account,001bV000015aBwRQAU,ParentId,,001bV000015aNvSQAU
+reviewok,Account,001bV000017FiteQAC,AnnualRevenue,16711323566,1320000000.0
+reviewok,Account,001bV000017FiteQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017FiteQAC,Lyric_Industry__c,Consumer Products,Consumer Products
+reviewok,Account,001bV000017FiteQAC,Lyric_Sub_Industry__c,Consumer Electronics,Home & Furnishings
+reviewok,Account,001bV000018y8zCQAQ,ParentId,,001bV000017FismQAC
+reviewok,Account,001bV000015aBxOQAU,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aBxOQAU,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Consumer Electronics
+reviewok,Account,001bV000015aRBHQA2,AnnualRevenue,13000000000,24755000000.0
+reviewok,Account,001bV000015aRBHQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aRBHQA2,ParentId,,001bV000015YHvBQAW
+reviewok,Account,001bV000015aNx8QAE,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNx8QAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Metals & Mining
+reviewok,Account,001bV000017Gd7nQAC,Lyric_Industry__c,Process Manufacturing,Discrete Manufacturing
+reviewok,Account,001bV000017Gd7nQAC,Lyric_Sub_Industry__c,Metals & Mining,Industrial & Heavy Equipment
+reviewok,Account,001bV000015aNwUQAU,AnnualRevenue,12001300000,8480000000.0
+reviewok,Account,001bV000015aNwUQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aNwUQAU,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+reviewok,Account,001bV000015aNwUQAU,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Distributors
+reviewok,Account,001bV000015aNwUQAU,ParentId,,001bV000015aBxaQAE
+reviewok,Account,001bV000017Gd7tQAC,AnnualRevenue,11785922000,34500000000.0
+reviewok,Account,001bV000017Gd7tQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017Gd84QAC,Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+reviewok,Account,001bV000017Gd84QAC,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Distributors
+reviewok,Account,001bV000017Gd8CQAS,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000017Gd8CQAS,Lyric_Sub_Industry__c,Contract & Outsourced Manufacturing,Metals & Mining
+reviewok,Account,001bV000015aBgeQAE,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000015aBgeQAE,Lyric_Sub_Industry__c,Distributors,Chemicals & Materials
+reviewok,Account,001bV000015aBhEQAU,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aBhEQAU,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Food & Beverages
+reviewok,Account,001bV000015aBhEQAU,ParentId,,001bV000018xiQMQAY
+reviewok,Account,001bV000018yJ4oQAE,Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+reviewok,Account,001bV000018yJ4oQAE,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Hardlines & Home Improvement
+reviewok,Account,001bV000015aBhSQAU,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aBhSQAU,Lyric_Sub_Industry__c,Consumer Electronics,Distributors
+reviewok,Account,001bV000017Gd8RQAS,AnnualRevenue,9300000000,8300000000.0
+reviewok,Account,001bV000017Gd8RQAS,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xv9XQAQ,AnnualRevenue,8438868000,5460000000.0
+reviewok,Account,001bV000018xv9XQAQ,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv9XQAQ,BillingCountry,Germany,China
+reviewok,Account,001bV000017G5qVQAS,Lyric_Industry__c,High-tech & Electronics,Energy & Utilities
+reviewok,Account,001bV000017G5qVQAS,Lyric_Sub_Industry__c,Semiconductors,Conventional Power & Utilities
+reviewok,Account,001bV000017G5qVQAS,ParentId,,001bV000018yJ92QAE
+reviewok,Account,001bV000015aNyYQAU,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000015aNyYQAU,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+reviewok,Account,001bV000017G5qpQAC,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000017G5qpQAC,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000017G5r2QAC,Lyric_Industry__c,Logistics & 3PL,Energy & Utilities
+reviewok,Account,001bV000017G5r2QAC,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Oil & Gas
+reviewok,Account,001bV000017G5rLQAS,AnnualRevenue,7000000000,8920000000.0
+reviewok,Account,001bV000017G5rLQAS,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017G5rbQAC,AnnualRevenue,6585370148,1100000000.0
+reviewok,Account,001bV000017G5rbQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017G5rbQAC,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000017G5rbQAC,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+reviewok,Account,001bV000015ZwFKQA0,ParentId,,001bV000015aNuTQAU
+reviewok,Account,001bV000018yJ2vQAE,BillingCountry,United States,Bangladesh
+reviewok,Account,001bV000018xo1gQAA,ParentId,,001bV000017G5quQAC
+reviewok,Account,001bV000015aRBUQA2,ParentId,,001bV000015aNxCQAU
+reviewok,Account,001bV000018xo0zQAA,AnnualRevenue,5181928000,4449000000.0
+reviewok,Account,001bV000018xo0zQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xo0mQAA,ParentId,,001bV000015YHvxQAG
+reviewok,Account,001bV000015aKBUQA2,AnnualRevenue,175000000000,257000000000.0
+reviewok,Account,001bV000015aKBUQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aKBpQAM,AnnualRevenue,96500000000,60000000000.0
+reviewok,Account,001bV000015aKBpQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aKBpQAM,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aKBpQAM,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Grocery & Food Retail
+reviewok,Account,001bV000015aKBpQAM,ParentId,,001bV000015YHv3QAG
+reviewok,Account,001bV000018yJ8eQAE,ParentId,,001bV000015YHvHQAW
+reviewok,Account,001bV000018yJ8ZQAU,AnnualRevenue,44705540000,13600000000.0
+reviewok,Account,001bV000018yJ8ZQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yJ8ZQAU,ParentId,,001bV000015YHvyQAG
+reviewok,Account,001bV000018yJ8JQAU,BillingCountry,United States,Japan
+reviewok,Account,001bV000018yJ84QAE,AnnualRevenue,27500000000,31200000000.0
+reviewok,Account,001bV000018yJ84QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNuQQAU,AnnualRevenue,23700000000,32910000000.0
+reviewok,Account,001bV000015aNuQQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNuQQAU,ParentId,,001bV000015YHvIQAW
+reviewok,Account,001bV000017Fit6QAC,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000017Fit6QAC,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000017Fit6QAC,ParentId,,001bV000015aNuMQAU
+reviewok,Account,001bV000015aNukQAE,Lyric_Industry__c,High-tech & Electronics,Retail & Distribution
+reviewok,Account,001bV000015aNukQAE,Lyric_Sub_Industry__c,Electronics Manufacturing,Distributors
+reviewok,Account,001bV000015aKCHQA2,Lyric_Industry__c,Logistics & 3PL,Discrete Manufacturing
+reviewok,Account,001bV000015aKCHQA2,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Auto & Auto Suppliers
+reviewok,Account,001bV000015aKCHQA2,ParentId,,001bV000017FisSQAS
+reviewok,Account,001bV000015aNvRQAU,AnnualRevenue,18998860000,17000000000.0
+reviewok,Account,001bV000015aNvRQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNvRQAU,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aNvRQAU,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Home & Furnishings
+reviewok,Account,001bV000015aNvRQAU,ParentId,,001bV000015aNzcQAE
+reviewok,Account,001bV000018y8zSQAQ,AnnualRevenue,17405435000,5100000000.0
+reviewok,Account,001bV000018y8zSQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aBwxQAE,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aBwxQAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Chemicals & Materials
+reviewok,Account,001bV000018y8z4QAA,ParentId,,001bV000017Gd7OQAS
+reviewok,Account,001bV000018y8ypQAA,ParentId,,001bV000015aNuVQAU
+reviewok,Account,001bV000018y8ydQAA,AnnualRevenue,13573180000,5300000000.0
+reviewok,Account,001bV000018y8ydQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ5sQAE,ParentId,,001bV000017Gd7aQAC
+reviewok,Account,001bV000018yJ5WQAU,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000018yJ5WQAU,Lyric_Sub_Industry__c,Consumer Electronics,Hardlines & Home Improvement
+reviewok,Account,001bV000015aBgfQAE,AnnualRevenue,10000000000,3300000000.0
+reviewok,Account,001bV000015aBgfQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aRBLQA2,BillingCountry,United States,Netherlands
+reviewok,Account,001bV000018yJ4pQAE,ParentId,,001bV000015YHvBQAW
+reviewok,Account,001bV000015aNxtQAE,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV000015aNxtQAE,Lyric_Sub_Industry__c,Consumer Electronics,Chemicals & Materials
+reviewok,Account,001bV000015aNy5QAE,ParentId,,001bV000015aNvGQAU
+reviewok,Account,001bV000017G5qSQAS,ParentId,,001bV000017FislQAC
+reviewok,Account,001bV000015aNyJQAU,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000015aNyJQAU,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+reviewok,Account,001bV000018xv9IQAQ,ParentId,,001bV000018yJ8EQAU
+reviewok,Account,001bV000015aNyZQAU,AnnualRevenue,7837827000,3200000000.0
+reviewok,Account,001bV000015aNyZQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xv8zQAA,AnnualRevenue,7526682000,6500000000.0
+reviewok,Account,001bV000018xv8zQAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xv8zQAA,ParentId,,001bV000015YHvtQAG
+reviewok,Account,001bV000018xv8sQAA,ParentId,,001bV000018y8zrQAA
+reviewok,Account,001bV000018yJ45QAE,ParentId,,001bV000015aKBrQAM
+reviewok,Account,001bV000018yJ3kQAE,Lyric_Industry__c,Retail & Distribution,Energy & Utilities
+reviewok,Account,001bV000018yJ3kQAE,Lyric_Sub_Industry__c,Distributors,Conventional Power & Utilities
+reviewok,Account,001bV000015aO1LQAU,ParentId,,001bV000017Fit2QAC
+reviewok,Account,001bV000018yJ3BQAU,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000018yJ3BQAU,Lyric_Sub_Industry__c,E-commerce & Marketplace,Hardlines & Home Improvement
+reviewok,Account,001bV000017G5rwQAC,BillingCountry,United States,United Kingdom
+reviewok,Account,001bV000017G5rwQAC,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000017G5rwQAC,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Food & Beverages
+reviewok,Account,001bV000015aNzDQAU,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000015aNzDQAU,Lyric_Sub_Industry__c,Asset-Based Carriers,Freight Forwarding & 3PL
+reviewok,Account,001bV000017GdCTQA0,AnnualRevenue,5543168931,216000000.0
+reviewok,Account,001bV000017GdCTQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xo13QAA,AnnualRevenue,5225218000,171000000.0
+reviewok,Account,001bV000018xo13QAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdD7QAK,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000017GdD7QAK,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000017GdDDQA0,AnnualRevenue,5000000000,5680000000.0
+reviewok,Account,001bV000017GdDDQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GdDDQA0,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+reviewok,Account,001bV000017GdDDQA0,Lyric_Sub_Industry__c,Consumer Electronics,Industrial & Heavy Equipment
+reviewok,Account,001bV000015YHujQAG,BillingCountry,United States,Germany
+reviewok,Account,001bV000018yJ93QAE,ParentId,,001bV000015YHutQAG
+reviewok,Account,001bV000018yJ8fQAE,ParentId,,001bV000015YHvHQAW
+reviewok,Account,001bV000015aKCEQA2,AnnualRevenue,48885880000,8970000000.0
+reviewok,Account,001bV000015aKCEQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aKCgQAM,AnnualRevenue,29000000000,18500000000.0
+reviewok,Account,001bV000015aKCgQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNu1QAE,BillingCountry,United States,Japan
+reviewok,Account,001bV000017FitPQAS,BillingCountry,United States,Taiwan
+reviewok,Account,001bV000018y8zKQAQ,Lyric_Industry__c,Discrete Manufacturing,Out of ICP
+reviewok,Account,001bV000018y8zKQAQ,Lyric_Sub_Industry__c,Aerospace & Defense,Out of ICP
+reviewok,Account,001bV000017FithQAC,ParentId,,001bV000015YHujQAG
+reviewok,Account,001bV000015aG0pQAE,BillingCountry,France,Sweden
+reviewok,Account,001bV000015aNvkQAE,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aNvkQAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Food & Beverages
+reviewok,Account,001bV000018yJ5tQAE,ParentId,,001bV000017Gd7aQAC
+reviewok,Account,001bV000015aRBIQA2,AnnualRevenue,12450000000,16600000000.0
+reviewok,Account,001bV000015aRBIQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNwoQAE,ParentId,,001bV000015aNwnQAE
+reviewok,Account,001bV000015aNx3QAE,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNx3QAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Cement & Building Materials
+reviewok,Account,001bV000015aBgUQAU,AnnualRevenue,10000000000,4600000000.0
+reviewok,Account,001bV000015aBgUQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBgrQAE,ParentId,,001bV000015aNybQAE
+reviewok,Account,001bV000015aBhGQAU,ParentId,,001bV000015ZwETQA0
+reviewok,Account,001bV000018yJ4gQAE,AnnualRevenue,10000000000,650100000.0
+reviewok,Account,001bV000018yJ4gQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yJ4gQAE,ParentId,,001bV000015aNuOQAU
+reviewok,Account,001bV000015aNxOQAU,ParentId,,001bV000015aKCmQAM
+reviewok,Account,001bV000015aNxWQAU,ParentId,,001bV000015YHvpQAG
+reviewok,Account,001bV000015aNxqQAE,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aNxqQAE,Lyric_Sub_Industry__c,Consumer Electronics,Distributors
+reviewok,Account,001bV000015aNy0QAE,AnnualRevenue,8600000000,10000000000.0
+reviewok,Account,001bV000015aNy0QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv9WQAQ,AnnualRevenue,8430000000,10270000000.0
+reviewok,Account,001bV000018xv9WQAQ,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv9WQAQ,BillingCountry,United States,Canada
+reviewok,Account,001bV000015aNy6QAE,AnnualRevenue,8200000000,9955000000.0
+reviewok,Account,001bV000015aNy6QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv9JQAQ,AnnualRevenue,8000000000,9250000000.0
+reviewok,Account,001bV000018xv9JQAQ,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNycQAE,ParentId,,001bV000015YHv1QAG
+reviewok,Account,001bV000015aO3qQAE,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aO3qQAE,Lyric_Sub_Industry__c,Food & Beverages,Food Distribution
+reviewok,Account,001bV000017G5qyQAC,BillingCountry,Italy,United States
+reviewok,Account,001bV000018xv8dQAA,AnnualRevenue,7220785000,9100000000.0
+reviewok,Account,001bV000018xv8dQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ3uQAE,AnnualRevenue,6728091000,1800000000.0
+reviewok,Account,001bV000018yJ3uQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZwF2QAK,AnnualRevenue,6500000000,9200000000.0
+reviewok,Account,001bV000015ZwF2QAK,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017G5rlQAC,AnnualRevenue,6354562864,59000000.0
+reviewok,Account,001bV000017G5rlQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aNzaQAE,Lyric_Industry__c,Consumer Products,Consumer Products
+reviewok,Account,001bV000015aNzaQAE,Lyric_Sub_Industry__c,Home & Personal Care & Beauty,Home & Furnishings
+reviewok,Account,001bV000017GdCgQAK,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000017GdCgQAK,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Food & Beverages
+reviewok,Account,001bV000017GdD1QAK,BillingCountry,Ireland,United States
+reviewok,Account,001bV000017GdDEQA0,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV000017GdDEQA0,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV000015YHvNQAW,AnnualRevenue,73600000000,93000000000.0
+reviewok,Account,001bV000015YHvNQAW,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aKChQAM,ParentId,,001bV000015aKCiQAM
+reviewok,Account,001bV000017Fit1QAC,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV000017Fit1QAC,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV000015aNuCQAU,ParentId,,001bV000018y8zQQAQ
+reviewok,Account,001bV000015a9YiQAI,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015a9YiQAI,Lyric_Sub_Industry__c,Distributors,Food Distribution
+reviewok,Account,001bV000015aNvMQAU,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aNvMQAU,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Food & Beverages
+reviewok,Account,001bV000018y8ziQAA,AnnualRevenue,18861678000,15400000000.0
+reviewok,Account,001bV000018y8ziQAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018y8ziQAA,ParentId,,001bV000018yJ8OQAU
+reviewok,Account,001bV000018y8zYQAQ,ParentId,,001bV000015YHujQAG
+reviewok,Account,001bV000018y8zQQAQ,AnnualRevenue,17398840000,39100000000.0
+reviewok,Account,001bV000018y8zQQAQ,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y8zQQAQ,BillingCountry,Portugal,Denmark
+reviewok,Account,001bV000015aBxcQAE,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aBxcQAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Chemicals & Materials
+reviewok,Account,001bV000015aBxAQAU,ParentId,,001bV000015aKCVQA2
+reviewok,Account,001bV000018y8ybQAA,AnnualRevenue,13484736000,3700000000.0
+reviewok,Account,001bV000018y8ybQAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yJ5qQAE,ParentId,,001bV000018yJ5hQAE
+reviewok,Account,001bV000017Gd7gQAC,Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+reviewok,Account,001bV000017Gd7gQAC,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Distributors
+reviewok,Account,001bV000017Gd7gQAC,ParentId,,001bV000015aNvZQAU
+reviewok,Account,001bV000017Gd7pQAC,Lyric_Industry__c,Energy & Utilities,Process Manufacturing
+reviewok,Account,001bV000017Gd7pQAC,Lyric_Sub_Industry__c,Oil & Gas,Metals & Mining
+reviewok,Account,001bV000015aNx4QAE,Lyric_Industry__c,Process Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNx4QAE,Lyric_Sub_Industry__c,Metals & Mining,Chemicals & Materials
+reviewok,Account,001bV000015aBfzQAE,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aBfzQAE,Lyric_Sub_Industry__c,Contract & Outsourced Manufacturing,Home & Furnishings
+reviewok,Account,001bV000018yJ58QAE,ParentId,,001bV000015YHvBQAW
+reviewok,Account,001bV000015aBhHQAU,ParentId,,001bV000018yJ5JQAU
+reviewok,Account,001bV000018yJ4UQAU,AnnualRevenue,9776553000,15930000000.0
+reviewok,Account,001bV000018yJ4UQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ4UQAU,ParentId,,001bV000017FisSQAS
+reviewok,Account,001bV000017Gd8NQAS,BillingCountry,Netherlands,Ireland
+reviewok,Account,001bV000017Gd8NQAS,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000017Gd8NQAS,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000018xv9nQAA,ParentId,,001bV000017GdUaQAK
+reviewok,Account,001bV000018xv9gQAA,ParentId,,001bV000015a9XkQAI
+reviewok,Account,001bV000017Gd8tQAC,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+reviewok,Account,001bV000017Gd8tQAC,Lyric_Sub_Industry__c,Asset-Based Carriers,Food Distribution
+reviewok,Account,001bV000017Gd8tQAC,ParentId,,001bV000015aAAPQA2
+reviewok,Account,001bV000015aNyHQAU,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNyHQAU,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Metals & Mining
+reviewok,Account,001bV000015aNyGQAU,AnnualRevenue,7800000000,6800000000.0
+reviewok,Account,001bV000015aNyGQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv8gQAA,ParentId,,001bV000015aBxYQAU
+reviewok,Account,001bV000017G5rAQAS,AnnualRevenue,7194318726,140000000.0
+reviewok,Account,001bV000017G5rAQAS,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aO0IQAU,AnnualRevenue,7013449000,4190000000.0
+reviewok,Account,001bV000015aO0IQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZwEXQA0,AnnualRevenue,6900000000,2930000000.0
+reviewok,Account,001bV000015ZwEXQA0,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yJ3tQAE,ParentId,,001bV000018yJ8vQAE
+reviewok,Account,001bV000015aG03QAE,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000015aG03QAE,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000015aG03QAE,ParentId,,001bV000015aNx3QAE
+reviewok,Account,001bV000018yJ36QAE,ParentId,,001bV000015YHvhQAG
+reviewok,Account,001bV000018yJ2hQAE,AnnualRevenue,5822705000,590000000.0
+reviewok,Account,001bV000018yJ2hQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ2hQAE,ParentId,,001bV000018y5r0QAA
+reviewok,Account,001bV000017GdCPQA0,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000017GdCPQA0,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Asset-Based Carriers
+reviewok,Account,001bV000015aNzbQAE,AnnualRevenue,5431418000,3100000000.0
+reviewok,Account,001bV000015aNzbQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdCwQAK,ParentId,,001bV000015a9YsQAI
+reviewok,Account,001bV000017GdDBQA0,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000017GdDBQA0,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Parcel & Post
+reviewok,Account,001bV000017GdDFQA0,AnnualRevenue,5000000000,5650000000.0
+reviewok,Account,001bV000017GdDFQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ8tQAE,ParentId,,001bV000015aKBpQAM
+reviewok,Account,001bV000015aKC4QAM,BillingCountry,Brazil,France
+reviewok,Account,001bV000018yJ89QAE,ParentId,,001bV000015YHvJQAW
+reviewok,Account,001bV000018yJ7zQAE,Lyric_Industry__c,Retail & Distribution,Out of ICP
+reviewok,Account,001bV000018yJ7zQAE,Lyric_Sub_Industry__c,E-commerce & Marketplace,Out of ICP
+reviewok,Account,001bV000017FitAQAS,AnnualRevenue,22594224000,970000000.0
+reviewok,Account,001bV000017FitAQAS,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017FitAQAS,ParentId,,001bV000017Fit3QAC
+reviewok,Account,001bV000015aNuhQAE,ParentId,,001bV000015YHv1QAG
+reviewok,Account,001bV000015aBw5QAE,Lyric_Industry__c,High-tech & Electronics,High-tech & Electronics
+reviewok,Account,001bV000015aBw5QAE,Lyric_Sub_Industry__c,Technology & IT,Data Center & AI Infrastructure
+reviewok,Account,001bV000015aBw5QAE,ParentId,,001bV00001HS4pbQAD
+reviewok,Account,001bV000017FitYQAS,AnnualRevenue,17334973400,26700000.0
+reviewok,Account,001bV000017FitYQAS,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017FitYQAS,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+reviewok,Account,001bV000017FitYQAS,Lyric_Sub_Industry__c,Consumer Electronics,Auto & Auto Suppliers
+reviewok,Account,001bV000018yJ5pQAE,ParentId,,001bV000015aKBpQAM
+reviewok,Account,001bV000017Gd80QAC,ParentId,,001bV000015YHwVQAW
+reviewok,Account,001bV000015aNx7QAE,ParentId,,001bV000015aBwnQAE
+reviewok,Account,001bV000018yJ5EQAU,AnnualRevenue,10591266000,1050000000.0
+reviewok,Account,001bV000018yJ5EQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yJ5EQAU,ParentId,,001bV000018yJ8CQAU
+reviewok,Account,001bV000015aBgbQAE,AnnualRevenue,10032114000,3587000000.0
+reviewok,Account,001bV000015aBgbQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBgWQAU,AnnualRevenue,10000000000,2300000000.0
+reviewok,Account,001bV000015aBgWQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aBgtQAE,AnnualRevenue,10000000000,18500000000.0
+reviewok,Account,001bV000015aBgtQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBh7QAE,AnnualRevenue,10000000000,75600000000.0
+reviewok,Account,001bV000015aBh7QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBhIQAU,ParentId,,001bV000015aNwbQAE
+reviewok,Account,001bV000018xv8cQAA,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000018xv8cQAA,Lyric_Sub_Industry__c,Consumer Electronics,Hardlines & Home Improvement
+reviewok,Account,001bV000015ZwE1QAK,ParentId,,001bV000015aODyQAM
+reviewok,Account,001bV000018yJ42QAE,ParentId,,001bV000015aBwnQAE
+reviewok,Account,001bV000015ZwEhQAK,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000015ZwEhQAK,Lyric_Sub_Industry__c,Consumer Electronics,Semiconductors
+reviewok,Account,001bV000015ZwF9QAK,ParentId,,001bV000018yJ7eQAE
+reviewok,Account,001bV000017GdC9QAK,ParentId,,001bV000017FitVQAS
+reviewok,Account,001bV000018yJ2fQAE,BillingCountry,United States,Japan
+reviewok,Account,001bV000015aNzRQAU,AnnualRevenue,5500000000,6400000000.0
+reviewok,Account,001bV000015aNzRQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO0EQAU,ParentId,,001bV000015aOE8QAM
+reviewok,Account,001bV000015YHumQAG,ParentId,,001bV000015YHuhQAG
+reviewok,Account,001bV000017FisIQAS,AnnualRevenue,148645000000,4900000000.0
+reviewok,Account,001bV000017FisIQAS,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017FisIQAS,ParentId,,001bV000015aKBYQA2
+reviewok,Account,001bV000015YHv9QAG,AnnualRevenue,107288752923,21200000000.0
+reviewok,Account,001bV000015YHv9QAG,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015YHv9QAG,ParentId,,001bV000015aODyQAM
+reviewok,Account,001bV000015YHvOQAW,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015YHvOQAW,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Grocery & Food Retail
+reviewok,Account,001bV000015YHvOQAW,ParentId,,001bV000015YHvMQAW
+reviewok,Account,001bV000015aBgiQAE,Lyric_Industry__c,Discrete Manufacturing,Discrete Manufacturing
+reviewok,Account,001bV000015aBgiQAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Aerospace & Defense
+reviewok,Account,001bV000017FisgQAC,AnnualRevenue,34489476000,4360000000.0
+reviewok,Account,001bV000017FisgQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ87QAE,ParentId,,001bV000015YHvZQAW
+reviewok,Account,001bV000017FitBQAS,AnnualRevenue,22594224000,2700000000.0
+reviewok,Account,001bV000017FitBQAS,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017FitBQAS,ParentId,,001bV000017Fit3QAC
+reviewok,Account,001bV000017FitHQAS,ParentId,,001bV000015aODMQA2
+reviewok,Account,001bV000015aBwkQAE,AnnualRevenue,19359462046,16950000000.0
+reviewok,Account,001bV000015aBwkQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBw6QAE,BillingCountry,Mexico,Netherlands
+reviewok,Account,001bV000015aBw6QAE,Lyric_Industry__c,Retail & Distribution,Pharma & Life Sciences
+reviewok,Account,001bV000015aBw6QAE,Lyric_Sub_Industry__c,"Fashion, Apparel & Footwear",Medical Devices & Supply
+reviewok,Account,001bV000015aBwXQAU,AnnualRevenue,17224603000,23100000000.0
+reviewok,Account,001bV000015aBwXQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBxFQAU,Lyric_Industry__c,Discrete Manufacturing,Discrete Manufacturing
+reviewok,Account,001bV000015aBxFQAU,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Professional & Industrial Tools
+reviewok,Account,001bV000015aBxSQAU,AnnualRevenue,14450000000,18750000000.0
+reviewok,Account,001bV000015aBxSQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017Gd7eQAC,ParentId,,001bV000017FislQAC
+reviewok,Account,001bV000015aNwWQAU,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aNwWQAU,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Food & Beverages
+reviewok,Account,001bV000018yJ5RQAU,ParentId,,001bV000018y8zFQAQ
+reviewok,Account,001bV000018yJ4xQAE,ParentId,,001bV000015YHuqQAG
+reviewok,Account,001bV000015aBguQAE,ParentId,,001bV000015aNunQAE
+reviewok,Account,001bV000015aBhKQAU,BillingCountry,United States,China
+reviewok,Account,001bV000018yJ4YQAU,AnnualRevenue,10000000000,15900000000.0
+reviewok,Account,001bV000018yJ4YQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ4YQAU,ParentId,,001bV000015YHvjQAG
+reviewok,Account,001bV000018yJ4jQAE,AnnualRevenue,10000000000,63900000000.0
+reviewok,Account,001bV000018yJ4jQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017Gd8IQAS,AnnualRevenue,9763102476,4630000000.0
+reviewok,Account,001bV000017Gd8IQAS,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017Gd8IQAS,Lyric_Industry__c,Logistics & 3PL,Out of ICP
+reviewok,Account,001bV000017Gd8IQAS,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Out of ICP
+reviewok,Account,001bV000015aNy8QAE,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aNy8QAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Home & Furnishings
+reviewok,Account,001bV000018xv9sQAA,ParentId,,001bV000017FismQAC
+reviewok,Account,001bV000017Gd8mQAC,ParentId,,001bV000017FiskQAC
+reviewok,Account,001bV000015aNy3QAE,ParentId,,001bV00001HRkb1QAD
+reviewok,Account,001bV000017G5qYQAS,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000017G5qYQAS,Lyric_Sub_Industry__c,Contract & Outsourced Manufacturing,Metals & Mining
+reviewok,Account,001bV000015ZwDvQAK,AnnualRevenue,7646748000,12600000000.0
+reviewok,Account,001bV000015ZwDvQAK,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015ZwDvQAK,ParentId,,001bV000018yJ7vQAE
+reviewok,Account,001bV000018xv8wQAA,AnnualRevenue,7472304000,15600000000.0
+reviewok,Account,001bV000018xv8wQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv8wQAA,BillingCountry,United States,Japan
+reviewok,Account,001bV000017G5rGQAS,BillingCountry,Switzerland,United States
+reviewok,Account,001bV000017G5rGQAS,Lyric_Industry__c,Retail & Distribution,Discrete Manufacturing
+reviewok,Account,001bV000017G5rGQAS,Lyric_Sub_Industry__c,"Fashion, Apparel & Footwear",Aerospace & Defense
+reviewok,Account,001bV000015ZwEKQA0,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+reviewok,Account,001bV000015ZwEKQA0,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Distributors
+reviewok,Account,001bV000015ZwEjQAK,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000015ZwEjQAK,Lyric_Sub_Industry__c,Asset-Based Carriers,Freight Forwarding & 3PL
+reviewok,Account,001bV000017G5rmQAC,AnnualRevenue,6316966039,310000000.0
+reviewok,Account,001bV000017G5rmQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yJ3NQAU,ParentId,,001bV000015YHvHQAW
+reviewok,Account,001bV000015aO7aQAE,ParentId,,001bV000015YHvdQAG
+reviewok,Account,001bV000017GdCRQA0,AnnualRevenue,5588902318,5000000000.0
+reviewok,Account,001bV000017GdCRQA0,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xo1QQAQ,ParentId,,001bV000015aNuWQAU
+reviewok,Account,001bV000017GdChQAK,ParentId,,001bV000015YHw2QAG
+reviewok,Account,001bV000015YHunQAG,ParentId,,001bV000015YHuhQAG
+reviewok,Account,001bV000015YHuyQAG,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+reviewok,Account,001bV000015YHuyQAG,Lyric_Sub_Industry__c,Consumer Electronics,Auto & Auto Suppliers
+reviewok,Account,001bV000015aKC0QAM,AnnualRevenue,68920000000,30196000000.0
+reviewok,Account,001bV000015aKC0QAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ8NQAU,AnnualRevenue,34124000000,1140000000.0
+reviewok,Account,001bV000018yJ8NQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aRBBQA2,AnnualRevenue,30400000000,13890000000.0
+reviewok,Account,001bV000015aRBBQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ7fQAE,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000018yJ7fQAE,Lyric_Sub_Industry__c,Consumer Electronics,Hardlines & Home Improvement
+reviewok,Account,001bV000018yJ7fQAE,ParentId,,001bV000017FisuQAC
+reviewok,Account,001bV000015ZwEgQAK,ParentId,,001bV000018y8zvQAA
+reviewok,Account,001bV000017FitIQAS,ParentId,,001bV000015aNuAQAU
+reviewok,Account,001bV000018y8zmQAA,Lyric_Industry__c,Telecommunications,High-tech & Electronics
+reviewok,Account,001bV000018y8zmQAA,Lyric_Sub_Industry__c,Wireless/Mobile Network,Technology & IT
+reviewok,Account,001bV000015aBwhQAE,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aBwhQAE,Lyric_Sub_Industry__c,Hardlines & Home Improvement,E-commerce & Marketplace
+reviewok,Account,001bV000017FitkQAC,ParentId,,001bV000015aKCdQAM
+reviewok,Account,001bV000015aBxHQAU,AnnualRevenue,15111185000,12250000000.0
+reviewok,Account,001bV000015aBxHQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aBxbQAE,ParentId,,001bV000018yJ8rQAE
+reviewok,Account,001bV000015aO0mQAE,Lyric_Industry__c,Pharma & Life Sciences,Pharma & Life Sciences
+reviewok,Account,001bV000015aO0mQAE,Lyric_Sub_Industry__c,Pharmaceutical & Biotech,Medical Devices & Supply
+reviewok,Account,001bV000015aNxpQAE,ParentId,,001bV000015aKBRQA2
+reviewok,Account,001bV000018yJ5LQAU,AnnualRevenue,11000000000,66000000.0
+reviewok,Account,001bV000018yJ5LQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aBgYQAU,AnnualRevenue,10000000000,58280000000.0
+reviewok,Account,001bV000015aBgYQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBgvQAE,AnnualRevenue,10000000000,7600000000.0
+reviewok,Account,001bV000015aBgvQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBh9QAE,BillingCountry,Australia,United Kingdom
+reviewok,Account,001bV000015aBhLQAU,AnnualRevenue,10000000000,7100000000.0
+reviewok,Account,001bV000015aBhLQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ4uQAE,ParentId,,001bV000015YHutQAG
+reviewok,Account,001bV000015aNxaQAE,ParentId,,001bV000015a9YzQAI
+reviewok,Account,001bV000018xv9TQAQ,ParentId,,001bV000015aKBYQA2
+reviewok,Account,001bV000018xv9RQAQ,AnnualRevenue,8200000000,2200000000.0
+reviewok,Account,001bV000018xv9RQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZwDzQAK,ParentId,,001bV000018xv9tQAA
+reviewok,Account,001bV000017G5quQAC,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000017G5quQAC,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Asset-Based Carriers
+reviewok,Account,001bV000015ZwE6QAK,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015ZwE6QAK,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Grocery & Food Retail
+reviewok,Account,001bV000018xv8XQAQ,ParentId,,001bV000015aNxKQAU
+reviewok,Account,001bV000015ZwETQA0,AnnualRevenue,6991000000,8158000000.0
+reviewok,Account,001bV000015ZwETQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ3sQAE,AnnualRevenue,6700000000,3300000000.0
+reviewok,Account,001bV000018yJ3sQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZwFCQA0,AnnualRevenue,6300000000,12100000000.0
+reviewok,Account,001bV000015ZwFCQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ3LQAU,ParentId,,001bV000018yJ8GQAU
+reviewok,Account,001bV000015aNz1QAE,AnnualRevenue,5900000000,8200000000.0
+reviewok,Account,001bV000015aNz1QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015ZwF8QAK,AnnualRevenue,5800000000,6550000000.0
+reviewok,Account,001bV000015ZwF8QAK,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xo1pQAA,ParentId,,001bV000018yJ3cQAE
+reviewok,Account,001bV000017GdCSQA0,ParentId,,001bV000017FiskQAC
+reviewok,Account,001bV000015aNzWQAU,BillingCountry,Chile,United States
+reviewok,Account,001bV000015aFniQAE,AnnualRevenue,5317239316,1690000000.0
+reviewok,Account,001bV000015aFniQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GdCpQAK,BillingCountry,United States,Japan
+reviewok,Account,001bV000017GdD3QAK,ParentId,,001bV000017GdCfQAK
+reviewok,Account,001bV000017GdDIQA0,ParentId,,001bV000017GdDJQA0
+reviewok,Account,001bV000018yJ8zQAE,ParentId,,001bV000015YHv8QAG
+reviewok,Account,001bV000018yOx5QAE,AnnualRevenue,55000000000,1090000000.0
+reviewok,Account,001bV000018yOx5QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015YHwNQAW,AnnualRevenue,38005152000,15200000000.0
+reviewok,Account,001bV000015YHwNQAW,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yJ8MQAU,AnnualRevenue,34014435000,1810000000.0
+reviewok,Account,001bV000018yJ8MQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017FitNQAS,ParentId,,001bV000017FitMQAS
+reviewok,Account,001bV000015aBx2QAE,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aBx2QAE,Lyric_Sub_Industry__c,Hardlines & Home Improvement,"Fashion, Apparel & Footwear"
+reviewok,Account,001bV000015aNxhQAE,AnnualRevenue,12098802022,10400000000.0
+reviewok,Account,001bV000015aNxhQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNwwQAE,AnnualRevenue,11110359000,576000000.0
+reviewok,Account,001bV000015aNwwQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNwwQAE,BillingCountry,United States,Canada
+reviewok,Account,001bV000015aNxXQAU,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aNxXQAU,Lyric_Sub_Industry__c,Food & Beverages,Food Distribution
+reviewok,Account,001bV000015aBgLQAU,AnnualRevenue,10133333000,13000000000.0
+reviewok,Account,001bV000015aBgLQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aAAQQA2,AnnualRevenue,10000000000,4178000000.0
+reviewok,Account,001bV000015aAAQQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBgmQAE,AnnualRevenue,10000000000,42200000000.0
+reviewok,Account,001bV000015aBgmQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBgmQAE,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aBgmQAE,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Grocery & Food Retail
+reviewok,Account,001bV000018yJ4bQAE,AnnualRevenue,10000000000,34500000000.0
+reviewok,Account,001bV000018yJ4bQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNxSQAU,AnnualRevenue,9320000000,10340000000.0
+reviewok,Account,001bV000015aNxSQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aOE2QAM,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000015aOE2QAM,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Asset-Based Carriers
+reviewok,Account,001bV000015aNyOQAU,AnnualRevenue,8000000000,9000000000.0
+reviewok,Account,001bV000015aNyOQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv99QAA,AnnualRevenue,7733365000,10140000000.0
+reviewok,Account,001bV000018xv99QAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv92QAA,ParentId,,001bV000018yOwcQAE
+reviewok,Account,001bV000018xv8uQAA,ParentId,,001bV000015YHurQAG
+reviewok,Account,001bV000018xv8oQAA,ParentId,,001bV000015aBxPQAU
+reviewok,Account,001bV000017G5r6QAC,AnnualRevenue,7272476845,424540000.0
+reviewok,Account,001bV000017G5r6QAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZwERQA0,AnnualRevenue,7000000000,8400000000.0
+reviewok,Account,001bV000015ZwERQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017G5rZQAS,AnnualRevenue,6685533026,1000000000.0
+reviewok,Account,001bV000017G5rZQAS,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017G5rZQAS,Lyric_Industry__c,Process Manufacturing,Discrete Manufacturing
+reviewok,Account,001bV000017G5rZQAS,Lyric_Sub_Industry__c,Chemicals & Materials,Auto & Auto Suppliers
+reviewok,Account,001bV000018yJ3GQAU,ParentId,,001bV000015aKBnQAM
+reviewok,Account,001bV000015ZwFQQA0,ParentId,,001bV000015aNuOQAU
+reviewok,Account,001bV000015aNzPQAU,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+reviewok,Account,001bV000015aNzPQAU,Lyric_Sub_Industry__c,Consumer Electronics,Industrial & Heavy Equipment
+reviewok,Account,001bV000015aNzqQAE,AnnualRevenue,5313777000,7500000000.0
+reviewok,Account,001bV000015aNzqQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xo17QAA,AnnualRevenue,5264584000,1495000000.0
+reviewok,Account,001bV000018xo17QAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xo12QAA,ParentId,,001bV000015YHw6QAG
+reviewok,Account,001bV000017GdD4QAK,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000017GdD4QAK,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Parcel & Post
+reviewok,Account,001bV000015YHupQAG,AnnualRevenue,226600000000,270600000000.0
+reviewok,Account,001bV000015YHupQAG,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015YHvSQAW,ParentId,,001bV000015YHvTQAW
+reviewok,Account,001bV000015aKCoQAM,AnnualRevenue,27964000000,7169000000.0
+reviewok,Account,001bV000015aKCoQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aKCoQAM,ParentId,,001bV000015aNvAQAU
+reviewok,Account,001bV000015aNuaQAE,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015aNuaQAE,Lyric_Sub_Industry__c,Hardlines & Home Improvement,"Fashion, Apparel & Footwear"
+reviewok,Account,001bV000015aKBQQA2,Lyric_Industry__c,Consumer Products,Out of ICP
+reviewok,Account,001bV000015aKBQQA2,Lyric_Sub_Industry__c,Consumer Electronics,Out of ICP
+reviewok,Account,001bV000015aNvCQAU,AnnualRevenue,19963000000,28400000000.0
+reviewok,Account,001bV000015aNvCQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNvCQAU,Lyric_Industry__c,Process Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNvCQAU,Lyric_Sub_Industry__c,Food & Ingredients,Chemicals & Materials
+reviewok,Account,001bV000015aNvfQAE,AnnualRevenue,13700000000,10700000000.0
+reviewok,Account,001bV000015aNvfQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBwUQAU,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000015aBwUQAU,Lyric_Sub_Industry__c,Consumer Electronics,Semiconductors
+reviewok,Account,001bV000015aNwEQAU,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aNwEQAU,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Chemicals & Materials
+reviewok,Account,001bV000015aODNQA2,Lyric_Industry__c,Process Manufacturing,Retail & Distribution
+reviewok,Account,001bV000015aODNQA2,Lyric_Sub_Industry__c,Chemicals & Materials,Distributors
+reviewok,Account,001bV000015aNwkQAE,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000015aNwkQAE,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000015aBgQQAU,AnnualRevenue,10000000000,2700000000.0
+reviewok,Account,001bV000015aBgQQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBgcQAE,AnnualRevenue,10000000000,4510400000.0
+reviewok,Account,001bV000015aBgcQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aBgnQAE,AnnualRevenue,10000000000,2730000000.0
+reviewok,Account,001bV000015aBgnQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aNxIQAU,ParentId,,001bV000015a9YiQAI
+reviewok,Account,001bV000015aNxTQAU,AnnualRevenue,9320000000,11500000000.0
+reviewok,Account,001bV000015aNxTQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017Gd8gQAC,AnnualRevenue,8900000000,14000000000.0
+reviewok,Account,001bV000017Gd8gQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xv9iQAA,BillingCountry,United States,Singapore
+reviewok,Account,001bV000015aNyIQAU,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aNyIQAU,Lyric_Sub_Industry__c,Consumer Electronics,Distributors
+reviewok,Account,001bV000015aNyIQAU,ParentId,,001bV000015aNusQAE
+reviewok,Account,001bV000017G5qoQAC,Lyric_Industry__c,Logistics & 3PL,Out of ICP
+reviewok,Account,001bV000017G5qoQAC,Lyric_Sub_Industry__c,Asset-Based Carriers,Out of ICP
+reviewok,Account,001bV000015ZwEEQA0,ParentId,,001bV000015aODyQAM
+reviewok,Account,001bV000017G5rUQAS,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV000017G5rUQAS,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV000015ZwEpQAK,Lyric_Industry__c,Process Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015ZwEpQAK,Lyric_Sub_Industry__c,Metals & Mining,Cement & Building Materials
+reviewok,Account,001bV000015aOE0QAM,ParentId,,001bV000015YHutQAG
+reviewok,Account,001bV000017G5ryQAC,ParentId,,001bV000015ZwElQAK
+reviewok,Account,001bV000017GdCLQA0,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+reviewok,Account,001bV000017GdCLQA0,Lyric_Sub_Industry__c,Consumer Electronics,Professional & Industrial Tools
+reviewok,Account,001bV000017GdCLQA0,ParentId,,001bV000015aNzcQAE
+reviewok,Account,001bV000018xo1eQAA,AnnualRevenue,5551794000,4700000000.0
+reviewok,Account,001bV000018xo1eQAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdCXQA0,AnnualRevenue,5500000000,6320000000.0
+reviewok,Account,001bV000017GdCXQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GdCXQA0,BillingCountry,United States,Japan
+reviewok,Account,001bV000017GdCdQAK,Lyric_Industry__c,High-tech & Electronics,Energy & Utilities
+reviewok,Account,001bV000017GdCdQAK,Lyric_Sub_Industry__c,Semiconductors,Renewables
+reviewok,Account,001bV000015aO0JQAU,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aO0JQAU,Lyric_Sub_Industry__c,Consumer Electronics,Distributors
+reviewok,Account,001bV000015aO4aQAE,AnnualRevenue,4000000000,2300000000.0
+reviewok,Account,001bV000015aO4aQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yGyjQAE,AnnualRevenue,3918914000,630000000.0
+reviewok,Account,001bV000018yGyjQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GdH3QAK,AnnualRevenue,3689512995,4550000000.0
+reviewok,Account,001bV000017GdH3QAK,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015ZxABQA0,AnnualRevenue,3600000000,3000000000.0
+reviewok,Account,001bV000015ZxABQA0,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZxABQA0,Lyric_Industry__c,High-tech & Electronics,Consumer Products
+reviewok,Account,001bV000015ZxABQA0,Lyric_Sub_Industry__c,Electronics Manufacturing,Consumer Electronics
+reviewok,Account,001bV000018yJ0BQAU,BillingCountry,United States,Luxembourg
+reviewok,Account,001bV000015ZxAAQA0,AnnualRevenue,3200000000,3900000000.0
+reviewok,Account,001bV000015ZxAAQA0,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIziQAE,ParentId,,001bV000018yIvDQAU
+reviewok,Account,001bV000017GdUWQA0,AnnualRevenue,3000000000,2200000000.0
+reviewok,Account,001bV000017GdUWQA0,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIz0QAE,AnnualRevenue,2961006000,4640000000.0
+reviewok,Account,001bV000018yIz0QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIz0QAE,ParentId,,001bV000018yJ8rQAE
+reviewok,Account,001bV000015aO6TQAU,AnnualRevenue,2800000000,1700000000.0
+reviewok,Account,001bV000015aO6TQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIw3QAE,AnnualRevenue,2715709000,3670000000.0
+reviewok,Account,001bV000018yIw3QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdVYQA0,AnnualRevenue,2712877202,3560000000.0
+reviewok,Account,001bV000017GdVYQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017FudQQAS,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000017FudQQAS,Lyric_Sub_Industry__c,Asset-Based Carriers,Freight Forwarding & 3PL
+reviewok,Account,001bV000015aFnuQAE,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000015aFnuQAE,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+reviewok,Account,001bV000017FueEQAS,AnnualRevenue,4000000000,3400000000.0
+reviewok,Account,001bV000017FueEQAS,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017FueEQAS,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000017FueEQAS,Lyric_Sub_Industry__c,Consumer Electronics,Distributors
+reviewok,Account,001bV000017FueEQAS,ParentId,,001bV000015aNxqQAE
+reviewok,Account,001bV000017GdI6QAK,AnnualRevenue,3400000000,2900000000.0
+reviewok,Account,001bV000017GdI6QAK,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIzEQAU,ParentId,,001bV000015YHvZQAW
+reviewok,Account,001bV000018yIzAQAU,ParentId,,001bV000018y8zPQAQ
+reviewok,Account,001bV000018yIz1QAE,AnnualRevenue,2961006000,103000000.0
+reviewok,Account,001bV000018yIz1QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZxB3QAK,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000015ZxB3QAK,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+reviewok,Account,001bV000018yIy2QAE,Lyric_Industry__c,Process Manufacturing,Consumer Products
+reviewok,Account,001bV000018yIy2QAE,Lyric_Sub_Industry__c,Food & Ingredients,Food & Beverages
+reviewok,Account,001bV000015ZxBOQA0,AnnualRevenue,2715709000,1500000000.0
+reviewok,Account,001bV000015ZxBOQA0,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aRBYQA2,AnnualRevenue,4900000000,3800000000.0
+reviewok,Account,001bV000015aRBYQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO0nQAE,ParentId,,001bV000015aNuOQAU
+reviewok,Account,001bV000015aFo7QAE,ParentId,,001bV000015aFo6QAE
+reviewok,Account,001bV000017FuegQAC,AnnualRevenue,3800000000,2400000000.0
+reviewok,Account,001bV000017FuegQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdH7QAK,ParentId,,001bV000018yGy6QAE
+reviewok,Account,001bV000015aO1IQAU,AnnualRevenue,3500000000,6000000000.0
+reviewok,Account,001bV000015aO1IQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yGxiQAE,AnnualRevenue,3500000000,4710000000.0
+reviewok,Account,001bV000018yGxiQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZxAJQA0,AnnualRevenue,3166667000,12110000000.0
+reviewok,Account,001bV000015ZxAJQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015ZxAJQA0,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015ZxAJQA0,Lyric_Sub_Industry__c,Distributors,Food Distribution
+reviewok,Account,001bV000015ZxAJQA0,ParentId,,001bV000015YHv6QAG
+reviewok,Account,001bV000015aO1iQAE,ParentId,,001bV000015aNw2QAE
+reviewok,Account,001bV000018yIzbQAE,AnnualRevenue,3093346000,900000000.0
+reviewok,Account,001bV000018yIzbQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GdUYQA0,AnnualRevenue,3000000000,3900000000.0
+reviewok,Account,001bV000017GdUYQA0,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZxAnQAK,AnnualRevenue,2987280000,6000000000.0
+reviewok,Account,001bV000015ZxAnQAK,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIyzQAE,AnnualRevenue,2961006000,510000000.0
+reviewok,Account,001bV000018yIyzQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015ZxAvQAK,AnnualRevenue,4500000000,6100000000.0
+reviewok,Account,001bV000015ZxAvQAK,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aFnPQAU,ParentId,,001bV000017FisSQAS
+reviewok,Account,001bV000017Fue2QAC,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000017Fue2QAC,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000017Fue2QAC,ParentId,,001bV000015aBgdQAE
+reviewok,Account,001bV000018yGyiQAE,Lyric_Industry__c,Process Manufacturing,Consumer Products
+reviewok,Account,001bV000018yGyiQAE,Lyric_Sub_Industry__c,Food & Ingredients,Food & Beverages
+reviewok,Account,001bV000018yGyiQAE,ParentId,,001bV000017GdCjQAK
+reviewok,Account,001bV000017GdHcQAK,AnnualRevenue,3500000000,2700000000.0
+reviewok,Account,001bV000017GdHcQAK,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yJ0kQAE,AnnualRevenue,3400000000,4780000000.0
+reviewok,Account,001bV000018yJ0kQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aOEUQA2,ParentId,,001bV000015aBfyQAE
+reviewok,Account,001bV000015aFo4QAE,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000015aFo4QAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Cement & Building Materials
+reviewok,Account,001bV000018yIzFQAU,AnnualRevenue,3000000000,2100000000.0
+reviewok,Account,001bV000018yIzFQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aRBiQAM,ParentId,,001bV000015aO9XQAU
+reviewok,Account,001bV000018yIy3QAE,Lyric_Industry__c,Consumer Products,Consumer Products
+reviewok,Account,001bV000018yIy3QAE,Lyric_Sub_Industry__c,Home & Personal Care & Beauty,Food & Beverages
+reviewok,Account,001bV000018yIy3QAE,ParentId,,001bV000018y8z8QAA
+reviewok,Account,001bV000018yIw6QAE,ParentId,,001bV000017Gd89QAC
+reviewok,Account,001bV000018xiRIQAY,ParentId,,001bV000015aNw2QAE
+reviewok,Account,001bV000015aO92QAE,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000015aO92QAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Consumer Electronics
+reviewok,Account,001bV000018xiQOQAY,AnnualRevenue,2320010000,1172000000.0
+reviewok,Account,001bV000018xiQOQAY,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xiQDQAY,ParentId,,001bV000017GdHvQAK
+reviewok,Account,001bV000018yIuKQAU,AnnualRevenue,2200000000,3000000000.0
+reviewok,Account,001bV000018yIuKQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO4pQAE,AnnualRevenue,2200000000,1430000000.0
+reviewok,Account,001bV000015aO4pQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yItaQAE,ParentId,,001bV000015YHuqQAG
+reviewok,Account,001bV000018yIt8QAE,ParentId,,001bV000017Gd7aQAC
+reviewok,Account,001bV000017GUC1QAO,ParentId,,001bV000018yJ8dQAE
+reviewok,Account,001bV000017GUC0QAO,ParentId,,001bV000015aNwBQAU
+reviewok,Account,001bV000018yIrZQAU,BillingCountry,United States,Netherlands
+reviewok,Account,001bV000017GdYLQA0,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000017GdYLQA0,Lyric_Sub_Industry__c,Distributors,Food Distribution
+reviewok,Account,001bV000017GdYPQA0,ParentId,,001bV000015aBgAQAU
+reviewok,Account,001bV000018xV8lQAE,ParentId,,001bV000015YHv3QAG
+reviewok,Account,001bV000017Fw5wQAC,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV000017Fw5wQAC,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV000018xV8AQAU,AnnualRevenue,1632881000,3890000000.0
+reviewok,Account,001bV000018xV8AQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xV81QAE,ParentId,,001bV000018yJ3jQAE
+reviewok,Account,001bV000015aO41QAE,AnnualRevenue,2506853000,2780000000.0
+reviewok,Account,001bV000015aO41QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIuzQAE,ParentId,,001bV000017GdTuQAK
+reviewok,Account,001bV000018yOwjQAE,ParentId,,001bV000015aNxCQAU
+reviewok,Account,001bV000017GdWnQAK,AnnualRevenue,2400000000,2750000000.0
+reviewok,Account,001bV000017GdWnQAK,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xiQPQAY,ParentId,,001bV000017Gd7aQAC
+reviewok,Account,001bV000017GUAeQAO,ParentId,,001bV000015YHvTQAW
+reviewok,Account,001bV000017GUAfQAO,AnnualRevenue,2300000000,2716000000.0
+reviewok,Account,001bV000017GUAfQAO,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GUAfQAO,ParentId,,001bV000017FitCQAS
+reviewok,Account,001bV000017GUBBQA4,AnnualRevenue,2200000000,1500000000.0
+reviewok,Account,001bV000017GUBBQA4,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GUBBQA4,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+reviewok,Account,001bV000017GUBBQA4,Lyric_Sub_Industry__c,Asset-Based Carriers,Distributors
+reviewok,Account,001bV000018yIu2QAE,ParentId,,001bV000017Gd7nQAC
+reviewok,Account,001bV000018yItYQAU,Lyric_Industry__c,Pharma & Life Sciences,Consumer Products
+reviewok,Account,001bV000018yItYQAU,Lyric_Sub_Industry__c,Pharmaceutical & Biotech,Consumer Health
+reviewok,Account,001bV000018yItQQAU,ParentId,,001bV000018yJ7vQAE
+reviewok,Account,001bV000018yIsHQAU,ParentId,,001bV000015a1i5QAA
+reviewok,Account,001bV000017GUC3QAO,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000017GUC3QAO,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000015aO63QAE,ParentId,,001bV000015aNvEQAU
+reviewok,Account,001bV000018yInGQAU,AnnualRevenue,1800000000,1610000000.0
+reviewok,Account,001bV000018yInGQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO6MQAU,ParentId,,001bV000015YHvWQAW
+reviewok,Account,001bV000018xV8MQAU,AnnualRevenue,1650000000,2150000000.0
+reviewok,Account,001bV000018xV8MQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xV7yQAE,AnnualRevenue,1629426000,1030000000.0
+reviewok,Account,001bV000018xV7yQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIvrQAE,AnnualRevenue,2700000000,2000000000.0
+reviewok,Account,001bV000018yIvrQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aO4vQAE,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aO4vQAE,Lyric_Sub_Industry__c,Home & Furnishings,Hardlines & Home Improvement
+reviewok,Account,001bV000015aO48QAE,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000015aO48QAE,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000018xiQFQAY,ParentId,,001bV000015aO69QAE
+reviewok,Account,001bV000017GUAhQAO,AnnualRevenue,2300000000,2600000000.0
+reviewok,Account,001bV000017GUAhQAO,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GUBCQA4,ParentId,,001bV000017FueBQAS
+reviewok,Account,001bV000017GUBHQA4,AnnualRevenue,2170301762,1920000000.0
+reviewok,Account,001bV000017GUBHQA4,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GUBHQA4,BillingCountry,France,Germany
+reviewok,Account,001bV000017GUBHQA4,Lyric_Industry__c,Logistics & 3PL,Discrete Manufacturing
+reviewok,Account,001bV000017GUBHQA4,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Industrial & Heavy Equipment
+reviewok,Account,001bV000015aO51QAE,ParentId,,001bV000015aBgOQAU
+reviewok,Account,001bV000018yIt2QAE,ParentId,,001bV000015YHuqQAG
+reviewok,Account,001bV000018yIsSQAU,ParentId,,001bV000015YHvpQAG
+reviewok,Account,001bV000017GdY0QAK,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000017GdY0QAK,Lyric_Sub_Industry__c,Food & Beverages,Grocery & Food Retail
+reviewok,Account,001bV000017GdYFQA0,Lyric_Industry__c,Process Manufacturing,Consumer Products
+reviewok,Account,001bV000017GdYFQA0,Lyric_Sub_Industry__c,Food & Ingredients,Food & Beverages
+reviewok,Account,001bV000017GdYGQA0,AnnualRevenue,1800000000,2050000000.0
+reviewok,Account,001bV000017GdYGQA0,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIn7QAE,ParentId,,001bV000018xv8kQAA
+reviewok,Account,001bV000018xV95QAE,ParentId,,001bV000015aNvnQAE
+reviewok,Account,001bV000015aO6dQAE,ParentId,,001bV000015aKCfQAM
+reviewok,Account,001bV000017GdVbQAK,AnnualRevenue,2700000000,4700000000.0
+reviewok,Account,001bV000017GdVbQAK,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIv3QAE,AnnualRevenue,2531180000,1720000000.0
+reviewok,Account,001bV000018yIv3QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xiRHQAY,ParentId,,001bV000017GUBmQAO
+reviewok,Account,001bV000018xiQGQAY,AnnualRevenue,2308353000,950000000.0
+reviewok,Account,001bV000018xiQGQAY,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GUAdQAO,ParentId,,001bV000015aBg0QAE
+reviewok,Account,001bV000017GUBAQA4,AnnualRevenue,2200000000,2900000000.0
+reviewok,Account,001bV000017GUBAQA4,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yItOQAU,BillingCountry,United States,Philippines
+reviewok,Account,001bV000018yIsRQAU,ParentId,,001bV000015YHvUQAW
+reviewok,Account,001bV000018yIrxQAE,ParentId,,001bV000018y6paQAA
+reviewok,Account,001bV000018yInkQAE,Lyric_Industry__c,Retail & Distribution,Out of ICP
+reviewok,Account,001bV000018yInkQAE,Lyric_Sub_Industry__c,Distributors,Out of ICP
+reviewok,Account,001bV000015aO7zQAE,AnnualRevenue,1700000000,1400000000.0
+reviewok,Account,001bV000015aO7zQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017Fw5xQAC,ParentId,,001bV000015aKBLQA2
+reviewok,Account,001bV000015aO6fQAE,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV000015aO6fQAE,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV000018xV80QAE,AnnualRevenue,1629426000,526000000.0
+reviewok,Account,001bV000018xV80QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xV80QAE,ParentId,,001bV000015YHwJQAW
+reviewok,Account,001bV000018xV7YQAU,ParentId,,001bV000017Fw6MQAS
+reviewok,Account,001bV000018yIkzQAE,ParentId,,001bV000018xo1aQAA
+reviewok,Account,001bV000015aO71QAE,AnnualRevenue,1500000000,123000000.0
+reviewok,Account,001bV000015aO71QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIk3QAE,ParentId,,001bV000018y8yUQAQ
+reviewok,Account,001bV000017GdbWQAS,AnnualRevenue,1400000000,1597000000.0
+reviewok,Account,001bV000017GdbWQAS,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIiyQAE,ParentId,,001bV000015aNxpQAE
+reviewok,Account,001bV000018yIinQAE,AnnualRevenue,1357855000,2100000000.0
+reviewok,Account,001bV000018yIinQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO7XQAU,ParentId,,001bV000018yIisQAE
+reviewok,Account,001bV000015aO6rQAE,Lyric_Industry__c,Discrete Manufacturing,Discrete Manufacturing
+reviewok,Account,001bV000015aO6rQAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Professional & Industrial Tools
+reviewok,Account,001bV000018yIhFQAU,Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+reviewok,Account,001bV000018yIhFQAU,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Distributors
+reviewok,Account,001bV000015aO89QAE,AnnualRevenue,1256453000,440000000.0
+reviewok,Account,001bV000015aO89QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aO89QAE,Lyric_Industry__c,Telecommunications,High-tech & Electronics
+reviewok,Account,001bV000015aO89QAE,Lyric_Sub_Industry__c,Wireless/Mobile Network,Technology & IT
+reviewok,Account,001bV000017GN8ZQAW,AnnualRevenue,1210000000,598000000.0
+reviewok,Account,001bV000017GN8ZQAW,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIfjQAE,AnnualRevenue,1184403000,28000000.0
+reviewok,Account,001bV000018yIfjQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aFzsQAE,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000015aFzsQAE,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Parcel & Post
+reviewok,Account,001bV000018yIlIQAU,AnnualRevenue,1600000000,968000000.0
+reviewok,Account,001bV000018yIlIQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aRBsQAM,ParentId,,001bV000015aFn3QAE
+reviewok,Account,001bV000015aO9mQAE,AnnualRevenue,1500000000,1840000000.0
+reviewok,Account,001bV000015aO9mQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIkQQAU,AnnualRevenue,1500000000,1900000000.0
+reviewok,Account,001bV000018yIkQQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIjfQAE,AnnualRevenue,1469593000,1900000000.0
+reviewok,Account,001bV000018yIjfQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIihQAE,ParentId,,001bV000018yJ8jQAE
+reviewok,Account,001bV000018yIioQAE,AnnualRevenue,1357855000,3790000000.0
+reviewok,Account,001bV000018yIioQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aO80QAE,AnnualRevenue,1282840000,6000000000.0
+reviewok,Account,001bV000015aO80QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIgoQAE,ParentId,,001bV000015a9YgQAI
+reviewok,Account,001bV000015aO8FQAU,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+reviewok,Account,001bV000015aO8FQAU,Lyric_Sub_Industry__c,Food & Beverages,Industrial & Heavy Equipment
+reviewok,Account,001bV000017GN8hQAG,Lyric_Industry__c,Logistics & 3PL,Discrete Manufacturing
+reviewok,Account,001bV000017GN8hQAG,Lyric_Sub_Industry__c,Asset-Based Carriers,Auto & Auto Suppliers
+reviewok,Account,001bV000017GN8hQAG,ParentId,,001bV000017Gd8kQAC
+reviewok,Account,001bV000015aFzeQAE,AnnualRevenue,1200000000,5300000000.0
+reviewok,Account,001bV000015aFzeQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIfkQAE,AnnualRevenue,1184403000,680000000.0
+reviewok,Account,001bV000018yIfkQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIfMQAU,ParentId,,001bV000017G5r5QAC
+reviewok,Account,001bV000017Fw6dQAC,AnnualRevenue,1600000000,1400000000.0
+reviewok,Account,001bV000017Fw6dQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aRBtQAM,ParentId,,001bV000015aNzUQAU
+reviewok,Account,001bV000018yIk2QAE,ParentId,,001bV000015aKCsQAM
+reviewok,Account,001bV000018yIjgQAE,AnnualRevenue,1469593000,660000000.0
+reviewok,Account,001bV000018yIjgQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIjgQAE,ParentId,,001bV000015aBgkQAE
+reviewok,Account,001bV000018yIikQAE,ParentId,,001bV000015ZxA8QAK
+reviewok,Account,001bV000018yIiuQAE,Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+reviewok,Account,001bV000018yIiuQAE,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Distributors
+reviewok,Account,001bV000017GN8DQAW,AnnualRevenue,1250000000,2100000000.0
+reviewok,Account,001bV000017GN8DQAW,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GN8DQAW,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000017GN8DQAW,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000017GN8nQAG,AnnualRevenue,1193665969,270000000.0
+reviewok,Account,001bV000017GN8nQAG,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIetQAE,AnnualRevenue,1143017000,824000000.0
+reviewok,Account,001bV000018yIetQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO6wQAE,ParentId,,001bV000015ZwETQA0
+reviewok,Account,001bV000017Fw6aQAC,AnnualRevenue,1600000000,2600000000.0
+reviewok,Account,001bV000017Fw6aQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aO6zQAE,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aO6zQAE,Lyric_Sub_Industry__c,Food & Beverages,Restaurants/QSR
+reviewok,Account,001bV000015aO6zQAE,ParentId,,001bV000018yJ7kQAE
+reviewok,Account,001bV000018yIk4QAE,ParentId,,001bV000015aBxPQAU
+reviewok,Account,001bV000017GdbUQAS,AnnualRevenue,1400000000,1580000000.0
+reviewok,Account,001bV000017GdbUQAS,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIitQAE,BillingCountry,United States,Switzerland
+reviewok,Account,001bV000018yIitQAE,Lyric_Industry__c,High-tech & Electronics,Process Manufacturing
+reviewok,Account,001bV000018yIitQAE,Lyric_Sub_Industry__c,Electronics Manufacturing,Chemicals & Materials
+reviewok,Account,001bV000018yIipQAE,BillingCountry,United States,Israel
+reviewok,Account,001bV000018yIicQAE,AnnualRevenue,1353339000,577000000.0
+reviewok,Account,001bV000018yIicQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIhxQAE,ParentId,,001bV000015YHukQAG
+reviewok,Account,001bV000015aO7tQAE,AnnualRevenue,1300000000,825000000.0
+reviewok,Account,001bV000015aO7tQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO7vQAE,AnnualRevenue,1300000000,3000000000.0
+reviewok,Account,001bV000015aO7vQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIgtQAE,AnnualRevenue,1249227000,810000000.0
+reviewok,Account,001bV000018yIgtQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIgeQAE,AnnualRevenue,1237339000,2500000000.0
+reviewok,Account,001bV000018yIgeQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GN8jQAG,AnnualRevenue,1200000000,3300000000.0
+reviewok,Account,001bV000017GN8jQAG,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdflQAC,ParentId,,001bV000015aNvEQAU
+reviewok,Account,001bV000017GdfnQAC,AnnualRevenue,1100000000,2500000000.0
+reviewok,Account,001bV000017GdfnQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y6ppQAA,BillingCountry,United States,Sweden
+reviewok,Account,001bV000018y6ppQAA,ParentId,,001bV000017GdD6QAK
+reviewok,Account,001bV000018yIdwQAE,ParentId,,001bV000017FueRQAS
+reviewok,Account,001bV000018yIdNQAU,AnnualRevenue,1000000000,4000000000.0
+reviewok,Account,001bV000018yIdNQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017FyIrQAK,AnnualRevenue,1000000000,2000000000.0
+reviewok,Account,001bV000017FyIrQAK,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017FyIrQAK,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000017FyIrQAK,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Asset-Based Carriers
+reviewok,Account,001bV000015aOEhQAM,AnnualRevenue,1000000000,1400000000.0
+reviewok,Account,001bV000015aOEhQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017FyIsQAK,AnnualRevenue,1000000000,1130000000.0
+reviewok,Account,001bV000017FyIsQAK,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017FyIwQAK,Lyric_Industry__c,Process Manufacturing,Discrete Manufacturing
+reviewok,Account,001bV000017FyIwQAK,Lyric_Sub_Industry__c,Food & Ingredients,Industrial & Heavy Equipment
+reviewok,Account,001bV000017GdgrQAC,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000017GdgrQAC,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Food & Beverages
+reviewok,Account,001bV000015aG0ZQAU,AnnualRevenue,1000000000,1580000000.0
+reviewok,Account,001bV000015aG0ZQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aG0ZQAU,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000015aG0ZQAU,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Asset-Based Carriers
+reviewok,Account,001bV000015aG0yQAE,AnnualRevenue,970000000,1130000000.0
+reviewok,Account,001bV000015aG0yQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIb5QAE,ParentId,,001bV000017GdHpQAK
+reviewok,Account,001bV000017GdjhQAC,ParentId,,001bV000015aRBQQA2
+reviewok,Account,001bV000018yIY1QAM,AnnualRevenue,885913000,1600000000.0
+reviewok,Account,001bV000018yIY1QAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xWhdQAE,BillingCountry,United Kingdom,France
+reviewok,Account,001bV000017Gdg0QAC,AnnualRevenue,1085150881,855000000.0
+reviewok,Account,001bV000017Gdg0QAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018y6ofQAA,AnnualRevenue,1055503000,185000000.0
+reviewok,Account,001bV000018y6ofQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIeOQAU,AnnualRevenue,1050258000,292000000.0
+reviewok,Account,001bV000018yIeOQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIdPQAU,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000018yIdPQAU,Lyric_Sub_Industry__c,Consumer Electronics,Hardlines & Home Improvement
+reviewok,Account,001bV000017GdgmQAC,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+reviewok,Account,001bV000017GdgmQAC,Lyric_Sub_Industry__c,Consumer Electronics,Professional & Industrial Tools
+reviewok,Account,001bV000017GdgkQAC,AnnualRevenue,1000000000,3000000000.0
+reviewok,Account,001bV000017GdgkQAC,Revenue_Data_Source__c,Estimate,Reported
+reviewok,Account,001bV000015aG0hQAE,AnnualRevenue,1000000000,2679000000.0
+reviewok,Account,001bV000015aG0hQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aG0bQAE,AnnualRevenue,1000000000,554000000.0
+reviewok,Account,001bV000015aG0bQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aO1mQAE,AnnualRevenue,1000000000,10900000000.0
+reviewok,Account,001bV000015aO1mQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aKBNQA2,AnnualRevenue,1000000000,2000000000.0
+reviewok,Account,001bV000015aKBNQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GdglQAC,AnnualRevenue,1000000000,647000000.0
+reviewok,Account,001bV000017GdglQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017FyJAQA0,Lyric_Industry__c,Process Manufacturing,Process Manufacturing
+reviewok,Account,001bV000017FyJAQA0,Lyric_Sub_Industry__c,Packaging & Paper,Cement & Building Materials
+reviewok,Account,001bV000015aG1EQAU,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aG1EQAU,Lyric_Sub_Industry__c,Food & Beverages,Food Distribution
+reviewok,Account,001bV000015aG1EQAU,ParentId,,001bV000015aO5yQAE
+reviewok,Account,001bV000015aO8bQAE,AnnualRevenue,900000000,1200000000.0
+reviewok,Account,001bV000015aO8bQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GdiRQAS,Lyric_Industry__c,Process Manufacturing,Process Manufacturing
+reviewok,Account,001bV000017GdiRQAS,Lyric_Sub_Industry__c,Metals & Mining,Cement & Building Materials
+reviewok,Account,001bV000018xmOxQAI,ParentId,,001bV000018yJ5gQAE
+reviewok,Account,001bV000018y6pSQAQ,ParentId,,001bV000015aBg7QAE
+reviewok,Account,001bV000017GdfzQAC,AnnualRevenue,1085150881,1527000000.0
+reviewok,Account,001bV000017GdfzQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y6pKQAQ,AnnualRevenue,1082672000,13070000000.0
+reviewok,Account,001bV000018y6pKQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdgiQAC,AnnualRevenue,1000000000,825000000.0
+reviewok,Account,001bV000017GdgiQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdgnQAC,ParentId,,001bV000015aO4jQAE
+reviewok,Account,001bV000015aG0oQAE,AnnualRevenue,1000000000,2200000000.0
+reviewok,Account,001bV000015aG0oQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIdRQAU,BillingCountry,Israel,Palestine
+reviewok,Account,001bV000018yIdLQAU,ParentId,,001bV000015a9ZAQAY
+reviewok,Account,001bV000018y7NnQAI,AnnualRevenue,979729000,816000000.0
+reviewok,Account,001bV000018y7NnQAI,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y7NnQAI,ParentId,,001bV000017Gd7PQAS
+reviewok,Account,001bV000018y7NdQAI,AnnualRevenue,979729000,1130000000.0
+reviewok,Account,001bV000018y7NdQAI,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y7NmQAI,AnnualRevenue,979729000,295000000.0
+reviewok,Account,001bV000018y7NmQAI,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aG11QAE,AnnualRevenue,962854000,602000000.0
+reviewok,Account,001bV000015aG11QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018y7McQAI,AnnualRevenue,954786000,292000000.0
+reviewok,Account,001bV000018y7McQAI,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIbAQAU,ParentId,,001bV000015aNuMQAU
+reviewok,Account,001bV000018xmPmQAI,AnnualRevenue,914414000,537000000.0
+reviewok,Account,001bV000018xmPmQAI,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xmPVQAY,ParentId,,001bV000018xo1yQAA
+reviewok,Account,001bV000018xWhiQAE,AnnualRevenue,850000000,400000000.0
+reviewok,Account,001bV000018xWhiQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017Gdj6QAC,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000017Gdj6QAC,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+reviewok,Account,001bV000018xWhfQAE,ParentId,,001bV000015YHvCQAW
+reviewok,Account,001bV000018y6pOQAQ,AnnualRevenue,1083494000,4000000000.0
+reviewok,Account,001bV000018y6pOQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018y6pOQAQ,ParentId,,001bV00001Dwt2TQAR
+reviewok,Account,001bV000018y6oiQAA,AnnualRevenue,1055556000,5100000000.0
+reviewok,Account,001bV000018y6oiQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIeRQAU,AnnualRevenue,1054658000,696000000.0
+reviewok,Account,001bV000018yIeRQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIdbQAE,AnnualRevenue,1000000000,467800000.0
+reviewok,Account,001bV000018yIdbQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIdbQAE,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000018yIdbQAE,Lyric_Sub_Industry__c,Asset-Based Carriers,Freight Forwarding & 3PL
+reviewok,Account,001bV000015aG0cQAE,AnnualRevenue,1000000000,1113800000.0
+reviewok,Account,001bV000015aG0cQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdgoQAC,ParentId,,001bV000017G5r0QAC
+reviewok,Account,001bV000015aG0QQAU,AnnualRevenue,1000000000,850000000.0
+reviewok,Account,001bV000015aG0QQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aG0WQAU,ParentId,,001bV000015aBwgQAE
+reviewok,Account,001bV000017FyIvQAK,AnnualRevenue,1000000000,641800000.0
+reviewok,Account,001bV000017FyIvQAK,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aG0mQAE,AnnualRevenue,1000000000,445100000.0
+reviewok,Account,001bV000015aG0mQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018y7NgQAI,AnnualRevenue,979729000,383800000.0
+reviewok,Account,001bV000018y7NgQAI,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018y7NlQAI,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000018y7NlQAI,Lyric_Sub_Industry__c,Asset-Based Carriers,Freight Forwarding & 3PL
+reviewok,Account,001bV000017FyJMQA0,AnnualRevenue,970000000,1300000000.0
+reviewok,Account,001bV000017FyJMQA0,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIbFQAU,AnnualRevenue,950499000,424000000.0
+reviewok,Account,001bV000018yIbFQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIbFQAU,ParentId,,001bV000018y8zVQAQ
+reviewok,Account,001bV000018yIbGQAU,AnnualRevenue,950499000,3300000000.0
+reviewok,Account,001bV000018yIbGQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIbGQAU,Lyric_Industry__c,Process Manufacturing,Retail & Distribution
+reviewok,Account,001bV000018yIbGQAU,Lyric_Sub_Industry__c,Packaging & Paper,Distributors
+reviewok,Account,001bV000018yIbGQAU,ParentId,,001bV000015ZwEKQA0
+reviewok,Account,001bV000018yIZuQAM,AnnualRevenue,925821000,357000000.0
+reviewok,Account,001bV000018yIZuQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xmOkQAI,AnnualRevenue,888789000,750000000.0
+reviewok,Account,001bV000018xmOkQAI,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIXqQAM,AnnualRevenue,881756000,553000000.0
+reviewok,Account,001bV000018yIXqQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xWhqQAE,AnnualRevenue,850671000,28600000.0
+reviewok,Account,001bV000018xWhqQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xWhqQAE,BillingCountry,United States,United Arab Emirates
+reviewok,Account,001bV000018yIUnQAM,AnnualRevenue,825000000,4590000000.0
+reviewok,Account,001bV000018yIUnQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIUIQA2,ParentId,,001bV000018yIdzQAE
+reviewok,Account,001bV000018yIUNQA2,AnnualRevenue,816441000,132700000.0
+reviewok,Account,001bV000018yIUNQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yITRQA2,ParentId,,001bV000018yIMXQA2
+reviewok,Account,001bV000018yITxQAM,ParentId,,001bV000017Gdk5QAC
+reviewok,Account,001bV000018yITTQA2,AnnualRevenue,814713000,300000000.0
+reviewok,Account,001bV000018yITTQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017Gdk1QAC,AnnualRevenue,800000000,642000000.0
+reviewok,Account,001bV000017Gdk1QAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdjzQAC,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000017GdjzQAC,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Home & Furnishings
+reviewok,Account,001bV000018xZaPQAU,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+reviewok,Account,001bV000018xZaPQAU,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Distributors
+reviewok,Account,001bV000018xZaAQAU,ParentId,,001bV000015aBxGQAU
+reviewok,Account,001bV000018xZZWQA2,ParentId,,001bV000017FuePQAS
+reviewok,Account,001bV000018yIS7QAM,ParentId,,001bV000015aOAiQAM
+reviewok,Account,001bV000018yIRsQAM,AnnualRevenue,773337000,10000000.0
+reviewok,Account,001bV000018yIRsQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y8ukQAA,AnnualRevenue,760399000,560000000.0
+reviewok,Account,001bV000018y8ukQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y8ukQAA,ParentId,,001bV000018yJ7vQAE
+reviewok,Account,001bV000018y8uhQAA,AnnualRevenue,760399000,360000000.0
+reviewok,Account,001bV000018y8uhQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y8u8QAA,AnnualRevenue,751126000,982000000.0
+reviewok,Account,001bV000018y8u8QAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yOwKQAU,AnnualRevenue,750000000,307400000.0
+reviewok,Account,001bV000018yOwKQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV00001EncwfQAB,AnnualRevenue,750000000,13300000.0
+reviewok,Account,001bV000018yOwPQAU,ParentId,,001bV000015YHwXQAW
+reviewok,Account,001bV000018y8ttQAA,AnnualRevenue,750000000,1050000000.0
+reviewok,Account,001bV000018y8ttQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO8xQAE,ParentId,,001bV000018yJ50QAE
+reviewok,Account,001bV000018xWhCQAU,AnnualRevenue,843727000,400000000.0
+reviewok,Account,001bV000018xWhCQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIUJQA2,AnnualRevenue,816441000,457000000.0
+reviewok,Account,001bV000018yIUJQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIUGQA2,AnnualRevenue,816441000,300000000.0
+reviewok,Account,001bV000018yIUGQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIU2QAM,AnnualRevenue,814713000,153000000.0
+reviewok,Account,001bV000018yIU2QAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yITiQAM,BillingCountry,United States,Germany
+reviewok,Account,001bV000018yITkQAM,AnnualRevenue,814713000,928000000.0
+reviewok,Account,001bV000018yITkQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO9BQAU,AnnualRevenue,800000000,236000000.0
+reviewok,Account,001bV000015aO9BQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIS8QAM,AnnualRevenue,776502000,127000000.0
+reviewok,Account,001bV000018yIS8QAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aO9OQAU,BillingCountry,United States,Germany
+reviewok,Account,001bV000015aO9OQAU,ParentId,,001bV000015aNuOQAU
+reviewok,Account,001bV00001EnC4aQAF,AnnualRevenue,750000000,33000000.0
+reviewok,Account,001bV00001EnC4aQAF,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV00001EninWQAR,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV00001EninWQAR,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV00001EnBN3QAN,AnnualRevenue,750000000,1700000.0
+reviewok,Account,001bV00001EnBN3QAN,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV00001EnC4bQAF,AnnualRevenue,750000000,122000000.0
+reviewok,Account,001bV00001EnC4bQAF,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV000018yOwRQAU,ParentId,,001bV000015aNzoQAE
+reviewok,Account,001bV00001EnBMuQAN,AnnualRevenue,750000000,300000000.0
+reviewok,Account,001bV00001EnBMuQAN,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV00001EninbQAB,AnnualRevenue,750000000,76700000.0
+reviewok,Account,001bV00001EninbQAB,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV000015aRC0QAM,AnnualRevenue,844045000,660000000.0
+reviewok,Account,001bV000015aRC0QAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIUFQA2,AnnualRevenue,816441000,560000000.0
+reviewok,Account,001bV000018yIUFQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yITWQA2,AnnualRevenue,814713000,90000000.0
+reviewok,Account,001bV000018yITWQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yITpQAM,ParentId,,001bV000015a9Z6QAI
+reviewok,Account,001bV000018yITgQAM,ParentId,,001bV000018yJ1OQAU
+reviewok,Account,001bV000018yITLQA2,ParentId,,001bV000017GdCbQAK
+reviewok,Account,001bV000017Gdk0QAC,AnnualRevenue,800000000,899000000.0
+reviewok,Account,001bV000017Gdk0QAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017Gdk0QAC,ParentId,,001bV000017GdI7QAK
+reviewok,Account,001bV000018xZZYQA2,ParentId,,001bV000015aO4LQAU
+reviewok,Account,001bV000018yIRvQAM,AnnualRevenue,773337000,364000000.0
+reviewok,Account,001bV000018yIRvQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIRvQAM,ParentId,,001bV000015aKCdQAM
+reviewok,Account,001bV000015aRC4QAM,AnnualRevenue,759354000,520000000.0
+reviewok,Account,001bV000015aRC4QAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y8tyQAA,AnnualRevenue,750000000,227000000.0
+reviewok,Account,001bV000018y8tyQAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV00001EnjrqQAB,AnnualRevenue,750000000,211000000.0
+reviewok,Account,001bV00001EnjrqQAB,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV000018y8u0QAA,AnnualRevenue,750000000,970000000.0
+reviewok,Account,001bV000018y8u0QAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xWhFQAU,ParentId,,001bV000017GdCYQA0
+reviewok,Account,001bV000018yIUMQA2,ParentId,,001bV000015aNy7QAE
+reviewok,Account,001bV000018yITyQAM,AnnualRevenue,814713000,646000000.0
+reviewok,Account,001bV000018yITyQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yITuQAM,BillingCountry,Austria,Germany
+reviewok,Account,001bV000018yITMQA2,AnnualRevenue,813840000,1080000000.0
+reviewok,Account,001bV000018yITMQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xZZtQAM,AnnualRevenue,792009000,1350000000.0
+reviewok,Account,001bV000018xZZtQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV00001EncwUQAR,AnnualRevenue,764000000,380000000.0
+reviewok,Account,001bV00001EncwUQAR,Revenue_Data_Source__c,Reported,Estimate
+reviewok,Account,001bV000018y8ubQAA,AnnualRevenue,759354000,464000000.0
+reviewok,Account,001bV000018y8uTQAQ,BillingCountry,United States,Germany
+reviewok,Account,001bV00001EnC4XQAV,AnnualRevenue,750000000,256000000.0
+reviewok,Account,001bV00001EnC4XQAV,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV000017GLW2QAO,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000017GLW2QAO,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000018yOwcQAE,AnnualRevenue,750000000,8700000000.0
+reviewok,Account,001bV000018yOwcQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yOwWQAU,AnnualRevenue,750000000,28800000000.0
+reviewok,Account,001bV000018yOwWQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018y8trQAA,AnnualRevenue,750000000,50000000.0
+reviewok,Account,001bV000018y8trQAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yOwFQAU,BillingCountry,United States,Honduras
+reviewok,Account,001bV000018yIOyQAM,ParentId,,001bV000018xo1IQAQ
+reviewok,Account,001bV000017GLWWQA4,AnnualRevenue,722710487,538000000.0
+reviewok,Account,001bV000017GLWWQA4,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xc2AQAQ,ParentId,,001bV000017FudtQAC
+reviewok,Account,001bV000018yIO0QAM,AnnualRevenue,702139000,1200000000.0
+reviewok,Account,001bV000018yIO0QAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aO9gQAE,Lyric_Industry__c,Pharma & Life Sciences,Consumer Products
+reviewok,Account,001bV000015aO9gQAE,Lyric_Sub_Industry__c,Pharmaceutical & Biotech,Consumer Health
+reviewok,Account,001bV000017GLWrQAO,ParentId,,001bV000015aNzUQAU
+reviewok,Account,001bV000018yOq9QAE,AnnualRevenue,700000000,1000000000.0
+reviewok,Account,001bV000018yOq9QAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIHOQA2,AnnualRevenue,658644000,1130000000.0
+reviewok,Account,001bV000018yIHOQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIGuQAM,AnnualRevenue,653153000,463000000.0
+reviewok,Account,001bV000018yIGuQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIFDQA2,ParentId,,001bV000017GUBuQAO
+reviewok,Account,001bV000018yIPrQAM,ParentId,,001bV000017FissQAC
+reviewok,Account,001bV000018yIPdQAM,AnnualRevenue,739523000,108000000.0
+reviewok,Account,001bV000018yIPdQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yINrQAM,AnnualRevenue,700000000,130000000.0
+reviewok,Account,001bV000018yINrQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GLWoQAO,AnnualRevenue,700000000,1190000000.0
+reviewok,Account,001bV000017GLWoQAO,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GLWoQAO,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000017GLWoQAO,Lyric_Sub_Industry__c,Food & Beverages,Food Distribution
+reviewok,Account,001bV000015aO9jQAE,BillingCountry,United States,South Africa
+reviewok,Account,001bV000015aO9jQAE,ParentId,,001bV000015YHwIQAW
+reviewok,Account,001bV000018yIMuQAM,AnnualRevenue,685810000,416000000.0
+reviewok,Account,001bV000018yIMuQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIMRQA2,AnnualRevenue,679121000,912000000.0
+reviewok,Account,001bV000018yIMRQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIMLQA2,AnnualRevenue,678928000,452000000.0
+reviewok,Account,001bV000018yIMLQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yILqQAM,AnnualRevenue,675136000,1130000000.0
+reviewok,Account,001bV000018yILqQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yILlQAM,AnnualRevenue,674982000,810000000.0
+reviewok,Account,001bV000018yILlQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIGsQAM,AnnualRevenue,653153000,547000000.0
+reviewok,Account,001bV000018yIGsQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIGfQAM,AnnualRevenue,651771000,96000000.0
+reviewok,Account,001bV000018yIGfQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIGfQAM,BillingCountry,United States,Italy
+reviewok,Account,001bV000018yIGeQAM,ParentId,,001bV000017FueEQAS
+reviewok,Account,001bV000018yIPqQAM,ParentId,,001bV000017Gdk5QAC
+reviewok,Account,001bV000018yIPaQAM,AnnualRevenue,739090000,434500000.0
+reviewok,Account,001bV000018yIPaQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIOxQAM,AnnualRevenue,733242000,127000000.0
+reviewok,Account,001bV000018yIOxQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GLWpQAO,AnnualRevenue,700000000,1300000000.0
+reviewok,Account,001bV000017GLWpQAO,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GLWnQAO,AnnualRevenue,700000000,586000000.0
+reviewok,Account,001bV000017GLWnQAO,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yINvQAM,AnnualRevenue,700000000,338000000.0
+reviewok,Account,001bV000018yINvQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdljQAC,AnnualRevenue,685810000,763000000.0
+reviewok,Account,001bV000017GdljQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIMPQA2,AnnualRevenue,678928000,543000000.0
+reviewok,Account,001bV000018yIMPQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yILvQAM,AnnualRevenue,675556000,2000000000.0
+reviewok,Account,001bV000018yILvQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yILpQAM,AnnualRevenue,675136000,750000000.0
+reviewok,Account,001bV000018yILpQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yILmQAM,ParentId,,001bV000018yJ7vQAE
+reviewok,Account,001bV000018yIGdQAM,ParentId,,001bV000015aBgOQAU
+reviewok,Account,001bV000018yIFXQA2,AnnualRevenue,639077000,844000000.0
+reviewok,Account,001bV000018yIFXQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIFEQA2,Lyric_Industry__c,Process Manufacturing,Process Manufacturing
+reviewok,Account,001bV000018yIFEQA2,Lyric_Sub_Industry__c,Packaging & Paper,Cement & Building Materials
+reviewok,Account,001bV000018yIExQAM,AnnualRevenue,632795000,345000000.0
+reviewok,Account,001bV000018yIExQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIB7QAM,AnnualRevenue,626714000,201000000.0
+reviewok,Account,001bV000018yIB7QAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIArQAM,AnnualRevenue,624614000,215500000.0
+reviewok,Account,001bV000018yIArQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIPoQAM,ParentId,,001bV000015YHulQAG
+reviewok,Account,001bV000018yIPXQA2,AnnualRevenue,739090000,2710000000.0
+reviewok,Account,001bV000018yIPXQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xc2RQAQ,ParentId,,001bV000015aNvZQAU
+reviewok,Account,001bV000018xc1rQAA,AnnualRevenue,717168000,577200000.0
+reviewok,Account,001bV000018xc1rQAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yINxQAM,AnnualRevenue,702136000,1190000000.0
+reviewok,Account,001bV000018yINxQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yINOQA2,ParentId,,001bV000017Gd7mQAC
+reviewok,Account,001bV000015aO9rQAE,AnnualRevenue,678928000,2100000000.0
+reviewok,Account,001bV000015aO9rQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIM1QAM,AnnualRevenue,677821000,550000000.0
+reviewok,Account,001bV000018yIM1QAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdlwQAC,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+reviewok,Account,001bV000017GdlwQAC,Lyric_Sub_Industry__c,Consumer Electronics,Industrial & Heavy Equipment
+reviewok,Account,001bV000018yIL7QAM,AnnualRevenue,666592000,923600000.0
+reviewok,Account,001bV000018yIL7QAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yIH3QAM,AnnualRevenue,653153000,58000000.0
+reviewok,Account,001bV000018yIH3QAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIGrQAM,AnnualRevenue,653153000,8520000.0
+reviewok,Account,001bV000018yIGrQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIFBQA2,AnnualRevenue,633334000,1400000000.0
+reviewok,Account,001bV000018yIFBQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIEvQAM,AnnualRevenue,632795000,233000000.0
+reviewok,Account,001bV000018yIEvQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIALQA2,AnnualRevenue,618670000,329900000.0
+reviewok,Account,001bV000018yIALQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015a1hXQAQ,AnnualRevenue,612410000,750000000.0
+reviewok,Account,001bV000015a1hXQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yCzrQAE,AnnualRevenue,605919000,48200000.0
+reviewok,Account,001bV000018yCzrQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yCzjQAE,ParentId,,001bV000017FisHQAS
+reviewok,Account,001bV000017G0auQAC,Lyric_Industry__c,Logistics & 3PL,Logistics & 3PL
+reviewok,Account,001bV000017G0auQAC,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Asset-Based Carriers
+reviewok,Account,001bV000017G0auQAC,ParentId,,001bV000017G5quQAC
+reviewok,Account,001bV000017G0asQAC,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV000017G0asQAC,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV000018yCyvQAE,AnnualRevenue,597456000,150000000.0
+reviewok,Account,001bV000018yCyvQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yI4UQAU,AnnualRevenue,592202000,740000000.0
+reviewok,Account,001bV000018yI4UQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xliGQAQ,AnnualRevenue,580003000,166200000.0
+reviewok,Account,001bV000018xliGQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xlhqQAA,AnnualRevenue,575623000,380000000.0
+reviewok,Account,001bV000018xlhqQAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015a1htQAA,AnnualRevenue,573865000,936000000.0
+reviewok,Account,001bV000015a1htQAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xlhBQAQ,AnnualRevenue,570299000,158000000.0
+reviewok,Account,001bV000018xlhBQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yI1PQAU,AnnualRevenue,564596000,207600000.0
+reviewok,Account,001bV000018yI1PQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yI18QAE,AnnualRevenue,561001000,750000000.0
+reviewok,Account,001bV000018yI18QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yI0KQAU,ParentId,,001bV000015aNy7QAE
+reviewok,Account,001bV000018xVqKQAU,AnnualRevenue,550055000,7300000.0
+reviewok,Account,001bV000018xVqKQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xVqHQAU,BillingCountry,United States,Bangladesh
+reviewok,Account,001bV000018xVpGQAU,AnnualRevenue,543142000,160000000.0
+reviewok,Account,001bV000018xVpGQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHyRQAU,AnnualRevenue,543142000,744000000.0
+reviewok,Account,001bV000018yHyRQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHyYQAU,ParentId,,001bV000015aNyfQAE
+reviewok,Account,001bV000018xVpHQAU,AnnualRevenue,543142000,750000000.0
+reviewok,Account,001bV000018xVpHQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHyOQAU,AnnualRevenue,543142000,327800000.0
+reviewok,Account,001bV000018yHyOQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIATQA2,AnnualRevenue,620495000,100000000.0
+reviewok,Account,001bV000018yIATQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIAMQA2,Lyric_Industry__c,Energy & Utilities,Energy & Utilities
+reviewok,Account,001bV000018yIAMQA2,Lyric_Sub_Industry__c,Renewables,Conventional Power & Utilities
+reviewok,Account,001bV000018yCznQAE,AnnualRevenue,605919000,192000000.0
+reviewok,Account,001bV000018yCznQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017G0avQAC,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000017G0avQAC,Lyric_Sub_Industry__c,Distributors,Food Distribution
+reviewok,Account,001bV000015a1heQAA,AnnualRevenue,597800000,163000000.0
+reviewok,Account,001bV000015a1heQAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015a1hjQAA,Lyric_Industry__c,Retail & Distribution,Retail & Distribution
+reviewok,Account,001bV000015a1hjQAA,Lyric_Sub_Industry__c,Distributors,Food Distribution
+reviewok,Account,001bV000018yI4PQAU,ParentId,,001bV000015YHurQAG
+reviewok,Account,001bV000018yI3vQAE,AnnualRevenue,587837000,155000000.0
+reviewok,Account,001bV000018yI3vQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xliHQAQ,BillingCountry,United Kingdom,Italy
+reviewok,Account,001bV000018yI0NQAU,AnnualRevenue,555493000,144000000.0
+reviewok,Account,001bV000018yI0NQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yI0AQAU,ParentId,,001bV000015aKBbQAM
+reviewok,Account,001bV000018yHybQAE,ParentId,,001bV000018yJ92QAE
+reviewok,Account,001bV000018xVpTQAU,ParentId,,001bV000015aKCIQA2
+reviewok,Account,001bV000018xVpKQAU,ParentId,,001bV000015aNyfQAE
+reviewok,Account,001bV000018yIAhQAM,AnnualRevenue,623334000,12500000.0
+reviewok,Account,001bV000018yIAhQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yIAUQA2,AnnualRevenue,620495000,700000000.0
+reviewok,Account,001bV000018yIAUQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017G0atQAC,AnnualRevenue,600000000,830000000.0
+reviewok,Account,001bV000017G0atQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yI4QQAU,ParentId,,001bV000015YHurQAG
+reviewok,Account,001bV000018yI4BQAU,AnnualRevenue,591112000,2120000000.0
+reviewok,Account,001bV000018yI4BQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yI3wQAE,AnnualRevenue,587837000,738000000.0
+reviewok,Account,001bV000018yI3wQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xlhZQAQ,Lyric_Industry__c,Pharma & Life Sciences,Consumer Products
+reviewok,Account,001bV000018xlhZQAQ,Lyric_Sub_Industry__c,Pharmaceutical & Biotech,Consumer Health
+reviewok,Account,001bV000018yI17QAE,AnnualRevenue,561001000,131000000.0
+reviewok,Account,001bV000018yI17QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015a1i4QAA,BillingCountry,United States,Portugal
+reviewok,Account,001bV000018xVpqQAE,BillingCountry,United States,Switzerland
+reviewok,Account,001bV000015a1i6QAA,AnnualRevenue,543142000,264000000.0
+reviewok,Account,001bV000015a1i6QAA,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aRCDQA2,ParentId,,001bV000015aBwnQAE
+reviewok,Account,001bV000015a1i7QAA,ParentId,,001bV000015aKBKQA2
+reviewok,Account,001bV000018xVpRQAU,ParentId,,001bV000018yIZqQAM
+reviewok,Account,001bV000018yIASQA2,AnnualRevenue,620495000,332000000.0
+reviewok,Account,001bV000018yIASQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yD02QAE,AnnualRevenue,607622000,800000000.0
+reviewok,Account,001bV000018yD02QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yCzEQAU,AnnualRevenue,600000000,330000000.0
+reviewok,Account,001bV000018yCzEQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yCzEQAU,BillingCountry,United States,Australia
+reviewok,Account,001bV000018yCywQAE,AnnualRevenue,597456000,1060000000.0
+reviewok,Account,001bV000018yCywQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yI4WQAU,AnnualRevenue,592202000,980000000.0
+reviewok,Account,001bV000018yI4WQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yI4SQAU,AnnualRevenue,592202000,475000000.0
+reviewok,Account,001bV000018yI4SQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yI3uQAE,AnnualRevenue,587837000,182000000.0
+reviewok,Account,001bV000018yI3uQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018xliFQAQ,AnnualRevenue,580003000,60000000.0
+reviewok,Account,001bV000018xliFQAQ,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015a1huQAA,ParentId,,001bV000015aNvyQAE
+reviewok,Account,001bV000018yI19QAE,AnnualRevenue,561001000,360000000.0
+reviewok,Account,001bV000018yI19QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yI0eQAE,ParentId,,001bV000015aOE3QAM
+reviewok,Account,001bV000018yI0LQAU,AnnualRevenue,555180000,866000000.0
+reviewok,Account,001bV000018yI0LQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017G0bkQAC,AnnualRevenue,550000000,1420000000.0
+reviewok,Account,001bV000018yHyNQAU,ParentId,,001bV000015aNuWQAU
+reviewok,Account,001bV000018xVpXQAU,AnnualRevenue,543142000,65500000.0
+reviewok,Account,001bV000018xVpXQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHySQAU,AnnualRevenue,543142000,337900000.0
+reviewok,Account,001bV000018yHySQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015a1i8QAA,AnnualRevenue,543142000,695000000.0
+reviewok,Account,001bV000015a1i8QAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHxDQAU,AnnualRevenue,532982000,455500000.0
+reviewok,Account,001bV000018yHxDQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xi5TQAQ,AnnualRevenue,522522000,108000000.0
+reviewok,Account,001bV000018xi5TQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xi5RQAQ,AnnualRevenue,522522000,173000000.0
+reviewok,Account,001bV000018xi5RQAQ,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xi56QAA,AnnualRevenue,518460000,431600000.0
+reviewok,Account,001bV000018xi56QAA,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018xi54QAA,ParentId,,001bV000015aNwbQAE
+reviewok,Account,001bV000018yHwXQAU,Lyric_Industry__c,Discrete Manufacturing,Discrete Manufacturing
+reviewok,Account,001bV000018yHwXQAU,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Professional & Industrial Tools
+reviewok,Account,001bV000015aOAQQA2,AnnualRevenue,506236000,153800000.0
+reviewok,Account,001bV000015aOAQQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yEygQAE,AnnualRevenue,501371000,585000000.0
+reviewok,Account,001bV000018yEygQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yEy2QAE,AnnualRevenue,500000000,171600000.0
+reviewok,Account,001bV000018yEy2QAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHlmQAE,AnnualRevenue,500000000,130000000.0
+reviewok,Account,001bV000018yHlmQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yExtQAE,ParentId,,001bV000018yJ8JQAU
+reviewok,Account,001bV000015aOAkQAM,BillingCountry,Japan,Belgium
+reviewok,Account,001bV000018yExgQAE,AnnualRevenue,425000000,124100000.0
+reviewok,Account,001bV000018yExgQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GaqpQAC,AnnualRevenue,400000000,450000000.0
+reviewok,Account,001bV000017GaqpQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV00001EnjrtQAB,AnnualRevenue,350000000,3500000.0
+reviewok,Account,001bV00001EnjrtQAB,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV00001EnjrdQAB,AnnualRevenue,350000000,30000000.0
+reviewok,Account,001bV00001EnjrdQAB,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV000015aOAHQA2,ParentId,,001bV000015aO4xQAE
+reviewok,Account,001bV000018yHwgQAE,ParentId,,001bV000018yIu4QAE
+reviewok,Account,001bV000018yHwWQAU,AnnualRevenue,515985000,450000000.0
+reviewok,Account,001bV000018yHwWQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHvUQAU,AnnualRevenue,506352000,207000000.0
+reviewok,Account,001bV000018yHvUQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yHvUQAU,ParentId,,001bV000018yIhJQAU
+reviewok,Account,001bV000018yHvTQAU,ParentId,,001bV000015a9YfQAI
+reviewok,Account,001bV000015a9YmQAI,AnnualRevenue,500000000,956000000.0
+reviewok,Account,001bV000015a9YmQAI,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015a9YmQAI,ParentId,,001bV000015a1hOQAQ
+reviewok,Account,001bV000015aOAjQAM,ParentId,,001bV000018yJ8pQAE
+reviewok,Account,001bV000017GapaQAC,AnnualRevenue,450000000,863000000.0
+reviewok,Account,001bV000017GapaQAC,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GapaQAC,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+reviewok,Account,001bV000017GapaQAC,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Cement & Building Materials
+reviewok,Account,001bV000018yExbQAE,Lyric_Industry__c,Process Manufacturing,Consumer Products
+reviewok,Account,001bV000018yExbQAE,Lyric_Sub_Industry__c,Food & Ingredients,Food & Beverages
+reviewok,Account,001bV00001EnBMtQAN,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV00001EnBMtQAN,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV00001EnC4TQAV,AnnualRevenue,350000000,3800000.0
+reviewok,Account,001bV00001EnC4TQAV,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV000015aOABQA2,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+reviewok,Account,001bV000015aOABQA2,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+reviewok,Account,001bV000018yHwPQAU,AnnualRevenue,515680000,129100000.0
+reviewok,Account,001bV000018yHwPQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yEyjQAE,AnnualRevenue,501371000,3102000000.0
+reviewok,Account,001bV000018yEyjQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017Gdp7QAC,AnnualRevenue,500000000,728100000.0
+reviewok,Account,001bV000017Gdp7QAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yOozQAE,AnnualRevenue,500000000,400000000.0
+reviewok,Account,001bV000018yOozQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yEy1QAE,BillingCountry,United States,United Kingdom
+reviewok,Account,001bV000015aOAVQA2,AnnualRevenue,500000000,730500000.0
+reviewok,Account,001bV000015aOAVQA2,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017GdqTQAS,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000017GdqTQAS,Lyric_Sub_Industry__c,Food & Beverages,Restaurants/QSR
+reviewok,Account,001bV000017GapnQAC,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+reviewok,Account,001bV000017GapnQAC,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+reviewok,Account,001bV000018yExhQAE,Lyric_Industry__c,High-tech & Electronics,Discrete Manufacturing
+reviewok,Account,001bV000018yExhQAE,Lyric_Sub_Industry__c,Semiconductors,Aerospace & Defense
+reviewok,Account,001bV000017GaqoQAC,Lyric_Industry__c,Discrete Manufacturing,Consumer Products
+reviewok,Account,001bV000017GaqoQAC,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Food & Beverages
+reviewok,Account,001bV000017GaqoQAC,ParentId,,001bV000018yOoSQAU
+reviewok,Account,001bV000018yHuDQAU,AnnualRevenue,375000000,600000000.0
+reviewok,Account,001bV000018yHuDQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yHxFQAU,BillingCountry,United States,Turkey
+reviewok,Account,001bV000015aOARQA2,ParentId,,001bV000015aFo6QAE
+reviewok,Account,001bV000017GdpBQAS,AnnualRevenue,500000000,730000000.0
+reviewok,Account,001bV000017GdpBQAS,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aOAeQAM,AnnualRevenue,500000000,63500000.0
+reviewok,Account,001bV000015aOAeQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yEyOQAU,AnnualRevenue,500000000,340000000.0
+reviewok,Account,001bV000018yEyOQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yExuQAE,AnnualRevenue,450354178,7110000000.0
+reviewok,Account,001bV000018yExuQAE,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017GdsbQAC,Lyric_Industry__c,Energy & Utilities,Out of ICP
+reviewok,Account,001bV000017GdsbQAC,Lyric_Sub_Industry__c,Oil & Gas,Out of ICP
+reviewok,Account,001bV00001EnC4VQAV,AnnualRevenue,350000000,240000000.0
+reviewok,Account,001bV00001EnC4VQAV,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV00001EnBN7QAN,AnnualRevenue,350000000,75300000.0
+reviewok,Account,001bV00001EnBN7QAN,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV00001EnjrwQAB,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV00001EnjrwQAB,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV00001EnBN8QAN,Lyric_Industry__c,Consumer Products,Process Manufacturing
+reviewok,Account,001bV00001EnBN8QAN,Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+reviewok,Account,001bV00001EnC4rQAF,ParentId,,001bV000017G9q8QAC
+reviewok,Account,001bV000015aOBLQA2,AnnualRevenue,250000000,200000000.0
+reviewok,Account,001bV000015aOBLQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aOBLQA2,Lyric_Industry__c,Pharma & Life Sciences,Consumer Products
+reviewok,Account,001bV000015aOBLQA2,Lyric_Sub_Industry__c,Pharmaceutical & Biotech,Consumer Health
+reviewok,Account,001bV000018yHtUQAU,AnnualRevenue,250000000,178500000.0
+reviewok,Account,001bV000018yHtUQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aOBCQA2,ParentId,,001bV000015a1hvQAA
+reviewok,Account,001bV000015aOB8QAM,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+reviewok,Account,001bV000015aOB8QAM,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Distributors
+reviewok,Account,001bV000018yHsyQAE,AnnualRevenue,175000000,47500000.0
+reviewok,Account,001bV000018yHsyQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aOBmQAM,AnnualRevenue,100000000,136400000.0
+reviewok,Account,001bV000015aOBmQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV00001EnC4gQAF,AnnualRevenue,350000000,20000000.0
+reviewok,Account,001bV00001EnC4gQAF,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV00001EnBN6QAN,AnnualRevenue,350000000,104000000.0
+reviewok,Account,001bV00001EnBN6QAN,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV000017GdtbQAC,AnnualRevenue,324000000,373000000.0
+reviewok,Account,001bV000017GdtbQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017G9pnQAC,AnnualRevenue,300000000,557000000.0
+reviewok,Account,001bV000017G9pnQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017G9prQAC,AnnualRevenue,300000000,1100000000.0
+reviewok,Account,001bV000017G9prQAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHtiQAE,AnnualRevenue,260000000,8500000.0
+reviewok,Account,001bV000018yHtiQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHtVQAU,AnnualRevenue,250000000,420000000.0
+reviewok,Account,001bV000018yHtVQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aOBHQA2,Lyric_Industry__c,Consumer Products,Retail & Distribution
+reviewok,Account,001bV000015aOBHQA2,Lyric_Sub_Industry__c,Food & Beverages,Distributors
+reviewok,Account,001bV000015aOBHQA2,ParentId,,001bV000015aNy2QAE
+reviewok,Account,001bV000018yHtcQAE,AnnualRevenue,250000000,40000000.0
+reviewok,Account,001bV000018yHtcQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHtXQAU,AnnualRevenue,250000000,27300000.0
+reviewok,Account,001bV000018yHtXQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yOqLQAU,AnnualRevenue,175000000,421900000.0
+reviewok,Account,001bV000018yOqLQAU,Revenue_Data_Source__c,Unknown,Estimate
+reviewok,Account,001bV000018yHshQAE,AnnualRevenue,150000000,105500000.0
+reviewok,Account,001bV000018yHshQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aOBpQAM,BillingCountry,United States,Mexico
+reviewok,Account,001bV000015aOBlQAM,AnnualRevenue,100000000,114300000.0
+reviewok,Account,001bV000015aOBlQAM,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHsBQAU,AnnualRevenue,100000000,46600000.0
+reviewok,Account,001bV000018yHsBQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHsFQAU,AnnualRevenue,100000000,380000000.0
+reviewok,Account,001bV000018yHsFQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHsJQAU,AnnualRevenue,100000000,240700000.0
+reviewok,Account,001bV000018yHsJQAU,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000017Gdt4QAC,AnnualRevenue,350000000,622800000.0
+reviewok,Account,001bV000017Gdt4QAC,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000017Gdt4QAC,ParentId,,001bV000015YHvpQAG
+reviewok,Account,001bV000017GdtOQAS,ParentId,,001bV000017GdXFQA0
+reviewok,Account,001bV000015aRCJQA2,ParentId,,001bV000018yJ7vQAE
+reviewok,Account,001bV000015aOBFQA2,AnnualRevenue,250000000,3555000000.0
+reviewok,Account,001bV000015aOBFQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aOBFQA2,BillingCountry,United States,New Zealand
+reviewok,Account,001bV000018yHtZQAU,AnnualRevenue,250000000,279300000.0
+reviewok,Account,001bV000018yHtZQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aRCMQA2,AnnualRevenue,250000000,2315000000.0
+reviewok,Account,001bV000015aRCMQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aRCMQA2,ParentId,,001bV000018yOoiQAE
+reviewok,Account,001bV000018yHtbQAE,AnnualRevenue,250000000,720000000.0
+reviewok,Account,001bV000018yHtbQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHtbQAE,ParentId,,001bV000017G5r0QAC
+reviewok,Account,001bV000018yOvcQAE,AnnualRevenue,200000000,338000000.0
+reviewok,Account,001bV000018yOvcQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV00001Ali2hQAB,AnnualRevenue,190000000,52300000.0
+reviewok,Account,001bV00001Ali2hQAB,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHskQAE,AnnualRevenue,150000000,128800000.0
+reviewok,Account,001bV000018yHskQAE,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHsEQAU,AnnualRevenue,100000000,84400000.0
+reviewok,Account,001bV000018yHsEQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000015aOBkQAM,AnnualRevenue,100000000,18200000.0
+reviewok,Account,001bV000015aOBkQAM,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000015aRCSQA2,AnnualRevenue,100000000,600000000.0
+reviewok,Account,001bV000015aRCSQA2,Revenue_Data_Source__c,,Reported
+reviewok,Account,001bV000018yHsKQAU,AnnualRevenue,100000000,230000000.0
+reviewok,Account,001bV000018yHsKQAU,Revenue_Data_Source__c,,Estimate
+reviewok,Account,001bV000018yHsLQAU,AnnualRevenue,100000000,34100000.0
+reviewok,Account,001bV000018yHsLQAU,Revenue_Data_Source__c,,Estimate

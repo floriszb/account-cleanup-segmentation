@@ -10563,6 +10563,176 @@
 "001bV00001EnWROQA3",
 "already Estimate"
 ]
+],
+"reviewok": [
+[
+"001bV000018yIzHQAU",
+"Pinnacle Foods",
+"ParentId",
+"parent changed"
+],
+[
+"001bV000015aNyQQAU",
+"Perdue Farms",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015aNyQQAU",
+"Perdue Farms",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015aNuxQAE",
+"Southern Glazer's Wine & Spirits",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015aNuxQAE",
+"Southern Glazer's Wine & Spirits",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015aNvKQAU",
+"Constellation",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015aNvKQAU",
+"Constellation",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015b3gPQAQ",
+"Leidos UK and Europe",
+"ParentId",
+"open opp"
+],
+[
+"001bV000015ZwESQA0",
+"Weetabix Food",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015ZwESQA0",
+"Weetabix Food",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015ZwESQA0",
+"Weetabix Food",
+"ParentId",
+"open opp"
+],
+[
+"001bV000015aBwAQAU",
+"CEVA Logistics",
+"ParentId",
+"open opp"
+],
+[
+"001bV000015ZwEwQAK",
+"Novelis",
+"ParentId",
+"open opp"
+],
+[
+"001bV000015aO0HQAU",
+"Ashley Furniture Industries",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015aO0HQAU",
+"Ashley Furniture Industries",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015YHvxQAG",
+"Mars",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015YHvxQAG",
+"Mars",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015aKCQQA2",
+"La Poste Groupe",
+"Lyric_Industry__c / Lyric_Sub_Industry__c",
+"open opp"
+],
+[
+"001bV000015aO0WQAU",
+"Rich Products Corporation",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015aO0WQAU",
+"Rich Products Corporation",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015aO6IQAU",
+"Tata Consumer Products",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015aO6IQAU",
+"Tata Consumer Products",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015b3gOQAQ",
+"Johnstone Supply",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015b3gOQAQ",
+"Johnstone Supply",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015aOAdQAM",
+"CDS Logistics",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015aOAdQAM",
+"CDS Logistics",
+"Revenue_Data_Source__c",
+"open opp"
+],
+[
+"001bV000015aOBsQAM",
+"PECO Pallet, Inc.",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV000015aOBsQAM",
+"PECO Pallet, Inc.",
+"Revenue_Data_Source__c",
+"open opp"
+]
 ]
 },
 "sl": {
@@ -12404,5 +12574,3371 @@
 "Competitor_Category__c": "Best-of-breed",
 "Competitor_Website__c": "anylogic.com",
 "Counts_As_Modeling_Tool__c": true
+},
+"reviewok": {
+"001bV000015aKBKQA2": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "E-commerce & Marketplace"
+},
+"001bV000018y5r1QAA": {
+"ParentId": "001bV000015YHuqQAG"
+},
+"001bV000017FisJQAS": {
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities"
+},
+"001bV000015a9XkQAI": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Personal Care & Beauty"
+},
+"001bV000015YHvjQAG": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV000015aBhJQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV000015aKCRQA2": {
+"AnnualRevenue": "25670000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "Ireland"
+},
+"001bV000015aKCiQAM": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV000015aKClQAM": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV000015aNuNQAU": {
+"ParentId": "001bV000015YHvZQAW"
+},
+"001bV000015aNv3QAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail"
+},
+"001bV000015aNvDQAU": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Aerospace & Defense"
+},
+"001bV000015aNvQQAU": {
+"AnnualRevenue": "42200000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail"
+},
+"001bV000015aNvBQAU": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV000015aFn3QAE": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV000015aBxZQAU": {
+"Lyric_Industry__c": "Telecommunications",
+"Lyric_Sub_Industry__c": "Wireline/Cable & Broadband",
+"ParentId": "001bV000018y8yyQAA"
+},
+"001bV000015aNwDQAU": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Packaging & Paper",
+"ParentId": "001bV000015aNvlQAE"
+},
+"001bV000018yJ5dQAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining"
+},
+"001bV000015aNxzQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV000015aNwjQAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Packaging & Paper"
+},
+"001bV000017Gd87QAC": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining"
+},
+"001bV000015aBgdQAE": {
+"AnnualRevenue": "16100000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000015aBgyQAE": {
+"AnnualRevenue": "5000000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings"
+},
+"001bV000018yJ4dQAE": {
+"BillingCountry": "New Zealand"
+},
+"001bV000018yJ4nQAE": {
+"ParentId": "001bV000015YHv3QAG"
+},
+"001bV000018yJ4OQAU": {
+"AnnualRevenue": "2710000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000018yJ7vQAE"
+},
+"001bV000015aRBNQA2": {
+"ParentId": "001bV000015aNwZQAU"
+},
+"001bV000015ZwE3QAK": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Aerospace & Defense"
+},
+"001bV000017G5qUQAS": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL"
+},
+"001bV000018xv98QAA": {
+"AnnualRevenue": "9320000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000015YHwcQAG"
+},
+"001bV000017G5qwQAC": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000017G5qzQAC": {
+"ParentId": "001bV000017FissQAC"
+},
+"001bV000015ZwEsQAK": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV000018xv8VQAQ": {
+"AnnualRevenue": "427000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yJ2zQAE": {
+"ParentId": "001bV000015YHuqQAG"
+},
+"001bV000017GdCCQA0": {
+"AnnualRevenue": "2700000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000018yIAsQAM"
+},
+"001bV000018xo23QAA": {
+"BillingCountry": "Brazil",
+"ParentId": "001bV000015aNvCQAU"
+},
+"001bV000018xo1fQAA": {
+"AnnualRevenue": "1650000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yOx3QAE": {
+"ParentId": "001bV000015YHvxQAG"
+},
+"001bV000017GdCtQAK": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+},
+"001bV000015aO8wQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear"
+},
+"001bV000018y5r4QAA": {
+"ParentId": "001bV000015aKBLQA2"
+},
+"001bV000015aKBoQAM": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution",
+"ParentId": "001bV000015aKBpQAM"
+},
+"001bV000015aKBwQAM": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000015YHvaQAG": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear"
+},
+"001bV000015aKCDQA2": {
+"AnnualRevenue": "3290000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000015YHwAQAW"
+},
+"001bV000015aKCaQAM": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining"
+},
+"001bV000015aNu4QAE": {
+"AnnualRevenue": "30200000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ7gQAE": {
+"AnnualRevenue": "62500000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017Fit5QAC": {
+"AnnualRevenue": "10101000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aNujQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"ParentId": "001bV000018yJ7ZQAU"
+},
+"001bV000017FitFQAS": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000015aNv8QAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining"
+},
+"001bV000018y8zjQAA": {
+"ParentId": "001bV000015aNvFQAU"
+},
+"001bV000015aBwRQAU": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"ParentId": "001bV000015aNvSQAU"
+},
+"001bV000017FiteQAC": {
+"AnnualRevenue": "1320000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings"
+},
+"001bV000018y8zCQAQ": {
+"ParentId": "001bV000017FismQAC"
+},
+"001bV000015aBxOQAU": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Electronics"
+},
+"001bV000015aRBHQA2": {
+"AnnualRevenue": "24755000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000015YHvBQAW"
+},
+"001bV000015aNx8QAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining"
+},
+"001bV000017Gd7nQAC": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV000015aNwUQAU": {
+"AnnualRevenue": "8480000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"ParentId": "001bV000015aBxaQAE"
+},
+"001bV000017Gd7tQAC": {
+"AnnualRevenue": "34500000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017Gd84QAC": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000017Gd8CQAS": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining"
+},
+"001bV000015aBgeQAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV000015aBhEQAU": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"ParentId": "001bV000018xiQMQAY"
+},
+"001bV000018yJ4oQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement"
+},
+"001bV000015aBhSQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000017Gd8RQAS": {
+"AnnualRevenue": "8300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xv9XQAQ": {
+"AnnualRevenue": "5460000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "China"
+},
+"001bV000017G5qVQAS": {
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities",
+"ParentId": "001bV000018yJ92QAE"
+},
+"001bV000015aNyYQAU": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV000017G5qpQAC": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000017G5r2QAC": {
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas"
+},
+"001bV000017G5rLQAS": {
+"AnnualRevenue": "8920000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017G5rbQAC": {
+"AnnualRevenue": "1100000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV000015ZwFKQA0": {
+"ParentId": "001bV000015aNuTQAU"
+},
+"001bV000018yJ2vQAE": {
+"BillingCountry": "Bangladesh"
+},
+"001bV000018xo1gQAA": {
+"ParentId": "001bV000017G5quQAC"
+},
+"001bV000015aRBUQA2": {
+"ParentId": "001bV000015aNxCQAU"
+},
+"001bV000018xo0zQAA": {
+"AnnualRevenue": "4449000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xo0mQAA": {
+"ParentId": "001bV000015YHvxQAG"
+},
+"001bV000015aKBUQA2": {
+"AnnualRevenue": "257000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aKBpQAM": {
+"AnnualRevenue": "60000000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"ParentId": "001bV000015YHv3QAG"
+},
+"001bV000018yJ8eQAE": {
+"ParentId": "001bV000015YHvHQAW"
+},
+"001bV000018yJ8ZQAU": {
+"AnnualRevenue": "13600000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000015YHvyQAG"
+},
+"001bV000018yJ8JQAU": {
+"BillingCountry": "Japan"
+},
+"001bV000018yJ84QAE": {
+"AnnualRevenue": "31200000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aNuQQAU": {
+"AnnualRevenue": "32910000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000015YHvIQAW"
+},
+"001bV000017Fit6QAC": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"ParentId": "001bV000015aNuMQAU"
+},
+"001bV000015aNukQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000015aKCHQA2": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"ParentId": "001bV000017FisSQAS"
+},
+"001bV000015aNvRQAU": {
+"AnnualRevenue": "17000000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings",
+"ParentId": "001bV000015aNzcQAE"
+},
+"001bV000018y8zSQAQ": {
+"AnnualRevenue": "5100000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aBwxQAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV000018y8z4QAA": {
+"ParentId": "001bV000017Gd7OQAS"
+},
+"001bV000018y8ypQAA": {
+"ParentId": "001bV000015aNuVQAU"
+},
+"001bV000018y8ydQAA": {
+"AnnualRevenue": "5300000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ5sQAE": {
+"ParentId": "001bV000017Gd7aQAC"
+},
+"001bV000018yJ5WQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement"
+},
+"001bV000015aBgfQAE": {
+"AnnualRevenue": "3300000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aRBLQA2": {
+"BillingCountry": "Netherlands"
+},
+"001bV000018yJ4pQAE": {
+"ParentId": "001bV000015YHvBQAW"
+},
+"001bV000015aNxtQAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV000015aNy5QAE": {
+"ParentId": "001bV000015aNvGQAU"
+},
+"001bV000017G5qSQAS": {
+"ParentId": "001bV000017FislQAC"
+},
+"001bV000015aNyJQAU": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV000018xv9IQAQ": {
+"ParentId": "001bV000018yJ8EQAU"
+},
+"001bV000015aNyZQAU": {
+"AnnualRevenue": "3200000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xv8zQAA": {
+"AnnualRevenue": "6500000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000015YHvtQAG"
+},
+"001bV000018xv8sQAA": {
+"ParentId": "001bV000018y8zrQAA"
+},
+"001bV000018yJ45QAE": {
+"ParentId": "001bV000015aKBrQAM"
+},
+"001bV000018yJ3kQAE": {
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities"
+},
+"001bV000015aO1LQAU": {
+"ParentId": "001bV000017Fit2QAC"
+},
+"001bV000018yJ3BQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement"
+},
+"001bV000017G5rwQAC": {
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV000015aNzDQAU": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL"
+},
+"001bV000017GdCTQA0": {
+"AnnualRevenue": "216000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xo13QAA": {
+"AnnualRevenue": "171000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdD7QAK": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000017GdDDQA0": {
+"AnnualRevenue": "5680000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV000015YHujQAG": {
+"BillingCountry": "Germany"
+},
+"001bV000018yJ93QAE": {
+"ParentId": "001bV000015YHutQAG"
+},
+"001bV000018yJ8fQAE": {
+"ParentId": "001bV000015YHvHQAW"
+},
+"001bV000015aKCEQA2": {
+"AnnualRevenue": "8970000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aKCgQAM": {
+"AnnualRevenue": "18500000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aNu1QAE": {
+"BillingCountry": "Japan"
+},
+"001bV000017FitPQAS": {
+"BillingCountry": "Taiwan"
+},
+"001bV000018y8zKQAQ": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000017FithQAC": {
+"ParentId": "001bV000015YHujQAG"
+},
+"001bV000015aG0pQAE": {
+"BillingCountry": "Sweden"
+},
+"001bV000015aNvkQAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV000018yJ5tQAE": {
+"ParentId": "001bV000017Gd7aQAC"
+},
+"001bV000015aRBIQA2": {
+"AnnualRevenue": "16600000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aNwoQAE": {
+"ParentId": "001bV000015aNwnQAE"
+},
+"001bV000015aNx3QAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000015aBgUQAU": {
+"AnnualRevenue": "4600000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBgrQAE": {
+"ParentId": "001bV000015aNybQAE"
+},
+"001bV000015aBhGQAU": {
+"ParentId": "001bV000015ZwETQA0"
+},
+"001bV000018yJ4gQAE": {
+"AnnualRevenue": "650100000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000015aNuOQAU"
+},
+"001bV000015aNxOQAU": {
+"ParentId": "001bV000015aKCmQAM"
+},
+"001bV000015aNxWQAU": {
+"ParentId": "001bV000015YHvpQAG"
+},
+"001bV000015aNxqQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000015aNy0QAE": {
+"AnnualRevenue": "10000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xv9WQAQ": {
+"AnnualRevenue": "10270000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "Canada"
+},
+"001bV000015aNy6QAE": {
+"AnnualRevenue": "9955000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xv9JQAQ": {
+"AnnualRevenue": "9250000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aNycQAE": {
+"ParentId": "001bV000015YHv1QAG"
+},
+"001bV000015aO3qQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV000017G5qyQAC": {
+"BillingCountry": "United States"
+},
+"001bV000018xv8dQAA": {
+"AnnualRevenue": "9100000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ3uQAE": {
+"AnnualRevenue": "1800000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZwF2QAK": {
+"AnnualRevenue": "9200000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017G5rlQAC": {
+"AnnualRevenue": "59000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aNzaQAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings"
+},
+"001bV000017GdCgQAK": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV000017GdD1QAK": {
+"BillingCountry": "United States"
+},
+"001bV000017GdDEQA0": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV000015YHvNQAW": {
+"AnnualRevenue": "93000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aKChQAM": {
+"ParentId": "001bV000015aKCiQAM"
+},
+"001bV000017Fit1QAC": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV000015aNuCQAU": {
+"ParentId": "001bV000018y8zQQAQ"
+},
+"001bV000015a9YiQAI": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV000015aNvMQAU": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV000018y8ziQAA": {
+"AnnualRevenue": "15400000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000018yJ8OQAU"
+},
+"001bV000018y8zYQAQ": {
+"ParentId": "001bV000015YHujQAG"
+},
+"001bV000018y8zQQAQ": {
+"AnnualRevenue": "39100000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "Denmark"
+},
+"001bV000015aBxcQAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV000015aBxAQAU": {
+"ParentId": "001bV000015aKCVQA2"
+},
+"001bV000018y8ybQAA": {
+"AnnualRevenue": "3700000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yJ5qQAE": {
+"ParentId": "001bV000018yJ5hQAE"
+},
+"001bV000017Gd7gQAC": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"ParentId": "001bV000015aNvZQAU"
+},
+"001bV000017Gd7pQAC": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining"
+},
+"001bV000015aNx4QAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV000015aBfzQAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings"
+},
+"001bV000018yJ58QAE": {
+"ParentId": "001bV000015YHvBQAW"
+},
+"001bV000015aBhHQAU": {
+"ParentId": "001bV000018yJ5JQAU"
+},
+"001bV000018yJ4UQAU": {
+"AnnualRevenue": "15930000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000017FisSQAS"
+},
+"001bV000017Gd8NQAS": {
+"BillingCountry": "Ireland",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000018xv9nQAA": {
+"ParentId": "001bV000017GdUaQAK"
+},
+"001bV000018xv9gQAA": {
+"ParentId": "001bV000015a9XkQAI"
+},
+"001bV000017Gd8tQAC": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution",
+"ParentId": "001bV000015aAAPQA2"
+},
+"001bV000015aNyHQAU": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining"
+},
+"001bV000015aNyGQAU": {
+"AnnualRevenue": "6800000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xv8gQAA": {
+"ParentId": "001bV000015aBxYQAU"
+},
+"001bV000017G5rAQAS": {
+"AnnualRevenue": "140000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aO0IQAU": {
+"AnnualRevenue": "4190000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZwEXQA0": {
+"AnnualRevenue": "2930000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yJ3tQAE": {
+"ParentId": "001bV000018yJ8vQAE"
+},
+"001bV000015aG03QAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"ParentId": "001bV000015aNx3QAE"
+},
+"001bV000018yJ36QAE": {
+"ParentId": "001bV000015YHvhQAG"
+},
+"001bV000018yJ2hQAE": {
+"AnnualRevenue": "590000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000018y5r0QAA"
+},
+"001bV000017GdCPQA0": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+},
+"001bV000015aNzbQAE": {
+"AnnualRevenue": "3100000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdCwQAK": {
+"ParentId": "001bV000015a9YsQAI"
+},
+"001bV000017GdDBQA0": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Parcel & Post"
+},
+"001bV000017GdDFQA0": {
+"AnnualRevenue": "5650000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ8tQAE": {
+"ParentId": "001bV000015aKBpQAM"
+},
+"001bV000015aKC4QAM": {
+"BillingCountry": "France"
+},
+"001bV000018yJ89QAE": {
+"ParentId": "001bV000015YHvJQAW"
+},
+"001bV000018yJ7zQAE": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000017FitAQAS": {
+"AnnualRevenue": "970000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000017Fit3QAC"
+},
+"001bV000015aNuhQAE": {
+"ParentId": "001bV000015YHv1QAG"
+},
+"001bV000015aBw5QAE": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Data Center & AI Infrastructure",
+"ParentId": "001bV00001HS4pbQAD"
+},
+"001bV000017FitYQAS": {
+"AnnualRevenue": "26700000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers"
+},
+"001bV000018yJ5pQAE": {
+"ParentId": "001bV000015aKBpQAM"
+},
+"001bV000017Gd80QAC": {
+"ParentId": "001bV000015YHwVQAW"
+},
+"001bV000015aNx7QAE": {
+"ParentId": "001bV000015aBwnQAE"
+},
+"001bV000018yJ5EQAU": {
+"AnnualRevenue": "1050000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000018yJ8CQAU"
+},
+"001bV000015aBgbQAE": {
+"AnnualRevenue": "3587000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBgWQAU": {
+"AnnualRevenue": "2300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aBgtQAE": {
+"AnnualRevenue": "18500000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBh7QAE": {
+"AnnualRevenue": "75600000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBhIQAU": {
+"ParentId": "001bV000015aNwbQAE"
+},
+"001bV000018xv8cQAA": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement"
+},
+"001bV000015ZwE1QAK": {
+"ParentId": "001bV000015aODyQAM"
+},
+"001bV000018yJ42QAE": {
+"ParentId": "001bV000015aBwnQAE"
+},
+"001bV000015ZwEhQAK": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Semiconductors"
+},
+"001bV000015ZwF9QAK": {
+"ParentId": "001bV000018yJ7eQAE"
+},
+"001bV000017GdC9QAK": {
+"ParentId": "001bV000017FitVQAS"
+},
+"001bV000018yJ2fQAE": {
+"BillingCountry": "Japan"
+},
+"001bV000015aNzRQAU": {
+"AnnualRevenue": "6400000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO0EQAU": {
+"ParentId": "001bV000015aOE8QAM"
+},
+"001bV000015YHumQAG": {
+"ParentId": "001bV000015YHuhQAG"
+},
+"001bV000017FisIQAS": {
+"AnnualRevenue": "4900000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000015aKBYQA2"
+},
+"001bV000015YHv9QAG": {
+"AnnualRevenue": "21200000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000015aODyQAM"
+},
+"001bV000015YHvOQAW": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"ParentId": "001bV000015YHvMQAW"
+},
+"001bV000015aBgiQAE": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Aerospace & Defense"
+},
+"001bV000017FisgQAC": {
+"AnnualRevenue": "4360000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ87QAE": {
+"ParentId": "001bV000015YHvZQAW"
+},
+"001bV000017FitBQAS": {
+"AnnualRevenue": "2700000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000017Fit3QAC"
+},
+"001bV000017FitHQAS": {
+"ParentId": "001bV000015aODMQA2"
+},
+"001bV000015aBwkQAE": {
+"AnnualRevenue": "16950000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBw6QAE": {
+"BillingCountry": "Netherlands",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Medical Devices & Supply"
+},
+"001bV000015aBwXQAU": {
+"AnnualRevenue": "23100000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBxFQAU": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Professional & Industrial Tools"
+},
+"001bV000015aBxSQAU": {
+"AnnualRevenue": "18750000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017Gd7eQAC": {
+"ParentId": "001bV000017FislQAC"
+},
+"001bV000015aNwWQAU": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV000018yJ5RQAU": {
+"ParentId": "001bV000018y8zFQAQ"
+},
+"001bV000018yJ4xQAE": {
+"ParentId": "001bV000015YHuqQAG"
+},
+"001bV000015aBguQAE": {
+"ParentId": "001bV000015aNunQAE"
+},
+"001bV000015aBhKQAU": {
+"BillingCountry": "China"
+},
+"001bV000018yJ4YQAU": {
+"AnnualRevenue": "15900000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000015YHvjQAG"
+},
+"001bV000018yJ4jQAE": {
+"AnnualRevenue": "63900000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017Gd8IQAS": {
+"AnnualRevenue": "4630000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000015aNy8QAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings"
+},
+"001bV000018xv9sQAA": {
+"ParentId": "001bV000017FismQAC"
+},
+"001bV000017Gd8mQAC": {
+"ParentId": "001bV000017FiskQAC"
+},
+"001bV000015aNy3QAE": {
+"ParentId": "001bV00001HRkb1QAD"
+},
+"001bV000017G5qYQAS": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining"
+},
+"001bV000015ZwDvQAK": {
+"AnnualRevenue": "12600000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000018yJ7vQAE"
+},
+"001bV000018xv8wQAA": {
+"AnnualRevenue": "15600000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "Japan"
+},
+"001bV000017G5rGQAS": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Aerospace & Defense"
+},
+"001bV000015ZwEKQA0": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000015ZwEjQAK": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL"
+},
+"001bV000017G5rmQAC": {
+"AnnualRevenue": "310000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yJ3NQAU": {
+"ParentId": "001bV000015YHvHQAW"
+},
+"001bV000015aO7aQAE": {
+"ParentId": "001bV000015YHvdQAG"
+},
+"001bV000017GdCRQA0": {
+"AnnualRevenue": "5000000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xo1QQAQ": {
+"ParentId": "001bV000015aNuWQAU"
+},
+"001bV000017GdChQAK": {
+"ParentId": "001bV000015YHw2QAG"
+},
+"001bV000015YHunQAG": {
+"ParentId": "001bV000015YHuhQAG"
+},
+"001bV000015YHuyQAG": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers"
+},
+"001bV000015aKC0QAM": {
+"AnnualRevenue": "30196000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ8NQAU": {
+"AnnualRevenue": "1140000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aRBBQA2": {
+"AnnualRevenue": "13890000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ7fQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement",
+"ParentId": "001bV000017FisuQAC"
+},
+"001bV000015ZwEgQAK": {
+"ParentId": "001bV000018y8zvQAA"
+},
+"001bV000017FitIQAS": {
+"ParentId": "001bV000015aNuAQAU"
+},
+"001bV000018y8zmQAA": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Technology & IT"
+},
+"001bV000015aBwhQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "E-commerce & Marketplace"
+},
+"001bV000017FitkQAC": {
+"ParentId": "001bV000015aKCdQAM"
+},
+"001bV000015aBxHQAU": {
+"AnnualRevenue": "12250000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aBxbQAE": {
+"ParentId": "001bV000018yJ8rQAE"
+},
+"001bV000015aO0mQAE": {
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Medical Devices & Supply"
+},
+"001bV000015aNxpQAE": {
+"ParentId": "001bV000015aKBRQA2"
+},
+"001bV000018yJ5LQAU": {
+"AnnualRevenue": "66000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aBgYQAU": {
+"AnnualRevenue": "58280000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBgvQAE": {
+"AnnualRevenue": "7600000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBh9QAE": {
+"BillingCountry": "United Kingdom"
+},
+"001bV000015aBhLQAU": {
+"AnnualRevenue": "7100000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ4uQAE": {
+"ParentId": "001bV000015YHutQAG"
+},
+"001bV000015aNxaQAE": {
+"ParentId": "001bV000015a9YzQAI"
+},
+"001bV000018xv9TQAQ": {
+"ParentId": "001bV000015aKBYQA2"
+},
+"001bV000018xv9RQAQ": {
+"AnnualRevenue": "2200000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZwDzQAK": {
+"ParentId": "001bV000018xv9tQAA"
+},
+"001bV000017G5quQAC": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+},
+"001bV000015ZwE6QAK": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail"
+},
+"001bV000018xv8XQAQ": {
+"ParentId": "001bV000015aNxKQAU"
+},
+"001bV000015ZwETQA0": {
+"AnnualRevenue": "8158000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ3sQAE": {
+"AnnualRevenue": "3300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZwFCQA0": {
+"AnnualRevenue": "12100000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ3LQAU": {
+"ParentId": "001bV000018yJ8GQAU"
+},
+"001bV000015aNz1QAE": {
+"AnnualRevenue": "8200000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015ZwF8QAK": {
+"AnnualRevenue": "6550000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xo1pQAA": {
+"ParentId": "001bV000018yJ3cQAE"
+},
+"001bV000017GdCSQA0": {
+"ParentId": "001bV000017FiskQAC"
+},
+"001bV000015aNzWQAU": {
+"BillingCountry": "United States"
+},
+"001bV000015aFniQAE": {
+"AnnualRevenue": "1690000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GdCpQAK": {
+"BillingCountry": "Japan"
+},
+"001bV000017GdD3QAK": {
+"ParentId": "001bV000017GdCfQAK"
+},
+"001bV000017GdDIQA0": {
+"ParentId": "001bV000017GdDJQA0"
+},
+"001bV000018yJ8zQAE": {
+"ParentId": "001bV000015YHv8QAG"
+},
+"001bV000018yOx5QAE": {
+"AnnualRevenue": "1090000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015YHwNQAW": {
+"AnnualRevenue": "15200000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yJ8MQAU": {
+"AnnualRevenue": "1810000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017FitNQAS": {
+"ParentId": "001bV000017FitMQAS"
+},
+"001bV000015aBx2QAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear"
+},
+"001bV000015aNxhQAE": {
+"AnnualRevenue": "10400000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aNwwQAE": {
+"AnnualRevenue": "576000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "Canada"
+},
+"001bV000015aNxXQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV000015aBgLQAU": {
+"AnnualRevenue": "13000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aAAQQA2": {
+"AnnualRevenue": "4178000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBgmQAE": {
+"AnnualRevenue": "42200000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail"
+},
+"001bV000018yJ4bQAE": {
+"AnnualRevenue": "34500000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aNxSQAU": {
+"AnnualRevenue": "10340000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aOE2QAM": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+},
+"001bV000015aNyOQAU": {
+"AnnualRevenue": "9000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xv99QAA": {
+"AnnualRevenue": "10140000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xv92QAA": {
+"ParentId": "001bV000018yOwcQAE"
+},
+"001bV000018xv8uQAA": {
+"ParentId": "001bV000015YHurQAG"
+},
+"001bV000018xv8oQAA": {
+"ParentId": "001bV000015aBxPQAU"
+},
+"001bV000017G5r6QAC": {
+"AnnualRevenue": "424540000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZwERQA0": {
+"AnnualRevenue": "8400000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017G5rZQAS": {
+"AnnualRevenue": "1000000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers"
+},
+"001bV000018yJ3GQAU": {
+"ParentId": "001bV000015aKBnQAM"
+},
+"001bV000015ZwFQQA0": {
+"ParentId": "001bV000015aNuOQAU"
+},
+"001bV000015aNzPQAU": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV000015aNzqQAE": {
+"AnnualRevenue": "7500000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xo17QAA": {
+"AnnualRevenue": "1495000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xo12QAA": {
+"ParentId": "001bV000015YHw6QAG"
+},
+"001bV000017GdD4QAK": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Parcel & Post"
+},
+"001bV000015YHupQAG": {
+"AnnualRevenue": "270600000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015YHvSQAW": {
+"ParentId": "001bV000015YHvTQAW"
+},
+"001bV000015aKCoQAM": {
+"AnnualRevenue": "7169000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000015aNvAQAU"
+},
+"001bV000015aNuaQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear"
+},
+"001bV000015aKBQQA2": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000015aNvCQAU": {
+"AnnualRevenue": "28400000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV000015aNvfQAE": {
+"AnnualRevenue": "10700000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBwUQAU": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Semiconductors"
+},
+"001bV000015aNwEQAU": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV000015aODNQA2": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000015aNwkQAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000015aBgQQAU": {
+"AnnualRevenue": "2700000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBgcQAE": {
+"AnnualRevenue": "4510400000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aBgnQAE": {
+"AnnualRevenue": "2730000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aNxIQAU": {
+"ParentId": "001bV000015a9YiQAI"
+},
+"001bV000015aNxTQAU": {
+"AnnualRevenue": "11500000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017Gd8gQAC": {
+"AnnualRevenue": "14000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xv9iQAA": {
+"BillingCountry": "Singapore"
+},
+"001bV000015aNyIQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"ParentId": "001bV000015aNusQAE"
+},
+"001bV000017G5qoQAC": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000015ZwEEQA0": {
+"ParentId": "001bV000015aODyQAM"
+},
+"001bV000017G5rUQAS": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV000015ZwEpQAK": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000015aOE0QAM": {
+"ParentId": "001bV000015YHutQAG"
+},
+"001bV000017G5ryQAC": {
+"ParentId": "001bV000015ZwElQAK"
+},
+"001bV000017GdCLQA0": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Professional & Industrial Tools",
+"ParentId": "001bV000015aNzcQAE"
+},
+"001bV000018xo1eQAA": {
+"AnnualRevenue": "4700000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdCXQA0": {
+"AnnualRevenue": "6320000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "Japan"
+},
+"001bV000017GdCdQAK": {
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Renewables"
+},
+"001bV000015aO0JQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000015aO4aQAE": {
+"AnnualRevenue": "2300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yGyjQAE": {
+"AnnualRevenue": "630000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GdH3QAK": {
+"AnnualRevenue": "4550000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015ZxABQA0": {
+"AnnualRevenue": "3000000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Electronics"
+},
+"001bV000018yJ0BQAU": {
+"BillingCountry": "Luxembourg"
+},
+"001bV000015ZxAAQA0": {
+"AnnualRevenue": "3900000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIziQAE": {
+"ParentId": "001bV000018yIvDQAU"
+},
+"001bV000017GdUWQA0": {
+"AnnualRevenue": "2200000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIz0QAE": {
+"AnnualRevenue": "4640000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000018yJ8rQAE"
+},
+"001bV000015aO6TQAU": {
+"AnnualRevenue": "1700000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIw3QAE": {
+"AnnualRevenue": "3670000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdVYQA0": {
+"AnnualRevenue": "3560000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017FudQQAS": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL"
+},
+"001bV000015aFnuQAE": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV000017FueEQAS": {
+"AnnualRevenue": "3400000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"ParentId": "001bV000015aNxqQAE"
+},
+"001bV000017GdI6QAK": {
+"AnnualRevenue": "2900000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIzEQAU": {
+"ParentId": "001bV000015YHvZQAW"
+},
+"001bV000018yIzAQAU": {
+"ParentId": "001bV000018y8zPQAQ"
+},
+"001bV000018yIz1QAE": {
+"AnnualRevenue": "103000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZxB3QAK": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV000018yIy2QAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV000015ZxBOQA0": {
+"AnnualRevenue": "1500000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aRBYQA2": {
+"AnnualRevenue": "3800000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO0nQAE": {
+"ParentId": "001bV000015aNuOQAU"
+},
+"001bV000015aFo7QAE": {
+"ParentId": "001bV000015aFo6QAE"
+},
+"001bV000017FuegQAC": {
+"AnnualRevenue": "2400000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdH7QAK": {
+"ParentId": "001bV000018yGy6QAE"
+},
+"001bV000015aO1IQAU": {
+"AnnualRevenue": "6000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yGxiQAE": {
+"AnnualRevenue": "4710000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZxAJQA0": {
+"AnnualRevenue": "12110000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution",
+"ParentId": "001bV000015YHv6QAG"
+},
+"001bV000015aO1iQAE": {
+"ParentId": "001bV000015aNw2QAE"
+},
+"001bV000018yIzbQAE": {
+"AnnualRevenue": "900000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GdUYQA0": {
+"AnnualRevenue": "3900000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZxAnQAK": {
+"AnnualRevenue": "6000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIyzQAE": {
+"AnnualRevenue": "510000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZxAvQAK": {
+"AnnualRevenue": "6100000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aFnPQAU": {
+"ParentId": "001bV000017FisSQAS"
+},
+"001bV000017Fue2QAC": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"ParentId": "001bV000015aBgdQAE"
+},
+"001bV000018yGyiQAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"ParentId": "001bV000017GdCjQAK"
+},
+"001bV000017GdHcQAK": {
+"AnnualRevenue": "2700000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yJ0kQAE": {
+"AnnualRevenue": "4780000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aOEUQA2": {
+"ParentId": "001bV000015aBfyQAE"
+},
+"001bV000015aFo4QAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000018yIzFQAU": {
+"AnnualRevenue": "2100000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aRBiQAM": {
+"ParentId": "001bV000015aO9XQAU"
+},
+"001bV000018yIy3QAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"ParentId": "001bV000018y8z8QAA"
+},
+"001bV000018yIw6QAE": {
+"ParentId": "001bV000017Gd89QAC"
+},
+"001bV000018xiRIQAY": {
+"ParentId": "001bV000015aNw2QAE"
+},
+"001bV000015aO92QAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Electronics"
+},
+"001bV000018xiQOQAY": {
+"AnnualRevenue": "1172000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xiQDQAY": {
+"ParentId": "001bV000017GdHvQAK"
+},
+"001bV000018yIuKQAU": {
+"AnnualRevenue": "3000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO4pQAE": {
+"AnnualRevenue": "1430000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yItaQAE": {
+"ParentId": "001bV000015YHuqQAG"
+},
+"001bV000018yIt8QAE": {
+"ParentId": "001bV000017Gd7aQAC"
+},
+"001bV000017GUC1QAO": {
+"ParentId": "001bV000018yJ8dQAE"
+},
+"001bV000017GUC0QAO": {
+"ParentId": "001bV000015aNwBQAU"
+},
+"001bV000018yIrZQAU": {
+"BillingCountry": "Netherlands"
+},
+"001bV000017GdYLQA0": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV000017GdYPQA0": {
+"ParentId": "001bV000015aBgAQAU"
+},
+"001bV000018xV8lQAE": {
+"ParentId": "001bV000015YHv3QAG"
+},
+"001bV000017Fw5wQAC": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV000018xV8AQAU": {
+"AnnualRevenue": "3890000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xV81QAE": {
+"ParentId": "001bV000018yJ3jQAE"
+},
+"001bV000015aO41QAE": {
+"AnnualRevenue": "2780000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIuzQAE": {
+"ParentId": "001bV000017GdTuQAK"
+},
+"001bV000018yOwjQAE": {
+"ParentId": "001bV000015aNxCQAU"
+},
+"001bV000017GdWnQAK": {
+"AnnualRevenue": "2750000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xiQPQAY": {
+"ParentId": "001bV000017Gd7aQAC"
+},
+"001bV000017GUAeQAO": {
+"ParentId": "001bV000015YHvTQAW"
+},
+"001bV000017GUAfQAO": {
+"AnnualRevenue": "2716000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000017FitCQAS"
+},
+"001bV000017GUBBQA4": {
+"AnnualRevenue": "1500000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000018yIu2QAE": {
+"ParentId": "001bV000017Gd7nQAC"
+},
+"001bV000018yItYQAU": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Health"
+},
+"001bV000018yItQQAU": {
+"ParentId": "001bV000018yJ7vQAE"
+},
+"001bV000018yIsHQAU": {
+"ParentId": "001bV000015a1i5QAA"
+},
+"001bV000017GUC3QAO": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000015aO63QAE": {
+"ParentId": "001bV000015aNvEQAU"
+},
+"001bV000018yInGQAU": {
+"AnnualRevenue": "1610000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO6MQAU": {
+"ParentId": "001bV000015YHvWQAW"
+},
+"001bV000018xV8MQAU": {
+"AnnualRevenue": "2150000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xV7yQAE": {
+"AnnualRevenue": "1030000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIvrQAE": {
+"AnnualRevenue": "2000000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aO4vQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement"
+},
+"001bV000015aO48QAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000018xiQFQAY": {
+"ParentId": "001bV000015aO69QAE"
+},
+"001bV000017GUAhQAO": {
+"AnnualRevenue": "2600000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GUBCQA4": {
+"ParentId": "001bV000017FueBQAS"
+},
+"001bV000017GUBHQA4": {
+"AnnualRevenue": "1920000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV000015aO51QAE": {
+"ParentId": "001bV000015aBgOQAU"
+},
+"001bV000018yIt2QAE": {
+"ParentId": "001bV000015YHuqQAG"
+},
+"001bV000018yIsSQAU": {
+"ParentId": "001bV000015YHvpQAG"
+},
+"001bV000017GdY0QAK": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail"
+},
+"001bV000017GdYFQA0": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV000017GdYGQA0": {
+"AnnualRevenue": "2050000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIn7QAE": {
+"ParentId": "001bV000018xv8kQAA"
+},
+"001bV000018xV95QAE": {
+"ParentId": "001bV000015aNvnQAE"
+},
+"001bV000015aO6dQAE": {
+"ParentId": "001bV000015aKCfQAM"
+},
+"001bV000017GdVbQAK": {
+"AnnualRevenue": "4700000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIv3QAE": {
+"AnnualRevenue": "1720000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xiRHQAY": {
+"ParentId": "001bV000017GUBmQAO"
+},
+"001bV000018xiQGQAY": {
+"AnnualRevenue": "950000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GUAdQAO": {
+"ParentId": "001bV000015aBg0QAE"
+},
+"001bV000017GUBAQA4": {
+"AnnualRevenue": "2900000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yItOQAU": {
+"BillingCountry": "Philippines"
+},
+"001bV000018yIsRQAU": {
+"ParentId": "001bV000015YHvUQAW"
+},
+"001bV000018yIrxQAE": {
+"ParentId": "001bV000018y6paQAA"
+},
+"001bV000018yInkQAE": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000015aO7zQAE": {
+"AnnualRevenue": "1400000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017Fw5xQAC": {
+"ParentId": "001bV000015aKBLQA2"
+},
+"001bV000015aO6fQAE": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV000018xV80QAE": {
+"AnnualRevenue": "526000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000015YHwJQAW"
+},
+"001bV000018xV7YQAU": {
+"ParentId": "001bV000017Fw6MQAS"
+},
+"001bV000018yIkzQAE": {
+"ParentId": "001bV000018xo1aQAA"
+},
+"001bV000015aO71QAE": {
+"AnnualRevenue": "123000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIk3QAE": {
+"ParentId": "001bV000018y8yUQAQ"
+},
+"001bV000017GdbWQAS": {
+"AnnualRevenue": "1597000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIiyQAE": {
+"ParentId": "001bV000015aNxpQAE"
+},
+"001bV000018yIinQAE": {
+"AnnualRevenue": "2100000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO7XQAU": {
+"ParentId": "001bV000018yIisQAE"
+},
+"001bV000015aO6rQAE": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Professional & Industrial Tools"
+},
+"001bV000018yIhFQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000015aO89QAE": {
+"AnnualRevenue": "440000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Technology & IT"
+},
+"001bV000017GN8ZQAW": {
+"AnnualRevenue": "598000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIfjQAE": {
+"AnnualRevenue": "28000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aFzsQAE": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Parcel & Post"
+},
+"001bV000018yIlIQAU": {
+"AnnualRevenue": "968000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aRBsQAM": {
+"ParentId": "001bV000015aFn3QAE"
+},
+"001bV000015aO9mQAE": {
+"AnnualRevenue": "1840000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIkQQAU": {
+"AnnualRevenue": "1900000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIjfQAE": {
+"AnnualRevenue": "1900000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIihQAE": {
+"ParentId": "001bV000018yJ8jQAE"
+},
+"001bV000018yIioQAE": {
+"AnnualRevenue": "3790000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aO80QAE": {
+"AnnualRevenue": "6000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIgoQAE": {
+"ParentId": "001bV000015a9YgQAI"
+},
+"001bV000015aO8FQAU": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV000017GN8hQAG": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"ParentId": "001bV000017Gd8kQAC"
+},
+"001bV000015aFzeQAE": {
+"AnnualRevenue": "5300000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIfkQAE": {
+"AnnualRevenue": "680000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIfMQAU": {
+"ParentId": "001bV000017G5r5QAC"
+},
+"001bV000017Fw6dQAC": {
+"AnnualRevenue": "1400000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aRBtQAM": {
+"ParentId": "001bV000015aNzUQAU"
+},
+"001bV000018yIk2QAE": {
+"ParentId": "001bV000015aKCsQAM"
+},
+"001bV000018yIjgQAE": {
+"AnnualRevenue": "660000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000015aBgkQAE"
+},
+"001bV000018yIikQAE": {
+"ParentId": "001bV000015ZxA8QAK"
+},
+"001bV000018yIiuQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000017GN8DQAW": {
+"AnnualRevenue": "2100000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000017GN8nQAG": {
+"AnnualRevenue": "270000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIetQAE": {
+"AnnualRevenue": "824000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO6wQAE": {
+"ParentId": "001bV000015ZwETQA0"
+},
+"001bV000017Fw6aQAC": {
+"AnnualRevenue": "2600000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aO6zQAE": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Restaurants/QSR",
+"ParentId": "001bV000018yJ7kQAE"
+},
+"001bV000018yIk4QAE": {
+"ParentId": "001bV000015aBxPQAU"
+},
+"001bV000017GdbUQAS": {
+"AnnualRevenue": "1580000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIitQAE": {
+"BillingCountry": "Switzerland",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV000018yIipQAE": {
+"BillingCountry": "Israel"
+},
+"001bV000018yIicQAE": {
+"AnnualRevenue": "577000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIhxQAE": {
+"ParentId": "001bV000015YHukQAG"
+},
+"001bV000015aO7tQAE": {
+"AnnualRevenue": "825000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO7vQAE": {
+"AnnualRevenue": "3000000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIgtQAE": {
+"AnnualRevenue": "810000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIgeQAE": {
+"AnnualRevenue": "2500000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GN8jQAG": {
+"AnnualRevenue": "3300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdflQAC": {
+"ParentId": "001bV000015aNvEQAU"
+},
+"001bV000017GdfnQAC": {
+"AnnualRevenue": "2500000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018y6ppQAA": {
+"BillingCountry": "Sweden",
+"ParentId": "001bV000017GdD6QAK"
+},
+"001bV000018yIdwQAE": {
+"ParentId": "001bV000017FueRQAS"
+},
+"001bV000018yIdNQAU": {
+"AnnualRevenue": "4000000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017FyIrQAK": {
+"AnnualRevenue": "2000000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+},
+"001bV000015aOEhQAM": {
+"AnnualRevenue": "1400000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017FyIsQAK": {
+"AnnualRevenue": "1130000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017FyIwQAK": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV000017GdgrQAC": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV000015aG0ZQAU": {
+"AnnualRevenue": "1580000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+},
+"001bV000015aG0yQAE": {
+"AnnualRevenue": "1130000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIb5QAE": {
+"ParentId": "001bV000017GdHpQAK"
+},
+"001bV000017GdjhQAC": {
+"ParentId": "001bV000015aRBQQA2"
+},
+"001bV000018yIY1QAM": {
+"AnnualRevenue": "1600000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xWhdQAE": {
+"BillingCountry": "France"
+},
+"001bV000017Gdg0QAC": {
+"AnnualRevenue": "855000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018y6ofQAA": {
+"AnnualRevenue": "185000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIeOQAU": {
+"AnnualRevenue": "292000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIdPQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement"
+},
+"001bV000017GdgmQAC": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Professional & Industrial Tools"
+},
+"001bV000017GdgkQAC": {
+"AnnualRevenue": "3000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aG0hQAE": {
+"AnnualRevenue": "2679000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aG0bQAE": {
+"AnnualRevenue": "554000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aO1mQAE": {
+"AnnualRevenue": "10900000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aKBNQA2": {
+"AnnualRevenue": "2000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GdglQAC": {
+"AnnualRevenue": "647000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017FyJAQA0": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000015aG1EQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution",
+"ParentId": "001bV000015aO5yQAE"
+},
+"001bV000015aO8bQAE": {
+"AnnualRevenue": "1200000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GdiRQAS": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000018xmOxQAI": {
+"ParentId": "001bV000018yJ5gQAE"
+},
+"001bV000018y6pSQAQ": {
+"ParentId": "001bV000015aBg7QAE"
+},
+"001bV000017GdfzQAC": {
+"AnnualRevenue": "1527000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018y6pKQAQ": {
+"AnnualRevenue": "13070000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdgiQAC": {
+"AnnualRevenue": "825000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdgnQAC": {
+"ParentId": "001bV000015aO4jQAE"
+},
+"001bV000015aG0oQAE": {
+"AnnualRevenue": "2200000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIdRQAU": {
+"BillingCountry": "Palestine"
+},
+"001bV000018yIdLQAU": {
+"ParentId": "001bV000015a9ZAQAY"
+},
+"001bV000018y7NnQAI": {
+"AnnualRevenue": "816000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000017Gd7PQAS"
+},
+"001bV000018y7NdQAI": {
+"AnnualRevenue": "1130000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018y7NmQAI": {
+"AnnualRevenue": "295000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aG11QAE": {
+"AnnualRevenue": "602000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018y7McQAI": {
+"AnnualRevenue": "292000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIbAQAU": {
+"ParentId": "001bV000015aNuMQAU"
+},
+"001bV000018xmPmQAI": {
+"AnnualRevenue": "537000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xmPVQAY": {
+"ParentId": "001bV000018xo1yQAA"
+},
+"001bV000018xWhiQAE": {
+"AnnualRevenue": "400000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017Gdj6QAC": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV000018xWhfQAE": {
+"ParentId": "001bV000015YHvCQAW"
+},
+"001bV000018y6pOQAQ": {
+"AnnualRevenue": "4000000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV00001Dwt2TQAR"
+},
+"001bV000018y6oiQAA": {
+"AnnualRevenue": "5100000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIeRQAU": {
+"AnnualRevenue": "696000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIdbQAE": {
+"AnnualRevenue": "467800000.0",
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL"
+},
+"001bV000015aG0cQAE": {
+"AnnualRevenue": "1113800000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdgoQAC": {
+"ParentId": "001bV000017G5r0QAC"
+},
+"001bV000015aG0QQAU": {
+"AnnualRevenue": "850000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aG0WQAU": {
+"ParentId": "001bV000015aBwgQAE"
+},
+"001bV000017FyIvQAK": {
+"AnnualRevenue": "641800000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aG0mQAE": {
+"AnnualRevenue": "445100000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018y7NgQAI": {
+"AnnualRevenue": "383800000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018y7NlQAI": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL"
+},
+"001bV000017FyJMQA0": {
+"AnnualRevenue": "1300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIbFQAU": {
+"AnnualRevenue": "424000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000018y8zVQAQ"
+},
+"001bV000018yIbGQAU": {
+"AnnualRevenue": "3300000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"ParentId": "001bV000015ZwEKQA0"
+},
+"001bV000018yIZuQAM": {
+"AnnualRevenue": "357000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xmOkQAI": {
+"AnnualRevenue": "750000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIXqQAM": {
+"AnnualRevenue": "553000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xWhqQAE": {
+"AnnualRevenue": "28600000.0",
+"Revenue_Data_Source__c": "Estimate",
+"BillingCountry": "United Arab Emirates"
+},
+"001bV000018yIUnQAM": {
+"AnnualRevenue": "4590000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIUIQA2": {
+"ParentId": "001bV000018yIdzQAE"
+},
+"001bV000018yIUNQA2": {
+"AnnualRevenue": "132700000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yITRQA2": {
+"ParentId": "001bV000018yIMXQA2"
+},
+"001bV000018yITxQAM": {
+"ParentId": "001bV000017Gdk5QAC"
+},
+"001bV000018yITTQA2": {
+"AnnualRevenue": "300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017Gdk1QAC": {
+"AnnualRevenue": "642000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdjzQAC": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings"
+},
+"001bV000018xZaPQAU": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000018xZaAQAU": {
+"ParentId": "001bV000015aBxGQAU"
+},
+"001bV000018xZZWQA2": {
+"ParentId": "001bV000017FuePQAS"
+},
+"001bV000018yIS7QAM": {
+"ParentId": "001bV000015aOAiQAM"
+},
+"001bV000018yIRsQAM": {
+"AnnualRevenue": "10000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018y8ukQAA": {
+"AnnualRevenue": "560000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000018yJ7vQAE"
+},
+"001bV000018y8uhQAA": {
+"AnnualRevenue": "360000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018y8u8QAA": {
+"AnnualRevenue": "982000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yOwKQAU": {
+"AnnualRevenue": "307400000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EncwfQAB": {
+"AnnualRevenue": "13300000.0"
+},
+"001bV000018yOwPQAU": {
+"ParentId": "001bV000015YHwXQAW"
+},
+"001bV000018y8ttQAA": {
+"AnnualRevenue": "1050000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO8xQAE": {
+"ParentId": "001bV000018yJ50QAE"
+},
+"001bV000018xWhCQAU": {
+"AnnualRevenue": "400000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIUJQA2": {
+"AnnualRevenue": "457000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIUGQA2": {
+"AnnualRevenue": "300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIU2QAM": {
+"AnnualRevenue": "153000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yITiQAM": {
+"BillingCountry": "Germany"
+},
+"001bV000018yITkQAM": {
+"AnnualRevenue": "928000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO9BQAU": {
+"AnnualRevenue": "236000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIS8QAM": {
+"AnnualRevenue": "127000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO9OQAU": {
+"BillingCountry": "Germany",
+"ParentId": "001bV000015aNuOQAU"
+},
+"001bV00001EnC4aQAF": {
+"AnnualRevenue": "33000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EninWQAR": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV00001EnBN3QAN": {
+"AnnualRevenue": "1700000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EnC4bQAF": {
+"AnnualRevenue": "122000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yOwRQAU": {
+"ParentId": "001bV000015aNzoQAE"
+},
+"001bV00001EnBMuQAN": {
+"AnnualRevenue": "300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EninbQAB": {
+"AnnualRevenue": "76700000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aRC0QAM": {
+"AnnualRevenue": "660000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIUFQA2": {
+"AnnualRevenue": "560000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yITWQA2": {
+"AnnualRevenue": "90000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yITpQAM": {
+"ParentId": "001bV000015a9Z6QAI"
+},
+"001bV000018yITgQAM": {
+"ParentId": "001bV000018yJ1OQAU"
+},
+"001bV000018yITLQA2": {
+"ParentId": "001bV000017GdCbQAK"
+},
+"001bV000017Gdk0QAC": {
+"AnnualRevenue": "899000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000017GdI7QAK"
+},
+"001bV000018xZZYQA2": {
+"ParentId": "001bV000015aO4LQAU"
+},
+"001bV000018yIRvQAM": {
+"AnnualRevenue": "364000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000015aKCdQAM"
+},
+"001bV000015aRC4QAM": {
+"AnnualRevenue": "520000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018y8tyQAA": {
+"AnnualRevenue": "227000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EnjrqQAB": {
+"AnnualRevenue": "211000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018y8u0QAA": {
+"AnnualRevenue": "970000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xWhFQAU": {
+"ParentId": "001bV000017GdCYQA0"
+},
+"001bV000018yIUMQA2": {
+"ParentId": "001bV000015aNy7QAE"
+},
+"001bV000018yITyQAM": {
+"AnnualRevenue": "646000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yITuQAM": {
+"BillingCountry": "Germany"
+},
+"001bV000018yITMQA2": {
+"AnnualRevenue": "1080000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xZZtQAM": {
+"AnnualRevenue": "1350000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001EncwUQAR": {
+"AnnualRevenue": "380000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018y8ubQAA": {
+"AnnualRevenue": "464000000.0"
+},
+"001bV000018y8uTQAQ": {
+"BillingCountry": "Germany"
+},
+"001bV00001EnC4XQAV": {
+"AnnualRevenue": "256000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GLW2QAO": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000018yOwcQAE": {
+"AnnualRevenue": "8700000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yOwWQAU": {
+"AnnualRevenue": "28800000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018y8trQAA": {
+"AnnualRevenue": "50000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yOwFQAU": {
+"BillingCountry": "Honduras"
+},
+"001bV000018yIOyQAM": {
+"ParentId": "001bV000018xo1IQAQ"
+},
+"001bV000017GLWWQA4": {
+"AnnualRevenue": "538000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xc2AQAQ": {
+"ParentId": "001bV000017FudtQAC"
+},
+"001bV000018yIO0QAM": {
+"AnnualRevenue": "1200000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aO9gQAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Health"
+},
+"001bV000017GLWrQAO": {
+"ParentId": "001bV000015aNzUQAU"
+},
+"001bV000018yOq9QAE": {
+"AnnualRevenue": "1000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIHOQA2": {
+"AnnualRevenue": "1130000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIGuQAM": {
+"AnnualRevenue": "463000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIFDQA2": {
+"ParentId": "001bV000017GUBuQAO"
+},
+"001bV000018yIPrQAM": {
+"ParentId": "001bV000017FissQAC"
+},
+"001bV000018yIPdQAM": {
+"AnnualRevenue": "108000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yINrQAM": {
+"AnnualRevenue": "130000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GLWoQAO": {
+"AnnualRevenue": "1190000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV000015aO9jQAE": {
+"BillingCountry": "South Africa",
+"ParentId": "001bV000015YHwIQAW"
+},
+"001bV000018yIMuQAM": {
+"AnnualRevenue": "416000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIMRQA2": {
+"AnnualRevenue": "912000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIMLQA2": {
+"AnnualRevenue": "452000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yILqQAM": {
+"AnnualRevenue": "1130000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yILlQAM": {
+"AnnualRevenue": "810000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIGsQAM": {
+"AnnualRevenue": "547000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIGfQAM": {
+"AnnualRevenue": "96000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"BillingCountry": "Italy"
+},
+"001bV000018yIGeQAM": {
+"ParentId": "001bV000017FueEQAS"
+},
+"001bV000018yIPqQAM": {
+"ParentId": "001bV000017Gdk5QAC"
+},
+"001bV000018yIPaQAM": {
+"AnnualRevenue": "434500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIOxQAM": {
+"AnnualRevenue": "127000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GLWpQAO": {
+"AnnualRevenue": "1300000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GLWnQAO": {
+"AnnualRevenue": "586000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yINvQAM": {
+"AnnualRevenue": "338000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdljQAC": {
+"AnnualRevenue": "763000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIMPQA2": {
+"AnnualRevenue": "543000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yILvQAM": {
+"AnnualRevenue": "2000000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yILpQAM": {
+"AnnualRevenue": "750000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yILmQAM": {
+"ParentId": "001bV000018yJ7vQAE"
+},
+"001bV000018yIGdQAM": {
+"ParentId": "001bV000015aBgOQAU"
+},
+"001bV000018yIFXQA2": {
+"AnnualRevenue": "844000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIFEQA2": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000018yIExQAM": {
+"AnnualRevenue": "345000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIB7QAM": {
+"AnnualRevenue": "201000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIArQAM": {
+"AnnualRevenue": "215500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIPoQAM": {
+"ParentId": "001bV000015YHulQAG"
+},
+"001bV000018yIPXQA2": {
+"AnnualRevenue": "2710000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xc2RQAQ": {
+"ParentId": "001bV000015aNvZQAU"
+},
+"001bV000018xc1rQAA": {
+"AnnualRevenue": "577200000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yINxQAM": {
+"AnnualRevenue": "1190000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yINOQA2": {
+"ParentId": "001bV000017Gd7mQAC"
+},
+"001bV000015aO9rQAE": {
+"AnnualRevenue": "2100000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIM1QAM": {
+"AnnualRevenue": "550000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdlwQAC": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV000018yIL7QAM": {
+"AnnualRevenue": "923600000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIH3QAM": {
+"AnnualRevenue": "58000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIGrQAM": {
+"AnnualRevenue": "8520000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIFBQA2": {
+"AnnualRevenue": "1400000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIEvQAM": {
+"AnnualRevenue": "233000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIALQA2": {
+"AnnualRevenue": "329900000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015a1hXQAQ": {
+"AnnualRevenue": "750000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yCzrQAE": {
+"AnnualRevenue": "48200000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yCzjQAE": {
+"ParentId": "001bV000017FisHQAS"
+},
+"001bV000017G0auQAC": {
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers",
+"ParentId": "001bV000017G5quQAC"
+},
+"001bV000017G0asQAC": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV000018yCyvQAE": {
+"AnnualRevenue": "150000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yI4UQAU": {
+"AnnualRevenue": "740000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xliGQAQ": {
+"AnnualRevenue": "166200000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xlhqQAA": {
+"AnnualRevenue": "380000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015a1htQAA": {
+"AnnualRevenue": "936000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xlhBQAQ": {
+"AnnualRevenue": "158000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yI1PQAU": {
+"AnnualRevenue": "207600000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yI18QAE": {
+"AnnualRevenue": "750000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yI0KQAU": {
+"ParentId": "001bV000015aNy7QAE"
+},
+"001bV000018xVqKQAU": {
+"AnnualRevenue": "7300000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xVqHQAU": {
+"BillingCountry": "Bangladesh"
+},
+"001bV000018xVpGQAU": {
+"AnnualRevenue": "160000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHyRQAU": {
+"AnnualRevenue": "744000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHyYQAU": {
+"ParentId": "001bV000015aNyfQAE"
+},
+"001bV000018xVpHQAU": {
+"AnnualRevenue": "750000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHyOQAU": {
+"AnnualRevenue": "327800000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIATQA2": {
+"AnnualRevenue": "100000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIAMQA2": {
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities"
+},
+"001bV000018yCznQAE": {
+"AnnualRevenue": "192000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017G0avQAC": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV000015a1heQAA": {
+"AnnualRevenue": "163000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015a1hjQAA": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV000018yI4PQAU": {
+"ParentId": "001bV000015YHurQAG"
+},
+"001bV000018yI3vQAE": {
+"AnnualRevenue": "155000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xliHQAQ": {
+"BillingCountry": "Italy"
+},
+"001bV000018yI0NQAU": {
+"AnnualRevenue": "144000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yI0AQAU": {
+"ParentId": "001bV000015aKBbQAM"
+},
+"001bV000018yHybQAE": {
+"ParentId": "001bV000018yJ92QAE"
+},
+"001bV000018xVpTQAU": {
+"ParentId": "001bV000015aKCIQA2"
+},
+"001bV000018xVpKQAU": {
+"ParentId": "001bV000015aNyfQAE"
+},
+"001bV000018yIAhQAM": {
+"AnnualRevenue": "12500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yIAUQA2": {
+"AnnualRevenue": "700000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017G0atQAC": {
+"AnnualRevenue": "830000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yI4QQAU": {
+"ParentId": "001bV000015YHurQAG"
+},
+"001bV000018yI4BQAU": {
+"AnnualRevenue": "2120000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yI3wQAE": {
+"AnnualRevenue": "738000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xlhZQAQ": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Health"
+},
+"001bV000018yI17QAE": {
+"AnnualRevenue": "131000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015a1i4QAA": {
+"BillingCountry": "Portugal"
+},
+"001bV000018xVpqQAE": {
+"BillingCountry": "Switzerland"
+},
+"001bV000015a1i6QAA": {
+"AnnualRevenue": "264000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aRCDQA2": {
+"ParentId": "001bV000015aBwnQAE"
+},
+"001bV000015a1i7QAA": {
+"ParentId": "001bV000015aKBKQA2"
+},
+"001bV000018xVpRQAU": {
+"ParentId": "001bV000018yIZqQAM"
+},
+"001bV000018yIASQA2": {
+"AnnualRevenue": "332000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yD02QAE": {
+"AnnualRevenue": "800000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yCzEQAU": {
+"AnnualRevenue": "330000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "Australia"
+},
+"001bV000018yCywQAE": {
+"AnnualRevenue": "1060000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yI4WQAU": {
+"AnnualRevenue": "980000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yI4SQAU": {
+"AnnualRevenue": "475000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yI3uQAE": {
+"AnnualRevenue": "182000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xliFQAQ": {
+"AnnualRevenue": "60000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015a1huQAA": {
+"ParentId": "001bV000015aNvyQAE"
+},
+"001bV000018yI19QAE": {
+"AnnualRevenue": "360000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yI0eQAE": {
+"ParentId": "001bV000015aOE3QAM"
+},
+"001bV000018yI0LQAU": {
+"AnnualRevenue": "866000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017G0bkQAC": {
+"AnnualRevenue": "1420000000.0"
+},
+"001bV000018yHyNQAU": {
+"ParentId": "001bV000015aNuWQAU"
+},
+"001bV000018xVpXQAU": {
+"AnnualRevenue": "65500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHySQAU": {
+"AnnualRevenue": "337900000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015a1i8QAA": {
+"AnnualRevenue": "695000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHxDQAU": {
+"AnnualRevenue": "455500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xi5TQAQ": {
+"AnnualRevenue": "108000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xi5RQAQ": {
+"AnnualRevenue": "173000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xi56QAA": {
+"AnnualRevenue": "431600000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018xi54QAA": {
+"ParentId": "001bV000015aNwbQAE"
+},
+"001bV000018yHwXQAU": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Professional & Industrial Tools"
+},
+"001bV000015aOAQQA2": {
+"AnnualRevenue": "153800000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yEygQAE": {
+"AnnualRevenue": "585000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yEy2QAE": {
+"AnnualRevenue": "171600000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHlmQAE": {
+"AnnualRevenue": "130000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yExtQAE": {
+"ParentId": "001bV000018yJ8JQAU"
+},
+"001bV000015aOAkQAM": {
+"BillingCountry": "Belgium"
+},
+"001bV000018yExgQAE": {
+"AnnualRevenue": "124100000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GaqpQAC": {
+"AnnualRevenue": "450000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EnjrtQAB": {
+"AnnualRevenue": "3500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EnjrdQAB": {
+"AnnualRevenue": "30000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aOAHQA2": {
+"ParentId": "001bV000015aO4xQAE"
+},
+"001bV000018yHwgQAE": {
+"ParentId": "001bV000018yIu4QAE"
+},
+"001bV000018yHwWQAU": {
+"AnnualRevenue": "450000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHvUQAU": {
+"AnnualRevenue": "207000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000018yIhJQAU"
+},
+"001bV000018yHvTQAU": {
+"ParentId": "001bV000015a9YfQAI"
+},
+"001bV000015a9YmQAI": {
+"AnnualRevenue": "956000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000015a1hOQAQ"
+},
+"001bV000015aOAjQAM": {
+"ParentId": "001bV000018yJ8pQAE"
+},
+"001bV000017GapaQAC": {
+"AnnualRevenue": "863000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000018yExbQAE": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV00001EnBMtQAN": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV00001EnC4TQAV": {
+"AnnualRevenue": "3800000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aOABQA2": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV000018yHwPQAU": {
+"AnnualRevenue": "129100000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yEyjQAE": {
+"AnnualRevenue": "3102000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017Gdp7QAC": {
+"AnnualRevenue": "728100000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yOozQAE": {
+"AnnualRevenue": "400000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yEy1QAE": {
+"BillingCountry": "United Kingdom"
+},
+"001bV000015aOAVQA2": {
+"AnnualRevenue": "730500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdqTQAS": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Restaurants/QSR"
+},
+"001bV000017GapnQAC": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV000018yExhQAE": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Aerospace & Defense"
+},
+"001bV000017GaqoQAC": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"ParentId": "001bV000018yOoSQAU"
+},
+"001bV000018yHuDQAU": {
+"AnnualRevenue": "600000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yHxFQAU": {
+"BillingCountry": "Turkey"
+},
+"001bV000015aOARQA2": {
+"ParentId": "001bV000015aFo6QAE"
+},
+"001bV000017GdpBQAS": {
+"AnnualRevenue": "730000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aOAeQAM": {
+"AnnualRevenue": "63500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yEyOQAU": {
+"AnnualRevenue": "340000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yExuQAE": {
+"AnnualRevenue": "7110000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GdsbQAC": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001EnC4VQAV": {
+"AnnualRevenue": "240000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EnBN7QAN": {
+"AnnualRevenue": "75300000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EnjrwQAB": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV00001EnBN8QAN": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV00001EnC4rQAF": {
+"ParentId": "001bV000017G9q8QAC"
+},
+"001bV000015aOBLQA2": {
+"AnnualRevenue": "200000000.0",
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Health"
+},
+"001bV000018yHtUQAU": {
+"AnnualRevenue": "178500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aOBCQA2": {
+"ParentId": "001bV000015a1hvQAA"
+},
+"001bV000015aOB8QAM": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV000018yHsyQAE": {
+"AnnualRevenue": "47500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aOBmQAM": {
+"AnnualRevenue": "136400000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001EnC4gQAF": {
+"AnnualRevenue": "20000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EnBN6QAN": {
+"AnnualRevenue": "104000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017GdtbQAC": {
+"AnnualRevenue": "373000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017G9pnQAC": {
+"AnnualRevenue": "557000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000017G9prQAC": {
+"AnnualRevenue": "1100000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHtiQAE": {
+"AnnualRevenue": "8500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHtVQAU": {
+"AnnualRevenue": "420000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aOBHQA2": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"ParentId": "001bV000015aNy2QAE"
+},
+"001bV000018yHtcQAE": {
+"AnnualRevenue": "40000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHtXQAU": {
+"AnnualRevenue": "27300000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yOqLQAU": {
+"AnnualRevenue": "421900000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHshQAE": {
+"AnnualRevenue": "105500000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aOBpQAM": {
+"BillingCountry": "Mexico"
+},
+"001bV000015aOBlQAM": {
+"AnnualRevenue": "114300000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHsBQAU": {
+"AnnualRevenue": "46600000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHsFQAU": {
+"AnnualRevenue": "380000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHsJQAU": {
+"AnnualRevenue": "240700000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017Gdt4QAC": {
+"AnnualRevenue": "622800000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000015YHvpQAG"
+},
+"001bV000017GdtOQAS": {
+"ParentId": "001bV000017GdXFQA0"
+},
+"001bV000015aRCJQA2": {
+"ParentId": "001bV000018yJ7vQAE"
+},
+"001bV000015aOBFQA2": {
+"AnnualRevenue": "3555000000.0",
+"Revenue_Data_Source__c": "Reported",
+"BillingCountry": "New Zealand"
+},
+"001bV000018yHtZQAU": {
+"AnnualRevenue": "279300000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aRCMQA2": {
+"AnnualRevenue": "2315000000.0",
+"Revenue_Data_Source__c": "Reported",
+"ParentId": "001bV000018yOoiQAE"
+},
+"001bV000018yHtbQAE": {
+"AnnualRevenue": "720000000.0",
+"Revenue_Data_Source__c": "Estimate",
+"ParentId": "001bV000017G5r0QAC"
+},
+"001bV000018yOvcQAE": {
+"AnnualRevenue": "338000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001Ali2hQAB": {
+"AnnualRevenue": "52300000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHskQAE": {
+"AnnualRevenue": "128800000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHsEQAU": {
+"AnnualRevenue": "84400000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aOBkQAM": {
+"AnnualRevenue": "18200000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aRCSQA2": {
+"AnnualRevenue": "600000000.0",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yHsKQAU": {
+"AnnualRevenue": "230000000.0",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000018yHsLQAU": {
+"AnnualRevenue": "34100000.0",
+"Revenue_Data_Source__c": "Estimate"
+}
 }
 }
