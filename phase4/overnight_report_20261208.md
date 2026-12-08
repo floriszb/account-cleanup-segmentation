@@ -56,3 +56,31 @@ You marked Apply on 5 rows in "Review first". I kept them in the refreshed sheet
 | W1-00173 | Cognizant Life Sciences Mfg | Country | United States | Ireland (current value; reviewer says keep) |
 | W1-00221 | Salzgitter | Revenue | 11.32bn | 10.15bn |
 | W1-00327 | INEOS Aromatics | Revenue | 0.15bn (one Belgian legal entity) | keep current value (reviewer) |
+
+---
+# Reviewer-OK block (approved 8 Dec, later the same night)
+
+These are the "Review – reviewer OK" rows: Medium or Low confidence, where the independent reviewer found nothing wrong.
+- **Snapshot before writing:** `phase0/backup_20261208b_reviewok_accounts.csv`.
+- **Undo file:** `phase3/direct/rollback_reviewok_20261208.csv`.
+- **Written:** 872 accounts and 1,620 field changes (428 revenues, 425 revenue sources, 297 parents, 207 industry/sub-industry pairs, 56 countries).
+- **Read-back:** 0 mismatches.
+- **Not written:**
+  - 27 rows on accounts with an open opp. Your rule is proposals only, so they stay Review.
+  - Pinnacle Foods' parent, because its current parent differs from what the proposal assumed.
+  - 3 rows that were already correct.
+- **What went wrong and was fixed:** one helper re-sent batch 20–220 instead of 420–620. The re-send had identical values, so nothing changed. My read-back caught the missing batch, and I then sent and verified 420–620.
+
+**Effect:** 135 tier changes and 122 strategy changes.
+- None → Replace: 28
+- Replace → None: 27
+- Surround → Replace: 25
+- Surround → None: 13
+- Surround → Out of scope: 8. These are industry corrections: UK Ministry of Defence, Priceline, ADP, Leidos, ALLDATA, VINCI Autoroutes, Cognizant LS Manufacturing.
+- Replace → Surround: 8, for example Mabanaft 13.1bn, Booker 12.1bn, GROWMARK 10.9bn, White Cap, Textron Aviation.
+- None → Surround: 3, for example Olam Agri 28.8bn, Wayne-Sanderson Farms, Sumitomo Heavy Industries.
+The full list is in `phase3/direct/reviewok_strategy_changes.json`.
+
+**Flow:** `Solution_Landscape_Stamp_Tool_Fields` is saved as an inactive draft (version 1, 301bV00001VoSxpQAF). Its definition is in `fieldbuild/20_Flow.Solution_Landscape_Stamp_Tool_Fields.json`. To turn it on, open it in Flow Builder and activate version 1.
+
+**Data issue found:** the Nestlé parent account has a revenue of 9.8M, which is wrong, so the Parent Tier of its units is wrong too.

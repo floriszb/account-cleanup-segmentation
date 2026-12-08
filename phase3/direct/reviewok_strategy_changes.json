@@ -1,0 +1,856 @@
+[
+[
+"ABF Sugar",
+"Surround",
+"Replace",
+9.504985,
+2.71
+],
+[
+"Savencia Cheese USA",
+"Surround",
+"None",
+7.070545,
+0.427
+],
+[
+"Silgan Dispensing",
+"Surround",
+"Replace",
+5.88,
+2.7
+],
+[
+"Posti Group",
+"Surround",
+"Replace",
+5.551794,
+1.65
+],
+[
+"UK Ministry of Defence",
+"Surround",
+"Out of scope",
+80.146354392,
+80.146354392
+],
+[
+"Best Buy Canada",
+"Surround",
+"No focus",
+51.76,
+3.29
+],
+[
+"Cognizant Life Sciences Manufacturing",
+"Surround",
+"Out of scope",
+21.108,
+21.108
+],
+[
+"ALLDATA",
+"Surround",
+"Out of scope",
+17.457209,
+17.457209
+],
+[
+"Liebherr Appliances",
+"Surround",
+"Replace",
+16.711323566,
+1.32
+],
+[
+"ALPS ALPINE Europe",
+"Surround",
+"Replace",
+6.585370148,
+1.1
+],
+[
+"Surventis",
+"Surround",
+"Replace",
+5.181928,
+4.449
+],
+[
+"Ahlstrom-Munksj\u00f6",
+"Surround",
+"Replace",
+10.0,
+3.3
+],
+[
+"Penske Logistics",
+"Surround",
+"Replace",
+7.837827,
+3.2
+],
+[
+"Hilton Foods Ireland",
+"Surround",
+"None",
+5.543168931,
+0.216
+],
+[
+"BMV - Transports et Logistique",
+"Surround",
+"None",
+5.225218,
+0.171
+],
+[
+"Leidos",
+"Surround",
+"Out of scope",
+16.662,
+16.662
+],
+[
+"Integrated DNA Technologies",
+"Surround",
+"None",
+10.0,
+0.6501
+],
+[
+"Shiseido Japan",
+"Surround",
+"Replace",
+6.728091,
+1.8
+],
+[
+"Babcock France",
+"Surround",
+"None",
+6.354562864,
+0.059
+],
+[
+"First Student",
+"Surround",
+"Replace",
+13.484736,
+3.7
+],
+[
+"Dalkia EN",
+"Surround",
+"None",
+7.194318726,
+0.14
+],
+[
+"TBC Corporation",
+"Surround",
+"Replace",
+7.013449,
+4.19
+],
+[
+"Ford India Private",
+"Surround",
+"None",
+5.822705,
+0.59
+],
+[
+"Chiquita",
+"Surround",
+"Replace",
+5.431418,
+3.1
+],
+[
+"Priceline",
+"Surround",
+"Out of scope",
+26.917,
+26.917
+],
+[
+"W\u00fcrth Italia",
+"Surround",
+"None",
+22.594224,
+0.97
+],
+[
+"Nidec Mobility America Corporation",
+"Surround",
+"None",
+17.3349734,
+0.0267
+],
+[
+"Sumitomo Electric Bordnetze",
+"Surround",
+"Replace",
+10.591266,
+1.05
+],
+[
+"Trimble",
+"Surround",
+"Replace",
+10.032114,
+3.587
+],
+[
+"King Soopers/City Market",
+"Surround",
+"No focus",
+148.645,
+4.9
+],
+[
+"Sonepar Deutschland GmbH",
+"Surround",
+"Replace",
+34.489476,
+4.36
+],
+[
+"W\u00fcrth Deutschland",
+"Surround",
+"Replace",
+22.594224,
+2.7
+],
+[
+"\u00d6BB-Personenverkehr AG",
+"Surround",
+"Out of scope",
+9.763102476,
+4.63
+],
+[
+"Terapia - a SUN PHARMA Company",
+"Surround",
+"None",
+6.316966039,
+0.31
+],
+[
+"Eli Lilly Holdings",
+"Surround",
+"Replace",
+34.124,
+1.14
+],
+[
+"GOCL Corporation Limited",
+"Surround",
+"None",
+11.0,
+0.066
+],
+[
+"Nippon Sanso Europe (Nippon Gases)",
+"Surround",
+"Replace",
+8.2,
+2.2
+],
+[
+"Tauber Oil Company",
+"Surround",
+"Replace",
+6.7,
+3.3
+],
+[
+"MBDA UK",
+"Surround",
+"Replace",
+5.317239316,
+1.69
+],
+[
+"Thales Australia",
+"Surround",
+"Replace",
+55.0,
+1.09
+],
+[
+"Lactalis Iberia",
+"Surround",
+"Replace",
+34.014435,
+1.81
+],
+[
+"Trimac",
+"Surround",
+"None",
+11.110359,
+0.576
+],
+[
+"YANMAR Europe",
+"Surround",
+"None",
+7.272476845,
+0.42454
+],
+[
+"Teijin Automotive Technologies",
+"Surround",
+"Replace",
+6.685533026,
+1.0
+],
+[
+"Journeys",
+"Surround",
+"No focus",
+5.264584,
+1.495
+],
+[
+"ADP",
+"Surround",
+"Out of scope",
+20.5609,
+20.5609
+],
+[
+"Toro",
+"Surround",
+"Replace",
+10.0,
+4.5104
+],
+[
+"VINCI Autoroutes",
+"Surround",
+"Out of scope",
+7.568648122,
+7.568648122
+],
+[
+"Carrix",
+"Surround",
+"Replace",
+5.551794,
+4.7
+],
+[
+"Yodel",
+"Replace",
+"None",
+3.918914,
+0.63
+],
+[
+"RESRG Automotive",
+"Replace",
+"None",
+2.961006,
+0.103
+],
+[
+"Booker",
+"Replace",
+"Surround",
+3.166667,
+12.11
+],
+[
+"Network Plus",
+"Replace",
+"None",
+3.093346,
+0.9
+],
+[
+"Textron Aviation",
+"Replace",
+"Surround",
+2.98728,
+6.0
+],
+[
+"Dhoot Transmission",
+"Replace",
+"None",
+2.961006,
+0.51
+],
+[
+"White Cap",
+"Replace",
+"Surround",
+4.5,
+6.1
+],
+[
+"Bob's Discount Furniture",
+"Replace",
+"No focus",
+2.5,
+2.5
+],
+[
+"Picard Surgel\u00e9s",
+"Replace",
+"No focus",
+1.85,
+1.85
+],
+[
+"Rockman Industries",
+"Replace",
+"None",
+2.308353,
+0.95
+],
+[
+"Acosta",
+"Replace",
+"Out of scope",
+1.85,
+1.85
+],
+[
+"Luminous",
+"Replace",
+"None",
+1.629426,
+0.526
+],
+[
+"Alkhorayef Petroleum",
+"Replace",
+"None",
+1.5,
+0.123
+],
+[
+"Alcatel-Lucent Enterprise",
+"Replace",
+"None",
+1.256453,
+0.44
+],
+[
+"Gleason Corporation",
+"Replace",
+"None",
+1.21,
+0.598
+],
+[
+"Bgauss",
+"Replace",
+"None",
+1.184403,
+0.028
+],
+[
+"Hwashin",
+"Replace",
+"None",
+1.6,
+0.968
+],
+[
+"Textron Aviation",
+"Replace",
+"Surround",
+1.28284,
+6.0
+],
+[
+"Bacardi",
+"Replace",
+"Surround",
+1.2,
+5.3
+],
+[
+"UFI Filters",
+"Replace",
+"None",
+1.184403,
+0.68
+],
+[
+"CJ Darcl Logistics",
+"Replace",
+"None",
+1.469593,
+0.66
+],
+[
+"Miniature Precision Components",
+"Replace",
+"None",
+1.193665969,
+0.27
+],
+[
+"Canada Cartage",
+"Replace",
+"None",
+1.143017,
+0.824
+],
+[
+"levy",
+"Replace",
+"No focus",
+1.5,
+1.5
+],
+[
+"Holtec International",
+"Replace",
+"None",
+1.353339,
+0.577
+],
+[
+"Central Transport",
+"Replace",
+"None",
+1.3,
+0.825
+],
+[
+"Tr\u00e8ves",
+"Replace",
+"None",
+1.249227,
+0.81
+],
+[
+"Importaco",
+"None",
+"Replace",
+0.97,
+1.13
+],
+[
+"IRCA",
+"None",
+"Replace",
+0.885913,
+1.6
+],
+[
+"Farvima Medicinali S.p.A.",
+"Replace",
+"None",
+1.085150881,
+0.855
+],
+[
+"Wellness Forever",
+"Replace",
+"None",
+1.055503,
+0.185
+],
+[
+"Shadowfax Technologies Pvt",
+"Replace",
+"None",
+1.050258,
+0.292
+],
+[
+"Grupo Distelsa",
+"Replace",
+"No focus",
+1.0,
+1.0
+],
+[
+"GROWMARK",
+"Replace",
+"Surround",
+1.0,
+10.9
+],
+[
+"Teknion",
+"Replace",
+"None",
+1.0,
+0.647
+],
+[
+"Delhivery",
+"None",
+"Replace",
+0.9,
+1.2
+],
+[
+"Mabanaft",
+"Replace",
+"Surround",
+1.082672,
+13.07
+],
+[
+"Howard Industries",
+"Replace",
+"None",
+1.0,
+0.825
+],
+[
+"Bennett",
+"None",
+"Replace",
+0.979729,
+1.13
+],
+[
+"Hudson Automotive Group",
+"Replace",
+"Surround",
+1.055556,
+5.1
+],
+[
+"Bahlsen",
+"Replace",
+"None",
+1.054658,
+0.696
+],
+[
+"Vector Logistics",
+"Replace",
+"None",
+1.0,
+0.4678
+],
+[
+"Vantage Specialty Chemicals",
+"Replace",
+"None",
+1.0,
+0.6418
+],
+[
+"PL Developments",
+"Replace",
+"None",
+1.0,
+0.4451
+],
+[
+"Springs Window Fashions",
+"None",
+"Replace",
+0.97,
+1.3
+],
+[
+"Orora Packaging Solutions",
+"None",
+"Replace",
+0.950499,
+3.3
+],
+[
+"VDL Groep",
+"None",
+"Replace",
+0.825,
+4.59
+],
+[
+"Jakson",
+"None",
+"Replace",
+0.75,
+1.05
+],
+[
+"Massimo Zanetti Beverage Group",
+"None",
+"Replace",
+0.81384,
+1.08
+],
+[
+"EUROVO",
+"None",
+"Replace",
+0.792009,
+1.35
+],
+[
+"Wayne-Sanderson Farms",
+"None",
+"Surround",
+0.75,
+8.7
+],
+[
+"Olam Agri",
+"None",
+"Surround",
+0.75,
+28.8
+],
+[
+"IPL International Procurement and Logistics",
+"None",
+"Replace",
+0.702139,
+1.2
+],
+[
+"Nutrabolt / C4 Energy",
+"None",
+"Replace",
+0.7,
+1.0
+],
+[
+"RadiciGroup",
+"None",
+"Replace",
+0.658644,
+1.13
+],
+[
+"SanLucar Company",
+"None",
+"Replace",
+0.7,
+1.19
+],
+[
+"Curium",
+"None",
+"Replace",
+0.675136,
+1.13
+],
+[
+"Greenheck",
+"None",
+"Replace",
+0.7,
+1.3
+],
+[
+"doTERRA",
+"None",
+"Replace",
+0.675556,
+2.0
+],
+[
+"Odido",
+"None",
+"Replace",
+0.73909,
+2.71
+],
+[
+"Alcatel Submarine Networks",
+"None",
+"Replace",
+0.702136,
+1.19
+],
+[
+"BISSELL Homecare, Inc.",
+"None",
+"Replace",
+0.678928,
+2.1
+],
+[
+"Victory Automotive Group",
+"None",
+"Replace",
+0.633334,
+1.4
+],
+[
+"Elliott Electric Supply",
+"None",
+"Replace",
+0.591112,
+2.12
+],
+[
+"HELUKABEL",
+"None",
+"Replace",
+0.597456,
+1.06
+],
+[
+"Pacific Seafood",
+"None",
+"Replace",
+0.55,
+1.42
+],
+[
+"Medtronic Diabetes",
+"None",
+"Replace",
+0.501371,
+3.102
+],
+[
+"Wonder",
+"None",
+"No focus",
+0.458467,
+0.458467
+],
+[
+"Sumitomo Heavy Industries",
+"None",
+"Surround",
+0.450354178,
+7.11
+],
+[
+"Archeio Technologies (Acquired by Quorum Software)",
+"None",
+"Out of scope",
+0.375,
+0.375
+],
+[
+"Ampacet Corporation",
+"None",
+"Replace",
+0.3,
+1.1
+],
+[
+"Zespri",
+"None",
+"Replace",
+0.25,
+3.555
+],
+[
+"Emami Agrotech Limited",
+"None",
+"Replace",
+0.25,
+2.315
+]
+]

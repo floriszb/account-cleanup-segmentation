@@ -1,2 +1,4 @@
 reviewok 420-620 sent=200 ok=200 fail=0
 reviewok 620-820 sent=200 ok=200 fail=0
+reviewok 820-872 sent=52 ok=52 fail=0
+reviewok 420-620 RESENT by main session (helper had re-sent 20-220 by mistake; identical values) sent=200 ok=200 fail=0
