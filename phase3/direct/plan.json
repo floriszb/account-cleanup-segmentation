@@ -17328,6 +17328,11 @@
 "Revenue_Data_Source__c": "Reported",
 "_basis": "method 1 M: Putzmeister group consolidated accounts 31 Dec 2024 (Bundesanzeiger, cited by de.wikipedia): Umsatz EUR 1,193m, ~4,025 employees; x 1.0821 USD/EUR (2024 avg) = USD 1.29bn | https://de.wikipedia.org/wiki/Putzmeister (cites Konzernabschluss 31.12.2024, Bundesanzeiger)"
 },
+"001bV000018xV7YQAU": {
+"AnnualRevenue": "726100000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: French register (INPI accounts via recherche-entreprises.api.gouv.fr): SOMFY ACTIVITES SA (SIREN 303970230), the French operating company of Somfy group, chiffre d'affaires 2024 EUR 670.96m x 1.0821 U | https://recherche-entreprises.api.gouv.fr/search?q=somfy&per_page=10"
+},
 "001bV000018yIt2QAE": {
 "AnnualRevenue": "10592000000",
 "Revenue_Data_Source__c": "Reported",
@@ -17373,6 +17378,11 @@
 "Revenue_Data_Source__c": "Reported",
 "_basis": "method 1 H: Abellio London now Transport UK London Bus Ltd (Companies House 03786162). Full accounts FY to 31 Mar 2025 (OCR of filed PDF): Revenue GBP 216,533k (prior 15-month period GBP 231,593k); / 0.7838 GBP p | https://find-and-update.company-information.service.gov.uk/company/03786162/filing-history"
 },
+"001bV000018y8u7QAA": {
+"AnnualRevenue": "4610000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 H: Certas Energy UK Ltd (Companies House 04168225) full accounts FY to 31 Mar 2026 (OCR of filed PDF), KPI table: Turnover GBP 3,440,209k (2025: 3,516,050k); / 0.7462 GBP per USD (Apr25-Mar26 avg) = USD  | https://find-and-update.company-information.service.gov.uk/company/04168225/filing-history"
+},
 "001bV000018yIS7QAM": {
 "AnnualRevenue": "490200000",
 "Revenue_Data_Source__c": "Estimate",
@@ -17412,6 +17422,56 @@
 "AnnualRevenue": "2199000000",
 "Revenue_Data_Source__c": "Estimate",
 "_basis": "method 3 L: Dofasco 'more than 4,500 employees' (ArcelorMittal careers site, seen in search result; page now shows filled-job notice; older AM profile says ~5,000) x ArcelorMittal 2025 revenue/employee (USD 61.35 | https://najobs.arcelormittal.com/dofasco/ ; https://en.wikipedia.org/wiki/ArcelorMittal (AM 2025 annual report)"
+},
+"001bV000018yIdwQAE": {
+"AnnualRevenue": "106700000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: KIE 'ueber 500 Mitarbeiter' at Hagen (de.wikipedia, Leopold Kostal article) x KOSTAL group 2023 revenue/employee (EUR 3,167m / 16,047 = EUR 197.4k, Jahresabschluss 2023 via Bundesanzeiger) = EUR 98.7m | https://de.wikipedia.org/wiki/Leopold_Kostal_(Unternehmen)"
+},
+"001bV000017GN8hQAG": {
+"AnnualRevenue": "823000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Bendix workforce 'over 2,800' (Bendix HQ press release, Feb 2015 - old) x Knorr-Bremse 2025 revenue/employee (EUR 7.82bn / ~30,000 = EUR 260.7k, KB 2025 key figures via de.wikipedia) = EUR 730m x 1.12 | https://stnonline.com/industry-releases/bendix-to-establish-new-headquarters-in-northeast-ohio/ ; https://de.wikipedia.org/wiki/Knorr-Bremse"
+},
+"001bV000017GUAdQAO": {
+"AnnualRevenue": "5165000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Fendt facts & figures page: 'more than 10,000' employees worldwide (6,300+ in Germany, 2026) x AGCO 2023 revenue/employee (USD 14.41bn / 27,900 = USD 516.5k, en.wikipedia citing AGCO) = USD 5.17bn. AG | https://fendt.com/uk/about-us/facts-and-figures ; https://en.wikipedia.org/wiki/AGCO"
+},
+"001bV000018yIubQAE": {
+"AnnualRevenue": "10236000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: TAI site: 'a team of more than 10,000 and growing' (North America incl. affiliates) x Toyota Tsusho FY3/2026 revenue/employee (JPY 11,561.9bn / 74,927 consolidated employees at Mar-2025 = JPY 154.3m)  | https://www.taiamerica.com/?p=7139 ; https://ja.wikipedia.org/wiki/\u8c4a\u7530\u901a\u5546"
+},
+"001bV000017GUC3QAO": {
+"AnnualRevenue": "3924000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Oldcastle APG company description (Glassdoor profile, seen in search result; page 403 on fetch): '260+ locations with approximately 8,700 employees' x CRH 2025 revenue/employee (USD 37.447bn / 83,032  | https://www.glassdoor.co.uk/Overview/Working-at-EI_IE5077054.htm ; https://en.wikipedia.org/wiki/CRH_plc"
+},
+"001bV000015aO6MQAU": {
+"AnnualRevenue": "404000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Pfizer NV/SA (BE 0401.994.823, Pleinlaan 17 Brussels), statutory accounts: Trendstop (from NBB filings) 'Met een omzet van 358.343.084 euro' - latest filed year, FY Dec-2024 to Nov-2025 per NBB deposi | https://trendstop.knack.be/nl/detail/401994823/pfizer.aspx ; https://consult.cbso.nbb.be/api/rs-consult/published-deposits?page=0&size=10&enterpriseNumber=0401994823"
+},
+"001bV000018xmPbQAI": {
+"AnnualRevenue": "3641000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: MSD Ireland overview page: 'team of over 4,200 employees currently across eight locations' x Merck & Co 2025 revenue/employee (USD 65.01bn / ~75,000 = USD 866.8k, en.wikipedia citing Merck 2025) = USD | https://msd-ireland.com/about-us/msd-ireland-an-overview/ ; https://en.wikipedia.org/wiki/Merck_%26_Co."
+},
+"001bV000015aO9OQAU": {
+"AnnualRevenue": "1171000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Leica Biosystems 150th-anniversary page (c.2022): 'more than 3,000 associates around the globe' x Danaher revenue/employee (USD 24.6bn 2025 / ~63,000 (2024) = USD 390.5k, en.wikipedia citing Danaher 1 | https://www.leicabiosystems.com/news/celebrating-leica-biosystems-150th-anniversary/ ; https://en.wikipedia.org/wiki/Danaher_Corporation"
+},
+"001bV000018yItbQAE": {
+"AnnualRevenue": "130400000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: RetailDetail (Jul 2025): 'In the first hundred days after the acquisition in 2024, the chain achieved a revenue of 28 million British pounds' (UK business, ~113 stores, under Aurea). Annualised: GBP 2 | https://www.retaildetail.eu/?p=33984"
+},
+"001bV000018yITaQAM": {
+"AnnualRevenue": "72700000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Goldwind Americas 'employs approximately 100 individuals' (en.wikipedia Goldwind article, dated c.2020) x Goldwind group 2021 revenue/employee (RMB 50,571m / 10,781 = RMB 4.69m, zh.wikipedia citing 20 | https://en.wikipedia.org/wiki/Goldwind ; https://zh.wikipedia.org/wiki/\u91d1\u98a8\u79d1\u6280"
 },
 "001bV000015aBgrQAE": {
 "AnnualRevenue": "2999332000",
@@ -17607,6 +17667,51 @@
 "AnnualRevenue": "907000000",
 "Revenue_Data_Source__c": "Estimate",
 "_basis": "method 1 L: Wikipedia Blommer Chocolate Company infobox: revenue $907 million (2019), 900 employees (2019) | https://en.wikipedia.org/wiki/Blommer_Chocolate_Company"
+},
+"001bV000015aBwRQAU": {
+"AnnualRevenue": "338992000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: AutoZone 10-K FY2024 segment note: Other category (ALLDATA plus E-commerce direct sales) net sales $338,992k. ALLDATA is part of this; upper bound. AutoZone merged segments into one from FY2025, so th | https://www.sec.gov/Archives/edgar/data/866787/000155837024013758/azo-20240831x10k.htm"
+},
+"001bV000015aO0mQAE": {
+"AnnualRevenue": "1147000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: beckman.com about-us: roughly 2,800 associates x Danaher 2025 sales $24,568m / ~60,000 employees ($409.5k per employee) = ~$1.15bn. | https://www.beckman.com/about-us ; https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm"
+},
+"001bV000018yI0eQAE": {
+"AnnualRevenue": "500000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Company self-description (LinkedIn about text, read via Clay entity 41309883): ND Paper generates over half a billion dollars in annual sales. Floor, not exact. | Clay entity 41309883 (linkedin.com/company/ninedragons-paper-mills)"
+},
+"001bV000015aNzaQAE": {
+"AnnualRevenue": "1381000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Hunter Douglas N.V. results 2020 press release (last years as listed co.): European sales USD 1,381m (39% of USD 3,543m group). | https://ml-eu.globenewswire.com/Resource/Download/7278edcf-adb2-4f31-b33b-d4fb1a57b0a9"
+},
+"001bV000015ZxBMQA0": {
+"AnnualRevenue": "1804000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Hunter Douglas N.V. results 2020 press release: North American sales USD 1,804m (51% of group). Hunter Douglas Inc. is the North American business; upper bound if Canada sits elsewhere. | https://ml-eu.globenewswire.com/Resource/Download/7278edcf-adb2-4f31-b33b-d4fb1a57b0a9"
+},
+"001bV000018yI0KQAU": {
+"AnnualRevenue": "650844000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: TFI International 2022 MD&A (40-F ex.99.3): Package and Courier segment total revenue USD 650.8m. Segment = Canpar Express + Loomis Express + ICS Courier, so this is an upper bound for Canpar. | https://www.sec.gov/Archives/edgar/data/1588823/000119312523046368/d431544dex993.htm"
+},
+"001bV000018xlhCQAQ": {
+"AnnualRevenue": "411200000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: WAMGROUP website Financial Highlights chart: Consolidated WAMGROUP Sales Turnover 2024 = 380 (EUR m; 2023 408). EUR 380m / 0.9241 (2024 avg EUR per USD) = ~$411m. | https://wamgroup.com/corporate/about-us/financial-highlights"
+},
+"001bV000015aNx7QAE": {
+"AnnualRevenue": "6505000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Reportaziende (Italian registry data) for Luxottica Group S.p.A. (C.F. 10182640150): fatturato 2025 EUR 5.77bn (2024 EUR 4.36bn), 3,903 employees. EUR 5.77bn / 0.887 (2025 avg) = ~$6.5bn. | https://www.reportaziende.it/luxottica_group_spa_mi_10182640150"
+},
+"001bV000017G5qxQAC": {
+"AnnualRevenue": "32500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Infoempresa (Spanish Registro Mercantil data) for JCB Maquinaria SA: more than 50 employees and annual turnover between EUR 10m and 50m. Midpoint EUR 30m / 0.9241 = ~$32.5m. | https://www.infoempresa.com/es-es/es/empresa/jcb-maquinaria-sa"
 }
 }
 }

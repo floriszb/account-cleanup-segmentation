@@ -3,7 +3,7 @@ import csv, json, glob, os
 S = '/tmp/claude-0/s/669807506238/scratchpad'
 cur = json.load(open(S + '/current_state.json'))
 rows = {}
-for f in sorted(glob.glob(S + '/r3/units_out_[0-9].csv')) + [S + '/r3/units_out_retry.csv']:
+for f in sorted(glob.glob(S + '/r3/units_out_[0-9].csv')) + [S + '/r3/units_out_retry.csv', S + '/r3/units_out_retry2.csv']:
     if not os.path.exists(f): continue
     for r in csv.DictReader(open(f)):
         if r.get('estimate_usd') and r.get('method') not in ('none', ''):
