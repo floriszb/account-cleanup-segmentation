@@ -1,0 +1,115 @@
+{
+  "flow": {
+    "fullName": "Solution_Landscape_Stamp_Tool_Fields",
+    "metadata": {
+      "label": "Solution Landscape: stamp tool fields",
+      "description": "Sets Tool_Name__c, Is_Modeling_Tool__c and Archetype__c on Solution Landscape rows from the Competitor and Use Case. Built inactive 8 Dec 2026 for review.",
+      "processType": "AutoLaunchedFlow",
+      "apiVersion": 68.0,
+      "runInMode": "DefaultMode",
+      "isTemplate": false,
+      "interviewLabel": "Solution Landscape: stamp tool fields {!$Flow.CurrentDateTime}",
+      "status": "Draft",
+      "processMetadataValues": [
+        {
+          "name": "BuilderType",
+          "value": {
+            "stringValue": "LightningFlowBuilder"
+          }
+        },
+        {
+          "name": "OriginBuilderType",
+          "value": {
+            "stringValue": "LightningFlowBuilder"
+          }
+        },
+        {
+          "name": "CanvasMode",
+          "value": {
+            "stringValue": "AUTO_LAYOUT_CANVAS"
+          }
+        }
+      ],
+      "start": {
+        "triggerType": "RecordBeforeSave",
+        "object": "Solution_Landscape__c",
+        "recordTriggerType": "CreateAndUpdate",
+        "filterLogic": "formula_evaluates_to_true",
+        "filterFormula": "ISNEW() || ISCHANGED({!$Record.Competitor__c}) || ISCHANGED({!$Record.Use_Case__c})",
+        "connector": {
+          "targetReference": "Stamp_Tool_Fields",
+          "isGoTo": false
+        },
+        "locationX": 0,
+        "locationY": 0
+      },
+      "formulas": [
+        {
+          "name": "fxToolName",
+          "description": "Competitor name, blank when no competitor.",
+          "dataType": "String",
+          "expression": "IF(ISBLANK({!$Record.Competitor__c}), \"\", {!$Record.Competitor__r.Name})"
+        },
+        {
+          "name": "fxIsModelingTool",
+          "description": "Competitor's Counts As Modeling Tool flag, false when no competitor.",
+          "dataType": "Boolean",
+          "expression": "IF(ISBLANK({!$Record.Competitor__c}), false, {!$Record.Competitor__r.Counts_As_Modeling_Tool__c})"
+        },
+        {
+          "name": "fxArchetype",
+          "description": "Archetype from Use Case: Modeling, Planning, Frontier, or blank.",
+          "dataType": "String",
+          "expression": "CASE(TEXT({!$Record.Use_Case__c}),\n\"Network Design & Optimization\", \"Modeling\",\n\"Capacity Modeling & Run Strategy\", \"Modeling\",\n\"Risk, Resilience & Scenario Analysis\", \"Modeling\",\n\"Profitability to Serve\", \"Modeling\",\n\"Tariff, Trade & Landed Cost Optimization\", \"Modeling\",\n\"Transportation & Load Optimization\", \"Modeling\",\n\"Warehouse Capacity & Peak / Labor Planning\", \"Modeling\",\n\"Marine & Vessel Optimization\", \"Modeling\",\n\"Returns / Reverse Logistics\", \"Modeling\",\n\"Demand Planning\", \"Planning\",\n\"Demand Sensing\", \"Planning\",\n\"Supply Planning / DRP / MPS\", \"Planning\",\n\"S&OP / Integrated Business Planning\", \"Planning\",\n\"S&OE / Short-Term Planning\", \"Planning\",\n\"Multi-Echelon Inventory Optimization (MEIO)\", \"Planning\",\n\"Rough-cut capacity planning\", \"Planning\",\n\"Allocation & Deployment Planning\", \"Planning\",\n\"Order Promising\", \"Planning\",\n\"Production Planning & Detailed Scheduling (PPDS)\", \"Planning\",\n\"Supplier Collaboration\", \"Planning\",\n\"End-to-End Composable Optimization\", \"Frontier\",\n\"Control Tower\", \"Frontier\",\n\"Predictions\", \"Frontier\",\n\"Out-of-Stock Forensics\", \"Frontier\",\n\"Commodity Hedging & Trading Optimization\", \"Frontier\",\n\"Decision Automation / Orchestration\", \"Frontier\",\n\"\")"
+        }
+      ],
+      "assignments": [
+        {
+          "name": "Stamp_Tool_Fields",
+          "label": "Stamp tool fields",
+          "locationX": 0,
+          "locationY": 0,
+          "assignmentItems": [
+            {
+              "assignToReference": "$Record.Tool_Name__c",
+              "operator": "Assign",
+              "value": {
+                "elementReference": "fxToolName"
+              }
+            },
+            {
+              "assignToReference": "$Record.Is_Modeling_Tool__c",
+              "operator": "Assign",
+              "value": {
+                "elementReference": "fxIsModelingTool"
+              }
+            },
+            {
+              "assignToReference": "$Record.Archetype__c",
+              "operator": "Assign",
+              "value": {
+                "elementReference": "fxArchetype"
+              }
+            }
+          ],
+          "connector": {
+            "targetReference": "END_ELEMENT_1",
+            "isGoTo": false
+          },
+          "description": "Stamps Tool Name, Is Modeling Tool and Archetype on the triggering record."
+        }
+      ],
+      "ends": [
+        {
+          "name": "END_ELEMENT_1",
+          "locationX": 0,
+          "locationY": 0
+        }
+      ],
+      "environments": [
+        "Default"
+      ]
+    }
+  },
+  "saveType": "createNewFlow"
+}
