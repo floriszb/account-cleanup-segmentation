@@ -1,0 +1,4106 @@
+{
+"creates": [
+[
+"ad ports",
+{
+"Name": "AD Ports Group",
+"Website": "adportsgroup.com",
+"BillingCountry": "United Arab Emirates",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL",
+"AnnualRevenue": 5662945821,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"agc",
+{
+"Name": "AGC",
+"Website": "agc.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials",
+"AnnualRevenue": 13759088965,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"agrolimen",
+{
+"Name": "Agrolimen",
+"BillingCountry": "Spain",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 2590043290,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"air france klm",
+{
+"Name": "Air France-KLM",
+"Website": "airfranceklm.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers",
+"AnnualRevenue": 37253950339,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"albert handtmann kg",
+{
+"Name": "Handtmann Group",
+"Website": "handtmann.com",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 1580135440,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"alps alpine",
+{
+"Name": "Alps Alpine",
+"Website": "alpsalpine.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 6813108159,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"america movil",
+{
+"Name": "Am\u00e9rica Movil",
+"Website": "americamovil.com",
+"BillingCountry": "Mexico",
+"Lyric_Industry__c": "Telecommunications",
+"Lyric_Sub_Industry__c": "Wireless/Mobile Network",
+"AnnualRevenue": 49117114304,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"andritz",
+{
+"Name": "ANDRITZ",
+"Website": "andritz.com",
+"BillingCountry": "Austria",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 8897291196,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"asahi",
+{
+"Name": "Asahi Group Holdings",
+"Website": "asahigroup-holdings.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 19345300470,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"as watson",
+{
+"Name": "A.S. Watson Group",
+"Website": "aswatson.com",
+"BillingCountry": "Hong Kong",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"AnnualRevenue": 26842868138,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"auchan",
+{
+"Name": "Auchan Retail International",
+"Website": "auchan-retail.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"AnnualRevenue": 36230248307,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"apa",
+{
+"Name": "APA Corporation",
+"Website": "apacorp.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas",
+"AnnualRevenue": 8920000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"bending spoons",
+{
+"Name": "Bending Spoons",
+"Website": "bendingspoons.com",
+"BillingCountry": "Italy",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Technology & IT",
+"AnnualRevenue": 1310000000,
+"Revenue_Data_Source__c": "Estimate"
+}
+],
+[
+"booking",
+{
+"Name": "Booking Holdings",
+"Website": "bookingholdings.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"AnnualRevenue": 26917000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"caci international",
+{
+"Name": "CACI International",
+"Website": "caci.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Technology & IT",
+"AnnualRevenue": 9567800000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"canon",
+{
+"Name": "Canon",
+"Website": "global.canon",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 30907339339,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"beast industries",
+{
+"Name": "Beast Industries",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 473000000,
+"Revenue_Data_Source__c": "Estimate"
+}
+],
+[
+"geopost",
+{
+"Name": "Geopost",
+"Website": "geopost.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Parcel & Post",
+"AnnualRevenue": 17832957111,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"getlink",
+{
+"Name": "Getlink",
+"Website": "getlinkgroup.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers",
+"AnnualRevenue": 1800225734,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"colruyt",
+{
+"Name": "Colruyt Group",
+"Website": "colruytgroup.com",
+"BillingCountry": "Belgium",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"AnnualRevenue": 11963882619,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"decathlon",
+{
+"Name": "Decathlon",
+"Website": "decathlon.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear",
+"AnnualRevenue": 18961625282,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"edf",
+{
+"Name": "EDF",
+"Website": "edf.fr",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities",
+"AnnualRevenue": 127878103837,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"esb",
+{
+"Name": "ESB Group",
+"Website": "esb.ie",
+"BillingCountry": "Ireland",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities",
+"AnnualRevenue": 7562076749,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"delta electronics",
+{
+"Name": "Delta Electronics",
+"Website": "deltaww.com",
+"BillingCountry": "Taiwan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 17803766805,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"austal",
+{
+"Name": "Austal",
+"Website": "austal.com",
+"BillingCountry": "Australia",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Aerospace & Defense",
+"AnnualRevenue": 1175564152,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"chesapeake utilities",
+{
+"Name": "Chesapeake Utilities",
+"Website": "chpk.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities",
+"AnnualRevenue": 930000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"fortive",
+{
+"Name": "Fortive",
+"Website": "fortive.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Professional & Industrial Tools",
+"AnnualRevenue": 4160000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"beijer alma ab",
+{
+"Name": "Beijer Alma",
+"Website": "beijeralma.se",
+"BillingCountry": "Sweden",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 681005956,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"berkshire hathaway",
+{
+"Name": "Berkshire Hathaway",
+"Website": "berkshirehathaway.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 371444000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"bertelsmann",
+{
+"Name": "Bertelsmann",
+"Website": "bertelsmann.com",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"AnnualRevenue": 20549783550,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"bluescope",
+{
+"Name": "BlueScope",
+"Website": "bluescope.com",
+"BillingCountry": "Australia",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining",
+"AnnualRevenue": 10478916828,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"bouygues",
+{
+"Name": "Bouygues",
+"Website": "bouygues.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"AnnualRevenue": 64221218962,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"cheng shin rubber ind",
+{
+"Name": "Cheng Shin Rubber (Maxxis)",
+"Website": "cst.com.tw",
+"BillingCountry": "Taiwan",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"AnnualRevenue": 2912696121,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"cj cheiljedang",
+{
+"Name": "CJ CheilJedang",
+"Website": "cj.co.kr",
+"BillingCountry": "South Korea",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 19231258867,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"cognizant technology solutions",
+{
+"Name": "Cognizant",
+"Website": "cognizant.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Technology & IT",
+"AnnualRevenue": 21108000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"daiichi sankyo",
+{
+"Name": "Daiichi Sankyo",
+"Website": "daiichisankyo.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Pharmaceutical & Biotech",
+"AnnualRevenue": 14188141574,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"daikin industries",
+{
+"Name": "Daikin Industries",
+"Website": "daikin.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 31399014225,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"drax",
+{
+"Name": "Drax Group",
+"Website": "drax.com",
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Renewables",
+"AnnualRevenue": 7055862978,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"eni",
+{
+"Name": "Eni",
+"Website": "eni.com",
+"BillingCountry": "Italy",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas",
+"AnnualRevenue": 92721218962,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"femsa",
+{
+"Name": "FEMSA",
+"Website": "femsa.com",
+"BillingCountry": "Mexico",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"AnnualRevenue": 42639661757,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"flix",
+{
+"Name": "Flix",
+"Website": "flix.com",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"AnnualRevenue": 2576975169,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"gea",
+{
+"Name": "GEA Group",
+"Website": "gea.com",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 5867965368,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"alkhorayef",
+{
+"Name": "Alkhorayef Group",
+"Website": "alkhorayef.com",
+"BillingCountry": "Saudi Arabia",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+}
+],
+[
+"artera",
+{
+"Name": "Artera Services",
+"Website": "artera.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities"
+}
+],
+[
+"authentic brands",
+{
+"Name": "Authentic Brands Group",
+"Website": "authentic.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear"
+}
+],
+[
+"brock",
+{
+"Name": "The Brock Group",
+"Website": "brockgroup.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+}
+],
+[
+"cfao",
+{
+"Name": "CFAO Group",
+"Website": "cfaogroup.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"AnnualRevenue": 9090909091,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"christof",
+{
+"Name": "Christof Group",
+"Website": "christof-group.com",
+"BillingCountry": "Austria",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+}
+],
+[
+"ck birla",
+{
+"Name": "CKA Birla Group",
+"Website": "ckbirlagroup.com",
+"BillingCountry": "India",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"AnnualRevenue": 3000000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"cofco",
+{
+"Name": "COFCO Corporation",
+"Website": "cofco.com",
+"BillingCountry": "China",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients",
+"AnnualRevenue": 81954700000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"fayat",
+{
+"Name": "Fayat",
+"Website": "fayat.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+}
+],
+[
+"fontana gruppo",
+{
+"Name": "Fontana Gruppo",
+"Website": "gruppofontana.it",
+"BillingCountry": "Italy",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"AnnualRevenue": 919913420,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"greenyard",
+{
+"Name": "Greenyard",
+"Website": "greenyard.group",
+"BillingCountry": "Belgium",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution",
+"AnnualRevenue": 5768398268,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"gruma sab de cv",
+{
+"Name": "GRUMA",
+"Website": "gruma.com",
+"BillingCountry": "Mexico",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 6375000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"haier smart home",
+{
+"Name": "Haier Smart Home",
+"Website": "haier.com",
+"BillingCountry": "China",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Electronics",
+"AnnualRevenue": 42064000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"hilton food",
+{
+"Name": "Hilton Food Group",
+"Website": "hiltonfoods.com",
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 5551000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"hitachi construction machinery",
+{
+"Name": "Hitachi Construction Machinery",
+"Website": "hitachicm.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 9324000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"iberdrola",
+{
+"Name": "Iberdrola",
+"Website": "iberdrola.com",
+"BillingCountry": "Spain",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities",
+"AnnualRevenue": 49691000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"ibm",
+{
+"Name": "IBM",
+"Website": "ibm.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Technology & IT",
+"AnnualRevenue": 67535000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"imi",
+{
+"Name": "IMI plc",
+"Website": "imiplc.com",
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 3034000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"japan tobacco",
+{
+"Name": "Japan Tobacco (JT Group)",
+"Website": "jt.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 23167000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"jbs",
+{
+"Name": "JBS N.V.",
+"Website": "jbs.com.br",
+"BillingCountry": "Netherlands",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 86184000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"lagardere",
+{
+"Name": "Lagard\u00e8re",
+"Website": "lagardere.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"AnnualRevenue": 10623000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"lci industries",
+{
+"Name": "LCI Industries",
+"Website": "lci1.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"AnnualRevenue": 4122000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"liberty latin america",
+{
+"Name": "Liberty Latin America",
+"Website": "lla.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Telecommunications",
+"Lyric_Sub_Industry__c": "Wireline/Cable & Broadband",
+"AnnualRevenue": 4442000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"linamar",
+{
+"Name": "Linamar Corporation",
+"Website": "linamar.com",
+"BillingCountry": "Canada",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"AnnualRevenue": 7318000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"lyondellbasell industries",
+{
+"Name": "LyondellBasell Industries",
+"Website": "lyondellbasell.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials",
+"AnnualRevenue": 30153000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"mitac international",
+{
+"Name": "MiTAC Holdings",
+"Website": "mitac.com",
+"BillingCountry": "Taiwan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 3388000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"murata manufacturing",
+{
+"Name": "Murata Manufacturing",
+"Website": "murata.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 12146000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"nichiha",
+{
+"Name": "Nichiha Corporation",
+"Website": "nichiha.co.jp",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"AnnualRevenue": 954000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"nidec",
+{
+"Name": "Nidec Corporation",
+"Website": "nidec.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 17970000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"nikon",
+{
+"Name": "Nikon Corporation",
+"Website": "nikon.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 4492000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"ningbo joyson electronic",
+{
+"Name": "Ningbo Joyson Electronic",
+"Website": "joyson.cn",
+"BillingCountry": "China",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"AnnualRevenue": 8512000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"nintendo",
+{
+"Name": "Nintendo",
+"Website": "nintendo.co.jp",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Electronics",
+"AnnualRevenue": 15345000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"nippon paper industries",
+{
+"Name": "Nippon Paper Industries",
+"Website": "nipponpapergroup.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Packaging & Paper",
+"AnnualRevenue": 7912000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"nippon sanso",
+{
+"Name": "Nippon Sanso Holdings",
+"Website": "nipponsanso-hd.co.jp",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials",
+"AnnualRevenue": 9020000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"nippon steel",
+{
+"Name": "Nippon Steel Corporation",
+"Website": "nipponsteel.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining",
+"AnnualRevenue": 66760000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"nitto denko",
+{
+"Name": "Nitto Denko Corporation",
+"Website": "nitto.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials",
+"AnnualRevenue": 6821000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"noritz",
+{
+"Name": "Noritz Corporation",
+"Website": "noritz.co.jp",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings",
+"AnnualRevenue": 1350000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"ntt",
+{
+"Name": "NTT, Inc.",
+"Website": "group.ntt",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Telecommunications",
+"Lyric_Sub_Industry__c": "Wireless/Mobile Network",
+"AnnualRevenue": 95591000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"orient overseas",
+{
+"Name": "Orient Overseas (OOIL)",
+"Website": "ooilgroup.com",
+"BillingCountry": "Hong Kong",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers",
+"AnnualRevenue": 9722000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"orbia",
+{
+"Name": "Orbia Advance Corporation",
+"Website": "orbia.com",
+"BillingCountry": "Mexico",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials",
+"AnnualRevenue": 7619000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"groupe castel",
+{
+"Name": "Groupe Castel",
+"Website": "castel.fr",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 7034000000,
+"Revenue_Data_Source__c": "Estimate"
+}
+],
+[
+"grupo kaltex",
+{
+"Name": "Grupo Kaltex",
+"Website": "kaltex.com",
+"BillingCountry": "Mexico",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear"
+}
+],
+[
+"harbor foods",
+{
+"Name": "Harbor Foods",
+"Website": "harborfoods.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+}
+],
+[
+"hendrix genetics",
+{
+"Name": "Hendrix Genetics",
+"Website": "hendrix-genetics.com",
+"BillingCountry": "Netherlands",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients",
+"AnnualRevenue": 695000000,
+"Revenue_Data_Source__c": "Estimate"
+}
+],
+[
+"holt",
+{
+"Name": "HOLT Group",
+"Website": "holtgrp.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+}
+],
+[
+"hunter douglas",
+{
+"Name": "Hunter Douglas",
+"Website": "hunterdouglasgroup.com",
+"BillingCountry": "Netherlands",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings"
+}
+],
+[
+"hutchison ports",
+{
+"Name": "Hutchison Ports",
+"Website": "hutchisonports.com",
+"BillingCountry": "Hong Kong",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL",
+"AnnualRevenue": 5803000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"ibg industrie beteiligungs gruppe",
+{
+"Name": "IBG Industrie-Beteiligungs-Gesellschaft (ABICOR)",
+"Website": "abicor-group.com",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Professional & Industrial Tools"
+}
+],
+[
+"industrias bachoco sab de cv",
+{
+"Name": "Industrias Bachoco",
+"Website": "bachoco.com",
+"BillingCountry": "Mexico",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 5423000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"ineos",
+{
+"Name": "INEOS",
+"Website": "ineos.com",
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials",
+"AnnualRevenue": 50000000000,
+"Revenue_Data_Source__c": "Estimate"
+}
+],
+[
+"ingram industries",
+{
+"Name": "Ingram Industries",
+"Website": "ingramindustries.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+}
+],
+[
+"j c bamford excavators",
+{
+"Name": "JCB",
+"Website": "jcb.com",
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 7507000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"jera",
+{
+"Name": "JERA",
+"Website": "jera.co.jp",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities",
+"AnnualRevenue": 22015000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"john lewis partnership",
+{
+"Name": "John Lewis Partnership",
+"Website": "johnlewispartnership.co.uk",
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"AnnualRevenue": 16320000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"jumbo groep",
+{
+"Name": "Jumbo Groep Holding",
+"Website": "jumbo.com",
+"BillingCountry": "Netherlands",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"AnnualRevenue": 11995000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"liebherr",
+{
+"Name": "Liebherr Group",
+"Website": "liebherr.com",
+"BillingCountry": "Switzerland",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 16654000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"loews",
+{
+"Name": "Loews Corporation",
+"Website": "loews.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"AnnualRevenue": 18454000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"ls cable system",
+{
+"Name": "LS Cable & System",
+"Website": "lscns.com",
+"BillingCountry": "South Korea",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 5337000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"mack",
+{
+"Name": "Mack Group",
+"Website": "mack.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Contract & Outsourced Manufacturing",
+"AnnualRevenue": 500000000,
+"Revenue_Data_Source__c": "Estimate"
+}
+],
+[
+"madison industries",
+{
+"Name": "Madison Industries",
+"Website": "madisonindustries.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+}
+],
+[
+"massy",
+{
+"Name": "Massy Group",
+"Website": "massygroup.com",
+"BillingCountry": "Trinidad and Tobago",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail",
+"AnnualRevenue": 2336000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"mavis tire express services",
+{
+"Name": "Mavis Tire Express Services",
+"Website": "mavis.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement"
+}
+],
+[
+"mbda",
+{
+"Name": "MBDA",
+"Website": "mbda-systems.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Aerospace & Defense",
+"AnnualRevenue": 6539000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"mbe worldwide",
+{
+"Name": "Fortidia (MBE Worldwide)",
+"Website": "mbeglobal.com",
+"BillingCountry": "Italy",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Parcel & Post",
+"AnnualRevenue": 1650000000,
+"Revenue_Data_Source__c": "Estimate"
+}
+],
+[
+"mean well enterprises",
+{
+"Name": "Mean Well Enterprises",
+"Website": "meanwell.com",
+"BillingCountry": "Taiwan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 1186000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"meiko maschinenbau kg",
+{
+"Name": "MEIKO Group",
+"Website": "meiko.com",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+}
+],
+[
+"menarini",
+{
+"Name": "Menarini Group",
+"Website": "menarini.com",
+"BillingCountry": "Italy",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Pharmaceutical & Biotech",
+"AnnualRevenue": 5502000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"merz pharma",
+{
+"Name": "Merz Group",
+"Website": "merz.com",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Pharmaceutical & Biotech"
+}
+],
+[
+"novamex",
+{
+"Name": "Novamex",
+"Website": "novamex.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+}
+],
+[
+"obb",
+{
+"Name": "\u00d6BB-Holding AG",
+"Website": "oebb.at",
+"BillingCountry": "Austria",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers",
+"AnnualRevenue": 6940000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"penske mitsui joint venture",
+{
+"Name": "Penske Corporation",
+"Website": "penske.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+}
+],
+[
+"petroineos",
+{
+"Name": "Petroineos",
+"Website": "petroineos.com",
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas"
+}
+],
+[
+"plansee",
+{
+"Name": "Plansee Group",
+"Website": "plansee-group.com",
+"BillingCountry": "Austria",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining",
+"AnnualRevenue": 2706000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"pon",
+{
+"Name": "Pon Holdings",
+"Website": "pon.com",
+"BillingCountry": "Netherlands",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"AnnualRevenue": 10713000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"psa international",
+{
+"Name": "PSA International",
+"Website": "globalpsa.com",
+"BillingCountry": "Singapore",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL",
+"AnnualRevenue": 6322000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"quorum software",
+{
+"Name": "Quorum Software",
+"Website": "quorumsoftware.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Technology & IT"
+}
+],
+[
+"recaro",
+{
+"Name": "RECARO Group",
+"Website": "recaro.com",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Aerospace & Defense",
+"AnnualRevenue": 815000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"resonac",
+{
+"Name": "Resonac Holdings",
+"Website": "resonac.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials",
+"AnnualRevenue": 9000000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"retail ecommerce ventures",
+{
+"Name": "Omni Retail Enterprises",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "E-commerce & Marketplace"
+}
+],
+[
+"revvity",
+{
+"Name": "Revvity",
+"Website": "revvity.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Medical Devices & Supply",
+"AnnualRevenue": 2900000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"ricoh europe",
+{
+"Name": "Ricoh",
+"Website": "ricoh.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 17304000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"rr global",
+{
+"Name": "RR Global",
+"Website": "rrglobal.com",
+"BillingCountry": "India",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 1600000000,
+"Revenue_Data_Source__c": "Estimate"
+}
+],
+[
+"rxo",
+{
+"Name": "RXO",
+"Website": "rxo.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL",
+"AnnualRevenue": 5742000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"safran",
+{
+"Name": "Safran",
+"Website": "safran-group.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Aerospace & Defense",
+"AnnualRevenue": 35310000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sakata inx",
+{
+"Name": "Sakata INX Corporation",
+"Website": "inx.co.jp",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials",
+"AnnualRevenue": 1721000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"saks global",
+{
+"Name": "Exemplar Luxury Group (Saks Global)",
+"Website": "exemplarluxurygroup.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear"
+}
+],
+[
+"samvardhana motherson international",
+{
+"Name": "Samvardhana Motherson International",
+"Website": "motherson.com",
+"BillingCountry": "India",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"AnnualRevenue": 14268000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"san miguel",
+{
+"Name": "San Miguel Corporation",
+"Website": "sanmiguel.com.ph",
+"BillingCountry": "Philippines",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas",
+"AnnualRevenue": 26082000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sany",
+{
+"Name": "Sany Heavy Industry",
+"Website": "sanyglobal.com",
+"BillingCountry": "China",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 12479000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"savencia",
+{
+"Name": "Savencia Fromage & Dairy",
+"Website": "savencia.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"AnnualRevenue": 8681000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sea",
+{
+"Name": "Sea Limited",
+"Website": "sea.com",
+"BillingCountry": "Singapore",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "E-commerce & Marketplace",
+"AnnualRevenue": 22900000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"seaboard transportation",
+{
+"Name": "Seaboard Transport Group",
+"Website": "seaboardtransportgroup.com",
+"BillingCountry": "Canada",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+}
+],
+[
+"seaspan marine washington companies",
+{
+"Name": "The Washington Companies",
+"Website": "washingtoncompanies.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+}
+],
+[
+"serco",
+{
+"Name": "Serco Group plc",
+"Website": "serco.com",
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"AnnualRevenue": 6423000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"shein",
+{
+"Name": "SHEIN",
+"Website": "sheingroup.com",
+"BillingCountry": "Singapore",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear",
+"AnnualRevenue": 38000000000,
+"Revenue_Data_Source__c": "Estimate"
+}
+],
+[
+"shv",
+{
+"Name": "SHV Holdings",
+"Website": "shv.nl",
+"BillingCountry": "Netherlands",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas",
+"AnnualRevenue": 20519000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sigdo koppers",
+{
+"Name": "Sigdo Koppers",
+"Website": "sigdokoppers.cl",
+"BillingCountry": "Chile",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials",
+"AnnualRevenue": 4119000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"simpson manufacturing",
+{
+"Name": "Simpson Manufacturing",
+"Website": "simpsonmfg.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"AnnualRevenue": 2330000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sk",
+{
+"Name": "SK Inc.",
+"Website": "sk-inc.com",
+"BillingCountry": "South Korea",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas",
+"AnnualRevenue": 86303000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sk hynix",
+{
+"Name": "SK hynix",
+"Website": "skhynix.com",
+"BillingCountry": "South Korea",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Semiconductors",
+"AnnualRevenue": 68332000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sk on",
+{
+"Name": "SK Innovation",
+"Website": "skinnovation.com",
+"BillingCountry": "South Korea",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas",
+"AnnualRevenue": 56478000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sncf",
+{
+"Name": "SNCF Group",
+"Website": "groupe-sncf.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers",
+"AnnualRevenue": 48478000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"solar a s",
+{
+"Name": "Solar A/S",
+"BillingCountry": "Denmark",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"AnnualRevenue": 1773000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sonepar",
+{
+"Name": "Sonepar",
+"Website": "sonepar.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"AnnualRevenue": 37880000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"soprema",
+{
+"Name": "SOPREMA Group",
+"Website": "soprema.fr",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"AnnualRevenue": 5868000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"spie",
+{
+"Name": "SPIE SA",
+"Website": "spie.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"AnnualRevenue": 11702000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"srm concrete",
+{
+"Name": "SRM Concrete",
+"Website": "smyrnareadymix.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+}
+],
+[
+"sumitomo rubber industries",
+{
+"Name": "Sumitomo Rubber Industries",
+"Website": "srigroup.co.jp",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"AnnualRevenue": 8064000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"sun pharmaceutical industries",
+{
+"Name": "Sun Pharmaceutical Industries Ltd",
+"Website": "sunpharma.com",
+"BillingCountry": "India",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Pharmaceutical & Biotech",
+"AnnualRevenue": 6614000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"taiwan cement",
+{
+"Name": "TCC Group (Taiwan Cement)",
+"Website": "taiwancement.com",
+"BillingCountry": "Taiwan",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"AnnualRevenue": 4815000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"tata steel",
+{
+"Name": "Tata Steel Limited",
+"Website": "tatasteel.com",
+"BillingCountry": "India",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining",
+"AnnualRevenue": 26265000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"techtronic industries",
+{
+"Name": "Techtronic Industries",
+"Website": "ttigroup.com",
+"BillingCountry": "Hong Kong",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Professional & Industrial Tools",
+"AnnualRevenue": 15300000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"tecnoglass",
+{
+"Name": "Tecnoglass",
+"Website": "tecnoglass.com",
+"BillingCountry": "Colombia",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"AnnualRevenue": 983600000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"telefonica",
+{
+"Name": "Telef\u00f3nica S.A.",
+"Website": "telefonica.com",
+"BillingCountry": "Spain",
+"Lyric_Industry__c": "Telecommunications",
+"Lyric_Sub_Industry__c": "Wireless/Mobile Network",
+"AnnualRevenue": 39594000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"telephone and data systems",
+{
+"Name": "Telephone and Data Systems (TDS)",
+"Website": "tdsinc.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Telecommunications",
+"Lyric_Sub_Industry__c": "Wireline/Cable & Broadband",
+"AnnualRevenue": 1228200000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"tenaris",
+{
+"Name": "Tenaris",
+"Website": "tenaris.com",
+"BillingCountry": "Luxembourg",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Metals & Mining",
+"AnnualRevenue": 11981000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"terumo",
+{
+"Name": "Terumo Corporation",
+"Website": "terumo.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Medical Devices & Supply",
+"AnnualRevenue": 6797000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"tokyo electron",
+{
+"Name": "Tokyo Electron Limited",
+"Website": "tel.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Semiconductors",
+"AnnualRevenue": 16211000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"toyota tsusho",
+{
+"Name": "Toyota Tsusho Corporation",
+"Website": "toyota-tsusho.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"AnnualRevenue": 76703000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"transat at",
+{
+"Name": "Transat A.T. Inc.",
+"Website": "transat.com",
+"BillingCountry": "Canada",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers",
+"AnnualRevenue": 2430000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"transgourmet",
+{
+"Name": "Transgourmet",
+"Website": "transgourmet.com",
+"BillingCountry": "Switzerland",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution",
+"AnnualRevenue": 14315000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"transport uk",
+{
+"Name": "Transport UK Group",
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+}
+],
+[
+"ultrapar participacoes",
+{
+"Name": "Ultrapar Participa\u00e7\u00f5es",
+"Website": "ultra.com.br",
+"BillingCountry": "Brazil",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas",
+"AnnualRevenue": 25460000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"unitedhealth",
+{
+"Name": "UnitedHealth Group",
+"Website": "unitedhealthgroup.com",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"AnnualRevenue": 447600000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"university of tennessee system",
+{
+"Name": "University of Tennessee System",
+"Website": "tennessee.edu",
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"AnnualRevenue": 3382800000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"vinci",
+{
+"Name": "VINCI",
+"Website": "vinci.com",
+"BillingCountry": "France",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP",
+"AnnualRevenue": 84103000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"vodafoneziggo",
+{
+"Name": "Ziggo Group (VodafoneZiggo)",
+"Website": "vodafoneziggo.nl",
+"BillingCountry": "Netherlands",
+"Lyric_Industry__c": "Telecommunications",
+"Lyric_Sub_Industry__c": "Wireline/Cable & Broadband",
+"AnnualRevenue": 4437000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"wesfarmers",
+{
+"Name": "Wesfarmers",
+"Website": "wesfarmers.com.au",
+"BillingCountry": "Australia",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement",
+"AnnualRevenue": 32022000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"wt microelectronics",
+{
+"Name": "WT Microelectronics",
+"Website": "wtmec.com",
+"BillingCountry": "Taiwan",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors",
+"AnnualRevenue": 37796000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"yageo",
+{
+"Name": "Yageo Corporation",
+"Website": "yageogroup.com",
+"BillingCountry": "Taiwan",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing",
+"AnnualRevenue": 4265000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"yamaha motor",
+{
+"Name": "Yamaha Motor",
+"Website": "global.yamaha-motor.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers",
+"AnnualRevenue": 16930000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"yanmar",
+{
+"Name": "Yanmar Holdings",
+"Website": "yanmar.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment",
+"AnnualRevenue": 8107000000,
+"Revenue_Data_Source__c": "Reported"
+}
+],
+[
+"yazaki",
+{
+"Name": "Yazaki Corporation",
+"Website": "yazaki-group.com",
+"BillingCountry": "Japan",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers"
+}
+],
+[
+"zeiss",
+{
+"Name": "ZEISS Group",
+"Website": "zeiss.com",
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Semiconductors",
+"AnnualRevenue": 13130000000,
+"Revenue_Data_Source__c": "Reported"
+}
+]
+],
+"links": [
+[
+"001bV000018yIXpQAM",
+[
+"new",
+"ad ports"
+]
+],
+[
+"001bV000015a1hUQAQ",
+[
+"new",
+"ad ports"
+]
+],
+[
+"001bV000017Gd7MQAS",
+[
+"new",
+"agc"
+]
+],
+[
+"001bV000015aRC4QAM",
+[
+"new",
+"agrolimen"
+]
+],
+[
+"001bV000018y7NcQAI",
+[
+"new",
+"air france klm"
+]
+],
+[
+"001bV000018y7NkQAI",
+[
+"new",
+"air france klm"
+]
+],
+[
+"001bV000018yIgIQAU",
+[
+"new",
+"albert handtmann kg"
+]
+],
+[
+"001bV000015aKBjQAM",
+[
+"id",
+"001bV000015aBgBQAU"
+]
+],
+[
+"001bV000017G5rbQAC",
+[
+"new",
+"alps alpine"
+]
+],
+[
+"001bV000018xo24QAA",
+[
+"new",
+"america movil"
+]
+],
+[
+"001bV000018yHmZQAU",
+[
+"new",
+"andritz"
+]
+],
+[
+"001bV000018yIyXQAU",
+[
+"new",
+"asahi"
+]
+],
+[
+"001bV000018yIk8QAE",
+[
+"new",
+"as watson"
+]
+],
+[
+"001bV000018xo0vQAA",
+[
+"new",
+"auchan"
+]
+],
+[
+"001bV000018yJ5jQAE",
+[
+"new",
+"auchan"
+]
+],
+[
+"001bV000015aNzJQAU",
+[
+"new",
+"apa"
+]
+],
+[
+"001bV000018yIAuQAM",
+[
+"id",
+"001bV000015YHvLQAW"
+]
+],
+[
+"001bV000015aO1FQAU",
+[
+"new",
+"bending spoons"
+]
+],
+[
+"001bV000018yJ7zQAE",
+[
+"new",
+"booking"
+]
+],
+[
+"001bV000017Gd8rQAC",
+[
+"new",
+"caci international"
+]
+],
+[
+"001bV000018xv9mQAA",
+[
+"new",
+"canon"
+]
+],
+[
+"001bV000015aRCOQA2",
+[
+"new",
+"beast industries"
+]
+],
+[
+"001bV000017FyIsQAK",
+[
+"new",
+"geopost"
+]
+],
+[
+"001bV000018xWhdQAE",
+[
+"new",
+"getlink"
+]
+],
+[
+"001bV000017Gd7lQAC",
+[
+"new",
+"colruyt"
+]
+],
+[
+"001bV000018y8zSQAQ",
+[
+"new",
+"decathlon"
+]
+],
+[
+"001bV000017G5rAQAS",
+[
+"new",
+"edf"
+]
+],
+[
+"001bV000015aFnEQAU",
+[
+"new",
+"edf"
+]
+],
+[
+"001bV000018yJ7jQAE",
+[
+"new",
+"edf"
+]
+],
+[
+"001bV000018yIfLQAU",
+[
+"new",
+"esb"
+]
+],
+[
+"001bV000018yHyTQAU",
+[
+"new",
+"delta electronics"
+]
+],
+[
+"001bV000018yIM9QAM",
+[
+"new",
+"austal"
+]
+],
+[
+"001bV000018yIAfQAM",
+[
+"new",
+"chesapeake utilities"
+]
+],
+[
+"001bV000017GdgmQAC",
+[
+"new",
+"fortive"
+]
+],
+[
+"001bV000018y8uBQAQ",
+[
+"new",
+"fortive"
+]
+],
+[
+"001bV000018xi4wQAA",
+[
+"id",
+"001bV00001AQAIPQA5"
+]
+],
+[
+"001bV000018y8zXQAQ",
+[
+"id",
+"001bV000018y8zZQAQ"
+]
+],
+[
+"001bV000018yIu3QAE",
+[
+"id",
+"001bV000015a9YvQAI"
+]
+],
+[
+"001bV000018yIfJQAU",
+[
+"id",
+"001bV000015aBwwQAE"
+]
+],
+[
+"001bV000017FisOQAS",
+[
+"id",
+"001bV000015YHvfQAG"
+]
+],
+[
+"001bV000015aNveQAE",
+[
+"id",
+"001bV000015aNvKQAU"
+]
+],
+[
+"001bV000018xo1DQAQ",
+[
+"id",
+"001bV000018yJ7dQAE"
+]
+],
+[
+"001bV000018yHsDQAU",
+[
+"id",
+"001bV000015aKCfQAM"
+]
+],
+[
+"001bV000018yJ8iQAE",
+[
+"id",
+"001bV000015YHvuQAG"
+]
+],
+[
+"001bV000018xv8dQAA",
+[
+"id",
+"001bV000018y8zzQAA"
+]
+],
+[
+"001bV000018yJ47QAE",
+[
+"id",
+"001bV000015aFnAQAU"
+]
+],
+[
+"001bV000018yIh4QAE",
+[
+"id",
+"001bV000015aFnAQAU"
+]
+],
+[
+"001bV000017G5qbQAC",
+[
+"id",
+"001bV000015aNuRQAU"
+]
+],
+[
+"001bV000018xo0tQAA",
+[
+"id",
+"001bV000018xv8TQAQ"
+]
+],
+[
+"001bV000017GdCGQA0",
+[
+"id",
+"001bV000017FisZQAS"
+]
+],
+[
+"001bV000017GdCJQA0",
+[
+"id",
+"001bV000017Gd7UQAS"
+]
+],
+[
+"001bV000018y8ysQAA",
+[
+"id",
+"001bV000015aBhOQAU"
+]
+],
+[
+"001bV000018yJ3aQAE",
+[
+"id",
+"001bV000015aBhOQAU"
+]
+],
+[
+"001bV000018yGyqQAE",
+[
+"id",
+"001bV000015aBhOQAU"
+]
+],
+[
+"001bV000018yItWQAU",
+[
+"id",
+"001bV000015aBhOQAU"
+]
+],
+[
+"001bV000018yINTQA2",
+[
+"id",
+"001bV000015aBhOQAU"
+]
+],
+[
+"001bV000017Gd8uQAC",
+[
+"id",
+"001bV000018yGzEQAU"
+]
+],
+[
+"001bV000017GdacQAC",
+[
+"id",
+"001bV000015aKCbQAM"
+]
+],
+[
+"001bV000015aO6fQAE",
+[
+"id",
+"001bV000018xo1YQAQ"
+]
+],
+[
+"001bV000018xVpDQAU",
+[
+"id",
+"001bV000017GdWAQA0"
+]
+],
+[
+"001bV000018yITaQAM",
+[
+"id",
+"001bV000018xv99QAA"
+]
+],
+[
+"001bV000018yIMOQA2",
+[
+"new",
+"beijer alma ab"
+]
+],
+[
+"001bV000015aBhJQAU",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000018yJ8aQAE",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000017FistQAC",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000015aBgyQAE",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000017G5rkQAC",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000015aBhSQAU",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000017Gd89QAC",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000017Gd7hQAC",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000017Gd7oQAC",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000015aBgmQAE",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000017G5rxQAC",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000015aFo4QAE",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000015aO92QAE",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000017FyIwQAK",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000015aKBNQA2",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000018xZaCQAU",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000017GLW2QAO",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000018yExbQAE",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000015aOBhQAM",
+[
+"new",
+"berkshire hathaway"
+]
+],
+[
+"001bV000018yJ2kQAE",
+[
+"new",
+"bertelsmann"
+]
+],
+[
+"001bV000018yITUQA2",
+[
+"new",
+"bluescope"
+]
+],
+[
+"001bV000017Gd87QAC",
+[
+"new",
+"bluescope"
+]
+],
+[
+"001bV000018xv9hQAA",
+[
+"new",
+"bouygues"
+]
+],
+[
+"001bV000018xv9qQAA",
+[
+"new",
+"cheng shin rubber ind"
+]
+],
+[
+"001bV000015ZxAgQAK",
+[
+"new",
+"cj cheiljedang"
+]
+],
+[
+"001bV000017FitFQAS",
+[
+"new",
+"cognizant technology solutions"
+]
+],
+[
+"001bV000017Gd8XQAS",
+[
+"new",
+"daiichi sankyo"
+]
+],
+[
+"001bV000017GdDDQA0",
+[
+"new",
+"daikin industries"
+]
+],
+[
+"001bV000018yJ4cQAE",
+[
+"new",
+"daikin industries"
+]
+],
+[
+"001bV000017G5rHQAS",
+[
+"new",
+"drax"
+]
+],
+[
+"001bV000017Gd7zQAC",
+[
+"new",
+"eni"
+]
+],
+[
+"001bV000018y8zsQAA",
+[
+"new",
+"femsa"
+]
+],
+[
+"001bV000018y7NhQAI",
+[
+"new",
+"flix"
+]
+],
+[
+"001bV000015aNysQAE",
+[
+"new",
+"gea"
+]
+],
+[
+"001bV000015aO71QAE",
+[
+"new",
+"alkhorayef"
+]
+],
+[
+"001bV000018yHy2QAE",
+[
+"new",
+"artera"
+]
+],
+[
+"001bV000015aO8wQAE",
+[
+"new",
+"authentic brands"
+]
+],
+[
+"001bV000017Fw5nQAC",
+[
+"new",
+"brock"
+]
+],
+[
+"001bV000017Gd8MQAS",
+[
+"new",
+"cfao"
+]
+],
+[
+"001bV000018yI0nQAE",
+[
+"new",
+"christof"
+]
+],
+[
+"001bV000018y8ulQAA",
+[
+"new",
+"ck birla"
+]
+],
+[
+"001bV000017Gd7tQAC",
+[
+"new",
+"cofco"
+]
+],
+[
+"001bV000017G5raQAC",
+[
+"new",
+"fayat"
+]
+],
+[
+"001bV000018yHyLQAU",
+[
+"new",
+"fontana gruppo"
+]
+],
+[
+"001bV000017G5s0QAC",
+[
+"new",
+"greenyard"
+]
+],
+[
+"001bV000018y8zxQAA",
+[
+"id",
+"001bV000018yJ8WQAU"
+]
+],
+[
+"001bV000018yEyIQAU",
+[
+"id",
+"001bV000017GUArQAO"
+]
+],
+[
+"001bV000018yIb9QAE",
+[
+"id",
+"001bV000018yIbIQAU"
+]
+],
+[
+"001bV000017GdbXQAS",
+[
+"id",
+"001bV000017FuelQAC"
+]
+],
+[
+"001bV000018yITdQAM",
+[
+"id",
+"001bV000017FuelQAC"
+]
+],
+[
+"001bV000018yIsKQAU",
+[
+"id",
+"001bV000015aBwrQAE"
+]
+],
+[
+"001bV000015aO0rQAE",
+[
+"id",
+"001bV000015YHwWQAW"
+]
+],
+[
+"001bV000015aFoHQAU",
+[
+"id",
+"001bV000015YHwWQAW"
+]
+],
+[
+"001bV000015aOATQA2",
+[
+"id",
+"001bV000015YHwWQAW"
+]
+],
+[
+"001bV000018xiR2QAI",
+[
+"id",
+"001bV000018yIvpQAE"
+]
+],
+[
+"001bV000018xv9AQAQ",
+[
+"id",
+"001bV000018yJ80QAE"
+]
+],
+[
+"001bV000015aKBvQAM",
+[
+"id",
+"001bV000015YHvDQAW"
+]
+],
+[
+"001bV000018xlh5QAA",
+[
+"id",
+"001bV000015YHvDQAW"
+]
+],
+[
+"001bV000017G5rQQAS",
+[
+"id",
+"001bV000018yOwTQAU"
+]
+],
+[
+"001bV000018xc1rQAA",
+[
+"id",
+"001bV000018yJ3HQAU"
+]
+],
+[
+"001bV000018xV87QAE",
+[
+"id",
+"001bV000018y8zGQAQ"
+]
+],
+[
+"001bV000015ZwFBQA0",
+[
+"id",
+"001bV000017Gd7UQAS"
+]
+],
+[
+"001bV000018yIAdQAM",
+[
+"id",
+"001bV000017FisnQAC"
+]
+],
+[
+"001bV000015aNyZQAU",
+[
+"id",
+"001bV000018y8yjQAA"
+]
+],
+[
+"001bV000017Gd7iQAC",
+[
+"id",
+"001bV00001HJVfPQAX"
+]
+],
+[
+"001bV000018yJ4oQAE",
+[
+"new",
+"mavis tire express services"
+]
+],
+[
+"001bV000017G5rUQAS",
+[
+"new",
+"gruma sab de cv"
+]
+],
+[
+"001bV000018yOwvQAE",
+[
+"new",
+"haier smart home"
+]
+],
+[
+"001bV000015aRBDQA2",
+[
+"new",
+"haier smart home"
+]
+],
+[
+"001bV000017FueGQAS",
+[
+"new",
+"haier smart home"
+]
+],
+[
+"001bV000017GdCTQA0",
+[
+"new",
+"hilton food"
+]
+],
+[
+"001bV000017Gd8fQAC",
+[
+"new",
+"hitachi construction machinery"
+]
+],
+[
+"001bV000017FisTQAS",
+[
+"new",
+"iberdrola"
+]
+],
+[
+"001bV000018yJ4JQAU",
+[
+"new",
+"iberdrola"
+]
+],
+[
+"001bV000017Gd8wQAC",
+[
+"new",
+"iberdrola"
+]
+],
+[
+"001bV000018yGyYQAU",
+[
+"new",
+"iberdrola"
+]
+],
+[
+"001bV000018yIRrQAM",
+[
+"new",
+"iberdrola"
+]
+],
+[
+"001bV000018yJ8hQAE",
+[
+"new",
+"ibm"
+]
+],
+[
+"001bV000018xZZVQA2",
+[
+"new",
+"imi"
+]
+],
+[
+"001bV000017Fit1QAC",
+[
+"new",
+"jbs"
+]
+],
+[
+"001bV000018xv9HQAQ",
+[
+"new",
+"lagardere"
+]
+],
+[
+"001bV000017FuehQAC",
+[
+"new",
+"lci industries"
+]
+],
+[
+"001bV000015aG0TQAU",
+[
+"new",
+"lci industries"
+]
+],
+[
+"001bV000018yINyQAM",
+[
+"new",
+"liberty latin america"
+]
+],
+[
+"001bV000017G5r3QAC",
+[
+"new",
+"linamar"
+]
+],
+[
+"001bV000015YHwCQAW",
+[
+"new",
+"lyondellbasell industries"
+]
+],
+[
+"001bV000018xVqIQAU",
+[
+"new",
+"mitac international"
+]
+],
+[
+"001bV000017Gd7xQAC",
+[
+"new",
+"murata manufacturing"
+]
+],
+[
+"001bV000018y8umQAA",
+[
+"new",
+"nichiha"
+]
+],
+[
+"001bV000017FitYQAS",
+[
+"new",
+"nidec"
+]
+],
+[
+"001bV000015aOAhQAM",
+[
+"new",
+"nikon"
+]
+],
+[
+"001bV000017GdClQAK",
+[
+"new",
+"ningbo joyson electronic"
+]
+],
+[
+"001bV000015aNwIQAU",
+[
+"new",
+"nintendo"
+]
+],
+[
+"001bV000017G5qeQAC",
+[
+"new",
+"nippon paper industries"
+]
+],
+[
+"001bV000018xv9RQAQ",
+[
+"new",
+"nippon sanso"
+]
+],
+[
+"001bV000015aNv8QAE",
+[
+"new",
+"nippon steel"
+]
+],
+[
+"001bV000017G5rXQAS",
+[
+"new",
+"nitto denko"
+]
+],
+[
+"001bV000018yIraQAE",
+[
+"new",
+"noritz"
+]
+],
+[
+"001bV000018yJ53QAE",
+[
+"new",
+"ntt"
+]
+],
+[
+"001bV000018yHtZQAU",
+[
+"new",
+"orient overseas"
+]
+],
+[
+"001bV000017GdVFQA0",
+[
+"new",
+"orbia"
+]
+],
+[
+"001bV000018yOwsQAE",
+[
+"new",
+"groupe castel"
+]
+],
+[
+"001bV000018xo1TQAQ",
+[
+"new",
+"grupo kaltex"
+]
+],
+[
+"001bV000015a1hjQAA",
+[
+"new",
+"harbor foods"
+]
+],
+[
+"001bV000017GLWmQAO",
+[
+"new",
+"hendrix genetics"
+]
+],
+[
+"001bV000018y6ocQAA",
+[
+"new",
+"holt"
+]
+],
+[
+"001bV000015ZxBMQA0",
+[
+"new",
+"hunter douglas"
+]
+],
+[
+"001bV000018yIH0QAM",
+[
+"new",
+"hutchison ports"
+]
+],
+[
+"001bV000018yIGKQA2",
+[
+"new",
+"ibg industrie beteiligungs gruppe"
+]
+],
+[
+"001bV000018xV8iQAE",
+[
+"new",
+"industrias bachoco sab de cv"
+]
+],
+[
+"001bV000018yJ94QAE",
+[
+"new",
+"ineos"
+]
+],
+[
+"001bV000017FisRQAS",
+[
+"new",
+"ineos"
+]
+],
+[
+"001bV000018xiR0QAI",
+[
+"new",
+"ingram industries"
+]
+],
+[
+"001bV000017G5qxQAC",
+[
+"new",
+"j c bamford excavators"
+]
+],
+[
+"001bV000018yIfuQAE",
+[
+"new",
+"jera"
+]
+],
+[
+"001bV000015aNxMQAU",
+[
+"new",
+"john lewis partnership"
+]
+],
+[
+"001bV000017Gd7sQAC",
+[
+"new",
+"jumbo groep"
+]
+],
+[
+"001bV000017FiteQAC",
+[
+"new",
+"liebherr"
+]
+],
+[
+"001bV000015aG04QAE",
+[
+"new",
+"loews"
+]
+],
+[
+"001bV000017GdUoQAK",
+[
+"new",
+"ls cable system"
+]
+],
+[
+"001bV000018y8uSQAQ",
+[
+"new",
+"mack"
+]
+],
+[
+"001bV000018yIXGQA2",
+[
+"new",
+"madison industries"
+]
+],
+[
+"001bV000018yHt9QAE",
+[
+"new",
+"massy"
+]
+],
+[
+"001bV000017Fw6cQAC",
+[
+"new",
+"mavis tire express services"
+]
+],
+[
+"001bV000015aFniQAE",
+[
+"new",
+"mbda"
+]
+],
+[
+"001bV000015aBgjQAE",
+[
+"new",
+"mbe worldwide"
+]
+],
+[
+"001bV000018xVpIQAU",
+[
+"new",
+"mean well enterprises"
+]
+],
+[
+"001bV000018xVpFQAU",
+[
+"new",
+"meiko maschinenbau kg"
+]
+],
+[
+"001bV000018yIkPQAU",
+[
+"new",
+"menarini"
+]
+],
+[
+"001bV000015aOAPQA2",
+[
+"new",
+"merz pharma"
+]
+],
+[
+"001bV000018yHt8QAE",
+[
+"new",
+"agrolimen"
+]
+],
+[
+"001bV00001EnBN4QAN",
+[
+"new",
+"novamex"
+]
+],
+[
+"001bV000017Gd8IQAS",
+[
+"new",
+"obb"
+]
+],
+[
+"001bV000018y8yjQAA",
+[
+"new",
+"penske mitsui joint venture"
+]
+],
+[
+"001bV000017FisoQAC",
+[
+"new",
+"petroineos"
+]
+],
+[
+"001bV000018yIu1QAE",
+[
+"new",
+"plansee"
+]
+],
+[
+"001bV000018y8z2QAA",
+[
+"id",
+"001bV000015aKCOQA2"
+]
+],
+[
+"001bV000017G9poQAC",
+[
+"id",
+"001bV000017GdWVQA0"
+]
+],
+[
+"001bV000017Gd8HQAS",
+[
+"id",
+"001bV000015aNxCQAU"
+]
+],
+[
+"001bV000018yHvWQAU",
+[
+"id",
+"001bV000015aNvcQAE"
+]
+],
+[
+"001bV000018xv8cQAA",
+[
+"id",
+"001bV00001601ZdQAI"
+]
+],
+[
+"001bV000015aO7IQAU",
+[
+"id",
+"001bV000018y5r3QAA"
+]
+],
+[
+"001bV000015aRBBQA2",
+[
+"id",
+"001bV000015aKBfQAM"
+]
+],
+[
+"001bV000017GdUjQAK",
+[
+"id",
+"001bV000017Gd8oQAC"
+]
+],
+[
+"001bV000017G0cCQAS",
+[
+"id",
+"001bV000018xv8xQAA"
+]
+],
+[
+"001bV000015aO8FQAU",
+[
+"id",
+"001bV000017FitXQAS"
+]
+],
+[
+"001bV000017Gdt6QAC",
+[
+"id",
+"001bV000015aBwWQAU"
+]
+],
+[
+"001bV000018yJ8HQAU",
+[
+"id",
+"001bV000018yGyUQAU"
+]
+],
+[
+"001bV000015aNvHQAU",
+[
+"id",
+"001bV000015aBwdQAE"
+]
+],
+[
+"001bV000015aOEcQAM",
+[
+"id",
+"001bV000015YHvwQAG"
+]
+],
+[
+"001bV000018y6pwQAA",
+[
+"id",
+"001bV000015aKBbQAM"
+]
+],
+[
+"001bV000018yITzQAM",
+[
+"id",
+"001bV000015aNzUQAU"
+]
+],
+[
+"001bV000015ZwFNQA0",
+[
+"id",
+"001bV000018xiPmQAI"
+]
+],
+[
+"001bV000018y7NiQAI",
+[
+"id",
+"001bV000017GdIWQA0"
+]
+],
+[
+"001bV000017G5qUQAS",
+[
+"id",
+"001bV000018yJ7sQAE"
+]
+],
+[
+"001bV000017Gd7uQAC",
+[
+"id",
+"001bV000018yJ7sQAE"
+]
+],
+[
+"001bV000015ZxAUQA0",
+[
+"id",
+"001bV000015aOE2QAM"
+]
+],
+[
+"001bV000018yOx0QAE",
+[
+"id",
+"001bV000015YHviQAG"
+]
+],
+[
+"001bV000017G5rJQAS",
+[
+"new",
+"tata steel"
+]
+],
+[
+"001bV000015aNwHQAU",
+[
+"new",
+"yazaki"
+]
+],
+[
+"001bV000017Gd84QAC",
+[
+"new",
+"pon"
+]
+],
+[
+"001bV000018y7NmQAI",
+[
+"new",
+"psa international"
+]
+],
+[
+"001bV000017GdsbQAC",
+[
+"new",
+"quorum software"
+]
+],
+[
+"001bV000018yCyyQAE",
+[
+"new",
+"recaro"
+]
+],
+[
+"001bV000017Gd8cQAC",
+[
+"new",
+"resonac"
+]
+],
+[
+"001bV000018yIPSQA2",
+[
+"new",
+"retail ecommerce ventures"
+]
+],
+[
+"001bV000018yIvqQAE",
+[
+"new",
+"revvity"
+]
+],
+[
+"001bV000018yIb7QAE",
+[
+"new",
+"revvity"
+]
+],
+[
+"001bV000015aRBFQA2",
+[
+"new",
+"ricoh europe"
+]
+],
+[
+"001bV000018yIfjQAE",
+[
+"new",
+"rr global"
+]
+],
+[
+"001bV000015aNzDQAU",
+[
+"new",
+"rxo"
+]
+],
+[
+"001bV000018yJ2iQAE",
+[
+"new",
+"safran"
+]
+],
+[
+"001bV000017FisfQAC",
+[
+"new",
+"safran"
+]
+],
+[
+"001bV000018yIhXQAU",
+[
+"new",
+"safran"
+]
+],
+[
+"001bV000015ZwEdQAK",
+[
+"new",
+"saks global"
+]
+],
+[
+"001bV000018yIb4QAE",
+[
+"new",
+"samvardhana motherson international"
+]
+],
+[
+"001bV000018yItOQAU",
+[
+"new",
+"san miguel"
+]
+],
+[
+"001bV000018yITiQAM",
+[
+"new",
+"sany"
+]
+],
+[
+"001bV000018xv8VQAQ",
+[
+"new",
+"savencia"
+]
+],
+[
+"001bV000015aRBIQA2",
+[
+"new",
+"sea"
+]
+],
+[
+"001bV000018yIGqQAM",
+[
+"new",
+"seaboard transportation"
+]
+],
+[
+"001bV000018xc1zQAA",
+[
+"new",
+"seaspan marine washington companies"
+]
+],
+[
+"001bV000017G5riQAC",
+[
+"new",
+"serco"
+]
+],
+[
+"001bV000017Fit5QAC",
+[
+"new",
+"shein"
+]
+],
+[
+"001bV000015ZwEsQAK",
+[
+"new",
+"shv"
+]
+],
+[
+"001bV000018y8tvQAA",
+[
+"new",
+"sigdo koppers"
+]
+],
+[
+"001bV000015aO95QAE",
+[
+"new",
+"simpson manufacturing"
+]
+],
+[
+"001bV000015a1h9QAA",
+[
+"new",
+"sk"
+]
+],
+[
+"001bV000018yJ3wQAE",
+[
+"new",
+"sk hynix"
+]
+],
+[
+"001bV000018yIOIQA2",
+[
+"new",
+"sk on"
+]
+],
+[
+"001bV000015aNvzQAE",
+[
+"new",
+"sncf"
+]
+],
+[
+"001bV000018yOwbQAE",
+[
+"new",
+"solar a s"
+]
+],
+[
+"001bV000017Gd7SQAS",
+[
+"new",
+"sonepar"
+]
+],
+[
+"001bV000017FisgQAC",
+[
+"new",
+"sonepar"
+]
+],
+[
+"001bV000018yIw4QAE",
+[
+"new",
+"soprema"
+]
+],
+[
+"001bV000017Gd7wQAC",
+[
+"new",
+"spie"
+]
+],
+[
+"001bV000017GdpGQAS",
+[
+"new",
+"srm concrete"
+]
+],
+[
+"001bV000017G5qWQAS",
+[
+"new",
+"sumitomo rubber industries"
+]
+],
+[
+"001bV000017G5rmQAC",
+[
+"new",
+"sun pharmaceutical industries"
+]
+],
+[
+"001bV000015aO48QAE",
+[
+"new",
+"taiwan cement"
+]
+],
+[
+"001bV000018yJ4WQAU",
+[
+"new",
+"tata steel"
+]
+],
+[
+"001bV000015aNvfQAE",
+[
+"new",
+"techtronic industries"
+]
+],
+[
+"001bV000018yIbBQAU",
+[
+"new",
+"techtronic industries"
+]
+],
+[
+"001bV000018xi51QAA",
+[
+"new",
+"tecnoglass"
+]
+],
+[
+"001bV000018yJ4RQAU",
+[
+"new",
+"telefonica"
+]
+],
+[
+"001bV000015a1i2QAA",
+[
+"new",
+"telefonica"
+]
+],
+[
+"001bV000018yIgxQAE",
+[
+"new",
+"telephone and data systems"
+]
+],
+[
+"001bV000018y6pxQAA",
+[
+"new",
+"telephone and data systems"
+]
+],
+[
+"001bV000017Gd7pQAC",
+[
+"new",
+"tenaris"
+]
+],
+[
+"001bV000015aOAkQAM",
+[
+"new",
+"terumo"
+]
+],
+[
+"001bV000017FitgQAC",
+[
+"new",
+"tokyo electron"
+]
+],
+[
+"001bV000018yIubQAE",
+[
+"new",
+"toyota tsusho"
+]
+],
+[
+"001bV000018xV85QAE",
+[
+"new",
+"transat at"
+]
+],
+[
+"001bV000018xWhLQAU",
+[
+"new",
+"transgourmet"
+]
+],
+[
+"001bV000018yIUCQA2",
+[
+"new",
+"transport uk"
+]
+],
+[
+"001bV000018yJ7VQAU",
+[
+"new",
+"ultrapar participacoes"
+]
+],
+[
+"001bV000015YHupQAG",
+[
+"new",
+"unitedhealth"
+]
+],
+[
+"001bV000015aBgTQAU",
+[
+"new",
+"university of tennessee system"
+]
+],
+[
+"001bV000017G5qoQAC",
+[
+"new",
+"vinci"
+]
+],
+[
+"001bV000018yIvNQAU",
+[
+"new",
+"vodafoneziggo"
+]
+],
+[
+"001bV000015aO0JQAU",
+[
+"new",
+"wt microelectronics"
+]
+],
+[
+"001bV000018yJ3bQAE",
+[
+"new",
+"yageo"
+]
+],
+[
+"001bV000015aO1JQAU",
+[
+"new",
+"yamaha motor"
+]
+],
+[
+"001bV000017G5r6QAC",
+[
+"new",
+"yanmar"
+]
+],
+[
+"001bV000017GdCxQAK",
+[
+"new",
+"yazaki"
+]
+],
+[
+"001bV000017Gd7WQAS",
+[
+"new",
+"zeiss"
+]
+]
+],
+"skipl": [],
+"links_openopp": [
+[
+"001bV000015aBx1QAE",
+[
+"id",
+"001bV000015YHvjQAG"
+]
+],
+[
+"001bV000015ZwEHQA0",
+[
+"new",
+"japan tobacco"
+]
+],
+[
+"001bV000015aO6qQAE",
+[
+"new",
+"sakata inx"
+]
+],
+[
+"001bV000015aNyiQAE",
+[
+"new",
+"wesfarmers"
+]
+]
+]
+}
