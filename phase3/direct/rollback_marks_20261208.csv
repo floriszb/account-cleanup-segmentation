@@ -1,0 +1,7 @@
+step,object,Id,Field,Restore_value,Written_value
+marks,Account,001bV000018y5r1QAA,AnnualRevenue,203272000000,17140000000
+marks,Account,001bV000018y5r1QAA,Revenue_Data_Source__c,,Reported
+marks,Account,001bV000018yJ4dQAE,AnnualRevenue,10000000000,15300000000
+marks,Account,001bV000018yJ4dQAE,Revenue_Data_Source__c,,Reported
+marks,Account,001bV000017Gd8CQAS,AnnualRevenue,10095989808,10150000000
+marks,Account,001bV000017Gd8CQAS,Revenue_Data_Source__c,,Reported
