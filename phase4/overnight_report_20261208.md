@@ -46,3 +46,13 @@ The other step 1 revenue fixes changed the figure but kept the tier.
 - **HubSpot:** all these changes go to HubSpot through the one-way sync (D1).
 - **Exelon's account** shows Parent Tier = Plankton, so its revenue in Salesforce is probably wrong. Worth a look.
 - **Next step for D17:** 30 Clay-range proposals for units are in the sheet tab "Unit estimates (D17)", as Review rows. Some ranges look wrong, such as Resonac Graphite at 10B+.
+
+## Your 5 "Apply" marks in the sheet (not written yet)
+You marked Apply on 5 rows in "Review first". I kept them in the refreshed sheet (`phase3/direct/user_marks_20261208.json`) but did not write them: tonight's approval covered the recommended rows only. On 4 of the 5, "Apply" is ambiguous, because the recommendation is Reject with a reviewer value. Tell me which value you mean:
+| Row | Account | Field | Proposed value | Reviewer value |
+|---|---|---|---|---|
+| W1-00001 | Opel | Revenue | 17.14bn (Opel Automobile GmbH, Medium) | the review was on the old value |
+| W1-00072 | Fonterra | Revenue | 13.9bn (Wikipedia) | 15.3bn |
+| W1-00173 | Cognizant Life Sciences Mfg | Country | United States | Ireland (current value; reviewer says keep) |
+| W1-00221 | Salzgitter | Revenue | 11.32bn | 10.15bn |
+| W1-00327 | INEOS Aromatics | Revenue | 0.15bn (one Belgian legal entity) | keep current value (reviewer) |
