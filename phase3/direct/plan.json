@@ -10733,6 +10733,20 @@
 "Revenue_Data_Source__c",
 "open opp"
 ]
+],
+"parentfix": [
+[
+"001bV000018yOoSQAU",
+"The Magnum Ice Cream Company",
+"AnnualRevenue",
+"open opp"
+],
+[
+"001bV00001Dwt2TQAR",
+"Dow Chemical",
+"AnnualRevenue",
+"open opp"
+]
 ]
 },
 "sl": {
@@ -15939,6 +15953,92 @@
 "001bV000018yHsLQAU": {
 "AnnualRevenue": "34100000.0",
 "Revenue_Data_Source__c": "Estimate"
+}
+},
+"parentfix": {
+"001bV000015YHwWQAW": {
+"AnnualRevenue": "125000000000",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015aODyQAM": {
+"AnnualRevenue": "107754000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015ZwETQA0": {
+"AnnualRevenue": "8120000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015a9YsQAI": {
+"AnnualRevenue": "24258000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aNzcQAE": {
+"AnnualRevenue": "102885000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xiQMQAY": {
+"AnnualRevenue": "2398400000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001HS4pbQAD": {
+"AnnualRevenue": "12919000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xc18QAA": {
+"AnnualRevenue": "723515000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yOoiQAE": {
+"AnnualRevenue": "3442000000",
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015ZwEAQA0": {
+"AnnualRevenue": "8967000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018xlhOQAQ": {
+"AnnualRevenue": "5044000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018yIAsQAM": {
+"AnnualRevenue": "6483166000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GUBmQAO": {
+"AnnualRevenue": "2216000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GdahQAC": {
+"AnnualRevenue": "1046103000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aOE3QAM": {
+"AnnualRevenue": "10435000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015a9Z6QAI": {
+"AnnualRevenue": "16747000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000017GdsBQAS": {
+"AnnualRevenue": "963695000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015a9YgQAI": {
+"AnnualRevenue": "35708000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000018x6aaQAA": {
+"AnnualRevenue": "11281600000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001UuCuMQAV": {
+"AnnualRevenue": "182133000000",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aO76QAE": {
+"AnnualRevenue": "53200000000",
+"Revenue_Data_Source__c": "Reported"
 }
 }
 }
