@@ -16906,5 +16906,707 @@
 "001bV000017Gd7WQAS": {
 "ParentId": "001bV00001Vpxa2QAB"
 }
+},
+"unitest": {
+"001bV000015YHv4QAG": {
+"AnnualRevenue": "5050000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Lowe's 10-K FY2022: net sales outside the U.S. ~5.2% of $97.1bn = ~$5.05bn. This was essentially the Canadian retail business (232 stores plus 210 dealer stores) sold as RONA inc. to Sycamore on 3 Feb | https://www.sec.gov/Archives/edgar/data/60667/000006066723000034/low-20230203.htm"
+},
+"001bV000015aKCqQAM": {
+"AnnualRevenue": "5698000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Bridgestone FY2025 results: EMEA (Europe, Middle East and Africa) segment revenue JPY 852.9bn / 149.68 JPY per USD (2025 avg) = ~$5.70bn. Bridgestone Europe NV/SA runs the EMEA business. | https://www.bridgestone.com/ir/library/result/pdf/e_r7_4_results.pdf"
+},
+"001bV000018yJ5lQAE": {
+"AnnualRevenue": "10370000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Altice France (parent of SFR, whose business is essentially SFR) FY2025 revenue EUR 9.2bn (AFP via Boursorama) / 0.887 = ~$10.4bn. | https://www.boursorama.com/actualite-economique/actualites/altice-france-le-chiffre-d-affaires-annuel-passe-sous-la-barre-des-10-milliards-d-euros-79f3704a5edb647ce184e69b481fe82e"
+},
+"001bV000015aRBNQA2": {
+"AnnualRevenue": "5839000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Amrize 10-K FY2025: Building Materials segment $8,514m less Canada revenue $2,675m = ~$5.84bn for US cement/aggregates/RMC (legacy Holcim US/Lafarge). Amrize US revenue in total (incl. roofing/Buildin | https://www.sec.gov/Archives/edgar/data/2035989/000203598926000017/holcim-20251231.htm"
+},
+"001bV000017G5rQQAS": {
+"AnnualRevenue": "981000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount 2,621 (Migros report 2024, subsidiaries page). Migros group 2024 revenue CHF 32.529bn / 98,776 avg employees = CHF 329.3k each. 2,621 x 329.3k = CHF 863m / 0.8802 CHF per USD (2024 avg) = ~$ | https://report.migros.ch/2024/de/tochtergesellschaften ; https://report.migros.ch/2024/app/uploads/2024_in_Kuerze.pdf"
+},
+"001bV000018yJ3nQAE": {
+"AnnualRevenue": "2470000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Pacific Power = PacifiCorp's Oregon+Washington+California service areas. PacifiCorp 10-K FY2025: retail GWh share OR 25% + WA 7% + CA 1% = 33%; PacifiCorp operating revenue $7,493m x 33% = ~$2.47bn. | https://www.sec.gov/Archives/edgar/data/75594/000108131626000003/bhe-20251231.htm"
+},
+"001bV000018yOx3QAE": {
+"AnnualRevenue": "93200000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount 215 (royalcanin.jp company profile, 1 Oct 2025). Mars revenue $65bn / 150,000 associates (Wikipedia, citing Forbes 2026) = $433k each. 215 x $433k = ~$93m. | https://www.royalcanin.jp/company/profile ; https://en.wikipedia.org/wiki/Mars_Inc."
+},
+"001bV000018y5r4QAA": {
+"AnnualRevenue": "23724000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Walmart 10-K FY2026, Walmart International net sales by market: Canada $23,724m. | https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"
+},
+"001bV000018yJ94QAE": {
+"AnnualRevenue": "4783000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount 2,200 ('BESCH\u00c4FTIGTE 2.200 Menschen', ineoskoeln.de). INEOS group: '$50 billion annually', 'over 23,000' employees (ineos.com/company) = $2.17m each. 2,200 x $2.17m = ~$4.78bn. | https://www.ineoskoeln.de/ ; https://www.ineos.com/company/"
+},
+"001bV000015aKBeQAM": {
+"AnnualRevenue": "69550000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Legacy FCA proxied by Stellantis 20-F FY2025 segments: North America net revenues EUR 60,962m (Jeep, Ram, Dodge, Chrysler) + Maserati EUR 726m = EUR 61,688m / 0.887 = ~$69.5bn. | https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm"
+},
+"001bV000015aRBFQA2": {
+"AnnualRevenue": "515500000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 H: Ricoh UK Limited (CH 01271033) full accounts y/e 31 Mar 2026: revenue GBP 384,675k / 0.7462 GBP per USD (Apr25-Mar26 avg) = ~$515.5m (FY25: GBP 404,092k). | https://find-and-update.company-information.service.gov.uk/company/01271033/filing-history/MzU1MjU3ODM1OWFkaXF6a2N4/document?format=pdf&download=1"
+},
+"001bV000018y8zCQAQ": {
+"AnnualRevenue": "2995000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: FORVIA URD 2024, segment note: consolidated sales by destination, Germany EUR 2,767.6m (2023: EUR 2,976.2m) / 0.9241 EUR per USD (2024 avg) = ~$2.99bn. | https://www.forvia.com/sites/default/files/2025-03/FORVIA_URD_2024_EN_MEL_20250307.pdf"
+},
+"001bV000018y8z5QAA": {
+"AnnualRevenue": "4369000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Centrica 2023 financial statements, note 4(b): Centrica Business Solutions total group revenue GBP 3,516m (gross GBP 3,522m) / 0.8047 GBP per USD (2023 avg) = ~$4.37bn. | https://www.centrica.com/media/iqip3x1o/financial-statements-ar-2023.pdf"
+},
+"001bV000017Gd84QAC": {
+"AnnualRevenue": "402900000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Norwegian accounts register (Brreg): Zeppelin Construction Equipment Norway AS (org 947628380, 529 staff) 2025 operating revenue NOK 2,703.5m + Zeppelin Power Systems Norway AS (org 940280176, 203 sta | https://data.brreg.no/regnskapsregisteret/regnskap/947628380 ; https://data.brreg.no/regnskapsregisteret/regnskap/940280176"
+},
+"001bV000015aBgeQAE": {
+"AnnualRevenue": "4724000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Wikipedia infobox: Firmenich revenue CHF 4.3bn (FY2021, last standalone years before 2023 merger) / 0.9102 CHF per USD (Jul20-Jun21 avg) = ~$4.7bn. | https://en.wikipedia.org/wiki/Firmenich"
+},
+"001bV000015aBgzQAE": {
+"AnnualRevenue": "3500000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Wikipedia infobox: Roundy's revenue US$3.5bn (2021), 14,000 employees (2021). Kroger does not report Roundy's separately. | https://en.wikipedia.org/wiki/Roundy%27s"
+},
+"001bV000017Gd8MQAS": {
+"AnnualRevenue": "2593000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: CFAO Group healthcare page: '2,3 milliards d'EUR de chiffre d'affaires' for CFAO Healthcare. EUR 2.3bn / 0.887 = ~$2.59bn. | https://www.cfaogroup.com/en/healthcare/"
+},
+"001bV000018yJ3bQAE": {
+"AnnualRevenue": "1322000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Yageo 2025 annual report: operating revenue NT$132,930m; tantalum capacitors (KEMET's core line) 22% of sales + 'Other' 9% (film/electrolytic capacitors etc., largely KEMET) = ~31% = NT$41.2bn / 31.17 | https://yageogroup.com/content/Resource%20Library/Financial/2025%20YAGEO%20Annual%20Report.pdf"
+},
+"001bV000018xo1gQAA": {
+"AnnualRevenue": "4865000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Knight-Swift 10-K FY2025: Truckload segment revenue $4,865.0m (Knight, Swift, U.S. Xpress, Barr-Nunn, Abilene; avg 21,428 tractors). Swift is one of the largest brands in the segment but no brand spli | https://www.sec.gov/Archives/edgar/data/1492691/000149269126000016/knx-20251231.htm"
+},
+"001bV000018yOwuQAE": {
+"AnnualRevenue": "604400000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 H: Brenntag UK Limited (CH 05262170) full accounts FY2025: turnover GBP 458,935k / 0.7593 GBP per USD (2025 avg) = ~$604m. | https://find-and-update.company-information.service.gov.uk/company/05262170/filing-history/MzU0NzQyMzM4NGFkaXF6a2N4/document?format=pdf&download=1"
+},
+"001bV000015YHvJQAW": {
+"AnnualRevenue": "52600000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Seven & i FY2025 results presentation: 7-Eleven, Inc. FY2026 revenue forecast $51,500m = 97.9% of FY2025, change -$1,102m -> FY2025 revenue ~$52.6bn (Overseas CVS segment JPY 8,556.8bn incl. Australia | https://www2.infomart.co.jp/web/jp/images/upload/3657/140120260408500484_22694157.pdf"
+},
+"001bV000018yJ8eQAE": {
+"AnnualRevenue": "7005000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Store-share allocation. Albertsons 10-K FY2025: 2,244 stores, net sales $83,172.5m. Jewel-Osco is the Albertsons banner in Illinois (184 stores) plus Indiana (4) and Iowa (1) = 189 stores (8.4%) -> ~$ | https://www.sec.gov/Archives/edgar/data/1646972/000164697226000032/aci-20260228.htm"
+},
+"001bV000018yJ8BQAU": {
+"AnnualRevenue": "10459000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Danone FY2025 release, appendix: Specialized Nutrition reported sales EUR 9,277m / 0.887 EUR per USD (2025 avg) = ~$10.46bn. Nutricia is Danone's specialized-nutrition business (early life + adult med | https://mfn.se/all/a/danone/danone-2025-another-year-of-strong-delivery-f04b0d91"
+},
+"001bV000017Fit6QAC": {
+"AnnualRevenue": "1170000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Heidelberg Materials AG standalone (HGB) annual financial statements 2025: revenue EUR 1,038.1m (cement EUR 716.7m + services EUR 321.4m) / 0.887 = ~$1.17bn. HM AG runs the German cement business dire | https://www.heidelbergmaterials.com/system/files/2026-03/HM_Annual_Financial_Statements_2025.pdf"
+},
+"001bV000018y8z4QAA": {
+"AnnualRevenue": "10010000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Viatris 10-K FY2025 net sales $14,250.4m less disclosed legacy Upjohn (Pfizer) brands Lipitor 1,549.3, Norvasc 709.9, Lyrica 487.0, Viagra 408.2, Celebrex 272.9, Effexor 257.7, Zoloft 254.9, Xalabrand | https://www.sec.gov/Archives/edgar/data/1792044/000179204426000013/vtrs-20251231.htm"
+},
+"001bV000015aRBLQA2": {
+"AnnualRevenue": "1726000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: LIPTON Teas and Infusions LTM revenue to 30 Jun 2025 EUR 1,588.0m (Octus capital-structure table, from company lender reporting) / 0.9201 EUR per USD (Jul24-Jun25 avg) = ~$1.73bn. | https://octus.com/resources/articles/lipton-q2-adj-ebitda-jumps-69-yoy-on-easy-comp-lowers-fy-outlook/"
+},
+"001bV000018yJ93QAE": {
+"AnnualRevenue": "4183000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: HD Supply (The Home Depot Pro MRO business) 'more than 12,000 associates' (hdsupply.com/about). Home Depot FY2025 net sales $164,683m / 472,400 associates = $348.6k each. 12,000 x $348.6k = | https://www.hdsupply.com/about/ ; https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm"
+},
+"001bV000018yJ8uQAE": {
+"AnnualRevenue": "1295000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount ~1,900 at Schaffhausen site ('rund 1'900 Mitarbeitenden', cilag.ch). J&J 2025 revenue $94.19bn / 138,200 employees (Wikipedia, citing FY2025) = $681.6k each. 1,900 x $681.6k = ~$1.29bn. | https://www.cilag.ch/ ; https://en.wikipedia.org/wiki/Johnson_%26_Johnson"
+},
+"001bV000018yJ8fQAE": {
+"AnnualRevenue": "5411000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Store-share allocation. Albertsons 10-K FY2025 state table: ME 19 + NH 25 + VT 19 + RI 8 + MA 75 = 146 New England stores (Shaw's + Star Market) of 2,244 (6.5%) x net sales $83,172.5m = ~$5.4bn. | https://www.sec.gov/Archives/edgar/data/1646972/000164697226000032/aci-20260228.htm"
+},
+"001bV000018yJ8XQAU": {
+"AnnualRevenue": "5251000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Loblaw 2025 annual report: food retail sales CAD 45,234m; franchise stores are 17.4m of 53.6m food sq ft (32.5%) -> franchise network ~CAD 14.7bn. No Frills is the largest franchised banner; assumed ~ | https://dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/investor-relations-reports/annual/2025/LCL_2025%20Annual%20Report.pdf"
+},
+"001bV000018yJ5tQAE": {
+"AnnualRevenue": "772214000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 H: Entergy New Orleans, LLC consolidated income statement in Entergy combined 10-K FY2025: total operating revenues $772,214k (electric 703,893 + gas 68,321). | https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm"
+},
+"001bV000015aNxOQAU": {
+"AnnualRevenue": "11670000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Air Liquide FY2025 results (AMF filing): Gas & Services revenue in the Americas EUR 10,351m / 0.887 = ~$11.67bn. The US (Airgas plus Large Industries on the Gulf Coast) is by far the largest part. | https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/02/FCECO080999_20260220.pdf"
+},
+"001bV000017G5rNQAS": {
+"AnnualRevenue": "3500000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Wikipedia infobox (en): Sun Chemical revenue $3,500,000,000 (undated); de.wikipedia also gives USD 3.5bn and 10,600 employees. | https://en.wikipedia.org/wiki/Sun_Chemical"
+},
+"001bV000015aBxAQAU": {
+"AnnualRevenue": "1967000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Ball Corp 10-K FY2023, aerospace segment net sales $1,967m (last full year before sale to BAE Systems, Feb 2024). | https://www.sec.gov/Archives/edgar/data/9389/000155837024001349/ball-20231231x10k.htm"
+},
+"001bV000018yJ5qQAE": {
+"AnnualRevenue": "1624000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Lumen 10-K FY2025: CenturyLink is Lumen's brand for mass-marketed copper services. Mass Markets 'Other Broadband' $950m + 'Voice and Other' $674m = $1,624m (excludes Quantum Fiber $883m). | https://www.sec.gov/Archives/edgar/data/18926/000001892626000014/lumn-20251231.htm"
+},
+"001bV000015aBgsQAE": {
+"AnnualRevenue": "83450000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Honda 20-F FY2026: revenue from external customers in North America JPY 12,578.8bn (US is principal market) / 150.74 JPY per USD (Apr25-Mar26 avg) = ~$83.4bn. | https://www.sec.gov/Archives/edgar/data/715153/000119312526274991/d116494d20f.htm"
+},
+"001bV000018yJ36QAE": {
+"AnnualRevenue": "12608000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: GD 10-K FY2025 Marine Systems revenue by product: Nuclear-powered submarines $12,608m; Electric Boat is prime contractor and lead yard on all Navy nuclear submarine programs. | https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm"
+},
+"001bV000017FisfQAC": {
+"AnnualRevenue": "158500000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: French company register data (recherche-entreprises.api.gouv.fr, SIREN 352876197, Safran Engineering Services SAS, Blagnac): 2025 chiffre d'affaires EUR 140,563,374 / 0.887 = ~$158.5m. | https://recherche-entreprises.api.gouv.fr/search?q=safran%20engineering%20services"
+},
+"001bV000015aBhIQAU": {
+"AnnualRevenue": "7534000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Pattison Food Group 'almost 30,000 team members in over 300 food and drug retail locations' (PFG release 27 May 2025). Jim Pattison Group 'By the Numbers': USD/CAD 20B annual sales, 57,000  | https://pattisonfoodgroup.com/wp-content/uploads/2025/08/05.27.2025-PFG-Executive-Changes.pdf"
+},
+"001bV000018xv9mQAA": {
+"AnnualRevenue": "9960000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Canon Integrated Report 2026 data table: net sales to Americas 2025 JPY 1,489,639m. / 149.5686 JPY per USD (Fed G.5A 2025) = USD 9.96bn. Canon U.S.A. is the Americas HQ; region includes Canada and Lat | https://global.canon/en/ir/integrated/canon-int-print-2026-e-10.pdf"
+},
+"001bV000018xv8cQAA": {
+"AnnualRevenue": "2138000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Third-party estimate: ECDB lists Reliance Digital revenue (online GMV) USD 2,138m for 2025. Reliance Retail does not break out consumer electronics (FY25 gross revenue INR 330,870 crore for all of Rel | https://ecdb.com/resources/sample-data/retailer/reliancedigital"
+},
+"001bV000017GdC9QAK": {
+"AnnualRevenue": "11926000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Vistra 10-K FY2025 defines Luminant as the subsidiaries doing generation and wholesale. Generation segment operating revenues FY2025: Texas 5,353 + East 6,174 + West 325 + Asset Closure 74 = USD 11,92 | https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm"
+},
+"001bV000018xo1DQAQ": {
+"AnnualRevenue": "9788000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Manheim self-description '20,000 employees in 106 operating locations' (company profile text on its LinkedIn page, undated; NOT a member count). Cox Enterprises 2025 Collective Impact Repor | https://linkedin.com/company/manheim"
+},
+"001bV000015YHumQAG": {
+"AnnualRevenue": "14721000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: McKesson FY2025 (to 31 Mar 2025) 10-K: International segment revenue USD 14,721m = Canada plus Norway; MD&A says Canada sales drove growth. Norway portion not disclosed (small). From FY2026 Canada fol | https://www.sec.gov/Archives/edgar/data/927653/000092765325000036/mck-20250331.htm"
+},
+"001bV000015aRBDQA2": {
+"AnnualRevenue": "11113000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Haier Smart Home FY2025 annual results (HKEX), geographical revenue from external customers: North America RMB 79,871m (GE Appliances is Haier's North America business). / 7.1875 CNY per USD (Fed G.5A | https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032603144.pdf"
+},
+"001bV000018y8ygQAA": {
+"AnnualRevenue": "22270000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: 'more than 82,000 associates across 1,100+ stores' (Food Lion newsroom, Feb 2025). Ahold Delhaize Annual Report 2025: net sales EUR 92,352m / 384 thousand associates = EUR 240.5k per associ | https://newsroom.foodlion.com/news-releases/news-release-details/food-lion-feeds-donates-250000-meals-honor-associates"
+},
+"001bV000018yJ5RQAU": {
+"AnnualRevenue": "8426000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: NX Holdings FY2025 (Dec 2025) results: Japan segment revenues JPY 12,603 x100m = JPY 1,260.3bn (Nippon Express Co., Ltd. is the core Japan operating company; segment also holds security transport, hea | https://pdf.irpocket.com/C9147/doF3/Go93/adeL.pdf"
+},
+"001bV000018yJ4xQAE": {
+"AnnualRevenue": "14626000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: French register (recherche-entreprises.api.gouv.fr, INPI filed accounts): AUTOMOBILES PEUGEOT (SIREN 552144503) chiffre d'affaires 2025 EUR 12,936.4m (net loss EUR 93.6m). x 1.1306 USD per EUR (Fed G. | https://recherche-entreprises.api.gouv.fr/search?q=automobiles+peugeot&per_page=5"
+},
+"001bV000015aKBvQAM": {
+"AnnualRevenue": "4382000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: French register (recherche-entreprises.api.gouv.fr, INPI filed accounts): CHRISTIAN DIOR COUTURE (SIREN 612035832) chiffre d'affaires 2025 EUR 3,875.4m, net income EUR 1,048.7m. x 1.1306 USD per EUR ( | https://recherche-entreprises.api.gouv.fr/search?q=christian+dior+couture&per_page=3"
+},
+"001bV000015aNufQAE": {
+"AnnualRevenue": "11851000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: French register (INPI data via recherche-entreprises.api.gouv.fr): LOUIS VUITTON MALLETIER (SIREN 318571064, Paris) chiffre d'affaires 2024 EUR 10,952.9m, net income EUR 6,639.5m. x 1.0820 USD per EUR | https://recherche-entreprises.api.gouv.fr/search?q=louis%20vuitton%20malletier"
+},
+"001bV000017Gd7YQAS": {
+"AnnualRevenue": "9413000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: GD 10-K FY2025 Aerospace revenue by product: Aircraft manufacturing USD 9,413m (all Gulfstream new aircraft) + Aircraft services 3,697m (Gulfstream service centres + Jet Aviation, split not disclosed) | https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm"
+},
+"001bV000018yJ4uQAE": {
+"AnnualRevenue": "5484000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Home Depot FY2025 10-K: net sales outside the U.S. USD 12,513m (Canada + Mexico); store count Mexico 142, Canada 182. Mexico share by store count 142/324 = 43.8% -> USD 5.48bn. | https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm"
+},
+"001bV000015aNxaQAE": {
+"AnnualRevenue": "5899000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Tenneco 10-K FY2021 segment revenue: Motorparts USD 2,991m + Performance Solutions 2,908m = 5,899m (these two segments formed DRiV). Tenneco taken private by Apollo Nov 2022; no later public segment d | https://www.sec.gov/Archives/edgar/data/1024725/000102472522000005/ten-20211231.htm"
+},
+"001bV000017Gd8fQAC": {
+"AnnualRevenue": "1350000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Hitachi CM consolidated results FY2025 (to Mar 2026), revenue by region: Europe JPY 201,875m (14.4% of total). HCME (Oosterhout NL) is the group's European regional company. / 149.5686 (Fed G.5A 2025) | https://www2.jpx.co.jp/disc/63050/140120260424510084.pdf"
+},
+"001bV000018xv9TQAQ": {
+"AnnualRevenue": "13190000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: 132 stores and 'more than 36,000 associates' (Fred Meyer 100th anniversary publication, 2022). Kroger FY2025 10-K: sales USD 147,642m / 'more than 403,000' employees = USD 366.4k per employ | https://issuu.com/shelbypublishing/docs/2022_fredmeyer_anniversary"
+},
+"001bV000015aKBcQAM": {
+"AnnualRevenue": "74621000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Honda 20-F FY ended 31 Mar 2026, geographic info: sales revenue from customers in the United States JPY 11,160,904m (consolidated 21,796,610m). / 149.5686 JPY per USD (Fed G.5A 2025) = USD 74.6bn. Ame | https://www.sec.gov/Archives/edgar/data/715153/000119312526274991/d116494d20f.htm"
+},
+"001bV000015aKC1QAM": {
+"AnnualRevenue": "6101000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Sikorsky has 7,000+ workers in Connecticut plus ~3,000 elsewhere = ~10,000 (CT Mirror, 29 Sep 2025). Lockheed Martin FY2025 10-K: net sales USD 75,048m / ~123,000 employees = USD 610.1k per | https://ctmirror.org/2025/09/29/sikorsky-stratford-helicopter-contract/"
+},
+"001bV000017FitgQAC": {
+"AnnualRevenue": "1112000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: TEL FY2026 (Apr 2025-Mar 2026) results presentation, quarterly new-equipment net sales to North America: 43.4+38.4+27.8+56.7 = JPY 166.3bn. / 149.5686 (Fed G.5A 2025) = USD 1.11bn. Field Solutions (se | https://www.tel.com/ir/library/report/pjuomj00000000tf-att/fy26q4presentations-e.pdf"
+},
+"001bV000018xv8oQAA": {
+"AnnualRevenue": "1330000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Textron 10-K FY2025 revenue by product line: Industrial segment 'Specialized vehicles' USD 1,330m (Textron Specialized Vehicles: E-Z-GO golf/personal transport, plus Cushman, TUG/ground support etc.). | https://www.sec.gov/Archives/edgar/data/217346/000021734626000006/txt-20260103.htm"
+},
+"001bV000017G5rHQAS": {
+"AnnualRevenue": "331000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Drax FY2025 results: Pellet Production segment total revenue GBP 903.4m (US+Canada, incl. GBP 574.1m intercompany). Results state the Canadian business 'primarily sells pellets into Asia under legacy  | https://www.drax.com/wp-content/uploads/2026/02/FY25-prelim-announcement-final.pdf"
+},
+"001bV000015aNzJQAU": {
+"AnnualRevenue": "7613000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Apache Corp own 10-Q: total revenues 9M to 30 Sep 2024 USD 5,710m; annualised x4/3 = USD 7,613m. Last full year in own 10-K FY2023: USD 7,973m. Apache stopped filing after Q3 2024. | https://www.sec.gov/Archives/edgar/data/6769/000204026624000004/apa-20240930.htm"
+},
+"001bV000015YHvSQAW": {
+"AnnualRevenue": "5295000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Caterpillar 10-K FY2025: Power & Energy segment external sales by application, Transportation = USD 5,295m (rail = Progress Rail, plus marine engines). Progress Rail is the bulk; marine share not disc | https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm"
+},
+"001bV000018yJ4cQAE": {
+"AnnualRevenue": "11511000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Daikin Integrated Report 2025: air-conditioning sales Americas (incl. Latin America) fiscal 2024 (to Mar 2025) JPY 1,743.4bn. / 151.4551 JPY per USD (Fed G.5A 2024) = USD 11.51bn. | https://www.daikin-ce.com/content/dam/DAIKIN-CE/About/responsibility/Daikin_Integrated_Report_2025.pdf"
+},
+"001bV000018yJ4mQAE": {
+"AnnualRevenue": "1044616000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: The legal entity Overstock.com, Inc. was renamed Beyond, Inc. (Nov 2023) and Bed Bath & Beyond, Inc. (Aug 2025); its own 10-K FY2025 net revenue USD 1,044.6m (all brands: BBB, Overstock, buybuy BABY). | https://www.sec.gov/Archives/edgar/data/1130713/000113071326000018/bbby-20251231.htm"
+},
+"001bV000017Gd8XQAS": {
+"AnnualRevenue": "4038000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Daiichi Sankyo FY2025 (to Mar 2026) Reference Data, revenue by business unit in USD: Oncology Business Unit USD 4,038m (products sold by Daiichi Sankyo, Inc. (US) and Daiichi Sankyo Europe). American  | https://www.daiichisankyo.com/files/investors/library/quarterly_result/2025/FY2025Q4_Reference_Data_E.pdf"
+},
+"001bV000018xv9AQAQ": {
+"AnnualRevenue": "6299000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: L&T Integrated Report FY2025-26 Energy Projects segment: revenue INR 54,889 crore (FY to Mar 2026), growth 'primarily in the Hydrocarbon business'; CarbonLite (power) projects 'at a relatively early s | https://investors.larsentoubro.com/pdf/2026/Energy%20Projects%20Segment.pdf"
+},
+"001bV000015aOE0QAM": {
+"AnnualRevenue": "4183000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: 'more than 12,000 associates' (hdsupply.com/about). Home Depot FY2025 10-K: net sales USD 164,683m / ~472,400 associates = USD 348.6k per employee. 12,000 x 348.6k = USD 4.18bn. | https://www.hdsupply.com/about/"
+},
+"001bV000015aO0JQAU": {
+"AnnualRevenue": "5800000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Future Electronics reported revenue USD 2.9bn for the six months to 30 Jun 2023 (disclosed at WT Microelectronics acquisition announcement); annualised x2 = USD 5.8bn. ~5,200 employees. Consolidated i | https://iconnect007.com/article/137788/wt-microelectronics-to-acquire-future-electronics-for-38-billion/137791/SMT"
+},
+"001bV000015aO8BQAU": {
+"AnnualRevenue": "1141000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Bajaj Mobility AG (formerly Pierer Mobility; parent of KTM AG) 2025 revenue ~EUR 1.0bn (-46%), 3,782 employees end-2025 (trend.at). KTM AG is the main operating company (KTM, Husqvarna, GasGas motorcy | https://www.trend.at/unternehmen/bajaj-mobility-2025-umsatzeinbruch-gewinn-durch-sanierung"
+},
+"001bV000017GdH7QAK": {
+"AnnualRevenue": "2465100000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Herman Miller, Inc. own 10-K FY2021 (to 29 May 2021, last year before Knoll merger and rename to MillerKnoll): net sales USD 2,465.1m (includes DWR, HAY etc. then owned). | https://www.sec.gov/Archives/edgar/data/66382/000006638221000033/mlhr-20210529.htm"
+},
+"001bV000017GdVEQA0": {
+"AnnualRevenue": "3969000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Resolute Forest Products Inc. own 10-Q: sales 9M to 30 Sep 2022 USD 2,977m, annualised x4/3 = 3,969m (FY2021 own 10-K: 3,664m). Acquired by Paper Excellence Mar 2023; no later public filings. | https://www.sec.gov/Archives/edgar/data/1393066/000139306622000055/rfp-20220930.htm"
+},
+"001bV000018yIy3QAE": {
+"AnnualRevenue": "1895000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Kirin Factbook 2026 'Revenue by segments': Lion revenue FY2025 JPY 283.5bn (Australia & NZ 195.7bn + US craft 87.8bn). / 149.5686 JPY per USD (Fed G.5A 2025 avg) = USD 1.90bn. ANZ only = USD 1.31bn. | https://www.kirinholdings.com/en/investors/files/pdf/factbook_2026.pdf"
+},
+"001bV000015aO92QAE": {
+"AnnualRevenue": "3038000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Duracell 3,172 employees (Berkshire Hathaway 2025 Annual Report, 'Operating Companies' table). Berkshire 2025 10-K: revenues USD 371,444m / ~387,800 employees = USD 957.8k per employee. 3,1 | https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+},
+"001bV000017GUC1QAO": {
+"AnnualRevenue": "7000000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Company history page: 'Sales exceed $7 billion' in 2023 (company's own statement; no later figure). Careers page says 'approaching $6.5 billion in sales' (undated, likely older) | https://helenaagri.com/our-company/history/ ; https://helenaagri.com/careers"
+},
+"001bV000015ZxAuQAK": {
+"AnnualRevenue": "3955000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Haribo is itself the (private, non-reporting) family group. cio.de company profile lists revenue EUR 2,889m for 2020 with 7,000 employees (EUR 413k/employee). Scaled to current ~8,500 employees (dpa-A | https://www.cio.de/article/3700977/haribo-gmbh-und-co-kg-it-fakten-und-it-strategie.html ; https://live.deutsche-boerse.com/nachrichten/Haribo-verkauft-2025-so-viele-Suessigkeiten-wie-nie-zuvor-98fcfedf-c3af-42bd-97c0-7223c740836d"
+},
+"001bV000018xV8lQAE": {
+"AnnualRevenue": "1299000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Etos ~5,400 staff across stores, DCs and HQ (etos.nl, via search snippet; site returned 503 on direct fetch) x Ahold Delhaize 2024 revenue/employee (EUR 89.4bn / 402,000 = EUR 222k) = EUR 1,201m x 1.0 | https://www.etos.nl/over-etos/belangrijke-kenmerken ; https://en.wikipedia.org/wiki/Ahold_Delhaize (AD Annual Report 2024)"
+},
+"001bV000017GdgnQAC": {
+"AnnualRevenue": "509700000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Revlon FY2022 10-K: Elizabeth Arden segment net sales USD 509.7m (2021: 532.3m). Revlon went private 2023 so no later filing; Elizabeth Arden-branded fragrances partly sit in Revlon's separate Fragran | https://www.sec.gov/Archives/edgar/data/887921/000088792123000006/rev-20221231.htm"
+},
+"001bV000015aO6wQAE": {
+"AnnualRevenue": "2641000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Post Holdings FY2025 10-K: Foodservice segment ('formerly known as Michael Foods', per exec bio) net sales USD 2,641.0m (FY2024 2,307.1m). Segment also holds small add-ons (NPE, Bob Evans foodservice, | https://www.sec.gov/Archives/edgar/data/1530950/000153095025000260/post-20250930.htm"
+},
+"001bV000017GdfGQAS": {
+"AnnualRevenue": "1028500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Neenah Inc FY2021 10-K (last standalone year before July 2022 merger with SWM into Mativ): net sales USD 1,028.5m (SEC XBRL). Neenah businesses now split across Mativ segments, no current unit figure | https://data.sec.gov/api/xbrl/companyfacts/CIK0001296435.json (Neenah 10-K filed 2022-02-18, accn 0001296435-22-000026)"
+},
+"001bV000015aO7IQAU": {
+"AnnualRevenue": "2695200000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Valvoline Inc FY2023 10-K, discontinued operations note: former Global Products segment (sold to Aramco 1 Mar 2023 = Valvoline Global Operations) net revenues USD 2,695.2m FY Sep-2022 (FY2021 2,086.7m | https://www.sec.gov/Archives/edgar/data/1674910/000167491023000125/vvv-20230930.htm"
+},
+"001bV000017FyIqQAK": {
+"AnnualRevenue": "1110000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Southern Co 2025 10-K: Gas Distribution Operations revenue USD 4,428m; Southern Company Gas cost of natural gas USD 1,599m. AGL does not sell gas (deregulated; bills Marketers delivery charges only),  | https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/so-20251231.htm"
+},
+"001bV000018yIfKQAU": {
+"AnnualRevenue": "8000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Cal Water Group 2025 10-K: New Mexico Water = approx. 0.8% of total consolidated operating revenue (USD 1,000.1m) = USD 8.0m; ~11,800 connections, 22 employees | https://www.sec.gov/Archives/edgar/data/1035201/000162828026012444/cwt-20251231.htm"
+},
+"001bV000015aG0TQAU": {
+"AnnualRevenue": "4122017000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: LCI Industries 2025 10-K: LCII is a holding company that operates 'through its wholly-owned subsidiary, Lippert Components, Inc. and its subsidiaries'; i.e. the unit is substantially the whole reporte | https://www.sec.gov/Archives/edgar/data/763744/000076374426000011/lcii-20251231.htm"
+},
+"001bV000018yITiQAM": {
+"AnnualRevenue": "1291000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Putzmeister group consolidated accounts 31 Dec 2024 (Bundesanzeiger, cited by de.wikipedia): Umsatz EUR 1,193m, ~4,025 employees; x 1.0821 USD/EUR (2024 avg) = USD 1.29bn | https://de.wikipedia.org/wiki/Putzmeister (cites Konzernabschluss 31.12.2024, Bundesanzeiger)"
+},
+"001bV000018yIt2QAE": {
+"AnnualRevenue": "10592000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: French register (INPI accounts via recherche-entreprises.api.gouv.fr): AUTOMOBILES CITROEN (SIREN 642050199) chiffre d'affaires 2025 EUR 9,394.9m (net result EUR 206.4m) x 1.1274 USD/EUR = USD 10.59bn | https://recherche-entreprises.api.gouv.fr/search?q=automobiles%20citroen&per_page=5"
+},
+"001bV000018yIhWQAU": {
+"AnnualRevenue": "5046000000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: STELIA was merged into Airbus Atlantic (2022). French register (INPI via recherche-entreprises.api.gouv.fr): AIRBUS ATLANTIC (SIREN 778127613) chiffre d'affaires 2024 EUR 4,662.9m (net loss EUR 582.5m | https://recherche-entreprises.api.gouv.fr/search?q=airbus%20atlantic&per_page=5"
+},
+"001bV000018y8tvQAA": {
+"AnnualRevenue": "966992000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Sigdo Koppers analisis razonado 4Q24 (filed with CMF): Magotteaux segment Ingresos FY2024 MUS$ 966,992 (FY2023 973,989), USD-reported | https://anlpubxgxwsaypiyrmec.storage.supabase.co/storage/v1/object/public/analisis-razonado/99598300/analisis_razonado_99598300_2024Q4.pdf"
+},
+"001bV000015aRByQAM": {
+"AnnualRevenue": "234200000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Strauss Group FY2023 results: 'Sabra (50%)' sales NIS 432m (Strauss's 50% share, non-GAAP segment table) -> 100% = NIS 864m / 3.6885 ILS per USD (2023 avg, frankfurter) = USD 234m. PepsiCo bought Stra | https://prnewswire.com/il/news-releases/strauss-group-reports-results-for-the-full-year-and-fourth-quarter-of-2023-302099078.html"
+},
+"001bV000018xV85QAE": {
+"AnnualRevenue": "2426000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount method collapses to group: Air Transat staff 5,500 (en.wikipedia, 2026) vs Transat A.T. 'nearly 5,000 employees' (FY2025 AR) and Air Transat is the only unionised subsidiary, i.e. most of th | https://www.transat.com/getmedia/4066c314-6af6-4e96-b648-0e929037c06c/2025-annual-report.pdf.aspx ; https://en.wikipedia.org/wiki/Air_Transat"
+},
+"001bV000017GUAeQAO": {
+"AnnualRevenue": "5156000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Solar Turbines ~9,000 employees (en.wikipedia infobox, undated) x Caterpillar 2025 revenue/employee (USD 67.6bn / 118,000 = USD 572.9k) = USD 5.16bn | https://en.wikipedia.org/wiki/Solar_Turbines ; https://en.wikipedia.org/wiki/Caterpillar_Inc. (Caterpillar 2025 10-K)"
+},
+"001bV000018xV87QAE": {
+"AnnualRevenue": "30600000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: NYK Group Europe Ltd (Companies House 03452566) full accounts FY to 31 Mar 2026 (OCR of filed PDF), strategic report: 'Total turnover for the year is GBP 22.8 million (2025: GBP 18.9 million)', cost-p | https://find-and-update.company-information.service.gov.uk/company/03452566/filing-history"
+},
+"001bV000015aG1EQAU": {
+"AnnualRevenue": "1089700000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 H: Matthew Clark Bibendum Ltd (Companies House 02550982) full accounts FY to 28 Feb 2026 (OCR of filed PDF): 'net revenue of GBP 813.1m for the year (2025: GBP 819.8m)'; / 0.7462 GBP per USD (Mar25-Feb26 | https://find-and-update.company-information.service.gov.uk/company/02550982/filing-history"
+},
+"001bV000018yIUCQA2": {
+"AnnualRevenue": "276300000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 H: Abellio London now Transport UK London Bus Ltd (Companies House 03786162). Full accounts FY to 31 Mar 2025 (OCR of filed PDF): Revenue GBP 216,533k (prior 15-month period GBP 231,593k); / 0.7838 GBP p | https://find-and-update.company-information.service.gov.uk/company/03786162/filing-history"
+},
+"001bV000018yIS7QAM": {
+"AnnualRevenue": "490200000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Lightsource BP Renewable Energy Investments Ltd (Companies House 09494479) amended group accounts FY2023 (OCR of filed PDF): group revenue GBP 394.5m (2022: 166.0m) incl. GBP 234.3m long-term contract | https://find-and-update.company-information.service.gov.uk/company/09494479/filing-history"
+},
+"001bV000015aRBtQAM": {
+"AnnualRevenue": "1779000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Hach careers page: '5,500+ Associates worldwide' x Veralto 2025 revenue/employee (USD 5.50bn / ~17,000 = USD 323.5k) = USD 1.78bn | https://www.hach.com/careers ; https://en.wikipedia.org/wiki/Veralto (Veralto 2025 10-K)"
+},
+"001bV000018xV7xQAE": {
+"AnnualRevenue": "5564000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Kenworth careers page: '5,500 colleagues around the world' x PACCAR 2025 revenue/employee (USD 26.2bn / 25,900 = USD 1.012m) = USD 5.56bn | https://www.kenworth.com/careers ; https://en.wikipedia.org/wiki/Paccar (PACCAR 2025 annual report)"
+},
+"001bV000017GdflQAC": {
+"AnnualRevenue": "1700000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: AP report on Ferrero acquisition (7 Dec 2022): 'Wells Enterprises expects to report revenue of more than $1.7 billion this year' (company expectation for 2022, reputable press). No later figure (Ferre | https://www.news4jax.com/business/2022/12/07/ferrero-buys-blue-bunny-ice-cream-maker-wells-enterprises"
+},
+"001bV000018yIfJQAU": {
+"AnnualRevenue": "1904000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Casey's FY2025 (Apr-2025) 10-K: '$952,018 [thousand] of additional revenue from the Fikes acquisition' for the ~6 months from closing on 1 Nov 2024 (auditor: Fikes = 6% of total revenues). Annualised  | https://www.sec.gov/Archives/edgar/data/726958/000072695825000065/casy-20250430.htm"
+},
+"001bV000018yIbBQAU": {
+"AnnualRevenue": "811819000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Techtronic Industries 2025 annual results: Floorcare & Cleaning segment revenue USD 811.8m (2024: 898.7m) = HOOVER, DIRT DEVIL, VAX, ORECK brands plus OEM. Hoover is the largest brand but share not di | https://doc.irasia.com/listco/hk/techtronic/annual/2025/res.pdf"
+},
+"001bV000015aO6zQAE": {
+"AnnualRevenue": "5681000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Levy ~50,000 employees (en.wikipedia infobox, unsourced, mostly part-time venue staff) x Compass Group FY2026 revenue/employee (GBP 50,848m / ~600,000 = GBP 84.7k) = GBP 4.24bn / 0.7458 GBP per USD =  | https://en.wikipedia.org/wiki/Levy_Restaurants ; https://en.wikipedia.org/wiki/Compass_Group (Compass FY26 results)"
+},
+"001bV000018yIihQAE": {
+"AnnualRevenue": "2199000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Dofasco 'more than 4,500 employees' (ArcelorMittal careers site, seen in search result; page now shows filled-job notice; older AM profile says ~5,000) x ArcelorMittal 2025 revenue/employee (USD 61.35 | https://najobs.arcelormittal.com/dofasco/ ; https://en.wikipedia.org/wiki/ArcelorMittal (AM 2025 annual report)"
+},
+"001bV000015aBgrQAE": {
+"AnnualRevenue": "2999332000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Williams-Sonoma 10-K FY2025 (ended 1 Feb 2026) net revenues by brand: Pottery Barn USD 2,999.3m (excl. PB Kids and Teen USD 1,138.1m) | https://www.sec.gov/Archives/edgar/data/719955/000071995526000059/wsm-20260201.htm"
+},
+"001bV000018xc2RQAQ": {
+"AnnualRevenue": "1693000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: LKQ 10-K FY2025: Specialty segment total revenue USD 1,693m; 10-K describes Keystone Automotive Operations, Inc. as 'our specialty automotive business' (segment ~= Keystone) | https://www.sec.gov/Archives/edgar/data/1065696/000106569626000012/lkq-20251231.htm"
+},
+"001bV000015aBhGQAU": {
+"AnnualRevenue": "4112500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Post Holdings 10-K FY2026 (ended 30 Sep 2026): Post Consumer Brands segment net sales USD 4,112.5m (Post Foods operates as Post Consumer Brands) | https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/post-20260930.htm"
+},
+"001bV000015aBhEQAU": {
+"AnnualRevenue": "2036000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: BellRing Brands 10-K FY2026 net sales by brand: Premier Protein USD 2,036.0m (group USD 2,398.4m incl. Dymatize USD 309.8m) | https://www.sec.gov/Archives/edgar/data/1772016/000177201626000027/brbr-20260930.htm"
+},
+"001bV000018yIPYQA2": {
+"AnnualRevenue": "1501423000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Cable One 10-K FY2025: total revenues USD 1,501.4m; 10-K says Sparklight is 'the brand our customers know and trust' through which the company serves customers (single segment) so the unit is effectiv | https://www.sec.gov/Archives/edgar/data/1632127/000163212726000005/cabo-20251231.htm"
+},
+"001bV000015aOBiQAM": {
+"AnnualRevenue": "115429000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: C.H. Robinson 10-K FY2025: services formerly offered through the TMC division are now offered through Managed Solutions; Managed Solutions adjusted gross profit USD 115.4m (fee-based, so AGP ~= net re | https://www.sec.gov/Archives/edgar/data/1043277/000104327726000009/chrw-20251231.htm"
+},
+"001bV000018yIGcQAM": {
+"AnnualRevenue": "3380000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Masco 10-K FY2025: Plumbing Products net sales in North America USD 3,380m (segment total 4,992m, International 1,612m = mainly Hansgrohe). Delta Faucet Company is the main NA plumbing business; figur | https://www.sec.gov/Archives/edgar/data/62996/000006299626000005/mas-20251231.htm"
+},
+"001bV000018yITdQAM": {
+"AnnualRevenue": "1784650000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Hyster-Yale 10-K FY2025: Lift truck business revenues USD 3,569.3m, sold under two brands Hyster and Yale (no brand split disclosed). Estimate = 3,569.3m x 50% assumed Hyster share = USD 1,784.7m | https://www.sec.gov/Archives/edgar/data/1173514/000117351426000049/hy-20251231.htm"
+},
+"001bV000018xo0yQAA": {
+"AnnualRevenue": "74979000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Matthews International 10-K FY2026: Industrial Technologies segment (now product identification + energy storage after warehouse automation sale Dec 2025) sales USD 192.4m, of which North America USD  | https://www.sec.gov/Archives/edgar/data/63296/000006329626000154/matw-20260930.htm"
+},
+"001bV000018yIGbQAM": {
+"AnnualRevenue": "1298200000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Carlisle 10-K FY2025: Carlisle Weatherproofing Technologies (CWT) segment revenue USD 1,298.2m; CWT is the segment covering waterproofing, air/vapor barriers and coatings (CCW's products) plus Henry,  | https://www.sec.gov/Archives/edgar/data/790051/000079005126000012/csl-20251231.htm"
+},
+"001bV000018yIAdQAM": {
+"AnnualRevenue": "5304000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: PBF Energy 10-K FY2025: total revenues USD 29,332.3m; refinery throughput capacities 180k+155k+180k+185k+166k+157k = 1,023k bpd, Chalmette 185k = 18.1%. 29,332 x 18.1% = USD 5.30bn | https://www.sec.gov/Archives/edgar/data/1534504/000153450426000010/pbf-20251231.htm"
+},
+"001bV000018yOwbQAE": {
+"AnnualRevenue": "334590000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Solar A/S Annual Report 2025, geographical information: Sweden revenue DKK 2,215m (group 12,171m). / 6.6199 DKK per USD (2025 avg, ECB via frankfurter.dev) = USD 334.6m | https://ml-eu.globenewswire.com/Resource/Download/d7228c81-3eac-490b-8f98-fe3f171b3851"
+},
+"001bV000018xVpDQAU": {
+"AnnualRevenue": "1042150000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: GN Annual Report 2025: Enterprise division revenue DKK 6,899m (2024: 7,474m); Enterprise = Jabra (headsets, video, Engage AI) plus FalCom. / 6.6199 DKK per USD (2025 avg ECB via frankfurter.dev) = USD | https://www.gn.com/-/media/Files/Financial-Download-Center/2026/Q1/GN-Annual-Report-2025.pdf"
+},
+"001bV000018y8uCQAQ": {
+"AnnualRevenue": "1148410000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 H: Oticon A/S (CVR 42334219) statutory annual report FY2025 filed with Danish Business Authority: nettoomsaetning DKK 7,602.4m (2024: 7,675.3m). / 6.6199 DKK per USD (2025 avg, ECB via frankfurter.dev) = | http://regnskaber.virk.dk/91243324/amNsb3VkczovLzAzLzljLzQ0LzI5LzJhLzc2NDItNDhmMi04NWU5LTI0MTM2OGViOTBjMQ.xml"
+},
+"001bV000018yHyTQAU": {
+"AnnualRevenue": "330380000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 H: Eltek Holding AS (org 982370280) consolidated accounts FY2025 in Norwegian Register of Company Accounts: driftsinntekter NOK 3,433.4m (2024: 3,460.3m). / 10.3921 NOK per USD (2025 avg ECB via frankfur | https://data.brreg.no/regnskapsregisteret/regnskap/982370280"
+},
+"001bV000018yCz4QAE": {
+"AnnualRevenue": "165420000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 H: Glen Dimplex UK Limited (CH 01313016, Southampton; distributes Dimplex domestic electrical and gas heating) full accounts FY to 30 Sep 2025, directors' report: turnover GBP 125.6m (2024: 125.0m). / 0. | https://find-and-update.company-information.service.gov.uk/company/01313016/filing-history/MzUyNzQyMDI4MGFkaXF6a2N4/document?format=pdf&download=0"
+},
+"001bV000018y8ulQAA": {
+"AnnualRevenue": "284460000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Wikipedia (NBC Bearings infobox): National Engineering Industries gross turnover INR 2,111.37 crore in FY2020-21 (2,800 employees). / 74.223 INR per USD (Apr20-Mar21 avg ECB via frankfurter.dev) = USD | https://en.wikipedia.org/wiki/NBC_Bearings"
+},
+"001bV000018yIOyQAM": {
+"AnnualRevenue": "1492800000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Wienerberger Annual Report 2025: group revenues EUR 4,566m; 'Revenues by product' chart: Pipes 29% -> EUR 1,324m. / 0.887 EUR per USD (2025 avg ECB via frankfurter.dev) = USD 1,492.8m | https://annualreport.wienerberger.com/2025/_assets/downloads/entire-wb-ar25.pdf?h=ZfVgaYxt"
+},
+"001bV000018yIAuQAM": {
+"AnnualRevenue": "1220290000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Ultra Maritime site 'Our team of 2000 employees'. Rev/employee of current parent Lockheed Martin (acquired Ultra Maritime Oct 2026): 10-K FY2025 sales USD 75,048m / ~123,000 employees = USD | https://www.umaritime.com/about-us/ ; https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+},
+"001bV000018yJ5pQAE": {
+"AnnualRevenue": "19160000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Wikipedia Stop & Shop infobox 82,000+ employees. Rev/employee: Ahold Delhaize 2024 revenue EUR 89.4bn / 414,000 employees (Wikipedia infobox) = EUR 215.9k. 82,000 x 215.9k = EUR 17.71bn / 0 | https://en.wikipedia.org/wiki/Stop_%26_Shop ; https://en.wikipedia.org/wiki/Ahold_Delhaize"
+},
+"001bV000015YHuxQAG": {
+"AnnualRevenue": "36460000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Wikipedia Georgia-Pacific infobox 35,000 employees (3Q 2019). Rev/employee: Koch, Inc. revenue USD 125bn (2021) / 120,000 employees (2022) (Wikipedia infobox) = USD 1.042m. 35,000 x 1.042m  | https://en.wikipedia.org/wiki/Georgia-Pacific ; https://en.wikipedia.org/wiki/Koch,_Inc."
+},
+"001bV000018yHvZQAU": {
+"AnnualRevenue": "379060000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Wikipedia Chocolat Frey 1,017 employees (2015). Rev/employee: Migros revenue CHF 32.00bn (2024) / 97,541 employees (2021) (Wikipedia infobox) = CHF 328.1k. 1,017 x 328.1k = CHF 333.6m / 0.8 | https://en.wikipedia.org/wiki/Chocolat_Frey ; https://en.wikipedia.org/wiki/Migros"
+},
+"001bV000018yI4TQAU": {
+"AnnualRevenue": "2607000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Wikipedia Mercedes-AMG infobox ~2,900 employees. Rev/employee: Mercedes-Benz Group 2024 revenue EUR 145.6bn / 175,264 employees (Wikipedia infobox from annual report) = EUR 830.7k. 2,900 x  | https://en.wikipedia.org/wiki/Mercedes-AMG ; https://en.wikipedia.org/wiki/Mercedes-Benz_Group"
+},
+"001bV000018yCzjQAE": {
+"AnnualRevenue": "10709000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Wikipedia BMW US Manufacturing Company infobox 11,000 employees. Rev/employee: BMW Group 2025 revenue EUR 133.453bn / 154,540 employees (Wikipedia infobox) = EUR 863.6k. 11,000 x 863.6k = E | https://en.wikipedia.org/wiki/BMW_US_Manufacturing_Company ; https://en.wikipedia.org/wiki/BMW"
+},
+"001bV000017G0cCQAS": {
+"AnnualRevenue": "1800720000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: Wikipedia Sealy Corporation infobox 4,817 full-time employees (undated). Rev/employee: Somnigroup 10-K FY2025 net sales USD 7,476.5m / 'more than 20,000 employees' = USD 373.8k. 4,817 x 373 | https://en.wikipedia.org/wiki/Sealy_Corporation ; https://www.sec.gov/Archives/edgar/data/1206264/000120626426000015/sgi-20251231.htm"
+},
+"001bV000018yHvTQAU": {
+"AnnualRevenue": "890000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Mondelez 10-Ks (SEC filings): Clif Bar added net revenues of USD 361m for 1 Aug-31 Dec 2022 (FY2022 10-K) and USD 529m for 1 Jan-31 Jul 2023 (FY2023 10-K). Sum = USD 890m for the first 12 months of ow | https://www.sec.gov/Archives/edgar/data/1103982/000110398224000019/mdlz-20231231.htm ; https://www.sec.gov/Archives/edgar/data/1103982/000110398223000006/mdlz-20221231.htm"
+},
+"001bV000015cKf6QAE": {
+"AnnualRevenue": "593900000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Suzano 20-F FY2025: net revenue from paper sales R$12,300m, of which North America 27.0% = R$3,321m; sales outside Brazil +91% 'with the incorporation of the Suzano Packaging US'. / 5.5919 BRL per USD | https://www.sec.gov/Archives/edgar/data/909327/000090932726000045/suz-20251231.htm"
+},
+"001bV000018yExtQAE": {
+"AnnualRevenue": "24497600000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 M: Subaru Corporation IR 'Information by Geographic Area': North America revenue FYE2026 (Apr 2025-Mar 2026) JPY 36,927 x 100m = JPY 3,692.7bn (FYE2025: 3,627.8bn). / 150.74 JPY per USD (Apr25-Mar26 avg  | https://subaru.co.jp/en/ir/finance/area.html"
+},
+"001bV000018y8yeQAA": {
+"AnnualRevenue": "16120000",
+"Revenue_Data_Source__c": "Reported",
+"_basis": "method 1 M: Baxter Belgium SRL (BE 0861.155.805, Lessines; pharma/medical wholesaler, 31.7 FTE) filed annual accounts FY2025: revenue EUR 14.3m (2024: 15.0m) per Busibee (NBB filings). / 0.887 EUR per USD (2025 a | https://busibee.be/en/0861155805-baxter-belgium"
+},
+"001bV000018yITvQAM": {
+"AnnualRevenue": "1969270000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Unilin BV (BE 0405.414.072, Wielsbeke) NBB annual accounts FY2025: turnover EUR 1,746.7m, 2,080 FTE (via Busibee REST API of NBB filings). / 0.887 EUR per USD (2025 avg) = USD 1,969.3m | https://busibee.be/en/0405414072-unilin"
+},
+"001bV000015aOBHQA2": {
+"AnnualRevenue": "800000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Reputable press at acquisition (LA Business Journal, Jan 2023): Wine Warehouse 'has annual revenues of approximately $800 million' (650 employees); now operates as Breakthru Beverage California | https://labusinessjournal.com/deals/breakthru-beverage-group-to-acquire-wine-warehouse/"
+},
+"001bV000018y8ujQAA": {
+"AnnualRevenue": "944130000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 3 L: Headcount: DFS website 'over 2,800 global employees' (about page, seen via search snippet; page blocks direct fetch). Rev/employee: Dover 10-K FY2025 revenue USD 8,092.6m / ~24,000 employees = USD 337 | https://www.doverfuelingsolutions.com/about ; https://www.sec.gov/Archives/edgar/data/29905/000002990526000009/dov-20251231.htm"
+},
+"001bV000018xZZYQA2": {
+"AnnualRevenue": "400000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Deal database note on Castik Capital's May 2021 recapitalisation: 'Waterlogic currently reports c. $400m revenue, EBITDA in excess of $150m' | https://www.privsource.com/acquisitions/deal/X0Sm4M"
+},
+"001bV000018yIMBQA2": {
+"AnnualRevenue": "2324000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: EVRAZ plc Annual Report 2021: 'revenues from the Steel, North America segment rose by 30.6% YoY to US$2,324 million' (segment = EVRAZ North America steel and tubular operations in USA and Canada); 3,4 | https://reports.ticker.app/5493005B7DAN39RXLK23/2022-02-25/5493005B7DAN39RXLK23-2021-12-31-T01_html.md"
+},
+"001bV000018yIPyQAM": {
+"AnnualRevenue": "1608920000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: Rexel 2024 Universal Registration Document: Canada sales EUR 1,486.8m (2024). / 0.9241 EUR per USD (2024 avg) = USD 1,608.9m | https://www.rexel.com/app/uploads/2025/05/rexel-urd-202412-en.pdf"
+},
+"001bV000015aO9jQAE": {
+"AnnualRevenue": "1081000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Press (BeverageDaily, Apr 2023, on HEINEKEN completing the Distell/Namibia Breweries deal that created HEINEKEN Beverages): acquisitions bring 5,400 employees and 'will add more than EUR 1bn ($1.1bn)  | https://beveragedaily.com/Article/2023/04/27/Heineken-completes-acquisition-of-Distell-and-Namibia-Breweries-launching-Heineken-Beverages"
+},
+"001bV000015aOARQA2": {
+"AnnualRevenue": "400000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Third-party estimate: Prospeo company profile, FIJI Water annual revenue USD 400,000,000 (501-1000 employees, Los Angeles). D&B not reachable within search budget | https://prospeo.io/c/fiji-water-revenue"
+},
+"001bV000015aOATQA2": {
+"AnnualRevenue": "2523800000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Third-party estimate: Prospeo company profile, Koch Engineered Solutions annual revenue USD 2,523,800,000 (10000+ employees, Wichita). D&B not reachable within search budget | https://prospeo.io/c/koch-engineered-solutions-revenue"
+},
+"001bV000017GdvVQAS": {
+"AnnualRevenue": "907000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 1 L: Wikipedia Blommer Chocolate Company infobox: revenue $907 million (2019), 900 employees (2019) | https://en.wikipedia.org/wiki/Blommer_Chocolate_Company"
+}
 }
 }

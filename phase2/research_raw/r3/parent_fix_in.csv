@@ -1,0 +1,35 @@
+Id,Name,Website,BillingCountry,Current_revenue_usd,Current_source,Why_flagged,Units (name: revenue bn)
+001bV000015YHwWQAW,Koch,kochinc.com,United States,32553600000,,below largest unit (125.00bn),Georgia-Pacific LLC: 125.00; Molex: 9.25; KBX Logistics: 0.15
+001bV000015aODyQAM,Nestlé,nestleusa.com,Switzerland,9776553,,below largest unit (21.20bn); tier Plankton,Nestlé Europe: 21.20; Nestlé Health Science: 7.00; Nestlé Nespresso SA: 7.27
+001bV000015ZwETQA0,Post Holdings,https://postholdings.com,United States,8158000000,Reported,below largest unit (10.00bn),Post Consumer Brands: 4.02; Post Foods: 10.00; Michael Foods: 1.10
+001bV000015aKBpQAM,Ahold Delhaize USA,adusa.com,United States,60000000000,Reported,below largest unit (96.50bn),ADUSA Distribution and Transportation: 96.50; Stop & Shop: 12.76; Retail Business Services: 92.72
+001bV000015a9YsQAI,Exelon Corporation,constellation.exeloncorp.com,United States,23699000,,below largest unit (7.27bn); tier Plankton,ComEd: 7.27; Baltimore Gas and Electric: 5.22
+001bV000015aNzcQAE,Robert Bosch,us.bosch.com,United States,5431418000,,below largest unit (17.00bn),BSH Hausgeräte: 17.00; Bosch Power Tools: 5.62
+001bV00001HRkb1QAD,U.S. Department of Defense,https://war.gov,United States,,,no revenue; tier Unclassified,The Exchange: 8.50; US Army: 0.00
+001bV000015aNybQAE,"Williams-Sonoma, Inc.",williams-sonomainc.com,United States,7806816000,,below largest unit (10.00bn),Pottery Barn: 10.00
+001bV000018xiQMQAY,BellRing Brands (Premier Protein),https://bellring.com,United States,2200000000,,below largest unit (10.00bn),Premier Nutrition: 10.00
+001bV00001HS4pbQAD,Western Digital,wdc.com,,,,no revenue; tier Unclassified,"HGST,: 18.79"
+001bV000015aOE8QAM,Bass Pro Shops,basspro.com,United States,7347222,,below largest unit (5.01bn); tier Plankton,Cabela's: 5.01
+001bV000018xc18QAA,Ecovyst,ecovyst.com,United States,706154000,,below largest unit (0.80bn),PQ Corporation: 0.80
+001bV000015aO9XQAU,Tropicana Brands Group,tropicanabrandsgroup.com,United States,722148000,,below largest unit (3.00bn); tier Plankton,Tropicana Products Inc: 3.00
+001bV000018yOoiQAE,Emami Group,emamigroup.com,India,30000000,,below largest unit (2.31bn); tier Plankton,Emami Agrotech Limited: 2.31
+001bV000015ZwEAQA0,Suzano,suzano.com.br,Brazil,7339718000,,below largest unit (9.00bn),Suzano Packaging: 9.00
+001bV000018xlhOQAQ,Southern Company Gas,southerncompanygas.com,United States,572000000,,below largest unit (1.00bn); tier Plankton,Atlanta Gas Light: 1.00
+001bV000018yOoSQAU,The Magnum Ice Cream Company,magnumicecream.com,Netherlands,26441117,,below largest unit (0.40bn),Ben & Jerry's: 0.40
+001bV000018yIAsQAM,Silgan,silgancontainers.com,United States,624614000,,below largest unit (2.70bn); tier Plankton,Silgan Dispensing: 2.70
+001bV000017GUBmQAO,Roca Group,rocagroup.com,Spain,2039380000,,below largest unit (2.44bn),Roca Tile USA: 2.44
+001bV000017GdahQAC,Matthews International,matw.com,United States,1497689000,,below largest unit (5.18bn),Matthews Marking Systems: 5.18
+001bV000017GdUaQAK,"Fruit of the Loom, Inc.",fotlinc.com,United States,3000000000,,below largest unit (8.79bn),Russell Athletic: 8.79
+001bV00001Dwt2TQAR,Dow Chemical,dow.com,,,,no revenue; tier Unclassified,Union Carbide: 4.00
+001bV000015aBg1QAE,Baxter International Inc.,baxter.com,United States,11244000000,,below largest unit (13.58bn),Baxter Belgium: 13.58
+001bV000015aOE3QAM,Nine Dragons Paper (Holdings) Limited,ndpaper.com,China,7885057,,below largest unit (0.56bn),ND Paper: 0.56
+001bV000018yIMXQA2,ARDEX,ardex.com,Germany,680436000,,below largest unit (0.81bn),ARDEX Americas: 0.81
+001bV000015a9Z6QAI,TDK Corporation,us.tdk.com,Japan,14628987,,below largest unit (0.81bn),TDK-Lambda Americas: 0.81
+001bV000017GdsBQAS,California Water Service,calwater.com,United States,391441165,,below largest unit (1.16bn); tier Plankton,New Mexico Water Service: 1.16
+001bV000015a9YgQAI,SLB,slb.com,United States,356589186,,below largest unit (1.25bn); tier Plankton,Gyrodata: 1.25
+001bV000018y6paQAA,SYSTEME U,u-emploi.com,France,1086800000,,below largest unit (1.96bn),U Logistique: 1.96
+001bV000018x6aaQAA,Conagara Brands,,,,,no revenue; tier Unclassified,Pinnacle Foods: 3.00
+001bV000018yIvDQAU,Telecom plus,telecomplus.co.uk,United Kingdom,2558549000,,below largest unit (3.10bn),Utility Warehouse: 3.10
+001bV00001UuCuMQAV,JD.com,jd.com,China,,,no revenue; tier Unclassified,JD Logistics (Jingdong Logistics): 30.20
+001bV000015aO76QAE,Louis Dreyfus,ldc.com,Netherlands,1482000000,,below largest unit (7.50bn),Louis Dreyfus Company Brasil: 7.50
+001bV000017G9q8QAC,Heartland Food Products Group,heartlandfpg.com,United States,288904763,,below largest unit (0.35bn),Splenda: 0.35
