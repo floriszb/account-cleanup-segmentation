@@ -9,11 +9,11 @@ for f in sorted(glob.glob(S + '/r3/units_out_[0-9].csv')) + [S + '/r3/units_out_
         if r.get('estimate_usd') and r.get('method') not in ('none', ''):
             rows[r['Id']] = r          # retry file overrides first pass
 plan = {}; review = []
-EXCLUDE = {'liberty steel': 'pre-collapse 2020 company claim; current figure far lower'}
+EXCLUDE = {'liberty steel': 'pre-collapse 2020 company claim; current figure far lower', 'mac': 'upper bound (Estee Lauder makeup category)', 'pepperidge': 'upper bound (Campbell snacks segment)', 'case ih': 'upper bound (CNH agriculture segment)', 'uniphar clinical': 'upper bound', 'quadrant': 'CRM website is a different company', 'asr group': 'lower bound below current value'}
 for i, r in rows.items():
     c = cur.get(i)
     if not c: continue
-    ex = [v for k, v in EXCLUDE.items() if k in r['Name'].lower()]
+    ex = [v for k, v in EXCLUDE.items() if (r['Name'].lower() == k or r['Name'].lower().startswith(k + ' ') or (len(k) > 4 and k in r['Name'].lower()))]
     if ex: review.append((i, r['Name'], ex[0])); continue
     try: est = float(r['estimate_usd'])
     except: review.append((i, r['Name'], 'unparseable estimate')); continue

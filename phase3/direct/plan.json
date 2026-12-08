@@ -10747,6 +10747,10 @@
 "AnnualRevenue",
 "open opp"
 ]
+],
+"unitest_openopp": [
+"001bV000015YHuxQAG",
+"001bV000015cKf6QAE"
 ]
 },
 "sl": {
@@ -17573,11 +17577,6 @@
 "Revenue_Data_Source__c": "Estimate",
 "_basis": "method 3 L: Headcount: Wikipedia Stop & Shop infobox 82,000+ employees. Rev/employee: Ahold Delhaize 2024 revenue EUR 89.4bn / 414,000 employees (Wikipedia infobox) = EUR 215.9k. 82,000 x 215.9k = EUR 17.71bn / 0 | https://en.wikipedia.org/wiki/Stop_%26_Shop ; https://en.wikipedia.org/wiki/Ahold_Delhaize"
 },
-"001bV000015YHuxQAG": {
-"AnnualRevenue": "36460000000",
-"Revenue_Data_Source__c": "Estimate",
-"_basis": "method 3 L: Headcount: Wikipedia Georgia-Pacific infobox 35,000 employees (3Q 2019). Rev/employee: Koch, Inc. revenue USD 125bn (2021) / 120,000 employees (2022) (Wikipedia infobox) = USD 1.042m. 35,000 x 1.042m  | https://en.wikipedia.org/wiki/Georgia-Pacific ; https://en.wikipedia.org/wiki/Koch,_Inc."
-},
 "001bV000018yHvZQAU": {
 "AnnualRevenue": "379060000",
 "Revenue_Data_Source__c": "Estimate",
@@ -17602,11 +17601,6 @@
 "AnnualRevenue": "890000000",
 "Revenue_Data_Source__c": "Estimate",
 "_basis": "method 1 L: Mondelez 10-Ks (SEC filings): Clif Bar added net revenues of USD 361m for 1 Aug-31 Dec 2022 (FY2022 10-K) and USD 529m for 1 Jan-31 Jul 2023 (FY2023 10-K). Sum = USD 890m for the first 12 months of ow | https://www.sec.gov/Archives/edgar/data/1103982/000110398224000019/mdlz-20231231.htm ; https://www.sec.gov/Archives/edgar/data/1103982/000110398223000006/mdlz-20221231.htm"
-},
-"001bV000015cKf6QAE": {
-"AnnualRevenue": "593900000",
-"Revenue_Data_Source__c": "Estimate",
-"_basis": "method 2 M: Suzano 20-F FY2025: net revenue from paper sales R$12,300m, of which North America 27.0% = R$3,321m; sales outside Brazil +91% 'with the incorporation of the Suzano Packaging US'. / 5.5919 BRL per USD | https://www.sec.gov/Archives/edgar/data/909327/000090932726000045/suz-20251231.htm"
 },
 "001bV000018yExtQAE": {
 "AnnualRevenue": "24497600000",
@@ -17938,40 +17932,40 @@
 "Revenue_Data_Source__c": "Reported",
 "_basis": "method 1 M: UK Companies House, MARKEN LIMITED (01485138) full accounts FY to 31 Dec 2025 (filed 14 Jul 2026, OCR'd): revenue GBP 339.022m (2024: GBP 284.473m); / 0.7593 GBP per USD (2025 avg) = USD 446.5m. Entit | https://find-and-update.company-information.service.gov.uk/company/01485138/filing-history"
 },
-"001bV000015aO6fQAE": {
-"AnnualRevenue": "679200000",
-"Revenue_Data_Source__c": "Reported",
-"_basis": "method 1 M: UK Companies House, ASR GROUP EUROPE LIMITED (09571301) group accounts FY to 28 Sep 2025 (OCR'd): revenues EUR 615.37m (FY2024: EUR 814.11m); / 0.9060 EUR per USD (Oct24-Sep25 avg) = USD 679m. Parent: | https://find-and-update.company-information.service.gov.uk/company/09571301/filing-history"
-},
 "001bV000018yIb9QAE": {
 "AnnualRevenue": "19700000",
 "Revenue_Data_Source__c": "Reported",
 "_basis": "method 1 M: Swedish register data via allabolag.se: COBOLT Aktiebolag (org 556505-0266, Solna; the laser company of HUBNER Photonics) omsattning TSEK 193,859 for FY2025, 63 employees; / 9.821 SEK per USD (2025 av | https://www.allabolag.se/foretag/cobolt-aktiebolag/solna/optik-och-optisk-utrustning-produktion/2K1AC9MI63IJS"
-},
-"001bV000018xiQDQAY": {
-"AnnualRevenue": "362400000",
-"Revenue_Data_Source__c": "Estimate",
-"_basis": "method 2 M: Uniphar plc 2025 preliminary results (RNS 24 Feb 2026): Uniphar Pharma division revenue EUR 690.8m; geographic revenue 'Rest of the World' (outside Ireland/NL/UK, i.e. incl. the US) EUR 321.4m. US-bas | https://www.investegate.co.uk/announcement/rns/uniphar-cdi---upr/2025-preliminary-results/9443349"
-},
-"001bV000018yItWQAU": {
-"AnnualRevenue": "4205000000",
-"Revenue_Data_Source__c": "Estimate",
-"_basis": "method 2 M: Estee Lauder Q4/FY2025 results (8-K EX-99.1): Makeup product-category net sales USD 4,205m FY2025 (FY2024 4,470m); release says the Makeup decline was driven primarily by M\u00b7A\u00b7C. M\u00b7A\u00b7C sits inside this | https://www.sec.gov/Archives/edgar/data/0001001250/000100125025000097/elq4fy2025exhibit991.htm"
 },
 "001bV000018yIb5QAE": {
 "AnnualRevenue": "1764500000",
 "Revenue_Data_Source__c": "Estimate",
 "_basis": "method 2 M: Aalberts N.V. FY2025 results publication: segment 'building' revenue EUR 1,565.1m (2024: 1,602.5m), 50% of group; / 0.887 EUR per USD (2025 avg) = USD 1.76bn. Integrated piping systems is the core of  | https://s3.eu-west-1.amazonaws.com/aalberts-website-myu/media/App/Models/Download/000/000/574/attachment/original/FY2025%20(3).pdf"
 },
-"001bV000018yIitQAE": {
-"AnnualRevenue": "750000000",
-"Revenue_Data_Source__c": "Estimate",
-"_basis": "method 4 L: Clay entity 47578659 (Mitsubishi Chemical Advanced Materials, mcam.com, Lenzburg CH = former Quadrant): Clay annual_revenue bracket USD 500M-1B; midpoint used. Clay custom data point gave RocketReach  | Clay entity 47578659"
-},
 "001bV000017GdgmQAC": {
 "AnnualRevenue": "350000000",
 "Revenue_Data_Source__c": "Estimate",
 "_basis": "method 4 L: Clay entity 38775333 (Fluke Reliability, Everett WA; brands Pruftechnik, eMaint, Fluke Connect): Clay annual_revenue bracket USD 200M-500M; midpoint used. Clay custom data point found no figure. | Clay entity 38775333"
+},
+"001bV000018yIXGQA2": {
+"AnnualRevenue": "1000000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay entity 15904769 (Nortek Air Solutions, LLC, nortekair.com, Okarche OK; the Madison Industries business): Clay annual_revenue bracket USD 1B-10B; bracket FLOOR (USD 1bn) used. Clay custom data poi | Clay entity 15904769"
+},
+"001bV000018xiRHQAY": {
+"AnnualRevenue": "137500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay entity 56020342 (Roca Tile USA, Miami FL): Clay annual_revenue bracket USD 75M-200M; midpoint used. Clay custom data point found no figure. | Clay entity 56020342"
+},
+"001bV000018yIk8QAE": {
+"AnnualRevenue": "3900000000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 2 L: CK Hutchison 2025 Annual Report, Retail operations review: H&B Western Europe total revenue HK$101,307m (Germany/Benelux/UK&I), 5,943 stores, of which Benelux Countries = 30% of stores (pie chart, p.3 | https://doc.irasia.com/listco/hk/ckh/annual/2025/en/orretail.pdf"
+},
+"001bV000018xZZWQA2": {
+"AnnualRevenue": "137500000",
+"Revenue_Data_Source__c": "Estimate",
+"_basis": "method 4 L: Clay entity 32557905 (Joh. Heinr. Bornemann GmbH / ITT Bornemann GmbH, Obernkirchen, HRB 2314 Stadthagen): Clay annual_revenue bracket USD 75M-200M; midpoint used. Clay custom data points found no Ums | Clay entity 32557905"
 }
 }
 }
