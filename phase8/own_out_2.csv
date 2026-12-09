@@ -1,0 +1,121 @@
+id,name,proposed_value,detail,confidence,source_url,note
+001bV000015aNuPQAU,Rogers Communications,Public,TSX:RCI.B / NYSE:RCI,Medium,https://en.wikipedia.org/wiki/Rogers_Communications,Rogers family controls voting Class A shares; still listed
+001bV000018yJ7hQAE,Assam Company India,Needs research,,Low,https://business-standard.com/article/companies/nclat-acts-on-sebi-plea-stays-nclt-s-assam-company-takeover-order-118102600991_1.html,Went through IBC insolvency (2017); NCLT approved BRS Ventures plan 2018 but NCLAT stayed it on SEBI plea; current owner/listing status unconfirmed; SF revenue looks inflated
+001bV000015aNucQAE,Lear,Public,NYSE:LEA,High,https://www.nyse.com/quote/XNYS:LEA,
+001bV000018yJ7eQAE,ADEO,Privately held,Mulliez family (AFM),Medium,https://en.wikipedia.org/wiki/Adeo,
+001bV000015aNuXQAU,Fast Retailing,Public,TSE:9983,Medium,https://en.wikipedia.org/wiki/Fast_Retailing,Founder Tadashi Yanai family is largest holder
+001bV000018yJ7dQAE,Cox Enterprises,Privately held,Cox family,Medium,https://en.wikipedia.org/wiki/Cox_Enterprises,
+001bV000018yJ7cQAE,Lactalis,Privately held,Besnier family,Medium,https://en.wikipedia.org/wiki/Lactalis,
+001bV000018yJ7bQAE,Lithia,Public,NYSE:LAD,High,https://www.nyse.com/quote/XNYS:LAD,Lithia & Driveway
+001bV000015aNuZQAU,Richemont,Public,SIX:CFR,Medium,https://en.wikipedia.org/wiki/Richemont,Rupert family controls voting via Compagnie Financière Rupert
+001bV000018yJ7aQAE,Octopus Energy,Privately held,"Octopus Energy Group (investors: Octopus Group ~30%, Origin Energy ~22%, GIM ~13%, Tokyo Gas ~10%)",Medium,https://octopusenergy.group/static/documents/OEGL_Financial_statements_Annual_Report_FY25.pdf,Unlisted; no single majority owner; not PE-majority. Kraken spun out 2025-26
+001bV000018yJ7ZQAU,Empire,Public,TSX:EMP.A,Medium,https://en.wikipedia.org/wiki/Empire_Company,Sobey family controls voting shares
+001bV000018yJ7YQAU,Safran Federal Systems,Subsidiary,Safran S.A.,Medium,https://www.safranfederalsystems.com,US subsidiary of Safran (Euronext Paris:SAF); SF revenue is Safran group-level
+001bV000018yJ7XQAU,Selex - Gruppo Commerciale,Cooperative,Owned by ~18 independent member retailers (consortium S.p.A.),Medium,https://atoka.io/public/it/azienda/selex-gruppo-commerciale-spa-o-in-forma-abbreviata-selex-sp-a/02e0a4cb8f23,"Member-owned retail purchasing group/consortium, not a legal co-op; could be classed Other"
+001bV000018yJ7WQAU,Toshiba Japan,PE-backed,Japan Industrial Partners (JIP) consortium,Medium,https://en.wikipedia.org/wiki/Toshiba,Taken private Dec 2023 via TOB; delisted from TSE
+001bV000018y8ygQAA,Food Lion,Subsidiary,Ahold Delhaize,Medium,https://en.wikipedia.org/wiki/Food_Lion,
+001bV000015aNulQAE,Fresenius Medical Care,Public,XETRA:FME / NYSE:FMS,Medium,https://en.wikipedia.org/wiki/Fresenius_Medical_Care,Fresenius SE holds ~29-32% (minority)
+001bV000015aNv4QAE,Umicore,Public,Euronext Brussels:UMI,Medium,https://en.wikipedia.org/wiki/Umicore,
+001bV000015aBwuQAE,Galp,Public,Euronext Lisbon:GALP,Medium,https://en.wikipedia.org/wiki/Galp_Energia,Amorim Energia largest shareholder; Parpública minority
+001bV000015aNusQAE,Rexel,Public,Euronext Paris:RXL,Medium,https://en.wikipedia.org/wiki/Rexel,
+001bV000018y903QAA,Sumitomo Chemical Company Limited,Public,TSE:4005,Medium,https://en.wikipedia.org/wiki/Sumitomo_Chemical,
+001bV000015aNupQAE,HeidelbergCement,Public,XETRA:HEI,Medium,https://en.wikipedia.org/wiki/Heidelberg_Materials,Renamed Heidelberg Materials (2023)
+001bV000018y902QAA,Conad,Cooperative,Consorzio Nazionale Dettaglianti (retailer co-op system),Medium,https://en.wikipedia.org/wiki/Conad,
+001bV000018y901QAA,POSTE ITALIANE,Government,Italian State (MEF ~29% + CDP ~35%),High,https://resultcenter2024.posteitaliane.it/en/our-role/ownership-and-organisational-structure,Listed BIT:PST but state holds >50% combined (MEF direct + MEF-controlled CDP)
+001bV000018y900QAA,Isuzu,Public,TSE:7202,Medium,https://en.wikipedia.org/wiki/Isuzu_Motors,
+001bV000018y8zyQAA,Shahi,Privately held,Ahuja family,Medium,https://en.wikipedia.org/wiki/Shahi_Exports,Shahi Exports Pvt Ltd; SF revenue looks inflated
+001bV000015aNuyQAE,Leonardo,Public,BIT:LDO,Medium,https://en.wikipedia.org/wiki/Leonardo_S.p.A.,Italian MEF ~30% (minority)
+001bV000018y8zwQAA,JSW Steel India,Public,NSE:JSWSTEEL,Medium,https://en.wikipedia.org/wiki/JSW_Steel,JSW Group (Jindal) promoter ~45%
+001bV000018y8zvQAA,FUJIFILM Holdings,Public,TSE:4901,Medium,https://en.wikipedia.org/wiki/Fujifilm,
+001bV000015aKBQQA2,ADP,Public,Nasdaq:ADP,High,https://www.nasdaq.com/market-activity/stocks/adp,
+001bV000015aNv3QAE,BJ's Wholesale Club,Public,NYSE:BJ,High,https://www.nyse.com/quote/XNYS:BJ,
+001bV000018y8zuQAA,Carvana,Public,NYSE:CVNA,High,https://www.nyse.com/quote/XNYS:CVNA,
+001bV000015aO5RQAU,Philips,Public,Euronext Amsterdam:PHIA / NYSE:PHG,Medium,https://en.wikipedia.org/wiki/Philips,Exor ~15-17% (minority)
+001bV000018y8ztQAA,Alfresa Holdings,Public,TSE:2784,Medium,https://en.wikipedia.org/wiki/Alfresa,
+001bV000015a9YiQAI,C&S Wholesale Grocers,Privately held,Cohen family,Medium,https://en.wikipedia.org/wiki/C%26S_Wholesale_Grocers,
+001bV000018y8zrQAA,GFG Alliance,Privately held,Sanjeev Gupta family,Medium,https://en.wikipedia.org/wiki/GFG_Alliance,
+001bV000018y8zqQAA,Kubota Corporation (Japan),Public,TSE:6326,Medium,https://en.wikipedia.org/wiki/Kubota,
+001bV000015aNvFQAU,Parker Hannifin,Public,NYSE:PH,High,https://www.nyse.com/quote/XNYS:PH,
+001bV000015aNvLQAU,Pilot Company,Subsidiary,Berkshire Hathaway,Medium,https://en.wikipedia.org/wiki/Pilot_Company,Berkshire acquired 100% (completed Jan 2024)
+001bV000018y8zpQAA,Tohoku Electric Power,Public,TSE:9506,Medium,https://en.wikipedia.org/wiki/Tohoku_Electric_Power,
+001bV000015aNv0QAE,Faurecia,Public,Euronext Paris:FRVIA,Medium,https://en.wikipedia.org/wiki/Forvia,Now Forvia SE
+001bV000015aNvOQAU,CareFusion,Subsidiary,Becton Dickinson (BD),Medium,https://en.wikipedia.org/wiki/CareFusion,Acquired by BD in 2015; SF revenue is BD-level
+001bV000018y8zoQAA,JSW Group,Privately held,Jindal family (Sajjan Jindal),Medium,https://en.wikipedia.org/wiki/JSW_Group,"Conglomerate; listed units e.g. JSW Steel, JSW Energy"
+001bV000018y8znQAA,Murphy USA,Public,NYSE:MUSA,High,https://www.nyse.com/quote/XNYS:MUSA,
+001bV000015aNvPQAU,Pioneer,Subsidiary,ExxonMobil,Medium,https://en.wikipedia.org/wiki/Pioneer_Natural_Resources,Acquired by ExxonMobil May 2024; delisted
+001bV000018y8zmQAA,ZTE,Public,SZSE:000063 / HKEX:0763,Medium,https://en.wikipedia.org/wiki/ZTE,"Largest holder Zhongxingxin (~20%, state-linked) - below 50%"
+001bV000018y8zlQAA,Mitsubishi Motors,Public,TSE:7211,Medium,https://en.wikipedia.org/wiki/Mitsubishi_Motors,Nissan largest holder (minority)
+001bV000018y8zkQAA,Devon Midstream Partners,Public,NYSE:DVN (Devon Energy),Medium,https://www.rigzone.com/news/devon_coterra_complete_58b_merger-08-may-2026-183649-article/,"Record is legacy name; website/revenue = Devon Energy, which merged with Coterra May 2026 and still trades as DVN"
+001bV000018y8zhQAA,East Japan Railway,Public,TSE:9020,Medium,https://en.wikipedia.org/wiki/East_Japan_Railway_Company,
+001bV000015aNunQAE,Kering,Public,Euronext Paris:KER,Medium,https://en.wikipedia.org/wiki/Kering,Pinault family (Artemis) ~42%
+001bV000018y8zgQAA,Wakefern Food Corp.,Cooperative,Retailer-owned co-op (ShopRite members),Medium,https://en.wikipedia.org/wiki/Wakefern_Food_Corporation,
+001bV000015aKBWQA2,Mercedes-Benz Group,Public,XETRA:MBG,Medium,https://en.wikipedia.org/wiki/Mercedes-Benz_Group,
+001bV000015aBwJQAU,Pilgrim's,Subsidiary,JBS (~82%),Medium,https://en.wikipedia.org/wiki/Pilgrim%27s_Pride,Own shares still listed Nasdaq:PPC; majority-owned by JBS
+001bV000018y8zdQAA,Duferco,Needs research,,Low,https://www.milanofinanza.it/news/il-51-duferco-alla-cinese-hebei-1923645,HBIS (Chinese state-owned) took ~51% of Duferco International Trading Holding (2014); rest of group controlled by Gozzi family - current group-level split unconfirmed
+001bV000018y8zcQAA,TIM,Public,BIT:TIT,Medium,https://en.wikipedia.org/wiki/Telecom_Italia,"Poste Italiane largest holder (~25%, minority)"
+001bV000018y8zbQAA,ALDI Nord Group,Privately held,Albrecht family foundations,Medium,https://en.wikipedia.org/wiki/Aldi,
+001bV000015aBwCQAU,The Goodyear Tire & Rubber Company,Public,Nasdaq:GT,High,https://www.nasdaq.com/market-activity/stocks/gt,
+001bV000018y8zaQAA,Vedanta Resources,Privately held,Anil Agarwal family (Volcan Investments),Medium,https://en.wikipedia.org/wiki/Vedanta_Resources,Delisted from LSE 2018
+001bV000018y8zZQAQ,Airtel,Public,NSE:BHARTIARTL,Medium,https://en.wikipedia.org/wiki/Bharti_Airtel,Bharti Telecom promoter ~40%; Singtel minority
+001bV000015a1hxQAA,Emerson,Public,NYSE:EMR,High,https://www.nyse.com/quote/XNYS:EMR,
+001bV000018y8zWQAQ,El Corte Inglés,Privately held,Areces foundation / founding families,Medium,https://en.wikipedia.org/wiki/El_Corte_Ingl%C3%A9s,Unlisted; Qatari Al Thani ~10% minority
+001bV000018y8zUQAQ,KOBELCO,Public,TSE:5406,Medium,https://en.wikipedia.org/wiki/Kobe_Steel,Same company as Kobe Steel
+001bV000018y8zVQAQ,Kobe Steel,Public,TSE:5406,Medium,https://en.wikipedia.org/wiki/Kobe_Steel,
+001bV000018y8zTQAQ,Toray,Public,TSE:3402,Medium,https://en.wikipedia.org/wiki/Toray_Industries,
+001bV000018y8zRQAQ,International Distributions Services,Subsidiary,"EP Group (EP UK Bidco, Daniel Kretinsky)",High,https://www.gov.uk/government/publications/acquisition-of-international-distribution-services-plc-by-ep-uk-bidco-limited-notice-of-final-order,"Taken over 2025, delisted from LSE June 2025"
+001bV000015aBwaQAE,Corteva Agriscience,Public,NYSE:CTVA,High,https://www.nyse.com/quote/XNYS:CTVA,
+001bV000018y8zPQAQ,Asahi Kasei Corporation,Public,TSE:3407,Medium,https://en.wikipedia.org/wiki/Asahi_Kasei,
+001bV000015aBwWQAU,Teva Pharmaceuticals,Public,NYSE:TEVA / TASE:TEVA,High,https://www.nyse.com/quote/XNYS:TEVA,
+001bV000018y8zOQAQ,Sojitz,Public,TSE:2768,Medium,https://en.wikipedia.org/wiki/Sojitz,
+001bV000018y8zNQAQ,Vedanta,Subsidiary,Vedanta Resources (promoter group ~54.7%),Medium,https://trendlyne.com/equity/share-holding/1289/VEDL/latest/vedanta-ltd,Own shares listed NSE:VEDL; promoter (Vedanta Resources group) holds majority
+001bV000018y8zMQAQ,Hanwa,Public,TSE:8078,Medium,https://en.wikipedia.org/wiki/Hanwa_(company),
+001bV000018y8zLQAQ,Shin-Etsu Chemical,Public,TSE:4063,Medium,https://en.wikipedia.org/wiki/Shin-Etsu_Chemical,
+001bV000015a9YzQAI,Tenneco,PE-backed,Apollo Global Management,Medium,https://en.wikipedia.org/wiki/Tenneco,Acquired by Apollo funds Nov 2022; delisted
+001bV000015a9Z6QAI,TDK Corporation,Public,TSE:6762,Medium,https://en.wikipedia.org/wiki/TDK,
+001bV000015aBwdQAE,Sears Holdings,Privately held,Transformco (Eddie Lampert / ESL Investments),Medium,https://en.wikipedia.org/wiki/Transform_Holdco,Sears Holdings assets bought by Lampert's Transformco 2019; ESL is a hedge fund vehicle
+001bV000018y8zKQAQ,Leidos,Public,NYSE:LDOS,High,https://www.nyse.com/quote/XNYS:LDOS,
+001bV000018y8zJQAQ,Suzuken,Public,TSE:9987,Medium,https://en.wikipedia.org/wiki/Suzuken,
+001bV000018y8zIQAQ,Daiwa,Public,TSE:8247,Medium,https://stockanalysis.com/quote/tyo/8247/company,"Daiwa Co., Ltd. (Kanazawa dept store); SF revenue appears wrong (company is small)"
+001bV000018y8zGQAQ,NYK Line,Public,TSE:9101,Medium,https://en.wikipedia.org/wiki/Nippon_Yusen,
+001bV000015aBwhQAE,Otto Group,Privately held,Otto family / Michael Otto foundation,Medium,https://en.wikipedia.org/wiki/Otto_Group,
+001bV000015aBx8QAE,IQVIA,Public,NYSE:IQV,High,https://www.nyse.com/quote/XNYS:IQV,
+001bV000018y8zEQAQ,Sharp,Subsidiary,Hon Hai Precision (Foxconn) ~54% incl. related parties,Medium,https://global.sharp/corporate/ir/topics/pdf/260623-1.pdf,"Own shares listed TSE:6753; Hon Hai 34.1% direct/indirect, 54.2% with closely related parties"
+001bV000015aBgdQAE,Cemex Sab De Cv,Public,BMV:CEMEXCPO / NYSE:CX,Medium,https://en.wikipedia.org/wiki/Cemex,
+001bV000015aBx3QAE,United Rentals,Public,NYSE:URI,High,https://www.nyse.com/quote/XNYS:URI,
+001bV000018y8zDQAQ,Maruti Suzuki India,Subsidiary,Suzuki Motor Corporation (~58%),Medium,https://en.wikipedia.org/wiki/Maruti_Suzuki,Own shares listed NSE:MARUTI
+001bV000015aBfyQAE,Knauf,Privately held,Knauf family,Medium,https://en.wikipedia.org/wiki/Knauf,
+001bV000015aBwxQAE,PPG,Public,NYSE:PPG,High,https://www.nyse.com/quote/XNYS:PPG,
+001bV000018y8zAQAQ,INPEX,Public,TSE:1605,Medium,https://en.wikipedia.org/wiki/Inpex,Japanese government (METI) ~20% + golden share - below 50%
+001bV000018y8z9QAA,Grasim Industries,Public,NSE:GRASIM,Medium,https://en.wikipedia.org/wiki/Grasim_Industries,Aditya Birla Group promoter ~43%
+001bV000015aBxcQAE,Yara International,Public,Oslo:YAR,Medium,https://en.wikipedia.org/wiki/Yara_International,Norwegian state ~36% (minority)
+001bV000018y8z8QAA,Kirin,Public,TSE:2503,Medium,https://en.wikipedia.org/wiki/Kirin_Company,
+001bV000018y8z7QAA,Ternium,Subsidiary,"Techint Holdings / San Faustin (~62%, ~76% incl. affiliates)",High,https://www.sec.gov/Archives/edgar/data/0001342874/000155485526001510/ex991_1.pdf,Own shares listed NYSE:TX
+001bV000018y8z6QAA,Rolex,Privately held,Hans Wilsdorf Foundation,Medium,https://en.wikipedia.org/wiki/Rolex,Owned by a private foundation; could be classed Other
+001bV000015aFn3QAE,ASSA ABLOY Group,Public,Nasdaq Stockholm:ASSA B,Medium,https://en.wikipedia.org/wiki/Assa_Abloy,
+001bV000018y8z3QAA,Evraz,Needs research,,Low,https://en.wikipedia.org/wiki/Evraz,"Evraz plc shares suspended on LSE since 2022 (sanctioned holders Abramovich ~29%, Abramov ~19%); Russian assets being transferred to Russian entities 2025; current status unclear"
+001bV000015a1hgQAA,Gap Inc.,Public,NYSE:GAP,High,https://www.nyse.com/quote/XNYS:GAP,Website is Athleta brand of Gap Inc.
+001bV000018yJ4dQAE,Fonterra,Cooperative,NZ dairy farmer co-op,Medium,https://en.wikipedia.org/wiki/Fonterra,
+001bV000015aBxBQAU,Iveco Group,Subsidiary,Tata Motors (~89%),High,https://electrive.com/2026/11/03/commercial-vehicle-manufacturer-iveco-now-officially-part-of-tata-motors,Tata tender offer settled 30 Oct 2026 (89.42%); delisting/squeeze-out of remainder pending
+001bV000018y8z1QAA,Metro Inc.,Public,TSX:MRU,Medium,https://en.wikipedia.org/wiki/Metro_Inc.,
+001bV000015aBxEQAU,Avolta,Public,SIX:AVOL,Medium,https://en.wikipedia.org/wiki/Avolta,
+001bV000018y8z0QAA,Continental Tire,Subsidiary,Continental AG,Medium,https://en.wikipedia.org/wiki/Continental_AG,US tire unit of Continental AG (XETRA:CON)
+001bV000018y8yzQAA,Otsuka Holdings,Public,TSE:4578,Medium,https://en.wikipedia.org/wiki/Otsuka_Holdings,
+001bV000015aBxVQAU,Amentum,Public,NYSE:AMTM,High,https://www.nyse.com/quote/XNYS:AMTM,Listed Sept 2024 after merger with Jacobs CMS
+001bV000015aNvlQAE,Amcor,Public,NYSE:AMCR / ASX:AMC,High,https://www.nyse.com/quote/XNYS:AMCR,
+001bV000018y8yyQAA,EchoStar,Public,Nasdaq:SATS,High,https://www.nasdaq.com/market-activity/stocks/sats,Ergen family controls voting
+001bV000018y8yxQAA,Rakuten,Public,TSE:4755,Medium,https://en.wikipedia.org/wiki/Rakuten,
+001bV000018y8ywQAA,BAUHAUS,Privately held,Baus family,Medium,https://en.wikipedia.org/wiki/Bauhaus_(company),
+001bV000018y8yvQAA,Co-operative Group,Cooperative,Consumer member-owned co-op,Medium,https://en.wikipedia.org/wiki/Co-operative_Group,
+001bV000018y8yuQAA,Kyushu Electric Power,Public,TSE:9508,Medium,https://en.wikipedia.org/wiki/Kyushu_Electric_Power,
+001bV000015aBxQQAU,Sasol,Public,JSE:SOL / NYSE:SSL,Medium,https://en.wikipedia.org/wiki/Sasol,
+001bV000018y8ytQAA,Vodafone Germany,Subsidiary,Vodafone Group,Medium,https://en.wikipedia.org/wiki/Vodafone_Germany,
+001bV000018y8yrQAA,Mitsubishi Shokuhin,Subsidiary,"Mitsubishi Corporation (~89% after 2025 TOB, squeeze-out to 100%)",High,https://www.mitsubishicorp.com/jp/en/news/release/2025/20250709001.html,Delisting from TSE planned after squeeze-out
+001bV000018y8yqQAA,Osaka Gas,Public,TSE:9532,Medium,https://en.wikipedia.org/wiki/Osaka_Gas,
+001bV000015aNvcQAE,Regeneron,Public,Nasdaq:REGN,High,https://www.nasdaq.com/market-activity/stocks/regn,
+001bV000015a9Z7QAI,BorgWarner,Public,NYSE:BWA,High,https://www.nyse.com/quote/XNYS:BWA,
+001bV000015aBxYQAU,Virgin Media O2,Other,50:50 JV of Liberty Global and Telefonica,Medium,https://en.wikipedia.org/wiki/Virgin_Media_O2,Joint venture; no majority owner
+001bV000015aBxaQAE,Bunzl,Public,LSE:BNZL,Medium,https://en.wikipedia.org/wiki/Bunzl,
+001bV000018y8yoQAA,ICA Gruppen,Subsidiary,ICA-handlarnas Förbund,Medium,https://en.wikipedia.org/wiki/ICA_Gruppen,Fully owned by retailer association since 2022 delisting
+001bV000018y8ynQAA,Swisscom,Government,Swiss Confederation (51%),Medium,https://en.wikipedia.org/wiki/Swisscom,Listed SIX:SCMN; state holds legally required majority
+001bV000015aNvZQAU,LKQ Corporation,Public,Nasdaq:LKQ,High,https://www.nasdaq.com/market-activity/stocks/lkq,
+001bV000018y8ymQAA,Kyocera,Public,TSE:6971,Medium,https://en.wikipedia.org/wiki/Kyocera,

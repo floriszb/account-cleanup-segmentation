@@ -1,0 +1,121 @@
+id,name,proposed_value,detail,confidence,source_url,note
+001bV000018y5r3QAA,Saudi Arabian Oil Company,Government,Kingdom of Saudi Arabia (~81% direct + PIF ~16%); listed Tadawul:2222,High,https://en.wikipedia.org/wiki/Saudi_Aramco,Listed but state holds >50%
+001bV000018y5r2QAA,Amazon UAE,Subsidiary,"Amazon.com, Inc. (NASDAQ:AMZN)",High,https://en.wikipedia.org/wiki/Souq.com,"Former Souq.com, rebranded Amazon.ae"
+001bV000015aKBOQA2,AmerisourceBergen,Public,NYSE:COR,High,https://en.wikipedia.org/wiki/Cencora,Renamed Cencora in 2023
+001bV000015aKBUQA2,Foxconn,Public,TWSE:2317 (Hon Hai Precision Industry),High,https://en.wikipedia.org/wiki/Foxconn,
+001bV000015aKBRQA2,Samsung Electronics,Public,KRX:005930,High,https://en.wikipedia.org/wiki/Samsung_Electronics,
+001bV000015aO5PQAU,Ford,Public,NYSE:F,High,https://en.wikipedia.org/wiki/Ford_Motor_Company,Duplicate of Ford Motor Company
+001bV000018y5r0QAA,Ford Motor Company,Public,NYSE:F,High,https://en.wikipedia.org/wiki/Ford_Motor_Company,
+001bV000018yJ95QAE,Nichi-Iko Pharmaceutical,PE-backed,J-Will Partners (with Medipal Holdings),Medium,https://www.jpx.co.jp/english/news/1023/20221114-12.html,Delisted from TSE Mar 2023 after JWP-led sponsor recapitalisation; 2025 JWP/Medipal-backed holding co formed (pj.jiho.jp/article/253384)
+001bV000015aKBSQA2,Schwarz Group,Privately held,Dieter Schwarz Stiftung / Schwarz family,High,https://en.wikipedia.org/wiki/Schwarz_Gruppe,"Foundation/family owned (Lidl, Kaufland)"
+001bV000015aKBTQA2,Diamond Green Diesel,Other,50/50 JV of Valero Energy and Darling Ingredients,High,https://www.diamondgreendiesel.com/,Joint venture; no majority owner
+001bV000018yJ92QAE,Mitsubishi Corporation,Public,TSE:8058,High,https://en.wikipedia.org/wiki/Mitsubishi_Corporation,
+001bV000015aKBdQAM,Honda Aircraft Company,Subsidiary,Honda Motor Co. (via American Honda Motor),High,https://en.wikipedia.org/wiki/Honda_Aircraft_Company,
+001bV000015aNz2QAE,Hyundai Motor Company,Public,KRX:005380,High,https://en.wikipedia.org/wiki/Hyundai_Motor_Company,
+001bV000018yJ90QAE,Deutsche Telekom,Public,XETRA:DTE,High,https://en.wikipedia.org/wiki/Deutsche_Telekom,"German state (direct+KfW) ~28%, below 50%"
+001bV000015aKBgQAM,Huawei,Privately held,Employee-owned via Huawei Investment & Holding trade union,High,https://www.huawei.com/en/executives/board-of-directors,Not listed; 100% owned by employees/founder
+001bV000015aKBmQAM,Carrefour France,Subsidiary,Carrefour SA (EPA:CA),High,https://en.wikipedia.org/wiki/Carrefour,
+001bV000015aNzcQAE,Robert Bosch,Privately held,Robert Bosch Stiftung (~94% economic) / Bosch family; voting via Robert Bosch Industrietreuhand KG,High,https://en.wikipedia.org/wiki/Robert_Bosch_GmbH,"Foundation-owned, unlisted"
+001bV000018yJ0aQAE,Rewe,Cooperative,REWE Group cooperative of independent retailers,High,https://en.wikipedia.org/wiki/Rewe_Group,
+001bV000018yJ8xQAE,Sony Group,Public,TSE:6758 / NYSE:SONY,High,https://en.wikipedia.org/wiki/Sony,
+001bV000015aKBkQAM,Deutsche Post,Public,XETRA:DHL,High,https://en.wikipedia.org/wiki/DHL_Group,Now DHL Group; KfW ~16%
+001bV000018yJ8vQAE,ITOCHU,Public,TSE:8001,High,https://en.wikipedia.org/wiki/Itochu,
+001bV000015aKBrQAM,Enel,Public,BIT:ENEL,High,https://en.wikipedia.org/wiki/Enel,"Italian MEF ~23.6%, below 50%"
+001bV000018yJ8sQAE,Petrobras,Public,NYSE:PBR / B3:PETR4,High,https://petrobras.com.br/en/about-us/profile/,Federal govt holds 50.26% of voting shares but ~29% of total capital (~37% incl. BNDES) - below 50% total; flag if voting control should count as Government
+001bV000015aKBnQAM,E.ON,Public,XETRA:EOAN,High,https://en.wikipedia.org/wiki/E.ON,
+001bV000015aKBuQAM,Mitsui & Co.,Public,TSE:8031,High,https://en.wikipedia.org/wiki/Mitsui_%26_Co.,
+001bV000018yJ8rQAE,Honda Motor,Public,TSE:7267 / NYSE:HMC,High,https://en.wikipedia.org/wiki/Honda,
+001bV000018yJ8qQAE,JAPAN POST,Public,TSE:6178 (Japan Post Holdings),High,https://www.japanpost.jp/en/ir/faq/,"Govt must hold >1/3; ~33-36%, below 50%"
+001bV000015aBgsQAE,Honda,Subsidiary,"Honda Motor Co., Ltd. (TSE:7267)",High,https://en.wikipedia.org/wiki/American_Honda_Motor_Company,ahm.honda.com = American Honda Motor Co.
+001bV000018yJ8pQAE,Nissan Motor Corporation,Public,TSE:7201,High,https://en.wikipedia.org/wiki/Nissan,
+001bV000015aKBwQAM,UK Ministry of Defence,Government,United Kingdom (government department),High,https://www.gov.uk/government/organisations/ministry-of-defence,
+001bV000018yJ8oQAE,Seven & I Holdings,Public,TSE:3382,High,https://en.wikipedia.org/wiki/Seven_%26_i_Holdings,Couche-Tard bid withdrawn 2025; remains listed
+001bV000015aNuiQAE,Schaeffler Group,Public,XETRA:SHA0,High,https://en.wikipedia.org/wiki/Schaeffler_Group,Schaeffler family controlling shareholders
+001bV000018yJ8nQAE,Aeon,Public,TSE:8267,High,https://en.wikipedia.org/wiki/Aeon_(company),
+001bV000015aKC3QAM,Merck & Co. (MSD),Public,NYSE:MRK,High,https://en.wikipedia.org/wiki/Merck_%26_Co.,
+001bV000018yJ8mQAE,United Technologies,Public,NYSE:RTX,Medium,https://en.wikipedia.org/wiki/RTX_Corporation,UTC merged with Raytheon 2020 and renamed RTX; pw.utc.com = Pratt & Whitney (RTX subsidiary)
+001bV000018yJ4jQAE,Midea Group,Public,SZSE:000333 / HKEX:0300,High,https://en.wikipedia.org/wiki/Midea_Group,
+001bV000015aKBzQAM,LG Electronics,Public,KRX:066570,High,https://en.wikipedia.org/wiki/LG_Electronics,
+001bV000018yJ8kQAE,TD SYNNEX North America,Subsidiary,TD SYNNEX Corporation (NYSE:SNX),High,https://en.wikipedia.org/wiki/TD_Synnex,
+001bV000018yJ7gQAE,SYNNEX,Public,NYSE:SNX,High,https://en.wikipedia.org/wiki/TD_Synnex,Now TD SYNNEX (merged with Tech Data 2021); likely duplicate of TD SYNNEX North America
+001bV000018yJ8jQAE,ArcelorMittal,Public,NYSE:MT / Euronext Amsterdam:MT,High,https://en.wikipedia.org/wiki/ArcelorMittal,Mittal family ~40%
+001bV000015aKC4QAM,Christian Dior,Public,EPA:CDI (Christian Dior SE),Medium,https://en.wikipedia.org/wiki/Christian_Dior_SE,"Christian Dior SE listed, ~97% controlled by Arnault family (Financière Agache); christiandior.com fashion house is Christian Dior Couture, a subsidiary of LVMH - confirm which entity is intended"
+001bV000015aKC7QAM,ConocoPhillips,Public,NYSE:COP,High,https://en.wikipedia.org/wiki/ConocoPhillips,
+001bV000015aKC5QAM,Renault Group,Public,EPA:RNO,High,https://en.wikipedia.org/wiki/Renault,French state ~15%
+001bV000018yJ8gQAE,UBE,Public,TSE:4208,High,https://en.wikipedia.org/wiki/Ube_Corporation,
+001bV000015aKC8QAM,Daimler Truck AG,Public,XETRA:DTG,High,https://en.wikipedia.org/wiki/Daimler_Truck,
+001bV000018yOx6QAE,cop.com,Needs research,,Low,,"Domain cop.com could not be tied to a company; revenue/industry resemble ConocoPhillips (NYSE:COP, conocophillips.com) - possible duplicate, verify"
+001bV000015aO76QAE,Louis Dreyfus,Privately held,Louis Dreyfus Holding (Louis-Dreyfus family) ~55%; ADQ (Abu Dhabi) ~45%,Medium,https://en.wikipedia.org/wiki/Louis_Dreyfus_Company,
+001bV000015aKCKQA2,Bayer,Public,XETRA:BAYN,High,https://en.wikipedia.org/wiki/Bayer,
+001bV000018yJ8dQAE,Marubeni,Public,TSE:8002,High,https://en.wikipedia.org/wiki/Marubeni,
+001bV000018yJ8cQAE,TEPCO,Government,Japan - Nuclear Damage Compensation and Decommissioning Facilitation Corp. ~54.7% voting; listed TSE:9501,High,https://en.wikipedia.org/wiki/Tokyo_Electric_Power_Company,State-controlled >50% since 2012 bailout
+001bV000015aKCGQA2,Orange,Public,EPA:ORA,High,https://en.wikipedia.org/wiki/Orange_S.A.,French state ~23%
+001bV000015aKCSQA2,Vodafone Group,Public,LSE:VOD / NASDAQ:VOD,High,https://en.wikipedia.org/wiki/Vodafone,
+001bV000018yJ8bQAE,Edeka,Cooperative,EDEKA cooperatives of independent retailers,High,https://en.wikipedia.org/wiki/Edeka,
+001bV000015aKCIQA2,GE Aerospace,Public,NYSE:GE,High,https://en.wikipedia.org/wiki/GE_Aerospace,
+001bV000018y8zzQAA,Lufthansa,Public,XETRA:LHA,High,https://en.wikipedia.org/wiki/Lufthansa,
+001bV000018yJ8YQAU,Idemitsu Kosan,Public,TSE:5019,High,https://en.wikipedia.org/wiki/Idemitsu_Kosan,
+001bV000018yJ8WQAU,Les Mousquetaires,Other,"Owned by its ~3,000 independent member-entrepreneurs (Groupement des Mousquetaires)",Medium,https://en.wikipedia.org/wiki/Les_Mousquetaires,Retail association of independent owners; co-op-like but not a legal cooperative - could be mapped to Cooperative
+001bV000015aKCJQA2,ZF,Other,"Zeppelin Foundation (~93.8%, administered by City of Friedrichshafen) + Dr. Jürgen und Irmgard Ulderup Foundation (~6.2%)",Medium,https://en.wikipedia.org/wiki/ZF_Friedrichshafen,Foundation-owned; municipal foundation - could alternatively be Government
+001bV000018yJ8VQAU,Companhia Fluminense de Refrigerantes | Coca-Cola,Needs research,,Low,,"Name (Brazilian bottler), country (Malawi), domain cocacola.com and revenue (~The Coca-Cola Company, NYSE:KO) conflict; resolve entity first"
+001bV000018yJ7yQAE,Hyundai Mobis,Public,KRX:012330,High,https://en.wikipedia.org/wiki/Hyundai_Mobis,
+001bV000018yJ8UQAU,Mercadona,Privately held,Juan Roig family,High,https://en.wikipedia.org/wiki/Mercadona,
+001bV000015aKCLQA2,Siemens Energy,Public,XETRA:ENR,High,https://en.wikipedia.org/wiki/Siemens_Energy,
+001bV000015aKCNQA2,OQ,Government,Sultanate of Oman (Oman Investment Authority),High,https://en.wikipedia.org/wiki/OQ_(company),"Some units (OQ Gas Networks, OQ Exploration) partly listed; parent state-owned"
+001bV000018yJ8TQAU,Vale,Public,NYSE:VALE / B3:VALE3,High,https://en.wikipedia.org/wiki/Vale_S.A.,
+001bV000015aKCVQA2,BAE Systems,Public,LSE:BA,High,https://en.wikipedia.org/wiki/BAE_Systems,
+001bV000015aKCQQA2,La Poste Groupe,Government,France - Caisse des Dépôts (~66%) and French State (~34%),High,https://en.wikipedia.org/wiki/La_Poste_(France),
+001bV000018yJ8RQAU,Suzuki,Public,TSE:7269,High,https://en.wikipedia.org/wiki/Suzuki,
+001bV000015aKCTQA2,Mitsubishi Electric,Public,TSE:6503,High,https://en.wikipedia.org/wiki/Mitsubishi_Electric,hvac.mea.com is the US HVAC subsidiary
+001bV000018yJ8QQAU,Imperial,Subsidiary,Exxon Mobil (~69.6%); listed TSX:IMO / NYSE American:IMO,High,https://en.wikipedia.org/wiki/Imperial_Oil,Listed but majority-owned by ExxonMobil; alternatively Public TSX:IMO
+001bV000018yJ8PQAU,JFE Holdings,Public,TSE:5411,High,https://en.wikipedia.org/wiki/JFE_Holdings,
+001bV000015aKCUQA2,CHS,Cooperative,Farmer-owned cooperative,High,https://en.wikipedia.org/wiki/CHS_Inc.,Preferred stock on NASDAQ (CHSCP) but member-owned co-op
+001bV000018yJ8OQAU,Centrica,Public,LSE:CNA,High,https://en.wikipedia.org/wiki/Centrica,
+001bV000018yJ4bQAE,"Coupang, Inc.",Public,NYSE:CPNG,High,https://en.wikipedia.org/wiki/Coupang,
+001bV000018yJ8LQAU,Rajesh Exports,Public,NSE:RAJESHEXPO / BSE:531500,High,https://en.wikipedia.org/wiki/Rajesh_Exports,
+001bV000015aKBMQA2,"Imperial Oil, Canada",Subsidiary,Exxon Mobil (~69.6%); listed TSX:IMO,High,https://en.wikipedia.org/wiki/Imperial_Oil,Duplicate of Imperial; alternatively Public TSX:IMO
+001bV000018yJ8KQAU,Emirates Global,Government,Government of Dubai (Investment Corporation of Dubai),High,https://en.wikipedia.org/wiki/The_Emirates_Group,
+001bV000018yJ8JQAU,Subaru Corporation,Public,TSE:7270,High,https://en.wikipedia.org/wiki/Subaru_Corporation,
+001bV000018yJ8IQAU,Mitsubishi Heavy Industries,Public,TSE:7011,High,https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries,
+001bV000015aBwnQAE,EssilorLuxottica,Public,EPA:EL,High,https://en.wikipedia.org/wiki/EssilorLuxottica,
+001bV000018yJ84QAE,PlayStation,Subsidiary,Sony Interactive Entertainment / Sony Group (TSE:6758),High,https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment,
+001bV000015aKCYQA2,SABIC,Subsidiary,Saudi Aramco (70%); listed Tadawul:2010,High,https://en.wikipedia.org/wiki/SABIC,Listed but 70% owned by Aramco (itself state-controlled); alternatively Public
+001bV000018yJ8FQAU,Mitsubishi Chemical Group,Public,TSE:4188,High,https://en.wikipedia.org/wiki/Mitsubishi_Chemical_Group,
+001bV000018yJ8EQAU,Mazda Motor,Public,TSE:7261,High,https://en.wikipedia.org/wiki/Mazda,
+001bV000018yJ8DQAU,Adani,Public,NSE:ADANIENT (flagship Adani Enterprises),Medium,https://en.wikipedia.org/wiki/Adani_Group,Adani Group is a family-controlled conglomerate of listed companies; record likely group-level
+001bV000015aKCbQAM,Ferguson,Public,NYSE:FERG,High,https://en.wikipedia.org/wiki/Ferguson_Enterprises,Now Ferguson Enterprises Inc.
+001bV000015aKCcQAM,Westinghouse,PE-backed,"Brookfield (Brookfield Asset Management / Brookfield Renewable Partners, 51%); Cameco 49%",Medium,https://www.cameco.com/businesses/westinghouse,Confidential IPO filing reported 2026; westinghouse.com brand vs Westinghouse Electric Co (nuclear) - verify entity
+001bV000018yJ8CQAU,Sumitomo Electric Industries,Public,TSE:5802,High,https://en.wikipedia.org/wiki/Sumitomo_Electric_Industries,
+001bV000018yJ8AQAU,Mercado Libre,Public,NASDAQ:MELI,High,https://en.wikipedia.org/wiki/Mercado_Libre,
+001bV000018yOwWQAU,Olam Agri,Government,"SALIC (Saudi Agricultural and Livestock Investment Co., owned by Saudi PIF) 80.01%; Olam Group 19.99%",Medium,https://www.olamagri.com/news/press-release/olam-group-announces-completion-of-44-58-percentage-stake-sale-in-olam-agri-to-salic,Majority owned by Saudi state investor; alternatively Subsidiary of SALIC
+001bV000018yJ88QAE,Heraeus Group,Privately held,Heraeus family,High,https://en.wikipedia.org/wiki/Heraeus,
+001bV000015aKCWQA2,OMV,Public,VIE:OMV,High,https://en.wikipedia.org/wiki/OMV,"ÖBAG (Austria) 31.5%, ADNOC/XRG 24.9%"
+001bV000018yJ85QAE,Hindalco Industries,Public,NSE:HINDALCO,High,https://en.wikipedia.org/wiki/Hindalco_Industries,Aditya Birla Group company
+001bV000015aKCsQAM,CNH,Public,NYSE:CNH,High,https://en.wikipedia.org/wiki/CNH_Industrial,
+001bV000015aNu1QAE,Komatsu,Public,TSE:6301,High,https://en.wikipedia.org/wiki/Komatsu_Limited,
+001bV000018yJ83QAE,BT Group,Public,LSE:BT.A,High,https://en.wikipedia.org/wiki/BT_Group,
+001bV000018yJ82QAE,Timewise Food Stores,Privately held,"Landmark Industries (private, Houston)",Low,https://www.cspdailynews.com/mergers-acquisitions/global-partners-completes-deal-64-landmark-group-c-stores,"Timewise stores sold to Shell (2022, 248 sites) and Global Partners/ExxonMobil (2023, 64 sites); record revenue implausible - consider inactive"
+001bV000018yJ81QAE,JFE Steel,Subsidiary,JFE Holdings (TSE:5411),High,https://en.wikipedia.org/wiki/JFE_Steel,
+001bV000018yJ80QAE,L&T India,Public,NSE:LT,High,https://en.wikipedia.org/wiki/Larsen_%26_Toubro,
+001bV000015aNtyQAE,HollyFrontier,Public,NYSE:DINO,High,https://en.wikipedia.org/wiki/HF_Sinclair,Now HF Sinclair
+001bV000018yJ7xQAE,Toyota Industries,Subsidiary,Toyota Fudosan (Toyota group; Toyota Fudosan/Akio Toyoda acquired 63.6% via 2026 TOB),Medium,https://www.nippon.com/en/news/yjj2026032400821,Tender offer succeeded Mar 2026; delisting from TSE scheduled 1 Jun 2026 with squeeze-out
+001bV000018yJ7vQAE,Associated British Foods,Public,LSE:ABF,High,https://en.wikipedia.org/wiki/Associated_British_Foods,Wittington Investments (Weston family) ~57%
+001bV000015aNuGQAU,Siemens Healthineers,Subsidiary,Siemens AG (~67%); listed XETRA:SHL,High,https://press.siemens.com/global/en/pressrelease/siemens-plans-deconsolidate-siemens-healthineers,Siemens plans spin-off of 30% to its shareholders (pending as of Apr 2026) - would become Public
+001bV000018yJ7uQAE,DCC,Public,LSE:DCC,High,https://en.wikipedia.org/wiki/DCC_plc,
+001bV000018yJ7tQAE,Kansai Electric Power,Public,TSE:9503,High,https://en.wikipedia.org/wiki/Kansai_Electric_Power_Company,
+001bV000015aKCRQA2,JCI,Public,NYSE:JCI,High,https://en.wikipedia.org/wiki/Johnson_Controls,
+001bV000018yJ7sQAE,RETHMANN,Privately held,Rethmann family,High,https://en.wikipedia.org/wiki/Rethmann,
+001bV000015aBg6QAE,TCL,Public,SZSE:000100 (TCL Technology) / HKEX:1070 (TCL Electronics),Medium,https://en.wikipedia.org/wiki/TCL_Technology,Group spans several listed companies
+001bV000018yJ7rQAE,Naturgy,Public,BME:NTGY,High,https://en.wikipedia.org/wiki/Naturgy,
+001bV000018yJ7qQAE,Morrisons,PE-backed,"Clayton, Dubilier & Rice",High,https://en.wikipedia.org/wiki/Morrisons,Acquired by CD&R in 2021
+001bV000015aNuKQAU,Pacific Gas & Electric,Subsidiary,PG&E Corporation (NYSE:PCG),High,https://en.wikipedia.org/wiki/Pacific_Gas_and_Electric_Company,Utility is subsidiary of listed holding PG&E Corp; alternatively Public NYSE:PCG
+001bV000018yJ7oQAE,Soldron,Privately held,Vimla Engineering / founders (private),Low,https://www.soldron.com/about,Small Indian soldering-tool maker; record revenue (~$24.9B) is implausible
+001bV000018yJ7nQAE,Chubu Electric Power,Public,TSE:9502,High,https://en.wikipedia.org/wiki/Chubu_Electric_Power,
+001bV000015aNuDQAU,Panasonic,Public,TSE:6752,High,https://en.wikipedia.org/wiki/Panasonic,Panasonic Holdings
+001bV000018yJ7mQAE,Medipal Holdings,Public,TSE:7459,High,https://en.wikipedia.org/wiki/Medipal_Holdings,
+001bV000018yJ7lQAE,National Grid plc,Public,LSE:NG / NYSE:NGG,High,https://en.wikipedia.org/wiki/National_Grid_plc,
+001bV000018yJ7kQAE,Compass Group,Public,LSE:CPG,High,https://en.wikipedia.org/wiki/Compass_Group,compass-usa.com is US subsidiary
+001bV000018yJ7iQAE,BCE,Public,TSX:BCE / NYSE:BCE,High,https://en.wikipedia.org/wiki/BCE_Inc.,
+001bV000015a9YsQAI,Exelon Corporation,Public,NASDAQ:EXC,High,https://en.wikipedia.org/wiki/Exelon,"Website points to Constellation (spun off 2022, NASDAQ:CEG)"
+001bV000015aNuMQAU,Heidelberg Materials,Public,XETRA:HEI,High,https://en.wikipedia.org/wiki/Heidelberg_Materials,
+001bV000015aNuIQAU,Rite Aid,Other,Defunct - closed all stores 2025 after second Chapter 11,High,https://www.nbcnews.com/news/us-news/rite-aid-closes-stores-nationwide-rcna235596,Private (lender-owned) after 2024 emergence; ceased operations Oct 2025
