@@ -214,3 +214,8 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - 59 accounts researched (TCCC parked and 6 open-opp accounts excluded). Wrote High/Medium only: 19 accounts (13 revenues, 3 countries, 3 industries). Rollback: phase3/direct/rollback_20261209_gaps2.csv. Readback: tier Unclassified 68 -> 55, region Unclassified 11 -> 8, blank industry 5 -> 2.
 - Not written: Low-confidence and not-found rows, absorbed/defunct companies, Transport UK revenue (stale since WMT returned to public ownership Feb 2026). List: phase9/open_items_gaps2.csv.
 - Page dataset patched (owners + research values; tier/strategy recomputed with the Salesforce formulas) and republished.
+- Region formula: Palestine added to EMEA (rollback phase9/ROLLBACK_region_formula.md); NBC now EMEA.
+- Low-confidence revenues written (approved "2 yes"): Koch Enterprises, Fluke, Huvepharma, Griffin Greenhouse, Fender, Tribu, Sparrow XPL, DexKo. Not written: Cyncly (figure is ARR-based), FirstWave (website now a different company, currency unclear). Rollback: phase3/direct/rollback_20261209_gaps2_low.csv.
+- Deleted (approved "delete probably if there is nothing on them"): SABMiller, The C. F. Sauer Company, Schwebel Baking Company, Peter Pan Seafood (no contacts, opps, cases, tasks, events, children, Solution Landscape rows or files). Backup: phase3/direct/ROLLBACK_delete_absorbed_20261209.md. Kept (records attached): Cervello (1 contact, 37 tasks), Wright Medical Group (3 contacts), DCP Midstream (1 contact).
+- Last 7 leaver contacts (no account): API owner change refused; Apex prepared phase9/move_last7_leaver_contacts.apex.
+- Readback: accounts in scope 10,536; tier Unclassified 43; region Unclassified 7. Page republished.

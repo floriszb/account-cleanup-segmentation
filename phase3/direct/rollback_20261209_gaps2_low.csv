@@ -1,0 +1,17 @@
+Id,Name,Field,OldValue,NewValue
+001bV000018R6J1QAK,Koch Enterprises,AnnualRevenue,,1001734000
+001bV000018R6J1QAK,Koch Enterprises,Revenue_Data_Source__c,,Estimate
+001bV00001DykEgQAJ,Fluke Corporation,AnnualRevenue,,1100000000
+001bV00001DykEgQAJ,Fluke Corporation,Revenue_Data_Source__c,,Estimate
+001bV00001HJVfRQAX,Huvepharma,AnnualRevenue,,745000000
+001bV00001HJVfRQAX,Huvepharma,Revenue_Data_Source__c,,Reported
+001bV00001JSpfMQAT,Griffin Greenhouse Supplies,AnnualRevenue,,103800000
+001bV00001JSpfMQAT,Griffin Greenhouse Supplies,Revenue_Data_Source__c,,Estimate
+001bV00001KcWAzQAN,Fender Musical Instruments Corporation,AnnualRevenue,,1000000000
+001bV00001KcWAzQAN,Fender Musical Instruments Corporation,Revenue_Data_Source__c,,Estimate
+001bV00001SUUMkQAP,Tribu,AnnualRevenue,,52970000
+001bV00001SUUMkQAP,Tribu,Revenue_Data_Source__c,,Estimate
+001bV00001SUp1GQAT,Sparrow XPL,AnnualRevenue,,600000
+001bV00001SUp1GQAT,Sparrow XPL,Revenue_Data_Source__c,,Estimate
+001bV00001Vw970QAB,DexKo Global,AnnualRevenue,,1500000000
+001bV00001Vw970QAB,DexKo Global,Revenue_Data_Source__c,,Estimate
