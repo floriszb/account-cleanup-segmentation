@@ -1,0 +1,23 @@
+Id,Name,Field,OldValue,NewValue
+001bV000018yIeLQAU,Temu,ParentId,,KEY:pdd_holdings
+001bV000017lfT3QAI,Orkla Snacks,ParentId,,KEY:orkla
+001bV000017GdsLQAS,Lactalis American Group,ParentId,,001bV000018yJ7cQAE
+001bV000018yId1QAE,Gruppo Lactalis Italia,ParentId,,001bV000018yJ7cQAE
+001bV000018yJ8MQAU,Lactalis Iberia,ParentId,,001bV000018yJ7cQAE
+001bV000015aOE4QAM,Foot Locker,ParentId,,001bV000015aNvgQAE
+001bV000015aOERQA2,Hanesbrands,ParentId,,001bV000017GdITQA0
+001bV000015aG0LQAU,Salomon,ParentId,,KEY:amer_sports
+001bV000015aO5NQAU,Arc'teryx Equipment,ParentId,,KEY:amer_sports
+001bV000018yIuMQAU,Nyrstar,ParentId,,KEY:trafigura
+001bV000015aNw7QAE,Beko,ParentId,,KEY:koc
+001bV000018yIakQAE,Prime Hydration,ParentId,,KEY:congo
+001bV000017GUAWQA4,MARR S.P.A.,ParentId,,KEY:cremonini
+001bV000019wERdQAM,Alani Nu,ParentId,,001bV000015ZxAlQAK
+001bV000019wERYQA2,Olaplex,ParentId,,001bV000015aNuYQAU
+001bV000019wERcQAM,Drunk Elephant,ParentId,,001bV000018yIAAQA2
+001bV000019wERtQAM,Dr. Squatch,ParentId,,001bV000015YHvPQAW
+001bV000015aOBXQA2,Nutrafol,ParentId,,001bV000015YHvYQAW
+001bV000018yINYQA2,Charlotte Tilbury,ParentId,,001bV000015ZxAMQA0
+001bV000018yHsEQAU,Kate Farms,ParentId,,001bV000015aO6dQAE
+001bV000019wERmQAM,Sovos / Rao's,ParentId,,001bV000015aBgIQAU
+001bV000018yHlwQAE,Hu,ParentId,,001bV000015a9YfQAI
