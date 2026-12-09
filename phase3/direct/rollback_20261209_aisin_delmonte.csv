@@ -1,0 +1,9 @@
+Id,Name,Field,OldValue,NewValue
+001bV000018yIzNQAU,AISIN GROUP,Website,at-takaoka.co.jp,aisin.com
+001bV000018yIzNQAU,AISIN GROUP,AnnualRevenue,3022809000,33957500000
+001bV000018yIzNQAU,AISIN GROUP,Revenue_Data_Source__c,,Reported
+001bV000018yIzNQAU,AISIN GROUP,Other_Email_Domains__c,,;at-takaoka.co.jp;
+001bV000018yIzNQAU,AISIN GROUP,Linkedn_URL__c,http://www.linkedin.com/company/aisin-takaoka,
+001bV000018yIzNQAU,AISIN GROUP,Account_Ownership_Type__c,To be enriched,Public
+001bV000017G5rFQAS,AISIN World Corp. of America,ParentId,,001bV000018yIzNQAU
+001bV000017G5rFQAS,AISIN World Corp. of America,Account_Ownership_Type__c,Public,Subsidiary
