@@ -1,0 +1,11 @@
+Id,Name,Field,OldValue,NewValue
+001bV00001VuzS8QAJ,Congo Brands,AnnualRevenue,1200000000,300000000
+001bV00001VuzRbQAJ,Vitamin Well,AnnualRevenue,560000000,1015000000
+001bV00001VuzRbQAJ,Vitamin Well,Revenue_Data_Source__c,Estimate,Reported
+001bV00001VvTMJQA3,Goodles,AnnualRevenue,43000000,190000000
+001bV00001VvTMYQA3,Open Farm,AnnualRevenue,30000000,290000000
+001bV00001VuzRYQAZ,Royal Golden Eagle (RGE),AnnualRevenue,3162000000,23400000000
+001bV00001VoZMiQAN,Madison Industries,AnnualRevenue,3340000000,5000000000
+001bV00001VpwzXQAR,SRM Concrete,AnnualRevenue,5400000000,3500000000
+001bV00001VuzRbQAJ,Vitamin Well,Target_List__c,High Potential CPG sub 1B,
+001bV00001VuzS8QAJ,Congo Brands,Target_List__c,,High Potential CPG sub 1B
