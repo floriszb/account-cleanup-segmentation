@@ -246,3 +246,8 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Rollback: phase3/direct/rollback_20261209_evening.csv. All writes read back.
 - LinkedIn URL set on 8 accounts (page name, website and HQ checked): Nippon Steel, Sumitomo Rubber, Goodai Global, Omni Retail (+ website omniretail.africa), Beijing Jianlong, HiteJinro, Dali Foods, Lotte Corporation. Not set (only subsidiary/brand pages): Noritz, Transgourmet, Shenghong, Boulder Canyon, PDD Holdings, Vinda.
 - Open items tab rewritten (9 Dec evening).
+- Created KCC Corporation (kccworld.co.kr, KRW 6.48T ~ $4.59B 2025, aggregator of filings), KBR (kbr.com, $7.786B 2025, KBR 8-K) and EQT (Investor, eqtgroup.com). Linked Momentive -> KCC, SGT -> KBR, First Student -> EQT.
+- Teijin Automotive Technologies renamed CSP, website thecsp.com (Business Wire, 10 Jul 2025).
+- Revenue: Toyota Motor Corporation $335.7B (JPY 50.684T, FY to Mar 2026, Toyota release); Leidos $17.174B (2025); Leidos UK and Europe $550M Estimate (Leidos Europe Ltd GBP 266M + Leidos Innovations UK GBP 168M, Companies House via Endole, at ~1.27).
+- Netscape delete approved but held: it has one contact (John Pete); deleting the account would delete the contact, and contacts are not written by Claude.
+- Kevin Kusiolek: Floris removes him.

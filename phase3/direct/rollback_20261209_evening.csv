@@ -37,3 +37,17 @@ Id,Name,Field,OldValue,NewValue
 001bV00001VvT1RQAV,HiteJinro,Linkedn_URL__c,,https://www.linkedin.com/company/%ED%95%98%EC%9D%B4%ED%8A%B8%EC%A7%84%EB%A1%9C
 001bV00001VvT1fQAF,Dali Foods Group,Linkedn_URL__c,,https://www.linkedin.com/company/%E8%BE%BE%E5%88%A9%E9%A3%9F%E5%93%81%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8
 001bV00001VuzRWQAZ,Lotte Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/lotte
+001bV000017G5rZQAS,Teijin Automotive Technologies,Name,Teijin Automotive Technologies,CSP
+001bV000017G5rZQAS,Teijin Automotive Technologies,Website,teijin.com,thecsp.com
+001bV000015aODMQA2,Toyota Motor Corporation,AnnualRevenue,130281407549,335700000000
+001bV000015aODMQA2,Toyota Motor Corporation,Revenue_Data_Source__c,,Reported
+001bV000015b3gPQAQ,Leidos UK and Europe,AnnualRevenue,16662000000,550000000
+001bV000015b3gPQAQ,Leidos UK and Europe,Revenue_Data_Source__c,,Estimate
+001bV000018y8zKQAQ,Leidos,AnnualRevenue,16662000000,17174000000
+001bV000018y8zKQAQ,Leidos,Revenue_Data_Source__c,,Reported
+001bV00001Vx2zXQAR,KCC Corporation,CREATED,,delete to roll back
+001bV00001Vx2zYQAR,KBR,CREATED,,delete to roll back
+001bV00001Vx2zZQAR,EQT,CREATED,,delete to roll back
+001bV000015aO5YQAU,Momentive,ParentId,,001bV00001Vx2zXQAR
+001bV000018y8ybQAA,First Student,ParentId,,001bV00001Vx2zZQAR
+001bV000017G5qgQAC,Stinger Ghaffarian Technologies (SGT),ParentId,,001bV00001Vx2zYQAR
