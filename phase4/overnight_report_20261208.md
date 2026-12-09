@@ -178,3 +178,10 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Data: snapshot of 10,540 accounts (Type Prospect, Customer or Former Customer) read from Salesforce at 12:19 UTC; firmographic fields only, no ARR or opportunity data. File: phase7/tam_app/data/accounts.json (built by scripts/build_tam_data.py).
 - Live: "Refresh from Salesforce" re-reads all accounts through the viewer's own Salesforce connector (soqlQuery, keyset paging); a live count check shows when Salesforce differs from the data on screen. Nothing is written to Salesforce.
 - Download: CSV of the filtered rows through the page's downloads capability.
+
+## 9 Dec: research for TAM page follow-ups (proposals only, nothing written)
+- Formulas read from Salesforce: Tier = revenue bands (<$1B Plankton, $1-5B Swordfish, $5-10B Orca, $10B+ Whale); Strategy blank when revenue blank/0; Region Unclassified when BillingCountry blank or unmapped (Palestine is not in the mapping).
+- phase8/three_records_out.csv: Amazon UAE (parent Amazon, Subsidiary; $514B is Amazon FY2022 group sales), ExxonMobil (country US; open opps, proposal only), Foxconn (Taiwan, Public, ~$260B FY2025).
+- phase8/gaps_out_1.csv, gaps_out_2.csv: 117 accounts; fixes 60 of 108 blank strategies and 74 of 82 Unclassified regions. TCCC units excluded (parked).
+- phase8/ownership_proposals_20261209.csv: 720 top-level Whale/Orca "To be enriched"; 649 proposed, 71 need research (incl. 63 broken Wikipedia links). Wikipedia-sourced rows capped at Medium.
+- Page: tier labels with revenue brackets, revenue bands aligned to tiers, Priority list (was Target list), Growth strategist column and filter, More filters (Country, Revenue source).
