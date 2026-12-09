@@ -194,3 +194,6 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - D: 430 subsidiaries inherit parent ownership type (decision 4).
 - Held back (open opportunities): 27 changes, phase8/held_back_20261209.csv.
 - Result: 1,155 of 1,155 saved, no errors. Readback: "To be enriched" 6,204 -> 5,138; Region Unclassified 82 -> 11; Tier Unclassified 118 -> 68.
+
+## 9 Dec: Strategy formula updated (approved "Yes, update the strategy formula")
+- Tooling PATCH on CustomField 00NbV000004X59tUAC returned 204. New rule: Whale/Orca Surround, Swordfish Replace, everything else No focus. Rollback: phase9/ROLLBACK_strategy_formula.md. Readback of counts not yet done (paused by Floris).
