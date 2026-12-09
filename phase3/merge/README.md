@@ -46,3 +46,6 @@ If a run hits a governor limit, Salesforce rolls back the whole run (nothing hal
 
 ## Update 2026-12-09: Del Monte Foods
 `merge_delmonte.apex` merges Del Monte (delmontefoods.com, 001bV000018yOnsQAE) into Fresh Del Monte (001bV000015aFncQAE). Del Monte Foods filed Chapter 11 in Jul-2025 and was sold in pieces (Fresh Del Monte bought vegetable/tomato/refrigerated fruit for $285M; B&G Foods and Pacific Coast Producers the rest); estate winding down.
+
+## Update 2026-12-09: HJ Heinz France SAS
+`merge_heinz.apex` merges "HJ Heinz France SAS" (001bV000015aRBCQA2, website kraftheinzcompany.com, 6 Kraft Heinz group contacts) into Kraft Heinz (001bV000015aNu2QAE). After the merge, add ;kraftheinzcompany.com; to Kraft Heinz Other Email Domains.

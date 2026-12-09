@@ -1,0 +1,11 @@
+Id,Name,Field,OldValue,NewValue
+001bV000018yJ7yQAE,Mobile Internet Service,Name,Mobile Internet Service,Hyundai Mobis
+001bV000018yJ7yQAE,Mobile Internet Service,BillingCountry,United States,South Korea
+001bV000018yJ7yQAE,Mobile Internet Service,AnnualRevenue,26876000000,42993600000
+001bV000018yJ7yQAE,Mobile Internet Service,Revenue_Data_Source__c,,Reported
+001bV000015aNvpQAE,Motorola,Name,Motorola,Motorola Mobility
+001bV000015aNvpQAE,Motorola,ParentId,,001bV000015aBhKQAU
+001bV000017FisfQAC,Safran Engineering Services,Website,safran-group.com,
+001bV000017FisJQAS,EDF DÉMÁSZ,DELETE,"empty copy of EDF: website edf.fr, Hungary, revenue 127323703875, Whale, Prospect; no contacts/opps/tasks/events/children",
+001bV000017FisjQAC,Daikin Open Innovation Lab Silicon Valley (DSV),DELETE,"empty copy of Daikin Industries: website daikin.com, United States, revenue 31598781666, Whale, Prospect; nothing attached",
+001bV000017FisLQAS,Eni Energies et Services,DELETE,"empty copy of Eni: website eni.com, France, revenue 94008387613, Whale, Prospect; nothing attached",
