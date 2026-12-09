@@ -1,0 +1,41 @@
+Id,Name,Field,OldValue,NewValue
+001bV00001VoZMRQA3,Harbor Foods,AnnualRevenue,1000000000,1700000000
+001bV00001VoZMRQA3,Harbor Foods,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VoZMkQAN,Mavis Tire Express Services,AnnualRevenue,1600000000,2700000000
+001bV00001VoZMkQAN,Mavis Tire Express Services,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001Vpxa1QAB,Yazaki Corporation,AnnualRevenue,17600000000,17750000000
+001bV00001Vpxa1QAB,Yazaki Corporation,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzRcQAJ,Siete Foods,AnnualRevenue,400000000,260000000
+001bV00001VuzRcQAJ,Siete Foods,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzRgQAJ,GHOST,AnnualRevenue,550000000,576000000
+001bV00001VuzRgQAJ,GHOST,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzRoQAJ,Liquid I.V.,AnnualRevenue,1000000000,1000000000
+001bV00001VuzRoQAJ,Liquid I.V.,Revenue_Data_Source__c,Estimate,Reported
+001bV00001VuzRtQAJ,BuzzBallz,AnnualRevenue,200000000,340000000
+001bV00001VuzRtQAJ,BuzzBallz,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzRuQAJ,Boulder Canyon,AnnualRevenue,200000000,130000000
+001bV00001VuzRuQAJ,Boulder Canyon,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzRvQAJ,Cutwater Spirits,AnnualRevenue,43000000,290000000
+001bV00001VuzRvQAJ,Cutwater Spirits,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzRyQAJ,Deliciously Ella,AnnualRevenue,2236000,29900000
+001bV00001VuzRyQAJ,Deliciously Ella,Revenue_Data_Source__c,Estimate,Reported
+001bV00001VuzSMQAZ,Necessaire,AnnualRevenue,11000000,40000000
+001bV00001VuzSMQAZ,Necessaire,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzSPQAZ,Gisou,AnnualRevenue,43000000,62500000
+001bV00001VuzSPQAZ,Gisou,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzSSQAZ,Bubble Skincare,AnnualRevenue,100000000,125000000
+001bV00001VuzSSQAZ,Bubble Skincare,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzSiQAJ,Kendamil,AnnualRevenue,69000000,114800000
+001bV00001VuzSiQAJ,Kendamil,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzSlQAJ,Health-Ade,AnnualRevenue,50000000,162500000
+001bV00001VuzSlQAJ,Health-Ade,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzSqQAJ,Lucky Saint,AnnualRevenue,2240000,18700000
+001bV00001VuzSqQAJ,Lucky Saint,Revenue_Data_Source__c,Estimate,Reported
+001bV00001VuzSuQAJ,Moju,AnnualRevenue,2240000,33000000
+001bV00001VuzSuQAJ,Moju,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzSvQAJ,Tenzing,AnnualRevenue,2240000,12500000
+001bV00001VuzSvQAJ,Tenzing,Revenue_Data_Source__c,Estimate,Estimate
+001bV00001VuzSyQAJ,Little Moons,AnnualRevenue,56600000,74700000
+001bV00001VuzSyQAJ,Little Moons,Revenue_Data_Source__c,Reported,Reported
+001bV00001VvTMVQA3,Legendary Foods,AnnualRevenue,121000000,180000000
+001bV00001VvTMVQA3,Legendary Foods,Revenue_Data_Source__c,Estimate,Estimate
