@@ -220,3 +220,8 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Last 7 leaver contacts (no account): API owner change refused; Apex prepared phase9/move_last7_leaver_contacts.apex.
 - Readback: accounts in scope 10,536; tier Unclassified 43; region Unclassified 7. Page republished.
 - Last-7 contact Apex run by Floris, verified: contacts owned by Gunther/Richie 7 -> 0; all 7 now Floris Bakker. Leaver clean-up complete (0 accounts, 0 open opps, 0 contacts, 0 growth-strategist assignments for Patrick Searles).
+
+## 9 Dec: no-revenue accounts clean-up (approved "yes, go ahead with 1 to 3")
+- Deleted 9 untouched no-revenue accounts (Avatar Natural Foods, Jasmine Vineyards, LUV, Oasis Date, Develey USA, FirstWave, Naturuel, Quinlan, Daily Harvest) after checking contacts/opps/cases/tasks/events/children/Solution Landscape/files. Backup: phase3/direct/ROLLBACK_delete_untouched_20261209.md.
+- MEG and Sindra Group linked to Schwarz Produktion; Phillips 66 website dcpmidstream.com -> phillips66.com. Rollback: phase3/direct/rollback_20261209_parents_p66.csv.
+- Merge Apex prepared for Floris: phase3/merge/merge_norev.apex (Dow Chemical->Dow, Hoonigan->Wheel Pros, Wright Medical->Stryker, DCP Midstream->Phillips 66, Cervello->Kearney).
