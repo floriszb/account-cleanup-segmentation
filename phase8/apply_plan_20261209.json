@@ -1,0 +1,3707 @@
+{
+"001bV000018y5r2QAA": {
+"ParentId": "001bV000015aKBKQA2",
+"Account_Ownership_Type__c": "Subsidiary",
+"AnnualRevenue": 2311000000.0,
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV000015YHuiQAG": {
+"BillingCountry": "United States",
+"AnnualRevenue": 332238000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV000015aKBUQA2": {
+"BillingCountry": "Taiwan",
+"Account_Ownership_Type__c": "Public",
+"AnnualRevenue": 260000000000.0
+},
+"001bV000018LAdaQAG": {
+"BillingCountry": "Finland",
+"AnnualRevenue": 1000000000.0,
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Sub_Industry__c": "Consumer Electronics"
+},
+"001bV000018R6ImQAK": {
+"BillingCountry": "Denmark",
+"AnnualRevenue": 80000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Electronics"
+},
+"001bV000018R6IsQAK": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000018R6J1QAK": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers"
+},
+"001bV000018R6J3QAK": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV000018a6WQQAY": {
+"BillingCountry": "United States"
+},
+"001bV000019ax7AQAQ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 3450000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001APoMlQAL": {
+"BillingCountry": "Netherlands"
+},
+"001bV00001Dwt2IQAR": {
+"BillingCountry": "United States",
+"AnnualRevenue": 1013000000.0,
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001Dwt2JQAR": {
+"BillingCountry": "United States",
+"AnnualRevenue": 800000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Personal Care & Beauty"
+},
+"001bV00001Dwt2KQAR": {
+"BillingCountry": "United States",
+"AnnualRevenue": 5400000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV00001Dwt2LQAR": {
+"BillingCountry": "France"
+},
+"001bV00001Dwt2MQAR": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers"
+},
+"001bV00001Dwt2NQAR": {
+"BillingCountry": "France",
+"AnnualRevenue": 29370000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers"
+},
+"001bV00001Dwt2OQAR": {
+"BillingCountry": "United States",
+"AnnualRevenue": 11930000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Restaurants/QSR"
+},
+"001bV00001Dwt2PQAR": {
+"BillingCountry": "United States",
+"AnnualRevenue": 12750000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV00001Dwt2RQAR": {
+"BillingCountry": "United States",
+"AnnualRevenue": 44330000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Medical Devices & Supply"
+},
+"001bV00001Dwt2SQAR": {
+"BillingCountry": "United States",
+"AnnualRevenue": 52500000000.0,
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail"
+},
+"001bV00001DykEUQAZ": {
+"BillingCountry": "United Kingdom",
+"AnnualRevenue": 22970000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail"
+},
+"001bV00001DykEVQAZ": {
+"BillingCountry": "United Kingdom",
+"AnnualRevenue": 18750000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Personal Care & Beauty"
+},
+"001bV00001DykEWQAZ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 12000000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+},
+"001bV00001DykEZQAZ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 147660000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001DykEaQAJ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 2950000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Electronics"
+},
+"001bV00001DykEbQAJ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 1900000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear"
+},
+"001bV00001DykEcQAJ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 18980000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV00001DykEdQAJ": {
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Medical Devices & Supply"
+},
+"001bV00001DykEeQAJ": {
+"BillingCountry": "France",
+"AnnualRevenue": 10760000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities"
+},
+"001bV00001DykEfQAJ": {
+"BillingCountry": "Canada",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Food Distribution"
+},
+"001bV00001DykEgQAJ": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Professional & Industrial Tools"
+},
+"001bV00001DykEhQAJ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 1360000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV00001DykEiQAJ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 2060000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001DykEmQAJ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 5670000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Asset-Based Carriers"
+},
+"001bV00001DykEnQAJ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 6990000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001DykEpQAJ": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas"
+},
+"001bV00001DykErQAJ": {
+"BillingCountry": "Canada",
+"AnnualRevenue": 7580000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV00001DykEtQAJ": {
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV00001EMRVfQAP": {
+"BillingCountry": "Netherlands",
+"AnnualRevenue": 2830000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Distributors"
+},
+"001bV00001EncwiQAB": {
+"AnnualRevenue": 1126000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001HJVfPQAX": {
+"AnnualRevenue": 29380000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV00001HJVfRQAX": {
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Pharmaceutical & Biotech"
+},
+"001bV00001HS4pcQAD": {
+"BillingCountry": "Germany",
+"AnnualRevenue": 9731560000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Pharmaceutical & Biotech"
+},
+"001bV00001HS4pdQAD": {
+"BillingCountry": "United States",
+"AnnualRevenue": 10639070000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001HmhbVQAR": {
+"BillingCountry": "United States"
+},
+"001bV00001HrH5IQAV": {
+"BillingCountry": "India",
+"AnnualRevenue": 68772000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers"
+},
+"001bV00001HrH5JQAV": {
+"BillingCountry": "United States",
+"AnnualRevenue": 3810000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV00001HrH5KQAV": {
+"BillingCountry": "Nigeria",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Food & Ingredients"
+},
+"001bV00001IAMIxQAP": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001IAMIyQAP": {
+"AnnualRevenue": 476100000.0,
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001IAMIzQAP": {
+"AnnualRevenue": 6734800000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001J0eDJQAZ": {
+"AnnualRevenue": 200159000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials"
+},
+"001bV00001JDNxtQAH": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001JSpfMQAT": {
+"BillingCountry": "United States"
+},
+"001bV00001JSpfNQAT": {
+"BillingCountry": "United States",
+"AnnualRevenue": 102000000.0,
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001JSpfOQAT": {
+"BillingCountry": "United States",
+"AnnualRevenue": 13070000000.0,
+"Revenue_Data_Source__c": "Estimate",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001JSpfPQAT": {
+"BillingCountry": "United States",
+"AnnualRevenue": 7160000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV00001KcWAzQAN": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Consumer Electronics"
+},
+"001bV00001MDCB7QAP": {
+"BillingCountry": "United States",
+"AnnualRevenue": 200970000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001MTK6DQAX": {
+"AnnualRevenue": 189400000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV00001MVgsDQAT": {
+"BillingCountry": "United States",
+"AnnualRevenue": 102300000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001MpFkiQAF": {
+"AnnualRevenue": 297200000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Pharmaceutical & Biotech"
+},
+"001bV00001NhOsXQAV": {
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Chemicals & Materials"
+},
+"001bV00001Nt5SrQAJ": {
+"BillingCountry": "United States",
+"AnnualRevenue": 376100000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Pharmaceutical & Biotech"
+},
+"001bV00001Nt5StQAJ": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Oil & Gas"
+},
+"001bV00001Nt5SyQAJ": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001OBksTQAT": {
+"BillingCountry": "United States",
+"AnnualRevenue": 38900000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001OcZd5QAF": {
+"BillingCountry": "United States",
+"AnnualRevenue": 6925000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Data Center & AI Infrastructure"
+},
+"001bV00001PSjcpQAD": {
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV00001PYuKFQA1": {
+"BillingCountry": "United States",
+"AnnualRevenue": 835000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Personal Care & Beauty"
+},
+"001bV00001PZ3KHQA1": {
+"BillingCountry": "United States",
+"AnnualRevenue": 160000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Personal Care & Beauty"
+},
+"001bV00001PeJWYQA3": {
+"BillingCountry": "United States",
+"AnnualRevenue": 1340000000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Auto & Auto Suppliers"
+},
+"001bV00001SF1snQAD": {
+"BillingCountry": "United States"
+},
+"001bV00001SSiLeQAL": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001SUUMhQAP": {
+"BillingCountry": "Pakistan",
+"AnnualRevenue": 101779000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Pharma & Life Sciences",
+"Lyric_Sub_Industry__c": "Pharmaceutical & Biotech"
+},
+"001bV00001SUUMiQAP": {
+"BillingCountry": "Germany",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL"
+},
+"001bV00001SUUMjQAP": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Home & Furnishings"
+},
+"001bV00001SUUMlQAP": {
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001SUUMmQAP": {
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages"
+},
+"001bV00001SUp1GQAT": {
+"BillingCountry": "Australia",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL"
+},
+"001bV00001SY0WyQAL": {
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Out of ICP",
+"Lyric_Sub_Industry__c": "Out of ICP"
+},
+"001bV00001ScwDeQAJ": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "Consumer Products",
+"Lyric_Sub_Industry__c": "Food & Beverages",
+"Website": "dailyharvest.com"
+},
+"001bV00001SdYMBQA3": {
+"BillingCountry": "Chile",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement"
+},
+"001bV00001SnW0oQAF": {
+"BillingCountry": "Netherlands",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Fashion, Apparel & Footwear"
+},
+"001bV00001THYH1QAP": {
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Data Center & AI Infrastructure"
+},
+"001bV00001TYou2QAD": {
+"BillingCountry": "India",
+"Lyric_Industry__c": "Logistics & 3PL",
+"Lyric_Sub_Industry__c": "Freight Forwarding & 3PL"
+},
+"001bV00001Uc6x5QAB": {
+"BillingCountry": "Australia",
+"AnnualRevenue": 2320500000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Hardlines & Home Improvement"
+},
+"001bV00001Uu1m2QAB": {
+"BillingCountry": "United Kingdom",
+"AnnualRevenue": 2177500000.0,
+"Revenue_Data_Source__c": "Reported",
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "Grocery & Food Retail"
+},
+"001bV00001VfXyaQAF": {
+"BillingCountry": "United States",
+"Lyric_Industry__c": "High-tech & Electronics",
+"Lyric_Sub_Industry__c": "Electronics Manufacturing"
+},
+"001bV00001VfqgEQAR": {
+"BillingCountry": "United Kingdom",
+"Lyric_Industry__c": "Energy & Utilities",
+"Lyric_Sub_Industry__c": "Conventional Power & Utilities"
+},
+"001bV000018y5r3QAA": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aKBOQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBRQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO5PQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y5r0QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ95QAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015aKBTQA2": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000018yJ92QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBdQAM": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNz2QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ90QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBgQAM": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aKBmQAM": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNzcQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ0aQAE": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018yJ8xQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBkQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8vQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBrQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8sQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBnQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBuQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8rQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8qQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgsQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ8pQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBwQAM": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yJ8oQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNuiQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8nQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKC3QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8mQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4jQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBzQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8kQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ7gQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8jQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKC4QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKC7QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKC5QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKC8QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO76QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ8dQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8cQAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aKCGQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCSQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8bQAE": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000015aKCIQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zzQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8YQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8WQAU": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aKCJQA2": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000018yJ7yQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8UQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aKCLQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCNQA2": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yJ8TQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCVQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8RQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCTQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8QQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8PQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCUQA2": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018yJ8OQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4bQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8LQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBMQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8KQAU": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yJ8JQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8IQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBwnQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ84QAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aKCYQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8FQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8EQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8DQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCbQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCcQAM": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ8CQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8AQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOwWQAU": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yJ88QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aKCWQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ85QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCsQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNu1QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ83QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ82QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ81QAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ80QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNtyQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7xQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ7vQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNuGQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7uQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7tQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCRQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7sQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBg6QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7rQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7qQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015aNuKQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ7oQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ7nQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNuDQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7lQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7kQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7iQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a9YsQAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNuMQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNuIQAU": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aNuPQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNucQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7eQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNuXQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7dQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ7cQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ7bQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNuZQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7aQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ7ZQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7YQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ7XQAU": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018yJ7WQAU": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018y8ygQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNulQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNv4QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBwuQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNusQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y903QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNupQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y902QAA": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018y901QAA": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018y900QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNuyQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zwQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zvQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBQQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNv3QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zuQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO5RQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a9YiQAI": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8zrQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8zqQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvFQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvLQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8zpQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNv0QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvOQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8zoQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8znQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvPQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8zmQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zlQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zkQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zhQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNunQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zgQAA": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000015aKBWQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBwJQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zcQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zbQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8zaQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8zZQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a1hxQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zWQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8zUQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zVQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zTQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zRQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aBwaQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zPQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBwWQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zOQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zNQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zLQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a9YzQAI": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015a9Z6QAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBwdQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8zKQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zIQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zGQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBwhQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBx8QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zEQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgdQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBx3QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zDQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBfyQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBwxQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zAQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8z9QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBxcQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8z8QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8z7QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8z6QAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aFn3QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a1hgQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4dQAE": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000015aBxBQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8z1QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBxEQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8z0QAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8yzQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBxVQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvlQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yyQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yxQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8ywQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8yvQAA": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018y8yuQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBxQQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8ytQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8yrQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8yqQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvcQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a9Z7QAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBxYQAU": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aBxaQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yoQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8ynQAA": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aNvZQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8ymQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8ylQAA": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018y8ykQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yhQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNviQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a9Z4QAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvkQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8yaQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvnQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8yZQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yYQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yXQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yWQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8yVQAQ": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aNw4QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yUQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y6pKQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ5vQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ5uQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ5rQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5oQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015a9ZAQAY": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5mQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5nQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNw6QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNx8QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5hQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5gQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBxHQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNwGQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNwMQAU": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aNwNQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5eQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNwRQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5dQAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yJ5cQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5bQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5ZQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ5YQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNweQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNxTQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5XQAU": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018yJ5WQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5VQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5UQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5TQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5SQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5QQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5PQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNwuQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5OQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5NQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNx4QAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aNyqQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ5MQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ5KQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5JQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO1mQAE": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018yJ5IQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5HQAU": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aNwjQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5GQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBfzQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBfxQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5FQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgAQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgBQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBgDQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxXQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNxDQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aOE3QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5DQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ5CQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgGQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxhQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5BQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ5AQAU": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ59QAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aBgKQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9WQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxEQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ57QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv99QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ55QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgMQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ54QAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNxlQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBgOQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ52QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ51QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ50QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4zQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ4yQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgSQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBgkQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBglQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgqQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015aBgxQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015aBh0QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBh3QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBhBQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4XQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4aQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4eQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4fQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4hQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4iQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4kQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4lQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4qQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ4rQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ4sQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4tQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4wQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNy6QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aFnVQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4VQAU": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yJ4TQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4SQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4QQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4PQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNxJQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4NQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4MQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNxVQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxLQAU": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ4KQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4IQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ4HQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yOx4QAE": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018xvA0QAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9zQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv9JQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9yQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9xQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwF2QAK": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv9vQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9uQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwE8QAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxfQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9tQAA": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aNy1QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCEQA2": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNxjQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv9rQAA": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aNxdQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9pQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv9oQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNxqQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNxrQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxQQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9lQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxxQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv9jQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxwQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9iQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv9fQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9eQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNy4QAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015ZwEIQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9dQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9cQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9bQAA": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018xv9ZQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv9aQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv9YQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv9VQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018y8zFQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9UQAQ": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aNyBQAU": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aNyEQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015ZwE3QAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNyjQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNyHQAU": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aNyXQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015ZwF1QAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9OQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNyJQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9NQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9MQAQ": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018xv9LQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNyfQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNy9QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNyPQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015a9YtQAI": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv9GQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNyTQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv9FQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9EQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNyWQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9DQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwEmQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9CQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNyeQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9BQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv97QAA": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000018xv96QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv95QAA": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015ZwDwQAK": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv93QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv91QAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv8yQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwEeQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwE4QAK": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv8vQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8tQAA": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018xv8qQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv8pQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv8nQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv8mQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8lQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8kQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzNQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8jQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwECQA0": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv8iQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8hQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv8fQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO7UQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNyLQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv8eQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015ZwEFQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8aQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv8ZQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yExuQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8WQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015ZwFMQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO0lQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv8UQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv8TQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ4BQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4AQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015ZwEPQA0": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ49QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ46QAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015ZwELQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ44QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ43QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ41QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwEKQA0": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ0rQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwEaQAK": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aNyGQAU": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ3zQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ3yQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ3xQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3vQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwEiQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3qQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015aNyyQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3pQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3oQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3mQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwEtQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3lQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwEzQAK": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ3kQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3jQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwElQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwExQAK": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015ZwEkQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO5YQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ3hQAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yJ3gQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3fQAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yIAsQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3eQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNyoQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwF5QAK": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018yJ3dQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIAAQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3cQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNzQQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3ZQAU": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018yJ3XQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3WQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3VQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3SQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3RQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3QQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ3PQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3OQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ3MQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3KQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ3JQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwFEQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwEoQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOnEQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015ZwFJQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3FQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3BQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3AQAU": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018yJ39QAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ38QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015ZwFLQA0": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018yJ37QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwFOQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ34QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ33QAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aNyzQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ32QAE": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015ZwFPQA0": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNynQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ30QAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNypQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ2xQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ2wQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ2GQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ2vQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNytQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ2uQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ2tQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNyvQAE": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aNyxQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ2qQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ2pQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ2oQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ2mQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ2lQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aNzAQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ2gQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ2fQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzOQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo22QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo21QAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo20QAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo1zQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1yQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1xQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yOpVQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo1wQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzGQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo1uQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo1vQAA": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018xo1tQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1sQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1rQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1qQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzIQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1oQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo1nQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO6EQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yOnuQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo1kQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1jQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNz5QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1iQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015ZwEqQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1cQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1bQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1aQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzTQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1ZQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNzUQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzVQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzWQAU": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015aO18QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yOwwQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOwyQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yOwzQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yOx1QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015ZxAoQAK": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xo1XQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xo1VQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1UQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzZQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO07QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1PQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1OQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xo1NQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xo1MQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzpQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1KQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xo1JQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNziQAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018xo1IQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzjQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzmQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015aNzkQAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018xo1HQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aO8fQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1EQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1AQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzrQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzsQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018y8ydQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo19QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo18QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y6p2QAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xo15QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO01QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo14QAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNzyQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO1cQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo10QAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aO00QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNzvQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015aO06QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNz9QAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018xo0xQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo0wQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y6oiQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO08QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIzfQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO0AQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xlhOQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yIfeQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018xo0rQAA": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018xo0qQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo0pQAA": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000018xo0lQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo0nQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000015ZwEgQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwEsQAK": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015ZwF9QAK": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015ZwFBQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwFKQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZwFQQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZxAJQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZxAUQA0": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZxAgQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZxAnQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZxAtQAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZxB2QAK": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015ZxBMQA0": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015a1h9QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a1hUQAQ": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015a1huQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a1i2QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a1i7QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015a9YSQAY": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBgmQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgrQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBguQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgyQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBgzQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBhIQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBhSQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBwRQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBwkQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aBwtQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBxAQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBxRQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aBxZQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aFn0QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aFnEQAU": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aFnPQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aFniQAE": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000015aFnwQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aFo4QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aFo7QAE": {
+"Account_Ownership_Type__c": "Bootstrapped"
+},
+"001bV000015aG04QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aG0LQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBNQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKBjQAM": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aKBpQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKC0QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKC1QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCAQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCDQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aKCeQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNuNQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNuQQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNufQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNuhQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNveQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvpQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNvzQAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000015aNwHQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNwUQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxIQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aNxOQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxZQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNxaQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015aNxpQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNyIQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNycQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aNysQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO05QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO0EQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO0nQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO11QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO1JQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO1LQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO40QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO48QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO4QQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO51QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO5vQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO63QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO6LQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO6MQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO6dQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO6fQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO6zQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO71QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO7aQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO8FQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO8wQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000015aO8xQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO95QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO9OQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aO9UQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aO9jQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aOABQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aOAPQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aOARQA2": {
+"Account_Ownership_Type__c": "Bootstrapped"
+},
+"001bV000015aOATQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aOAhQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aOAjQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aOBCQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aOBHQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000015aOBXQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000015aOBhQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xV7YQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xV7xQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xV80QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xV81QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xV85QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xV87QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xV8iQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xV8lQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xV95QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xVpDQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xVpFQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xVpIQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xVpKQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xVpTQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xVqIQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xWhFQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xWhLQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xWhdQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xWhfQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xZZVQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xZZWQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xZZYQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xZaAQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xZaCQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xc1AQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xc1zQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xc2AQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xc2RQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xi51QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xi54QAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xiQ3QAI": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xiQDQAY": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xiQFQAY": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xiQPQAY": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xiR0QAI": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xiRHQAY": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xlh5QAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xmOxQAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xmPVQAY": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xmPbQAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo0mQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo0tQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo0vQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xo0yQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo12QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1DQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo1QQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xo1TQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo1gQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo1pQAA": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xo23QAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xo24QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xoCNQAY": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xoCQQAY": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8VQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8XQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8cQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8dQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8gQAA": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000018xv8oQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8sQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv8uQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8wQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv8zQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv98QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9AQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9HQAQ": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018xv9IQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9SQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9TQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9gQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9hQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9mQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9nQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018xv9qQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018xv9sQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y5r1QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y5r4QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y6ocQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y6pSQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y6ppQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y6pwQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y6pxQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y7NcQAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y7NhQAI": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018y7NiQAI": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y7NkQAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y7NmQAI": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018y7NnQAI": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8tvQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8u7QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8uBQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8uSQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8uiQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8ujQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8ukQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8ulQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8umQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yeQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8yjQAA": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8ysQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8z2QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8z5QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zCQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zSQAQ": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018y8zXQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zYQAQ": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zeQAA": {
+"Account_Ownership_Type__c": "Cooperative"
+},
+"001bV000018y8ziQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zjQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zsQAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018y8zxQAA": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000018y904QAA": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yCyyQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yCzjQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yExbQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yExtQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yEyIQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yGyYQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yGyiQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yGyjQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yGyqQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHlwQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHlxQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHmOQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yHmZQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHsDQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yHsmQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yHt8QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yHt9QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHtZQAU": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yHtbQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHvTQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHvWQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHy2QAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yHyLQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yHyNQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHyTQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHyYQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yHybQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yI0AQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yI0KQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yI0eQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yI0nQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yI1QQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yI4PQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yI4QQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIAdQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIAfQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIAuQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIEgQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIFDQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIGKQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIGYQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIGbQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIGcQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIGdQAM": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIGeQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIGqQAM": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIH0QAM": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yIHRQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yILmQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIM9QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIMOQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yINOQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yINTQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yINYQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yINyQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIOIQA2": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yIOyQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIP6QAM": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yIPSQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIPoQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIPqQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIPrQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIRrQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIRvQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIS7QAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yITLQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yITUQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yITaQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yITdQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yITiQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yITnQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yITpQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yITxQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yITzQAM": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIUCQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIUMQA2": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIXGQA2": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIXpQAM": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yIagQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIakQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIb4QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIb5QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIb7QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIb8QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIbAQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIbBQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIbFQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIbGQAU": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yId1QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIdLQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIdwQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIeLQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIfJQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIfKQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIfLQAU": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yIfMQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIfjQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIfuQAE": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000018yIgIQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIgoQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIgsQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIh5QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIhWQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIhXQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIhmQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIhxQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIihQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIjgQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIk2QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIk3QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIk4QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIk8QAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yIkPQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIkzQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIn7QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIraQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIsHQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIsKQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIsRQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIsSQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIt2QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIt8QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yItOQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yItQQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yItWQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yItaQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIu1QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIu2QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIu3QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIuMQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIubQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIuzQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIvNQAU": {
+"Account_Ownership_Type__c": "Other"
+},
+"001bV000018yIvqQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIw4QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIw6QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yIy3QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIyXQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIz0QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIzAQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIzEQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yIzHQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ2hQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ2iQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ2kQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ2sQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ2zQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ36QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3GQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3LQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ3NQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3aQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3bQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3nQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ3tQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3uQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ3wQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ42QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ45QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4JQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4OQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4RQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4UQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4WQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4YQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4cQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4gQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4oQAE": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yJ4pQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ4uQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ53QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ58QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5EQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5jQAE": {
+"Account_Ownership_Type__c": "Subsidiary"
+},
+"001bV000018yJ5qQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5sQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ5tQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7VQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7fQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ7jQAE": {
+"Account_Ownership_Type__c": "Government"
+},
+"001bV000018yJ7zQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ87QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ89QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ8BQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ8MQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ8XQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8ZQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8aQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8eQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8fQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8hQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8iQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8uQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ8wQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ8zQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yJ93QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yJ94QAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yOnaQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOnrQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOoOQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOowQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOpYQAU": {
+"Account_Ownership_Type__c": "PE-backed"
+},
+"001bV000018yOpfQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOpoQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOqHQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOwKQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOwPQAU": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOwQQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yOwRQAU": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yOwbQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOwjQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOwsQAE": {
+"Account_Ownership_Type__c": "Privately held"
+},
+"001bV000018yOwuQAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOx0QAE": {
+"Account_Ownership_Type__c": "Public"
+},
+"001bV000018yOx3QAE": {
+"Account_Ownership_Type__c": "Privately held"
+}
+}

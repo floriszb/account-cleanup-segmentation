@@ -1,0 +1,1396 @@
+Id,Name,Field,OldValue,NewValue
+001bV000018y5r2QAA,Amazon UAE,ParentId,,001bV000015aKBKQA2
+001bV000018y5r2QAA,Amazon UAE,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y5r2QAA,Amazon UAE,AnnualRevenue,513980000000,2311000000.0
+001bV000018y5r2QAA,Amazon UAE,Revenue_Data_Source__c,,Estimate
+001bV000015YHuiQAG,ExxonMobil,BillingCountry,Brazil,United States
+001bV000015YHuiQAG,ExxonMobil,AnnualRevenue,332238000000,332238000000.0
+001bV000015YHuiQAG,ExxonMobil,Revenue_Data_Source__c,,Reported
+001bV000015aKBUQA2,Foxconn,BillingCountry,United States,Taiwan
+001bV000015aKBUQA2,Foxconn,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBUQA2,Foxconn,AnnualRevenue,257000000000,260000000000.0
+001bV000018LAdaQAG,Oura,BillingCountry,,Finland
+001bV000018LAdaQAG,Oura,AnnualRevenue,,1000000000.0
+001bV000018LAdaQAG,Oura,Revenue_Data_Source__c,,Estimate
+001bV000018LAdaQAG,Oura,Lyric_Sub_Industry__c,,Consumer Electronics
+001bV000018R6ImQAK,Epos Audio,BillingCountry,,Denmark
+001bV000018R6ImQAK,Epos Audio,AnnualRevenue,,80000000.0
+001bV000018R6ImQAK,Epos Audio,Revenue_Data_Source__c,,Reported
+001bV000018R6ImQAK,Epos Audio,Lyric_Industry__c,,Consumer Products
+001bV000018R6ImQAK,Epos Audio,Lyric_Sub_Industry__c,,Consumer Electronics
+001bV000018R6IsQAK,Cervello,BillingCountry,,United States
+001bV000018R6IsQAK,Cervello,Lyric_Industry__c,,Out of ICP
+001bV000018R6IsQAK,Cervello,Lyric_Sub_Industry__c,,Out of ICP
+001bV000018R6J1QAK,Koch Enterprises,BillingCountry,,United States
+001bV000018R6J1QAK,Koch Enterprises,Lyric_Industry__c,,Discrete Manufacturing
+001bV000018R6J1QAK,Koch Enterprises,Lyric_Sub_Industry__c,,Auto & Auto Suppliers
+001bV000018R6J3QAK,M2Federal,BillingCountry,,United States
+001bV000018R6J3QAK,M2Federal,Lyric_Industry__c,,Out of ICP
+001bV000018R6J3QAK,M2Federal,Lyric_Sub_Industry__c,,Out of ICP
+001bV000018a6WQQAY,ThinkJinx,BillingCountry,,United States
+001bV000019ax7AQAQ,Mission Foods,BillingCountry,,United States
+001bV000019ax7AQAQ,Mission Foods,AnnualRevenue,,3450000000.0
+001bV000019ax7AQAQ,Mission Foods,Revenue_Data_Source__c,,Reported
+001bV00001APoMlQAL,Pharvaris,BillingCountry,United States,Netherlands
+001bV00001Dwt2IQAR,Weee!,BillingCountry,,United States
+001bV00001Dwt2IQAR,Weee!,AnnualRevenue,,1013000000.0
+001bV00001Dwt2IQAR,Weee!,Revenue_Data_Source__c,,Estimate
+001bV00001Dwt2JQAR,GOJO Industries,BillingCountry,,United States
+001bV00001Dwt2JQAR,GOJO Industries,AnnualRevenue,,800000000.0
+001bV00001Dwt2JQAR,GOJO Industries,Revenue_Data_Source__c,,Reported
+001bV00001Dwt2JQAR,GOJO Industries,Lyric_Industry__c,,Consumer Products
+001bV00001Dwt2JQAR,GOJO Industries,Lyric_Sub_Industry__c,,Home & Personal Care & Beauty
+001bV00001Dwt2KQAR,Zebra Technologies,BillingCountry,,United States
+001bV00001Dwt2KQAR,Zebra Technologies,AnnualRevenue,,5400000000.0
+001bV00001Dwt2KQAR,Zebra Technologies,Revenue_Data_Source__c,,Reported
+001bV00001Dwt2KQAR,Zebra Technologies,Lyric_Industry__c,,High-tech & Electronics
+001bV00001Dwt2KQAR,Zebra Technologies,Lyric_Sub_Industry__c,,Electronics Manufacturing
+001bV00001Dwt2LQAR,Carrefour Group,BillingCountry,,France
+001bV00001Dwt2MQAR,Toyota North America,BillingCountry,,United States
+001bV00001Dwt2MQAR,Toyota North America,Lyric_Industry__c,,Discrete Manufacturing
+001bV00001Dwt2MQAR,Toyota North America,Lyric_Sub_Industry__c,,Auto & Auto Suppliers
+001bV00001Dwt2NQAR,Michelin Group,BillingCountry,,France
+001bV00001Dwt2NQAR,Michelin Group,AnnualRevenue,,29370000000.0
+001bV00001Dwt2NQAR,Michelin Group,Revenue_Data_Source__c,,Reported
+001bV00001Dwt2NQAR,Michelin Group,Lyric_Industry__c,,Discrete Manufacturing
+001bV00001Dwt2NQAR,Michelin Group,Lyric_Sub_Industry__c,,Auto & Auto Suppliers
+001bV00001Dwt2OQAR,Chipotle,BillingCountry,,United States
+001bV00001Dwt2OQAR,Chipotle,AnnualRevenue,,11930000000.0
+001bV00001Dwt2OQAR,Chipotle,Revenue_Data_Source__c,,Reported
+001bV00001Dwt2OQAR,Chipotle,Lyric_Industry__c,,Retail & Distribution
+001bV00001Dwt2OQAR,Chipotle,Lyric_Sub_Industry__c,,Restaurants/QSR
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),BillingCountry,,United States
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),AnnualRevenue,,12750000000.0
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),Revenue_Data_Source__c,,Reported
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),Lyric_Industry__c,,Consumer Products
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),Lyric_Sub_Industry__c,,Food & Beverages
+001bV00001Dwt2RQAR,Abbott Laboratories,BillingCountry,,United States
+001bV00001Dwt2RQAR,Abbott Laboratories,AnnualRevenue,,44330000000.0
+001bV00001Dwt2RQAR,Abbott Laboratories,Revenue_Data_Source__c,,Reported
+001bV00001Dwt2RQAR,Abbott Laboratories,Lyric_Industry__c,,Pharma & Life Sciences
+001bV00001Dwt2RQAR,Abbott Laboratories,Lyric_Sub_Industry__c,,Medical Devices & Supply
+001bV00001Dwt2SQAR,H-E-B Grocery Company,BillingCountry,,United States
+001bV00001Dwt2SQAR,H-E-B Grocery Company,AnnualRevenue,,52500000000.0
+001bV00001Dwt2SQAR,H-E-B Grocery Company,Revenue_Data_Source__c,,Estimate
+001bV00001Dwt2SQAR,H-E-B Grocery Company,Lyric_Industry__c,,Retail & Distribution
+001bV00001Dwt2SQAR,H-E-B Grocery Company,Lyric_Sub_Industry__c,,Grocery & Food Retail
+001bV00001DykEUQAZ,Marks & Spencer (M&S),BillingCountry,,United Kingdom
+001bV00001DykEUQAZ,Marks & Spencer (M&S),AnnualRevenue,,22970000000.0
+001bV00001DykEUQAZ,Marks & Spencer (M&S),Revenue_Data_Source__c,,Reported
+001bV00001DykEUQAZ,Marks & Spencer (M&S),Lyric_Industry__c,,Retail & Distribution
+001bV00001DykEUQAZ,Marks & Spencer (M&S),Lyric_Sub_Industry__c,,Grocery & Food Retail
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),BillingCountry,,United Kingdom
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),AnnualRevenue,,18750000000.0
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),Revenue_Data_Source__c,,Reported
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),Lyric_Industry__c,,Consumer Products
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),Lyric_Sub_Industry__c,,Home & Personal Care & Beauty
+001bV00001DykEWQAZ,J.B. Hunt Transport,BillingCountry,,United States
+001bV00001DykEWQAZ,J.B. Hunt Transport,AnnualRevenue,,12000000000.0
+001bV00001DykEWQAZ,J.B. Hunt Transport,Revenue_Data_Source__c,,Reported
+001bV00001DykEWQAZ,J.B. Hunt Transport,Lyric_Industry__c,,Logistics & 3PL
+001bV00001DykEWQAZ,J.B. Hunt Transport,Lyric_Sub_Industry__c,,Asset-Based Carriers
+001bV00001DykEZQAZ,Walgreens Boots Alliance,BillingCountry,,United States
+001bV00001DykEZQAZ,Walgreens Boots Alliance,AnnualRevenue,,147660000000.0
+001bV00001DykEZQAZ,Walgreens Boots Alliance,Revenue_Data_Source__c,,Reported
+001bV00001DykEaQAJ,Energizer Batteries,BillingCountry,,United States
+001bV00001DykEaQAJ,Energizer Batteries,AnnualRevenue,,2950000000.0
+001bV00001DykEaQAJ,Energizer Batteries,Revenue_Data_Source__c,,Reported
+001bV00001DykEaQAJ,Energizer Batteries,Lyric_Industry__c,,Consumer Products
+001bV00001DykEaQAJ,Energizer Batteries,Lyric_Sub_Industry__c,,Consumer Electronics
+001bV00001DykEbQAJ,Banana Republic,BillingCountry,,United States
+001bV00001DykEbQAJ,Banana Republic,AnnualRevenue,,1900000000.0
+001bV00001DykEbQAJ,Banana Republic,Revenue_Data_Source__c,,Reported
+001bV00001DykEbQAJ,Banana Republic,Lyric_Industry__c,,Retail & Distribution
+001bV00001DykEbQAJ,Banana Republic,Lyric_Sub_Industry__c,,"Fashion, Apparel & Footwear"
+001bV00001DykEcQAJ,Emerson Electric,BillingCountry,,United States
+001bV00001DykEcQAJ,Emerson Electric,AnnualRevenue,,18980000000.0
+001bV00001DykEcQAJ,Emerson Electric,Revenue_Data_Source__c,,Reported
+001bV00001DykEcQAJ,Emerson Electric,Lyric_Industry__c,,Discrete Manufacturing
+001bV00001DykEcQAJ,Emerson Electric,Lyric_Sub_Industry__c,,Industrial & Heavy Equipment
+001bV00001DykEdQAJ,Wright Medical Group,Lyric_Industry__c,,Pharma & Life Sciences
+001bV00001DykEdQAJ,Wright Medical Group,Lyric_Sub_Industry__c,,Medical Devices & Supply
+001bV00001DykEeQAJ,SUEZ Group,BillingCountry,,France
+001bV00001DykEeQAJ,SUEZ Group,AnnualRevenue,,10760000000.0
+001bV00001DykEeQAJ,SUEZ Group,Revenue_Data_Source__c,,Reported
+001bV00001DykEeQAJ,SUEZ Group,Lyric_Industry__c,,Energy & Utilities
+001bV00001DykEeQAJ,SUEZ Group,Lyric_Sub_Industry__c,,Conventional Power & Utilities
+001bV00001DykEfQAJ,Unfi Canada,BillingCountry,,Canada
+001bV00001DykEfQAJ,Unfi Canada,Lyric_Industry__c,,Retail & Distribution
+001bV00001DykEfQAJ,Unfi Canada,Lyric_Sub_Industry__c,,Food Distribution
+001bV00001DykEgQAJ,Fluke Corporation,BillingCountry,,United States
+001bV00001DykEgQAJ,Fluke Corporation,Lyric_Industry__c,,Discrete Manufacturing
+001bV00001DykEgQAJ,Fluke Corporation,Lyric_Sub_Industry__c,,Professional & Industrial Tools
+001bV00001DykEhQAJ,Hostess Brands,BillingCountry,,United States
+001bV00001DykEhQAJ,Hostess Brands,AnnualRevenue,,1360000000.0
+001bV00001DykEhQAJ,Hostess Brands,Revenue_Data_Source__c,,Reported
+001bV00001DykEhQAJ,Hostess Brands,Lyric_Industry__c,,Consumer Products
+001bV00001DykEhQAJ,Hostess Brands,Lyric_Sub_Industry__c,,Food & Beverages
+001bV00001DykEiQAJ,Valvoline Inc.,BillingCountry,,United States
+001bV00001DykEiQAJ,Valvoline Inc.,AnnualRevenue,,2060000000.0
+001bV00001DykEiQAJ,Valvoline Inc.,Revenue_Data_Source__c,,Reported
+001bV00001DykEiQAJ,Valvoline Inc.,Lyric_Industry__c,,Out of ICP
+001bV00001DykEiQAJ,Valvoline Inc.,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001DykEmQAJ,Schneider US,BillingCountry,,United States
+001bV00001DykEmQAJ,Schneider US,AnnualRevenue,,5670000000.0
+001bV00001DykEmQAJ,Schneider US,Revenue_Data_Source__c,,Reported
+001bV00001DykEmQAJ,Schneider US,Lyric_Industry__c,,Logistics & 3PL
+001bV00001DykEmQAJ,Schneider US,Lyric_Sub_Industry__c,,Asset-Based Carriers
+001bV00001DykEnQAJ,The ODP Corporation,BillingCountry,,United States
+001bV00001DykEnQAJ,The ODP Corporation,AnnualRevenue,,6990000000.0
+001bV00001DykEnQAJ,The ODP Corporation,Revenue_Data_Source__c,,Reported
+001bV00001DykEpQAJ,DCP Midstream,BillingCountry,,United States
+001bV00001DykEpQAJ,DCP Midstream,Lyric_Industry__c,,Energy & Utilities
+001bV00001DykEpQAJ,DCP Midstream,Lyric_Sub_Industry__c,,Oil & Gas
+001bV00001DykErQAJ,Finning Cat,BillingCountry,,Canada
+001bV00001DykErQAJ,Finning Cat,AnnualRevenue,,7580000000.0
+001bV00001DykErQAJ,Finning Cat,Revenue_Data_Source__c,,Reported
+001bV00001DykErQAJ,Finning Cat,Lyric_Industry__c,,Retail & Distribution
+001bV00001DykErQAJ,Finning Cat,Lyric_Sub_Industry__c,,Distributors
+001bV00001DykEtQAJ,SABMiller,BillingCountry,,United Kingdom
+001bV00001DykEtQAJ,SABMiller,Lyric_Industry__c,,Consumer Products
+001bV00001DykEtQAJ,SABMiller,Lyric_Sub_Industry__c,,Food & Beverages
+001bV00001EMRVfQAP,Barentz,BillingCountry,,Netherlands
+001bV00001EMRVfQAP,Barentz,AnnualRevenue,,2830000000.0
+001bV00001EMRVfQAP,Barentz,Revenue_Data_Source__c,,Reported
+001bV00001EMRVfQAP,Barentz,Lyric_Industry__c,,Retail & Distribution
+001bV00001EMRVfQAP,Barentz,Lyric_Sub_Industry__c,,Distributors
+001bV00001EncwiQAB,HKFoods,AnnualRevenue,,1126000000.0
+001bV00001EncwiQAB,HKFoods,Revenue_Data_Source__c,Reported,Reported
+001bV00001HJVfPQAX,MBRF,AnnualRevenue,,29380000000.0
+001bV00001HJVfPQAX,MBRF,Revenue_Data_Source__c,,Reported
+001bV00001HJVfPQAX,MBRF,Lyric_Industry__c,,Consumer Products
+001bV00001HJVfPQAX,MBRF,Lyric_Sub_Industry__c,,Food & Beverages
+001bV00001HJVfRQAX,Huvepharma,Lyric_Industry__c,,Pharma & Life Sciences
+001bV00001HJVfRQAX,Huvepharma,Lyric_Sub_Industry__c,,Pharmaceutical & Biotech
+001bV00001HS4pcQAD,Fresenius Kabi,BillingCountry,,Germany
+001bV00001HS4pcQAD,Fresenius Kabi,AnnualRevenue,,9731560000.0
+001bV00001HS4pcQAD,Fresenius Kabi,Revenue_Data_Source__c,,Reported
+001bV00001HS4pcQAD,Fresenius Kabi,Lyric_Industry__c,,Pharma & Life Sciences
+001bV00001HS4pcQAD,Fresenius Kabi,Lyric_Sub_Industry__c,,Pharmaceutical & Biotech
+001bV00001HS4pdQAD,Northwestern Medicine,BillingCountry,,United States
+001bV00001HS4pdQAD,Northwestern Medicine,AnnualRevenue,,10639070000.0
+001bV00001HS4pdQAD,Northwestern Medicine,Revenue_Data_Source__c,,Reported
+001bV00001HS4pdQAD,Northwestern Medicine,Lyric_Industry__c,,Out of ICP
+001bV00001HS4pdQAD,Northwestern Medicine,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001HmhbVQAR,Ro,BillingCountry,,United States
+001bV00001HrH5IQAV,Sun Mobility,BillingCountry,,India
+001bV00001HrH5IQAV,Sun Mobility,AnnualRevenue,,68772000.0
+001bV00001HrH5IQAV,Sun Mobility,Revenue_Data_Source__c,,Reported
+001bV00001HrH5IQAV,Sun Mobility,Lyric_Industry__c,,Discrete Manufacturing
+001bV00001HrH5IQAV,Sun Mobility,Lyric_Sub_Industry__c,,Auto & Auto Suppliers
+001bV00001HrH5JQAV,Diebold Nixdorf,BillingCountry,,United States
+001bV00001HrH5JQAV,Diebold Nixdorf,AnnualRevenue,,3810000000.0
+001bV00001HrH5JQAV,Diebold Nixdorf,Revenue_Data_Source__c,,Reported
+001bV00001HrH5JQAV,Diebold Nixdorf,Lyric_Industry__c,,High-tech & Electronics
+001bV00001HrH5JQAV,Diebold Nixdorf,Lyric_Sub_Industry__c,,Electronics Manufacturing
+001bV00001HrH5KQAV,FMN Plc,BillingCountry,,Nigeria
+001bV00001HrH5KQAV,FMN Plc,Lyric_Industry__c,,Process Manufacturing
+001bV00001HrH5KQAV,FMN Plc,Lyric_Sub_Industry__c,,Food & Ingredients
+001bV00001IAMIxQAP,amfori,Lyric_Industry__c,,Out of ICP
+001bV00001IAMIxQAP,amfori,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001IAMIyQAP,George P. Johnson (GPJ),AnnualRevenue,,476100000.0
+001bV00001IAMIyQAP,George P. Johnson (GPJ),Revenue_Data_Source__c,,Estimate
+001bV00001IAMIyQAP,George P. Johnson (GPJ),Lyric_Industry__c,,Out of ICP
+001bV00001IAMIyQAP,George P. Johnson (GPJ),Lyric_Sub_Industry__c,,Out of ICP
+001bV00001IAMIzQAP,Ackermans & van Haaren,AnnualRevenue,,6734800000.0
+001bV00001IAMIzQAP,Ackermans & van Haaren,Revenue_Data_Source__c,,Reported
+001bV00001IAMIzQAP,Ackermans & van Haaren,Lyric_Industry__c,,Out of ICP
+001bV00001IAMIzQAP,Ackermans & van Haaren,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001J0eDJQAZ,Ferro,AnnualRevenue,,200159000.0
+001bV00001J0eDJQAZ,Ferro,Revenue_Data_Source__c,,Reported
+001bV00001J0eDJQAZ,Ferro,Lyric_Industry__c,,Process Manufacturing
+001bV00001J0eDJQAZ,Ferro,Lyric_Sub_Industry__c,,Cement & Building Materials
+001bV00001JDNxtQAH,Cyncly,Lyric_Industry__c,,Out of ICP
+001bV00001JDNxtQAH,Cyncly,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001JSpfMQAT,Griffin Greenhouse Supplies,BillingCountry,,United States
+001bV00001JSpfNQAT,David Protein,BillingCountry,,United States
+001bV00001JSpfNQAT,David Protein,AnnualRevenue,,102000000.0
+001bV00001JSpfNQAT,David Protein,Revenue_Data_Source__c,,Estimate
+001bV00001JSpfOQAT,OpenAI,BillingCountry,,United States
+001bV00001JSpfOQAT,OpenAI,AnnualRevenue,,13070000000.0
+001bV00001JSpfOQAT,OpenAI,Revenue_Data_Source__c,,Estimate
+001bV00001JSpfOQAT,OpenAI,Lyric_Industry__c,,Out of ICP
+001bV00001JSpfOQAT,OpenAI,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001JSpfPQAT,Keysight Technologies,BillingCountry,,United States
+001bV00001JSpfPQAT,Keysight Technologies,AnnualRevenue,,7160000000.0
+001bV00001JSpfPQAT,Keysight Technologies,Revenue_Data_Source__c,,Reported
+001bV00001JSpfPQAT,Keysight Technologies,Lyric_Industry__c,,High-tech & Electronics
+001bV00001JSpfPQAT,Keysight Technologies,Lyric_Sub_Industry__c,,Electronics Manufacturing
+001bV00001KcWAzQAN,Fender Musical Instruments Corporation,BillingCountry,,United States
+001bV00001KcWAzQAN,Fender Musical Instruments Corporation,Lyric_Industry__c,,Consumer Products
+001bV00001KcWAzQAN,Fender Musical Instruments Corporation,Lyric_Sub_Industry__c,,Consumer Electronics
+001bV00001MDCB7QAP,Meta,BillingCountry,,United States
+001bV00001MDCB7QAP,Meta,AnnualRevenue,,200970000000.0
+001bV00001MDCB7QAP,Meta,Revenue_Data_Source__c,,Reported
+001bV00001MTK6DQAX,Highland Spring Group,AnnualRevenue,,189400000.0
+001bV00001MTK6DQAX,Highland Spring Group,Revenue_Data_Source__c,,Reported
+001bV00001MTK6DQAX,Highland Spring Group,Lyric_Industry__c,,Consumer Products
+001bV00001MTK6DQAX,Highland Spring Group,Lyric_Sub_Industry__c,,Food & Beverages
+001bV00001MVgsDQAT,The Walt Disney Company,BillingCountry,,United States
+001bV00001MVgsDQAT,The Walt Disney Company,AnnualRevenue,,102300000000.0
+001bV00001MVgsDQAT,The Walt Disney Company,Revenue_Data_Source__c,,Reported
+001bV00001MpFkiQAF,Evolus,AnnualRevenue,,297200000.0
+001bV00001MpFkiQAF,Evolus,Revenue_Data_Source__c,,Reported
+001bV00001MpFkiQAF,Evolus,Lyric_Industry__c,,Pharma & Life Sciences
+001bV00001MpFkiQAF,Evolus,Lyric_Sub_Industry__c,,Pharmaceutical & Biotech
+001bV00001NhOsXQAV,Daxium Specialty Chemicals,Lyric_Industry__c,,Process Manufacturing
+001bV00001NhOsXQAV,Daxium Specialty Chemicals,Lyric_Sub_Industry__c,,Chemicals & Materials
+001bV00001Nt5SrQAJ,Arcutis Biotherapeutics,BillingCountry,,United States
+001bV00001Nt5SrQAJ,Arcutis Biotherapeutics,AnnualRevenue,,376100000.0
+001bV00001Nt5SrQAJ,Arcutis Biotherapeutics,Revenue_Data_Source__c,,Reported
+001bV00001Nt5SrQAJ,Arcutis Biotherapeutics,Lyric_Industry__c,,Pharma & Life Sciences
+001bV00001Nt5SrQAJ,Arcutis Biotherapeutics,Lyric_Sub_Industry__c,,Pharmaceutical & Biotech
+001bV00001Nt5StQAJ,Freeport LNG,BillingCountry,,United States
+001bV00001Nt5StQAJ,Freeport LNG,Lyric_Industry__c,,Energy & Utilities
+001bV00001Nt5StQAJ,Freeport LNG,Lyric_Sub_Industry__c,,Oil & Gas
+001bV00001Nt5SyQAJ,US Marine Corps - LOGCOM,BillingCountry,,United States
+001bV00001Nt5SyQAJ,US Marine Corps - LOGCOM,Lyric_Industry__c,,Out of ICP
+001bV00001Nt5SyQAJ,US Marine Corps - LOGCOM,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001OBksTQAT,Advocate Health,BillingCountry,,United States
+001bV00001OBksTQAT,Advocate Health,AnnualRevenue,,38900000000.0
+001bV00001OBksTQAT,Advocate Health,Revenue_Data_Source__c,,Reported
+001bV00001OBksTQAT,Advocate Health,Lyric_Industry__c,,Out of ICP
+001bV00001OBksTQAT,Advocate Health,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001OcZd5QAF,NetApp,BillingCountry,,United States
+001bV00001OcZd5QAF,NetApp,AnnualRevenue,,6925000000.0
+001bV00001OcZd5QAF,NetApp,Revenue_Data_Source__c,,Reported
+001bV00001OcZd5QAF,NetApp,Lyric_Industry__c,,High-tech & Electronics
+001bV00001OcZd5QAF,NetApp,Lyric_Sub_Industry__c,,Data Center & AI Infrastructure
+001bV00001PSjcpQAD,Mitteldeutsche Erfrischungsgetränke (MEG),BillingCountry,,Germany
+001bV00001PSjcpQAD,Mitteldeutsche Erfrischungsgetränke (MEG),Lyric_Industry__c,,Consumer Products
+001bV00001PSjcpQAD,Mitteldeutsche Erfrischungsgetränke (MEG),Lyric_Sub_Industry__c,,Food & Beverages
+001bV00001PYuKFQA1,Harry's,BillingCountry,,United States
+001bV00001PYuKFQA1,Harry's,AnnualRevenue,,835000000.0
+001bV00001PYuKFQA1,Harry's,Revenue_Data_Source__c,,Reported
+001bV00001PYuKFQA1,Harry's,Lyric_Industry__c,,Consumer Products
+001bV00001PYuKFQA1,Harry's,Lyric_Sub_Industry__c,,Home & Personal Care & Beauty
+001bV00001PZ3KHQA1,Coterie,BillingCountry,,United States
+001bV00001PZ3KHQA1,Coterie,AnnualRevenue,,160000000.0
+001bV00001PZ3KHQA1,Coterie,Revenue_Data_Source__c,,Reported
+001bV00001PZ3KHQA1,Coterie,Lyric_Industry__c,,Consumer Products
+001bV00001PZ3KHQA1,Coterie,Lyric_Sub_Industry__c,,Home & Personal Care & Beauty
+001bV00001PeJWYQA3,Wheel Pros,BillingCountry,,United States
+001bV00001PeJWYQA3,Wheel Pros,AnnualRevenue,,1340000000.0
+001bV00001PeJWYQA3,Wheel Pros,Revenue_Data_Source__c,,Reported
+001bV00001PeJWYQA3,Wheel Pros,Lyric_Industry__c,,Discrete Manufacturing
+001bV00001PeJWYQA3,Wheel Pros,Lyric_Sub_Industry__c,,Auto & Auto Suppliers
+001bV00001SF1snQAD,Aramco Americas Company (AACO),BillingCountry,,United States
+001bV00001SSiLeQAL,Carlyle,BillingCountry,,United States
+001bV00001SSiLeQAL,Carlyle,Lyric_Industry__c,,Out of ICP
+001bV00001SSiLeQAL,Carlyle,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001SUUMhQAP,The Searle Company,BillingCountry,,Pakistan
+001bV00001SUUMhQAP,The Searle Company,AnnualRevenue,,101779000.0
+001bV00001SUUMhQAP,The Searle Company,Revenue_Data_Source__c,,Reported
+001bV00001SUUMhQAP,The Searle Company,Lyric_Industry__c,,Pharma & Life Sciences
+001bV00001SUUMhQAP,The Searle Company,Lyric_Sub_Industry__c,,Pharmaceutical & Biotech
+001bV00001SUUMiQAP,Sindra Group,BillingCountry,,Germany
+001bV00001SUUMiQAP,Sindra Group,Lyric_Industry__c,,Logistics & 3PL
+001bV00001SUUMiQAP,Sindra Group,Lyric_Sub_Industry__c,,Freight Forwarding & 3PL
+001bV00001SUUMjQAP,Cando Brands,BillingCountry,,United States
+001bV00001SUUMjQAP,Cando Brands,Lyric_Industry__c,,Consumer Products
+001bV00001SUUMjQAP,Cando Brands,Lyric_Sub_Industry__c,,Home & Furnishings
+001bV00001SUUMlQAP,Enviveo,Lyric_Industry__c,,Out of ICP
+001bV00001SUUMlQAP,Enviveo,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001SUUMmQAP,Stomp Nutrition,Lyric_Industry__c,,Consumer Products
+001bV00001SUUMmQAP,Stomp Nutrition,Lyric_Sub_Industry__c,,Food & Beverages
+001bV00001SUp1GQAT,Sparrow XPL,BillingCountry,,Australia
+001bV00001SUp1GQAT,Sparrow XPL,Lyric_Industry__c,,Logistics & 3PL
+001bV00001SUp1GQAT,Sparrow XPL,Lyric_Sub_Industry__c,,Freight Forwarding & 3PL
+001bV00001SY0WyQAL,Bionow,BillingCountry,,United Kingdom
+001bV00001SY0WyQAL,Bionow,Lyric_Industry__c,,Out of ICP
+001bV00001SY0WyQAL,Bionow,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001ScwDeQAJ,Daily Harvest,BillingCountry,,United States
+001bV00001ScwDeQAJ,Daily Harvest,Lyric_Industry__c,,Consumer Products
+001bV00001ScwDeQAJ,Daily Harvest,Lyric_Sub_Industry__c,,Food & Beverages
+001bV00001ScwDeQAJ,Daily Harvest,Website,,dailyharvest.com
+001bV00001SdYMBQA3,Falabella,BillingCountry,,Chile
+001bV00001SdYMBQA3,Falabella,Lyric_Industry__c,,Retail & Distribution
+001bV00001SdYMBQA3,Falabella,Lyric_Sub_Industry__c,,Hardlines & Home Improvement
+001bV00001SnW0oQAF,AGU,BillingCountry,,Netherlands
+001bV00001SnW0oQAF,AGU,Lyric_Industry__c,,Retail & Distribution
+001bV00001SnW0oQAF,AGU,Lyric_Sub_Industry__c,,"Fashion, Apparel & Footwear"
+001bV00001THYH1QAP,Apollo Mission Critical Engineering,Lyric_Industry__c,,High-tech & Electronics
+001bV00001THYH1QAP,Apollo Mission Critical Engineering,Lyric_Sub_Industry__c,,Data Center & AI Infrastructure
+001bV00001TYou2QAD,Hexalog,BillingCountry,,India
+001bV00001TYou2QAD,Hexalog,Lyric_Industry__c,,Logistics & 3PL
+001bV00001TYou2QAD,Hexalog,Lyric_Sub_Industry__c,,Freight Forwarding & 3PL
+001bV00001Uc6x5QAB,Officeworks,BillingCountry,,Australia
+001bV00001Uc6x5QAB,Officeworks,AnnualRevenue,,2320500000.0
+001bV00001Uc6x5QAB,Officeworks,Revenue_Data_Source__c,,Reported
+001bV00001Uc6x5QAB,Officeworks,Lyric_Industry__c,,Retail & Distribution
+001bV00001Uc6x5QAB,Officeworks,Lyric_Sub_Industry__c,,Hardlines & Home Improvement
+001bV00001Uu1m2QAB,WHSmith,BillingCountry,GB,United Kingdom
+001bV00001Uu1m2QAB,WHSmith,AnnualRevenue,,2177500000.0
+001bV00001Uu1m2QAB,WHSmith,Revenue_Data_Source__c,,Reported
+001bV00001Uu1m2QAB,WHSmith,Lyric_Industry__c,,Retail & Distribution
+001bV00001Uu1m2QAB,WHSmith,Lyric_Sub_Industry__c,,Grocery & Food Retail
+001bV00001VfXyaQAF,NCR Atleos,BillingCountry,,United States
+001bV00001VfXyaQAF,NCR Atleos,Lyric_Industry__c,,High-tech & Electronics
+001bV00001VfXyaQAF,NCR Atleos,Lyric_Sub_Industry__c,,Electronics Manufacturing
+001bV00001VfqgEQAR,Fuse Energy,BillingCountry,,United Kingdom
+001bV00001VfqgEQAR,Fuse Energy,Lyric_Industry__c,,Energy & Utilities
+001bV00001VfqgEQAR,Fuse Energy,Lyric_Sub_Industry__c,,Conventional Power & Utilities
+001bV000018y5r3QAA,Saudi Arabian Oil Company,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aKBOQA2,AmerisourceBergen,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBRQA2,Samsung Electronics,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO5PQAU,Ford,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y5r0QAA,Ford Motor Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ95QAE,Nichi-Iko Pharmaceutical,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015aKBTQA2,Diamond Green Diesel,Account_Ownership_Type__c,To be enriched,Other
+001bV000018yJ92QAE,Mitsubishi Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBdQAM,Honda Aircraft Company,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNz2QAE,Hyundai Motor Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ90QAE,Deutsche Telekom,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBgQAM,Huawei,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aKBmQAM,Carrefour France,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNzcQAE,Robert Bosch,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ0aQAE,Rewe,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018yJ8xQAE,Sony Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBkQAM,Deutsche Post,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8vQAE,ITOCHU,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBrQAM,Enel,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8sQAE,Petrobras,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBnQAM,E.ON,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBuQAM,Mitsui & Co.,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8rQAE,Honda Motor,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8qQAE,JAPAN POST,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgsQAE,Honda,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ8pQAE,Nissan Motor Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBwQAM,UK Ministry of Defence,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yJ8oQAE,Seven & I Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNuiQAE,Schaeffler Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8nQAE,Aeon,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKC3QAM,Merck & Co. (MSD),Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8mQAE,United Technologies,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4jQAE,Midea Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBzQAM,LG Electronics,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8kQAE,TD SYNNEX North America,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ7gQAE,SYNNEX,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8jQAE,ArcelorMittal,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKC4QAM,Christian Dior,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKC7QAM,ConocoPhillips,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKC5QAM,Renault Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKC8QAM,Daimler Truck AG,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO76QAE,Louis Dreyfus,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ8dQAE,Marubeni,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8cQAE,TEPCO,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aKCGQA2,Orange,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCSQA2,Vodafone Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8bQAE,Edeka,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000015aKCIQA2,GE Aerospace,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zzQAA,Lufthansa,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8YQAU,Idemitsu Kosan,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8WQAU,Les Mousquetaires,Account_Ownership_Type__c,To be enriched,Other
+001bV000015aKCJQA2,ZF,Account_Ownership_Type__c,To be enriched,Other
+001bV000018yJ7yQAE,Hyundai Mobis,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8UQAU,Mercadona,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aKCLQA2,Siemens Energy,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCNQA2,OQ,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yJ8TQAU,Vale,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCVQA2,BAE Systems,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8RQAU,Suzuki,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCTQA2,Mitsubishi Electric,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8QQAU,Imperial,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8PQAU,JFE Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCUQA2,CHS,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018yJ8OQAU,Centrica,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4bQAE,"Coupang, Inc.",Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8LQAU,Rajesh Exports,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBMQA2,"Imperial Oil, Canada",Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8KQAU,Emirates Global,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yJ8JQAU,Subaru Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8IQAU,Mitsubishi Heavy Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBwnQAE,EssilorLuxottica,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ84QAE,PlayStation,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aKCYQA2,SABIC,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8FQAU,Mitsubishi Chemical Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8EQAU,Mazda Motor,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8DQAU,Adani,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCbQAM,Ferguson,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCcQAM,Westinghouse,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ8CQAU,Sumitomo Electric Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8AQAU,Mercado Libre,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOwWQAU,Olam Agri,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yJ88QAE,Heraeus Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aKCWQA2,OMV,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ85QAE,Hindalco Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCsQAM,CNH,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNu1QAE,Komatsu,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ83QAE,BT Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ82QAE,Timewise Food Stores,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ81QAE,JFE Steel,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ80QAE,L&T India,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNtyQAE,HollyFrontier,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7xQAE,Toyota Industries,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ7vQAE,Associated British Foods,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNuGQAU,Siemens Healthineers,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7uQAE,DCC,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7tQAE,Kansai Electric Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCRQA2,JCI,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7sQAE,RETHMANN,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBg6QAE,TCL,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7rQAE,Naturgy,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7qQAE,Morrisons,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015aNuKQAU,Pacific Gas & Electric,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ7oQAE,Soldron,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ7nQAE,Chubu Electric Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNuDQAU,Panasonic,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7lQAE,National Grid plc,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7kQAE,Compass Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7iQAE,BCE,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a9YsQAI,Exelon Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNuMQAU,Heidelberg Materials,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNuIQAU,Rite Aid,Account_Ownership_Type__c,To be enriched,Other
+001bV000015aNuPQAU,Rogers Communications,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNucQAE,Lear,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7eQAE,ADEO,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNuXQAU,Fast Retailing,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7dQAE,Cox Enterprises,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ7cQAE,Lactalis,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ7bQAE,Lithia,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNuZQAU,Richemont,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7aQAE,Octopus Energy,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ7ZQAU,Empire,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7YQAU,Safran Federal Systems,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ7XQAU,Selex - Gruppo Commerciale,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018yJ7WQAU,Toshiba Japan,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018y8ygQAA,Food Lion,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNulQAE,Fresenius Medical Care,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNv4QAE,Umicore,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBwuQAE,Galp,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNusQAE,Rexel,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y903QAA,Sumitomo Chemical Company Limited,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNupQAE,HeidelbergCement,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y902QAA,Conad,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018y901QAA,POSTE ITALIANE,Account_Ownership_Type__c,To be enriched,Government
+001bV000018y900QAA,Isuzu,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNuyQAE,Leonardo,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zwQAA,JSW Steel India,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zvQAA,FUJIFILM Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBQQA2,ADP,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNv3QAE,BJ's Wholesale Club,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zuQAA,Carvana,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO5RQAU,Philips,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a9YiQAI,C&S Wholesale Grocers,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8zrQAA,GFG Alliance,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8zqQAA,Kubota Corporation (Japan),Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvFQAU,Parker Hannifin,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvLQAU,Pilot Company,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8zpQAA,Tohoku Electric Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNv0QAE,Faurecia,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvOQAU,CareFusion,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8zoQAA,JSW Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8znQAA,Murphy USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvPQAU,Pioneer,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8zmQAA,ZTE,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zlQAA,Mitsubishi Motors,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zkQAA,Devon Midstream Partners,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zhQAA,East Japan Railway,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNunQAE,Kering,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zgQAA,Wakefern Food Corp.,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000015aKBWQA2,Mercedes-Benz Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBwJQAU,Pilgrim's,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zcQAA,TIM,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zbQAA,ALDI Nord Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8zaQAA,Vedanta Resources,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8zZQAQ,Airtel,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a1hxQAA,Emerson,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zWQAQ,El Corte Inglés,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8zUQAQ,KOBELCO,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zVQAQ,Kobe Steel,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zTQAQ,Toray,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zRQAQ,International Distributions Services,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aBwaQAE,Corteva Agriscience,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zPQAQ,Asahi Kasei Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBwWQAU,Teva Pharmaceuticals,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zOQAQ,Sojitz,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zNQAQ,Vedanta,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zLQAQ,Shin-Etsu Chemical,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a9YzQAI,Tenneco,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015a9Z6QAI,TDK Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBwdQAE,Sears Holdings,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8zKQAQ,Leidos,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zIQAQ,Daiwa,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zGQAQ,NYK Line,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBwhQAE,Otto Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBx8QAE,IQVIA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zEQAQ,Sharp,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgdQAE,Cemex Sab De Cv,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBx3QAE,United Rentals,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zDQAQ,Maruti Suzuki India,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBfyQAE,Knauf,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBwxQAE,PPG,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zAQAQ,INPEX,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8z9QAA,Grasim Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBxcQAE,Yara International,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8z8QAA,Kirin,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8z7QAA,Ternium,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8z6QAA,Rolex,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aFn3QAE,ASSA ABLOY Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a1hgQAA,Gap Inc.,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4dQAE,Fonterra,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000015aBxBQAU,Iveco Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8z1QAA,Metro Inc.,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBxEQAU,Avolta,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8z0QAA,Continental Tire,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8yzQAA,Otsuka Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBxVQAU,Amentum,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvlQAE,Amcor,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yyQAA,EchoStar,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yxQAA,Rakuten,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8ywQAA,BAUHAUS,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8yvQAA,Co-operative Group,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018y8yuQAA,Kyushu Electric Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBxQQAU,Sasol,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8ytQAA,Vodafone Germany,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8yrQAA,Mitsubishi Shokuhin,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8yqQAA,Osaka Gas,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvcQAE,Regeneron,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a9Z7QAI,BorgWarner,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBxYQAU,Virgin Media O2,Account_Ownership_Type__c,To be enriched,Other
+001bV000015aBxaQAE,Bunzl,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yoQAA,ICA Gruppen,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8ynQAA,Swisscom,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aNvZQAU,LKQ Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8ymQAA,Kyocera,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8ylQAA,U Commercants Autrement,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018y8ykQAA,SSE,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yhQAA,VirtuOx,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNviQAE,Toyota Boshoku,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a9Z4QAI,Indorama Ventures,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvkQAE,Kellogg,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8yaQAA,Southern Copper,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvnQAE,Freudenberg,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8yZQAQ,Gestamp Automoción,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yYQAQ,Sumitomo Forestry,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yXQAQ,AkerBP,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yWQAQ,Sharp Electronics Austria,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8yVQAQ,Salling Group,Account_Ownership_Type__c,To be enriched,Other
+001bV000015aNw4QAE,Henry Schein,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yUQAQ,JTEKT,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y6pKQAQ,Mabanaft,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ5vQAE,Allergan Plc,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ5uQAE,National Grid US,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ5rQAE,Kawasaki Heavy Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5oQAE,SPARC Group LLC,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015a9ZAQAY,"Ryder System, Inc.",Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5mQAE,Tongwei Solar,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5nQAE,cox,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNw6QAE,Zalando,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNx8QAE,Gerdau,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5hQAE,Lumen Technologies,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5gQAE,Mitsui Chemicals,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBxHQAU,Inchcape,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNwGQAU,Woodside Energy,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNwMQAU,Tennessee Valley Authority,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aNwNQAU,Chewy,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5eQAE,Darden Restaurants,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNwRQAU,Vertex Pharmaceuticals,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5dQAE,SAIL,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yJ5cQAE,TOPPAN Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5bQAE,Kesko,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5ZQAU,Sheetz,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ5YQAU,Jubilant Bhartia,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNweQAE,Altra Running,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNxTQAU,Burlington,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5XQAU,Co-op,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018yJ5WQAU,Currys,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5VQAU,Chugoku Electric Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5UQAU,Mitsui OSK Lines,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5TQAU,West Japan Railway Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5SQAU,DoorDash,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5QQAU,ENEOS,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5PQAU,El Puerto de Liverpool,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNwuQAE,Astellas Pharma,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5OQAU,eBay,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5NQAU,Kintetsu Group Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNx4QAE,OCP,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aNyqQAE,J.R. Simplot Company,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ5MQAU,Morgan Auto Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ5KQAU,Yamada Denki,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5JQAU,Ashtead Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO1mQAE,GROWMARK,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018yJ5IQAU,Nippon Paint,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5HQAU,Ewe,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aNwjQAE,UPM,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5GQAU,ROSSMANN,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBfzQAE,Mohawk Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBfxQAE,CPKC,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5FQAU,Mitsubishi Materials,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgAQAU,Lixil,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgBQAU,ALDI SÜD,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBgDQAU,Trans Canada,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxXQAU,Republic National Distributing Company,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNxDQAU,Stora Enso,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aOE3QAM,Nine Dragons Paper (Holdings) Limited,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5DQAU,Hino Motors,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ5CQAU,Ajinomoto Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgGQAU,Legrand Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxhQAE,Kingspan,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5BQAU,Esselunga,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ5AQAU,Payless,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ59QAE,JFE Shoji,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aBgKQAU,Cintas,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9WQAQ,Bausch Health,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxEQAU,Bausch Health Companies Inc.,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ57QAE,Iliad,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv99QAA,Goldwind,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ55QAE,Organización Soriana,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgMQAU,Royal Mail,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ54QAE,Muller UK & Ireland Group,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNxlQAE,Discount Tire,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBgOQAU,J.D. Irving,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ52QAE,DNP,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ51QAE,Sumitomo Metal Mining,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ50QAE,QVC Group (Qurate Retail Group),Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4zQAE,Marcegaglia,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ4yQAE,Renesas Electronics,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgSQAU,Andersen Corporation,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBgkQAE,CJ Logistics,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBglQAE,Phillips 66,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgqQAE,CamelBak,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015aBgxQAE,Rawlings Sporting Goods,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015aBh0QAE,Solar Coca-Cola,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBh3QAE,DSV - Global Transport and Logistics,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBhBQAU,Raízen,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4XQAU,Ahold Nederland,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4aQAE,Coca-Cola India & Southwest Asia OU,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4eQAE,Gillette,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4fQAE,H. J. Heinz Company Australia Limited,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4hQAE,Intermac Technologies,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4iQAE,Marmot,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4kQAE,Oldcastle,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4lQAE,Orica,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4qQAE,RRD,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ4rQAE,TK Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ4sQAE,Terremark Worldwide,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4tQAE,Tesoro,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4wQAE,コカ・コーラ ボトラーズジャパン株式会社,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNy6QAE,"McDermott International, Ltd",Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aFnVQAU,AngloGold Ashanti,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4VQAU,Verbund,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yJ4TQAU,Seaboard,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4SQAU,MinebeaMitsumi,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4QQAU,Braskem,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4PQAU,L3 Technologies,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNxJQAU,Celanese,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4NQAU,Reitan Retail,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4MQAU,Vitesco Technologies Group Aktiengesellschaft,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNxVQAU,Zoetis,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxLQAU,TK Elevator,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ4KQAU,Honda Trading,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4IQAU,B&Q,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ4HQAU,Murugappa,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yOx4QAE,fcl.ca,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018xvA0QAI,Acer,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9zQAA,Benteler,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv9JQAQ,Soriana,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9yQAA,Equinix,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9xQAA,JetBlue,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwF2QAK,New Balance,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv9vQAA,GPA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9uQAA,IHI Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwE8QAK,Seagate Technology,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxfQAE,Advance Auto Parts,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9tQAA,Catalyst Brands LLC,Account_Ownership_Type__c,To be enriched,Other
+001bV000015aNy1QAE,Packaging Corporation of America,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCEQA2,Sanofi Pasteur,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNxjQAE,Deichmann,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv9rQAA,Avril,Account_Ownership_Type__c,To be enriched,Other
+001bV000015aNxdQAE,Ovintiv,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9pQAA,JBM Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv9oQAA,Q8,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNxqQAE,TTI,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNxrQAE,Ameren,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxQQAU,Eastman,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9lQAA,J-POWER,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxxQAE,DACHSER,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv9jQAA,Fnac,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxwQAE,Bombardier,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9iQAA,Giti Tire,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv9fQAA,Altice USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9eQAA,Seiko Epson,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNy4QAE,Kubota Tractor Corporation (USA),Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015ZwEIQA0,Nordex Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9dQAA,UltraTech Cement,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9cQAA,Yamazaki Baking,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9bQAA,Nortura,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018xv9ZQAQ,NorgesGruppen,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv9aQAA,OBI,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv9YQAQ,WELCIA,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv9VQAQ,Agbar,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018y8zFQAQ,NIPPON EXPRESS HOLDINGS,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9UQAQ,Tim Hortons México,Account_Ownership_Type__c,To be enriched,Other
+001bV000015aNyBQAU,Fincantieri,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aNyEQAU,B. Braun,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015ZwE3QAK,Howmet Aerospace,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNyjQAE,Zimmer Biomet,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNyHQAU,Emirates Global Aluminium (EGA),Account_Ownership_Type__c,To be enriched,Government
+001bV000015aNyXQAU,OSI Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015ZwF1QAK,Marvell Technology,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9OQAQ,Welspun World,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNyJQAU,Sanmina,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9NQAQ,Axfood,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9MQAQ,Ito-Yokado,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018xv9LQAQ,Kintetsu World Express,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNyfQAE,Dover,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNy9QAE,Ferrari,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNyPQAU,Hobby Lobby,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015a9YtQAI,"Nalco Water, An Ecolab Company",Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv9GQAQ,Paltac Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNyTQAU,Asahi Beer USA,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv9FQAQ,Chugai Pharmaceutical,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9EQAQ,Elbit Systems,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNyWQAU,"KONICA MINOLTA, INC",Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9DQAQ,KATO,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwEmQAK,Wärtsilä,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9CQAQ,Meiji Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNyeQAE,Commercial Metals Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9BQAQ,AerCap,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv97QAA,Lawson,Account_Ownership_Type__c,To be enriched,Other
+001bV000018xv96QAA,Fuji Electric Global,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv95QAA,Telenor Group,Account_Ownership_Type__c,To be enriched,Government
+001bV000015ZwDwQAK,Coterra Energy,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv93QAA,Tata Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv91QAA,Müller,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv8yQAA,DIC,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwEeQAK,Resideo,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwE4QAK,Consumers Energy,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv8vQAA,KIOXIA Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8tQAA,Coop Danmark A / S,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018xv8qQAA,ED&F Man Holdings,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv8pQAA,BigBasket,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv8nQAA,Harris Teeter,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv8mQAA,SECURE Energy Services,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8lQAA,HORNBACH HOLDING,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8kQAA,Yokohama Rubber Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzNQAU,SanDisk,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8jQAA,Emera,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwECQA0,Dean Foods,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv8iQAA,FURUKAWA ELECTRIC CO.,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8hQAA,Reliance Metalcenter National City,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv8fQAA,Market Basket,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO7UQAU,Brake Parts,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNyLQAU,C&A,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv8eQAA,Billa,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015ZwEFQA0,Watsco,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8aQAA,Party City,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv8ZQAQ,Maruha Nichiro,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yExuQAE,Sumitomo Heavy Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8WQAQ,Hetero,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015ZwFMQA0,CF Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO0lQAE,GKN Aerospace,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv8UQAQ,PiSA USA,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv8TQAQ,Eberspächer Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ4BQAU,GRIFOLS,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4AQAU,AMI Frankfurt,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015ZwEPQA0,Schreiber Foods,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ49QAE,Empresas Polar,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ46QAE,Eden Springs,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015ZwELQA0,Weyerhaeuser,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ44QAE,Hankyu Hanshin Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ43QAE,KEYENCE,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ41QAE,Tsuruha Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwEKQA0,Veritiv,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ0rQAE,ITOHAM FOODS,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwEaQAK,World Health Organization (WHO),Account_Ownership_Type__c,To be enriched,Other
+001bV000015aNyGQAU,U.S. LBM,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ3zQAE,Tetakawi,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ3yQAE,GC Gruppe,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ3xQAE,Travis Perkins,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3vQAE,Unicharm,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwEiQAK,Signet Jewelers,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3qQAE,Action,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015aNyyQAE,NiSource,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3pQAE,K Line,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3oQAE,"Hokkaido Electric Power Co.,Inc.",Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3mQAE,Toyo Seikan,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwEtQAK,Bausch + Lomb,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3lQAE,Arata,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwEzQAK,Patterson Companies,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ3kQAE,Iren Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3jQAE,KOITO MANUFACTURING,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwElQAK,Avantor,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwExQAK,Capstone Logistics,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015ZwEkQAK,HL Mando,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO5YQAU,Momentive,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ3hQAE,Oman LNG,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yJ3gQAE,Petronet LNG,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3fQAE,Proximus,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yIAsQAM,Silgan,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3eQAE,Dillard's,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNyoQAE,Hydro One,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwF5QAK,Agropur,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018yJ3dQAE,Tosoh,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIAAQA2,Shiseido,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3cQAE,Dowlais,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNzQQAU,Krones,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3ZQAU,Eroski,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018yJ3XQAU,Antofagasta,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3WQAU,DMart,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3VQAU,UFP Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3SQAU,United Internet,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3RQAU,Adani Wilmar,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3QQAU,The UPS Store,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ3PQAU,Nitori Holdings,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3OQAU,OVO Group,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ3MQAU,Titan Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3KQAU,General Logistics Systems,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ3JQAU,Vertu Motors,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwFEQA0,Organon,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwEoQAK,Wacker,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOnEQAU,Delhaize Group,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015ZwFJQA0,Reece,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3FQAU,Taiheiyo Cement,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3BQAU,BicCamera,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3AQAU,Coop,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018yJ39QAE,Spirit Aerosystems,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ38QAE,Bigard,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015ZwFLQA0,DMK Group,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018yJ37QAE,Teledyne Technologies,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwFOQA0,Camping World,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ34QAE,Jindal Steel & Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ33QAE,Statkraft,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aNyzQAE,American Axle & Manufacturing,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ32QAE,GasTerra,Account_Ownership_Type__c,To be enriched,Other
+001bV000015ZwFPQA0,Lincoln,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNynQAE,StandardAero,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ30QAE,Purem by EberspÃ¤cher,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNypQAE,Total Wine & More,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ2xQAE,KnitWell Group,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ2wQAE,Adani Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ2GQAU,Emmi Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ2vQAE,Sundarban Courier Service,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNytQAE,MANN+HUMMEL,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ2uQAE,Icahn Automotive,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ2tQAE,Evergy,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNyvQAE,Servier,Account_Ownership_Type__c,To be enriched,Other
+001bV000015aNyxQAE,Regal Rexnord,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ2qQAE,Faurecia Interior Pilot,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ2pQAE,Nisshin Seifun Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ2oQAE,AEG Fuels,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ2mQAE,ALTRAD,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ2lQAE,NNR Global Logistics,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aNzAQAU,Valmet,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ2gQAE,Stihl Holding AG & Co. KG,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ2fQAE,NTN,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzOQAU,Coherent,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo22QAA,Millicom,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo21QAA,Kwik Trip,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo20QAA,JYSK,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo1zQAA,Nissui,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1yQAA,Brother Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1xQAA,XXXLutz,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yOpVQAU,Zorlu Holding,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo1wQAA,Hokuriku Electric Power Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzGQAU,PHOENIX CONTACT,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo1uQAA,Armada Sunset Holdings,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo1vQAA,GoTo Foods,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018xo1tQAA,OMRON Corporation Japan,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1sQAA,Life Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1rQAA,Mitsubishi Gas Chemical,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1qQAA,KPN,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzIQAU,Smith+Nephew,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1oQAA,Alpla Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo1nQAA,Ashok Leyland,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO6EQAU,CertainTeed,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yOnuQAE,Florida Crystals,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo1kQAA,Kuraray,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1jQAA,Saab,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNz5QAE,NSG Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1iQAA,Grimaldi Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015ZwEqQAK,Pembina Pipeline,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1cQAA,FANUC,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1bQAA,MTU AERO ENGINES,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1aQAA,Fujikura,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzTQAU,B&M Stores,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1ZQAQ,The Chennai Silks,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNzUQAU,Veralto,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzVQAU,Ebara corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzWQAU,MCC Label,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015aO18QAE,Koch Foods,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yOwwQAE,Hershey Business Systems,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOwyQAE,IKEA - Al Homaizi Limited,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yOwzQAE,Inspire,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yOx1QAE,Mecca Australia,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015ZxAoQAK,MTU Solutions,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xo1XQAQ,Simplot Foods,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xo1VQAQ,Digital Realty,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1UQAQ,Brookfield Renewable Partners,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzZQAU,Steris,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO07QAE,UPL,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1PQAQ,Yonden,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1OQAQ,Mammoet,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xo1NQAQ,Severn Trent Water,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xo1MQAQ,Ingles Markets,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzpQAE,Urban Outfitters,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1KQAQ,Hogan,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xo1JQAQ,Bajaj Auto,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNziQAE,Ontario Power Generation,Account_Ownership_Type__c,To be enriched,Government
+001bV000018xo1IQAQ,Wienerberger,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzjQAE,Brunswick,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzmQAE,Sealed Air,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015aNzkQAE,LCBO,Account_Ownership_Type__c,To be enriched,Government
+001bV000018xo1HQAQ,MovinCool,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aO8fQAE,"Mattel, Inc.",Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1EQAQ,NHK Spring,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1AQAQ,ASOS,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzrQAE,"Martinrea Industries, Inc.",Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzsQAE,Transportation Insight,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018y8ydQAA,Pepkor Holdings Limited,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo19QAA,Dassault Aviation,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo18QAA,Kaneka,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y6p2QAA,Herbalife International,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xo15QAA,Nojima,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO01QAE,Eisai,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo14QAA,Musgrave,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNzyQAE,BESTSELLER,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO1cQAE,Advantest,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo10QAA,TK Maxx,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aO00QAE,Under Armour,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNzvQAE,Pactiv Evergreen,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015aO06QAE,Albemarle Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNz9QAE,Nouryon,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018xo0xQAA,Cargotec,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo0wQAA,NOK,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y6oiQAA,Hudson Automotive Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO08QAE,Husqvarna Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIzfQAE,Grupo Nutresa S.A.,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO0AQAU,Rehau,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xlhOQAQ,Southern Company Gas,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yIfeQAE,Nissin,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018xo0rQAA,Flamingo Horticulture,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018xo0qQAA,Carlisle Companies,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo0pQAA,Blue Box Partners,Account_Ownership_Type__c,To be enriched,Other
+001bV000018xo0lQAA,JDH,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo0nQAA,Pepsi Bottling Ventures,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000015ZwEgQAK,FUJIFILM Business Innovation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwEsQAK,Nutreco,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015ZwF9QAK,Leroy Merlin,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015ZwFBQA0,SoCalGas,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwFKQA0,Anixter International,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZwFQQA0,Cytiva,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZxAJQA0,Booker,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZxAUQA0,XPO Logistics Polska,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZxAgQAK,Schwan's Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZxAnQAK,Textron Aviation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZxAtQAK,Volvo Trucks North America,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZxB2QAK,Post Consumer Brands,Account_Ownership_Type__c,To be enriched,Public
+001bV000015ZxBMQA0,"Hunter Douglas, Inc.",Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015a1h9QAA,SK pharmteco,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a1hUQAQ,Noatum Logistics,Account_Ownership_Type__c,To be enriched,Government
+001bV000015a1huQAA,Pernod Ricard USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a1i2QAA,Telefónica USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a1i7QAA,Zoox,Account_Ownership_Type__c,To be enriched,Public
+001bV000015a9YSQAY,Chick-fil-A Supply,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBgmQAE,Pilot Travel Centers,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgrQAE,Pottery Barn,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBguQAE,Gucci,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgyQAE,"Shaw Industries Group,",Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBgzQAE,Roundy's Supermarkets,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBhIQAU,Pattison Food Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBhSQAU,"TTI, Inc. - Europe",Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBwRQAU,ALLDATA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBwkQAE,BSH Hausgeräte AG,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aBwtQAE,Evonik Foams,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBxAQAU,Ball Aerospace,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBxRQAU,Teva Pharmaceuticals - Netherlands,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aBxZQAU,DISH,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aFn0QAE,ComEd,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aFnEQAU,Framatome,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aFnPQAU,International,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aFniQAE,MBDA UK,Account_Ownership_Type__c,To be enriched,Other
+001bV000015aFnwQAE,ZOLL Medical Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aFo4QAE,Johns Manville,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aFo7QAE,POM Wonderful,Account_Ownership_Type__c,To be enriched,Bootstrapped
+001bV000015aG04QAE,Altium Packaging,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aG0LQAU,Salomon,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBNQA2,Benjamin Moore,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKBjQAM,ALDI USA,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aKBpQAM,Ahold Delhaize USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKC0QAM,Collins Aerospace,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKC1QAM,Sikorsky,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCAQA2,Spectrum,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCDQA2,Best Buy Canada,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aKCeQAM,Raytheon,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNuNQAU,Core-Mark,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNuQQAU,Pratt & Whitney,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNufQAE,Louis Vuitton,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNuhQAE,Hitachi Energy,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNveQAE,Calpine,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvpQAE,Motorola Mobility,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNvzQAE,GEODIS,Account_Ownership_Type__c,To be enriched,Government
+001bV000015aNwHQAU,Yazaki Europe,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNwUQAU,Bunzl Distribution NA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxIQAU,SpartanNash,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aNxOQAU,Air Liquide USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxZQAU,Apache Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNxaQAE,DRiV,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015aNxpQAE,HARMAN International,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNyIQAU,Rexel USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNycQAE,Hitachi Rail,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aNysQAE,GEA United States,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO05QAE,Coach,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO0EQAU,Cabela's,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO0nQAE,Beckman Coulter Diagnostics,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO11QAE,Royal Canin,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO1JQAU,Yamaha Motor Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO1LQAU,BayWa r.e.,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO40QAE,Johnson & Johnson Vision,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO48QAE,Cimpor,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO4QQAU,"American Honda Motor Company, Inc.",Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO51QAE,Cavendish Farms,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO5vQAE,BEIERSDORF NORTH AMERICA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO63QAE,Ferrara Candy,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO6LQAU,Janssen,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO6MQAU,Pfizer Belgium Luxembourg,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO6dQAE,Danone North America,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO6fQAE,ASR Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO6zQAE,levy,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO71QAE,Alkhorayef Petroleum,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO7aQAE,"Alexion Pharmaceuticals, Inc.",Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO8FQAU,DeLaval,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO8wQAE,Reebok,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000015aO8xQAE,HSN,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO95QAE,Simpson Strong-Tie Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO9OQAU,Leica Biosystems,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aO9UQAU,Shockwave Medical,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aO9jQAE,HEINEKEN Beverages (Distell),Account_Ownership_Type__c,To be enriched,Public
+001bV000015aOABQA2,QSC Audio Products,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aOAPQA2,Merz Aesthetics,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aOARQA2,FIJI Water,Account_Ownership_Type__c,To be enriched,Bootstrapped
+001bV000015aOATQA2,Koch Engineered Solutions,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aOAhQAM,Optos,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aOAjQAM,Nissan USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aOBCQA2,Mark Anthony Brewing,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aOBHQA2,Wine Warehouse CA,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000015aOBXQA2,Nutrafol,Account_Ownership_Type__c,To be enriched,Public
+001bV000015aOBhQAM,LiquidPower Specialty Products Inc,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xV7YQAU,Somfy France,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xV7xQAE,Kenworth,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xV80QAE,Luminous,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xV81QAE,North American Lighting,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xV85QAE,Air Transat,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xV87QAE,NYK Group companies,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xV8iQAE,Bachoco USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xV8lQAE,Etos,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xV95QAE,Freudenberg Flow Technologies,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xVpDQAU,Jabra,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xVpFQAU,MEIKO,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xVpIQAU,Mean Well USA,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xVpKQAU,OPW Engineered Systems,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xVpTQAU,Unison Industries,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xVqIQAU,MAGELLAN,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xWhFQAU,CCL Design Automotive,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xWhLQAU,SELGROS,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xWhdQAE,Le Shuttle,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xWhfQAE,Marken,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xZZVQA2,IMI Critical Engineering,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xZZWQA2,ITT Bornemann,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xZZYQA2,Waterlogic,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xZaAQAU,Johnson's Baby Products,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xZaCQAU,Richline Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xc1AQAQ,Dow Mitteldeutschland,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xc1zQAA,Seaspan ULC,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xc2AQAQ,Wheatland Tube,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xc2RQAQ,Keystone Automotive Operations,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xi51QAA,ES Windows,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xi54QAA,Pattison Agriculture,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xiQ3QAI,Nippon Sanso Europe,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xiQDQAY,Uniphar Clinical,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xiQFQAY,Ply Gem Canada,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xiQPQAY,Entergy Nuclear,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xiR0QAI,Ingram Marine,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xiRHQAY,Roca Tile USA,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xlh5QAA,Fenty Beauty,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xmOxQAI,ARRK,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xmPVQAY,Domino,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xmPbQAI,Merck Sharp & Dohme (Ireland),Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo0mQAA,KIND,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo0tQAA,Eberspaecher Vecture,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo0vQAA,Alcampo,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xo0yQAA,Matthews Marking Systems,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo12QAA,Lancome Paris,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1DQAQ,Manheim,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo1QQAQ,York International,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xo1TQAQ,Kaltex,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo1gQAA,Swift Transportation,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo1pQAA,GKN Automotive,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xo23QAA,Syngenta Proteo de Cultivos Ltda.,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xo24QAA,A1 Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xoCNQAY,October's Very Own,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xoCQQAY,Greenworks,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8VQAQ,Savencia Cheese USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8XQAQ,Vans,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8cQAA,Reliance Digital,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8dQAA,Lufthansa Technik,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8gQAA,O2 (Telefónica UK),Account_Ownership_Type__c,To be enriched,Other
+001bV000018xv8oQAA,E-Z-Go,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8sQAA,LIBERTY Steel Group,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv8uQAA,Chevrolet,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8wQAA,KIOXIA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv8zQAA,Continental Industry,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv98QAA,Sytner Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9AQAQ,L&T’s Hydrocarbon,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9HQAQ,Lagardère Travel Retail,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018xv9IQAQ,Mazda North American Operations,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9SQAQ,Siemens Mobility,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9TQAQ,Fred Meyer,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9gQAA,Pampers,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9hQAA,Bouygues Telecom,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9mQAA,Canon U.S.A.,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9nQAA,Russell Athletic,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018xv9qQAA,Maxxis International–USA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018xv9sQAA,HELLA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y5r1QAA,Opel,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y5r4QAA,Walmart Canada,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y6ocQAA,HOLT CAT,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y6pSQAQ,Edwards,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y6ppQAA,Stena Bulk,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y6pwQAA,SIMPLE Mobile,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y6pxQAA,TDS Telecommunications LLC,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y7NcQAI,AIR FRANCE KLM MARTINAIR Cargo,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y7NhQAI,FlixBus,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018y7NiQAI,General Noli,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y7NkQAI,KLM Royal Dutch Airlines,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y7NmQAI,PSA Antwerp,Account_Ownership_Type__c,To be enriched,Government
+001bV000018y7NnQAI,Quality Carriers,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8tvQAA,Magotteaux,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8u7QAA,Certas Energy,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8uBQAQ,Fluke Biomedical,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8uSQAQ,Mack Prototype,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8uiQAA,Crane Aerospace & Electronics,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8ujQAA,Dover Fueling Solutions,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8ukQAA,Hovis,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8ulQAA,National Engineering Industries,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8umQAA,Nichiha,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yeQAA,Baxter Belgium,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8yjQAA,Penske Truck Leasing,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8ysQAA,Bobbi Brown,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8z2QAA,Argos,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8z5QAA,Centrica Business Solutions,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zCQAQ,Faurecia Germany,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zSQAQ,Decathlon France,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018y8zXQAQ,Airtel India,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zYQAQ,AUDI,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zeQAA,Netto Marken-Discount,Account_Ownership_Type__c,To be enriched,Cooperative
+001bV000018y8ziQAA,British Gas,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zjQAA,LORD,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zsQAA,OXXO,Account_Ownership_Type__c,To be enriched,Public
+001bV000018y8zxQAA,Intermarché,Account_Ownership_Type__c,To be enriched,Other
+001bV000018y904QAA,Whole Foods Market,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yCyyQAE,Recaro,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yCzjQAE,BMW Manufacturing,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yExbQAE,See's Candies,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yExtQAE,Subaru of America,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yEyIQAU,Rugby Acquisition,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yGyYQAU,Iberdrola Renovables,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yGyiQAE,Bell Schweiz,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yGyjQAE,Yodel,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yGyqQAE,Origins,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHlwQAE,Hu,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHlxQAE,M&M Food Market,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHmOQAU,Phillips-Medisize,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yHmZQAU,Schuler,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHsDQAU,Harmless Harvest,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yHsmQAE,KBX Logistics,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yHt8QAE,Instinct Pet Food,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yHt9QAE,Massy Distribution (Trinidad),Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHtZQAU,OOCL Logistics,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yHtbQAE,Tremco Incorporated,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHvTQAU,Clif Bar & Company,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHvWQAU,Regeneron Ireland,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHy2QAE,Feeney Brothers Utility Services,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yHyLQAU,Acument Global Technologies,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yHyNQAU,American Dynamics,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHyTQAU,Eltek,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHyYQAU,Hillphoenix,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yHybQAE,Indiana Packers Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yI0AQAU,Straight Talk,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yI0KQAU,Canpar Express,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yI0eQAE,ND Paper,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yI0nQAE,ace Apparatebau construction & engineering,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yI1QQAU,MMNA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yI4PQAU,Buick/GMC,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yI4QQAU,Cadillac,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIAdQAM,Chalmette Refining,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIAfQAM,Florida City Gas,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIAuQAM,Ultra Maritime,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIEgQAM,Alcon Canada,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIFDQA2,EACOM Timber Corporation,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIGKQA2,ABICOR BINZEL,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIGYQA2,Walterscheid Powertrain Group companies,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIGbQAM,Carlisle Coatings & Waterproofing,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIGcQAM,Delta Faucet,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIGdQAM,Irving Shipbuilding,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIGeQAM,Mouser Electronics Italy,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIGqQAM,Armour Transportation Systems,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIH0QAM,The Port of Felixstowe,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yIHRQA2,MSD Animal Health Netherlands,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yILmQAM,British Sugar,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIM9QAM,Austal Ships,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIMOQA2,The Lesjöfors Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yINOQA2,AES Ohio,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yINTQA2,Aveda,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yINYQA2,Charlotte Tilbury,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yINyQAM,Liberty Cablevision of Puerto Rico,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIOIQA2,SK Battery America,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yIOyQAM,Pipelife,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIP6QAM,Dexter Axle,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yIPSQA2,Pier 1 Imports,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIPoQAM,Costco Business Delivery,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIPqQAM,Independent Truck Upfitters,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIPrQAM,PACCAR Parts,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIRrQAM,Central Nuclear de Cofrentes,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIRvQAM,Stream Energy,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIS7QAM,Lightsource BP,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yITLQA2,Environmental Solutions Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yITUQA2,BlueScope Buildings,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yITaQAM,Goldwind Americas,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yITdQAM,Hyster,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yITiQAM,Putzmeister,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yITnQAM,Silent-Aire,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yITpQAM,TDK-Lambda Americas,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yITxQAM,Utilimaster,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yITzQAM,Videojet Technologies Netherlands,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIUCQA2,Abellio London,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIUMQA2,TForce Freight LTL,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIXGQA2,Nortek,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIXpQAM,Noatum,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yIagQAE,Loctite,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIakQAE,Prime,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIb4QAE,AD Industrie,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIb5QAE,Aalberts Integrated Piping Systems,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIb7QAE,Euroimmun Medical Diagnostics Canada,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIb8QAE,Farnell,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIbAQAU,Hanson UK,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIbBQAU,Hoover,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIbFQAU,Kobelco Construction Machinery U.S.A,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIbGQAU,Orora Packaging Solutions,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yId1QAE,Gruppo Lactalis Italia,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIdLQAU,Cardinal Logistics,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIdwQAE,KOSTAL Industrie Elektrik,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIeLQAU,Temu,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIfJQAU,Fikes Wholesale,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIfKQAU,New Mexico Water Service,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIfLQAU,Northern Ireland Electricity Networks,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yIfMQAU,UGI Utilities,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIfjQAE,Bgauss,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIfuQAE,JERA Americas,Account_Ownership_Type__c,To be enriched,Other
+001bV000018yIgIQAU,Handtmann,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIgoQAE,Gyrodata,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIgsQAE,Avio Aero,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIh5QAE,Galbani,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIhWQAU,STELIA Aerospace,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIhXQAU,Safran Aerosystems,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIhmQAE,FG Wilson,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIhxQAE,World Courier,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIihQAE,ArcelorMittal Dofasco,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIjgQAE,CJ Darcl Logistics,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIk2QAE,Case IH,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIk3QAE,JTEKT NORTH AMERICA,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIk4QAE,Kautex,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIk8QAE,A.S. Watson Benelux,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yIkPQAU,BERLIN-CHEMIE,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIkzQAE,AFL,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIn7QAE,Yokohama TWS,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIraQAE,Noritz,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIsHQAU,Beats by Dre,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIsKQAU,ITW Construction Products,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIsRQAU,Satair,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIsSQAU,Volvo Penta,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIt2QAE,Citroën,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIt8QAE,Entergy Arkansas,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yItOQAU,San Miguel Pure Foods,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yItQQAU,ABF Ingredients,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yItWQAU,MAC,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yItaQAE,Stellantis Fleet & Business Solutions,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIu1QAE,CERATIZIT,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIu2QAE,Sandvik Coromant,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIu3QAE,Viessmann Climate Solutions SE,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIuMQAU,Nyrstar,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIubQAE,Toyota Tsusho America,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIuzQAE,The Chicopee,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIvNQAU,Ziggo,Account_Ownership_Type__c,To be enriched,Other
+001bV000018yIvqQAE,EUROIMMUN US,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIw4QAE,SOPREMA,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIw6QAE,PCC Structurals,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yIy3QAE,Lion,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIyXQAU,Asahi Breweries,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIz0QAE,Honda Motorcycle and Scooter India,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIzAQAU,Asahi Kasei America,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIzEQAU,Cheney Brothers,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yIzHQAU,Pinnacle Foods,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ2hQAE,Ford India Private,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ2iQAE,Zodiac Aerospace,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ2kQAE,Arvato,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ2sQAE,EE,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ2zQAE,Fiat Professional France,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ36QAE,General Dynamics Electric Boat,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3GQAU,E.ON Energy,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3LQAU,Parmalat,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ3NQAU,Vons,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3aQAE,Clinique,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3bQAE,KEMET,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3nQAE,Pacific Power,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ3tQAE,Itochu Enex,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3uQAE,Shiseido Japan,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ3wQAE,Solidigm,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ42QAE,Oliver Peoples,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ45QAE,Enel Green Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4JQAU,Scottish Power,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4OQAU,ABF Sugar,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4RQAU,Telefónica Germany,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4UQAU,MAN Truck & Bus,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4WQAU,Tata Steel Europe,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4YQAU,Ambev,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4cQAE,Daikin North America,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4gQAE,Integrated DNA Technologies,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4oQAE,Pep Boys,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yJ4pQAE,Quaker Oats,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ4uQAE,The Home Depot México,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ53QAE,NTT West Japan,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ58QAE,Gatorade,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5EQAU,Sumitomo Electric Bordnetze,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5jQAE,Auchan France,Account_Ownership_Type__c,To be enriched,Subsidiary
+001bV000018yJ5qQAE,CenturyLink,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5sQAE,Entergy Louisiana,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ5tQAE,Entergy New Orleans,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7VQAU,Ipiranga,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7fQAE,MediaMarktSaturn Retail Group,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ7jQAE,EDF Energy,Account_Ownership_Type__c,To be enriched,Government
+001bV000018yJ7zQAE,Priceline,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ87QAE,Performance Foodservice,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ89QAE,Speedway,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ8BQAU,Nutricia,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ8MQAU,Lactalis Iberia,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ8XQAU,No Frills,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8ZQAU,Shoppers Drug Mart,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8aQAE,Pilot Flying J,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8eQAE,Jewel-Osco,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8fQAE,Shaw's,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8hQAE,SoftLayer Technologies,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8iQAE,John Deere Germany,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8uQAE,Johnson & Johnson Schaffhausen,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ8wQAE,Hitachi Vantara,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ8zQAE,Data Domain,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yJ93QAE,The Home Depot Pro,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yJ94QAE,INEOS Koln,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yOnaQAE,Homesense,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOnrQAE,CSL Behring,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOoOQAU,Amphenol RF,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOowQAE,McDonald's Deutschland,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOpYQAU,Dexter Group,Account_Ownership_Type__c,To be enriched,PE-backed
+001bV000018yOpfQAE,DAT,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOpoQAE,Media-Saturn,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOqHQAU,Brenntag Canada,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOwKQAU,General Dynamics Mission Systems–Canada,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOwPQAU,Holcim Germany,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOwQQAU,"Jotun Middle East, India and Africa (MEIA)",Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yOwRQAU,LOGISTEED America,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yOwbQAE,Solar,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOwjQAE,Kodiak Building Partners,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOwsQAE,Castel Afrique,Account_Ownership_Type__c,To be enriched,Privately held
+001bV000018yOwuQAE,Brenntag UK & Ireland,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOx0QAE,Jaguar Land Rover,Account_Ownership_Type__c,To be enriched,Public
+001bV000018yOx3QAE,Royal Canin Japon,Account_Ownership_Type__c,To be enriched,Privately held

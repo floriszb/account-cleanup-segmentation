@@ -1,0 +1,28 @@
+id,name,field,proposed_value,reason
+001bV00001Akt8CQAR,Johnson & Johnson - Depuy Synthes,AnnualRevenue,9260000000,open opportunity
+001bV00001Akt8CQAR,Johnson & Johnson - Depuy Synthes,Revenue_Data_Source__c,Reported,open opportunity
+001bV00001Dwt2TQAR,Dow Chemical,BillingCountry,United States,open opportunity
+001bV00001Dwt2TQAR,Dow Chemical,AnnualRevenue,39970000000,open opportunity
+001bV00001Dwt2TQAR,Dow Chemical,Revenue_Data_Source__c,Reported,open opportunity
+001bV00001JDNxsQAH,Hoonigan,AnnualRevenue,1340000000,open opportunity
+001bV00001JDNxsQAH,Hoonigan,Revenue_Data_Source__c,Reported,open opportunity
+001bV00001Nt5SsQAJ,Watlow,BillingCountry,United States,open opportunity
+001bV00001Nt5SsQAJ,Watlow,AnnualRevenue,896600000,open opportunity
+001bV00001Nt5SsQAJ,Watlow,Revenue_Data_Source__c,Estimate,open opportunity
+001bV00001QU28EQAT,PurposeBuilt Brands,BillingCountry,United States,open opportunity
+001bV000015aKBSQA2,Schwarz Group,Account_Ownership_Type__c,Privately held,open opportunity
+001bV000015aKCKQA2,Bayer,Account_Ownership_Type__c,Public,open opportunity
+001bV000015aKCQQA2,La Poste Groupe,Account_Ownership_Type__c,Government,open opportunity
+001bV000015aBwCQAU,The Goodyear Tire & Rubber Company,Account_Ownership_Type__c,Public,open opportunity
+001bV000015aNwPQAU,Air Products,Account_Ownership_Type__c,Public,open opportunity
+001bV000018yOoSQAU,The Magnum Ice Cream Company,Account_Ownership_Type__c,Public,open opportunity
+001bV000015aNyDQAU,Solventum,Account_Ownership_Type__c,Public,open opportunity
+001bV000015aNyQQAU,Perdue Farms,Account_Ownership_Type__c,Privately held,open opportunity
+001bV000015aFnZQAU,ASICS,Account_Ownership_Type__c,Public,open opportunity
+001bV000015aNzEQAU,Avon,Account_Ownership_Type__c,PE-backed,open opportunity
+001bV000018xo1WQAQ,Gategroup,Account_Ownership_Type__c,PE-backed,open opportunity
+001bV000015aNzYQAU,Opella Health,Account_Ownership_Type__c,PE-backed,open opportunity
+001bV000015aO0HQAU,Ashley Furniture Industries,Account_Ownership_Type__c,Privately held,open opportunity
+001bV000015aBhNQAU,Martin Brower,Account_Ownership_Type__c,Privately held,open opportunity
+001bV000015aNw7QAE,Beko,Account_Ownership_Type__c,Public,open opportunity
+001bV000018xv9wQAA,JDE Peet's,Account_Ownership_Type__c,Public,open opportunity

@@ -185,3 +185,12 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - phase8/gaps_out_1.csv, gaps_out_2.csv: 117 accounts; fixes 60 of 108 blank strategies and 74 of 82 Unclassified regions. TCCC units excluded (parked).
 - phase8/ownership_proposals_20261209.csv: 720 top-level Whale/Orca "To be enriched"; 649 proposed, 71 need research (incl. 63 broken Wikipedia links). Wikipedia-sourced rows capped at Medium.
 - Page: tier labels with revenue brackets, revenue bands aligned to tiers, Priority list (was Target list), Growth strategist column and filter, More filters (Country, Revenue source).
+
+## 9 Dec: applied approved fixes (Floris: "1. Yes, 2, yes, 3 public, 4 yes")
+- Plan: phase8/apply_plan_20261209.csv (1,395 field changes on 1,155 accounts). Rollback: phase3/direct/rollback_20261209_phase8.csv (old values from the 12:19 snapshot; no account changed between snapshot and write).
+- A: three records (Amazon UAE parent Amazon, Subsidiary, $2.311B Estimate; ExxonMobil country United States, $332.238B Reported; Foxconn Taiwan, Public, $260B).
+- B: 321 gap fixes (country, revenue + source, Lyric industry/sub, one website). TCCC units excluded (parked).
+- C: 634 top-level ownership values (listed-but-majority-owned = Public, per decision 3; 11 switched from Subsidiary).
+- D: 430 subsidiaries inherit parent ownership type (decision 4).
+- Held back (open opportunities): 27 changes, phase8/held_back_20261209.csv.
+- Result: 1,155 of 1,155 saved, no errors. Readback: "To be enriched" 6,204 -> 5,138; Region Unclassified 82 -> 11; Tier Unclassified 118 -> 68.
