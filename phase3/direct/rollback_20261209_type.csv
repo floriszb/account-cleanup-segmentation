@@ -1,0 +1,442 @@
+Id,Name,Field,OldValue,NewValue
+001bV00001VoZLPQA3,Decathlon,Type,,Prospect
+001bV00001VoZLQQA3,EDF,Type,,Prospect
+001bV00001VoZLRQA3,ESB Group,Type,,Prospect
+001bV00001VoZLSQA3,Delta Electronics,Type,,Prospect
+001bV00001VoZLTQA3,Austal,Type,,Prospect
+001bV00001VoZLUQA3,Chesapeake Utilities,Type,,Prospect
+001bV00001VoZLVQA3,Fortive,Type,,Prospect
+001bV00001VoZLWQA3,Beijer Alma,Type,,Prospect
+001bV00001VoZLXQA3,Berkshire Hathaway,Type,,Prospect
+001bV00001VoZLYQA3,Bertelsmann,Type,,Prospect
+001bV00001VoZLZQA3,BlueScope,Type,,Prospect
+001bV00001VoZLaQAN,Bouygues,Type,,Prospect
+001bV00001VoZLbQAN,Cheng Shin Rubber (Maxxis),Type,,Prospect
+001bV00001VoZLcQAN,CJ CheilJedang,Type,,Prospect
+001bV00001VoZLdQAN,Cognizant,Type,,Prospect
+001bV00001VoZLeQAN,Daiichi Sankyo,Type,,Prospect
+001bV00001VoZLfQAN,Daikin Industries,Type,,Prospect
+001bV00001VoZLgQAN,Drax Group,Type,,Prospect
+001bV00001VoZLhQAN,Eni,Type,,Prospect
+001bV00001VoZLiQAN,FEMSA,Type,,Prospect
+001bV00001VoZLjQAN,Flix,Type,,Prospect
+001bV00001VoZLkQAN,GEA Group,Type,,Prospect
+001bV00001VoZLlQAN,Alkhorayef Group,Type,,Prospect
+001bV00001VoZLmQAN,Artera Services,Type,,Prospect
+001bV00001VoZLnQAN,Authentic Brands Group,Type,,Prospect
+001bV00001VoZLoQAN,The Brock Group,Type,,Prospect
+001bV00001VoZLpQAN,CFAO Group,Type,,Prospect
+001bV00001VoZLqQAN,Christof Group,Type,,Prospect
+001bV00001VoZLrQAN,CKA Birla Group,Type,,Prospect
+001bV00001VoZLsQAN,COFCO Corporation,Type,,Prospect
+001bV00001VoZLtQAN,Fayat,Type,,Prospect
+001bV00001VoZLuQAN,Fontana Gruppo,Type,,Prospect
+001bV00001VoZLvQAN,Greenyard,Type,,Prospect
+001bV00001VoZLwQAN,GRUMA,Type,,Prospect
+001bV00001VoZLxQAN,Haier Smart Home,Type,,Prospect
+001bV00001VoZLyQAN,Hilton Food Group,Type,,Prospect
+001bV00001VoZLzQAN,Hitachi Construction Machinery,Type,,Prospect
+001bV00001VoZM0QAN,Iberdrola,Type,,Prospect
+001bV00001VoZM1QAN,IBM,Type,,Prospect
+001bV00001VoZM2QAN,IMI plc,Type,,Prospect
+001bV00001VoZM3QAN,Japan Tobacco (JT Group),Type,,Prospect
+001bV00001VoZM4QAN,JBS N.V.,Type,,Prospect
+001bV00001VoZM5QAN,Lagardère,Type,,Prospect
+001bV00001VoZM6QAN,LCI Industries,Type,,Prospect
+001bV00001VoZM7QAN,Liberty Latin America,Type,,Prospect
+001bV00001VoZM8QAN,Linamar Corporation,Type,,Prospect
+001bV00001VoZM9QAN,LyondellBasell Industries,Type,,Prospect
+001bV00001VoZMAQA3,MiTAC Holdings,Type,,Prospect
+001bV00001VoZMBQA3,Murata Manufacturing,Type,,Prospect
+001bV00001VoZMCQA3,Nichiha Corporation,Type,,Prospect
+001bV00001VoZMDQA3,Nidec Corporation,Type,,Prospect
+001bV00001VoZMEQA3,Nikon Corporation,Type,,Prospect
+001bV00001VoZMFQA3,Ningbo Joyson Electronic,Type,,Prospect
+001bV00001VoZMGQA3,Nintendo,Type,,Prospect
+001bV00001VoZMHQA3,Nippon Paper Industries,Type,,Prospect
+001bV00001VoZMIQA3,Nippon Sanso Holdings,Type,,Prospect
+001bV00001VoZMJQA3,Nippon Steel Corporation,Type,,Prospect
+001bV00001VoZMKQA3,Nitto Denko Corporation,Type,,Prospect
+001bV00001VoZMLQA3,Noritz Corporation,Type,,Prospect
+001bV00001VoZMMQA3,"NTT, Inc.",Type,,Prospect
+001bV00001VoZMNQA3,Orient Overseas (OOIL),Type,,Prospect
+001bV00001VoZMOQA3,Orbia Advance Corporation,Type,,Prospect
+001bV00001VoZMPQA3,Groupe Castel,Type,,Prospect
+001bV00001VoZMQQA3,Grupo Kaltex,Type,,Prospect
+001bV00001VoZMRQA3,Harbor Foods,Type,,Prospect
+001bV00001VoZMSQA3,Hendrix Genetics,Type,,Prospect
+001bV00001VoZMTQA3,HOLT Group,Type,,Prospect
+001bV00001VoZMUQA3,Hunter Douglas,Type,,Prospect
+001bV00001VoZMVQA3,Hutchison Ports,Type,,Prospect
+001bV00001VoZMWQA3,IBG Industrie-Beteiligungs-Gesellschaft (ABICOR),Type,,Prospect
+001bV00001VoZMXQA3,Industrias Bachoco,Type,,Prospect
+001bV00001VoZMYQA3,INEOS,Type,,Prospect
+001bV00001VoZMZQA3,Ingram Industries,Type,,Prospect
+001bV00001VoZMaQAN,JCB,Type,,Prospect
+001bV00001VoZMbQAN,JERA,Type,,Prospect
+001bV00001VoZMcQAN,John Lewis Partnership,Type,,Prospect
+001bV00001VoZMdQAN,Jumbo Groep Holding,Type,,Prospect
+001bV00001VoZMeQAN,Liebherr Group,Type,,Prospect
+001bV00001VoZMfQAN,Loews Corporation,Type,,Prospect
+001bV00001VoZMgQAN,LS Cable & System,Type,,Prospect
+001bV00001VoZMhQAN,Mack Group,Type,,Prospect
+001bV00001VoZMiQAN,Madison Industries,Type,,Prospect
+001bV00001VoZMjQAN,Massy Group,Type,,Prospect
+001bV00001VoZMkQAN,Mavis Tire Express Services,Type,,Prospect
+001bV00001VoZMlQAN,MBDA,Type,,Prospect
+001bV00001VoZMmQAN,Fortidia (MBE Worldwide),Type,,Prospect
+001bV00001Vptg1QAB,AD Ports Group,Type,,Prospect
+001bV00001Vptg2QAB,AGC,Type,,Prospect
+001bV00001Vptg3QAB,Agrolimen,Type,,Prospect
+001bV00001Vptg4QAB,Air France-KLM,Type,,Prospect
+001bV00001Vptg5QAB,Handtmann Group,Type,,Prospect
+001bV00001Vptg6QAB,Alps Alpine,Type,,Prospect
+001bV00001Vptg7QAB,América Movil,Type,,Prospect
+001bV00001Vptg8QAB,ANDRITZ,Type,,Prospect
+001bV00001Vptg9QAB,Asahi Group Holdings,Type,,Prospect
+001bV00001VptgAQAR,A.S. Watson Group,Type,,Prospect
+001bV00001VptgBQAR,Auchan Retail International,Type,,Prospect
+001bV00001VptgCQAR,APA Corporation,Type,,Prospect
+001bV00001VptgDQAR,Bending Spoons,Type,,Prospect
+001bV00001VptgEQAR,Booking Holdings,Type,,Prospect
+001bV00001VptgFQAR,CACI International,Type,,Prospect
+001bV00001VptgGQAR,Canon,Type,,Prospect
+001bV00001VptgHQAR,Beast Industries,Type,,Prospect
+001bV00001VptgIQAR,Geopost,Type,,Prospect
+001bV00001VptgJQAR,Getlink,Type,,Prospect
+001bV00001VptgKQAR,Colruyt Group,Type,,Prospect
+001bV00001VpwyrQAB,Mean Well Enterprises,Type,,Prospect
+001bV00001VpwysQAB,MEIKO Group,Type,,Prospect
+001bV00001VpwytQAB,Menarini Group,Type,,Prospect
+001bV00001VpwyuQAB,Merz Group,Type,,Prospect
+001bV00001VpwyvQAB,Novamex,Type,,Prospect
+001bV00001VpwywQAB,ÖBB-Holding AG,Type,,Prospect
+001bV00001VpwyxQAB,Penske Corporation,Type,,Prospect
+001bV00001VpwyyQAB,Petroineos,Type,,Prospect
+001bV00001VpwyzQAB,Plansee Group,Type,,Prospect
+001bV00001Vpwz0QAB,Pon Holdings,Type,,Prospect
+001bV00001Vpwz1QAB,PSA International,Type,,Prospect
+001bV00001Vpwz2QAB,Quorum Software,Type,,Prospect
+001bV00001Vpwz3QAB,RECARO Group,Type,,Prospect
+001bV00001Vpwz4QAB,Resonac Holdings,Type,,Prospect
+001bV00001Vpwz5QAB,Omni Retail Enterprises,Type,,Prospect
+001bV00001Vpwz6QAB,Revvity,Type,,Prospect
+001bV00001Vpwz7QAB,Ricoh,Type,,Prospect
+001bV00001Vpwz8QAB,RR Global,Type,,Prospect
+001bV00001Vpwz9QAB,RXO,Type,,Prospect
+001bV00001VpwzAQAR,Safran,Type,,Prospect
+001bV00001VpwzBQAR,Sakata INX Corporation,Type,,Prospect
+001bV00001VpwzCQAR,Exemplar Luxury Group (Saks Global),Type,,Prospect
+001bV00001VpwzDQAR,Samvardhana Motherson International,Type,,Prospect
+001bV00001VpwzEQAR,San Miguel Corporation,Type,,Prospect
+001bV00001VpwzFQAR,Sany Heavy Industry,Type,,Prospect
+001bV00001VpwzGQAR,Savencia Fromage & Dairy,Type,,Prospect
+001bV00001VpwzHQAR,Sea Limited,Type,,Prospect
+001bV00001VpwzIQAR,Seaboard Transport Group,Type,,Prospect
+001bV00001VpwzJQAR,The Washington Companies,Type,,Prospect
+001bV00001VpwzKQAR,Serco Group plc,Type,,Prospect
+001bV00001VpwzLQAR,SHEIN,Type,,Prospect
+001bV00001VpwzMQAR,SHV Holdings,Type,,Prospect
+001bV00001VpwzNQAR,Sigdo Koppers,Type,,Prospect
+001bV00001VpwzOQAR,Simpson Manufacturing,Type,,Prospect
+001bV00001VpwzPQAR,SK Inc.,Type,,Prospect
+001bV00001VpwzQQAR,SK hynix,Type,,Prospect
+001bV00001VpwzRQAR,SK Innovation,Type,,Prospect
+001bV00001VpwzSQAR,SNCF Group,Type,,Prospect
+001bV00001VpwzTQAR,Solar A/S,Type,,Prospect
+001bV00001VpwzUQAR,Sonepar,Type,,Prospect
+001bV00001VpwzVQAR,SOPREMA Group,Type,,Prospect
+001bV00001VpwzWQAR,SPIE SA,Type,,Prospect
+001bV00001VpwzXQAR,SRM Concrete,Type,,Prospect
+001bV00001VpwzYQAR,Sumitomo Rubber Industries,Type,,Prospect
+001bV00001VpwzZQAR,Sun Pharmaceutical Industries Ltd,Type,,Prospect
+001bV00001VpwzaQAB,TCC Group (Taiwan Cement),Type,,Prospect
+001bV00001VpwzbQAB,Tata Steel Limited,Type,,Prospect
+001bV00001VpwzcQAB,Techtronic Industries,Type,,Prospect
+001bV00001VpwzdQAB,Tecnoglass,Type,,Prospect
+001bV00001VpwzeQAB,Telefónica S.A.,Type,,Prospect
+001bV00001VpwzfQAB,Telephone and Data Systems (TDS),Type,,Prospect
+001bV00001VpwzgQAB,Tenaris,Type,,Prospect
+001bV00001VpwzhQAB,Terumo Corporation,Type,,Prospect
+001bV00001VpwziQAB,Tokyo Electron Limited,Type,,Prospect
+001bV00001VpwzjQAB,Toyota Tsusho Corporation,Type,,Prospect
+001bV00001VpwzkQAB,Transat A.T. Inc.,Type,,Prospect
+001bV00001VpwzlQAB,Transgourmet,Type,,Prospect
+001bV00001VpwzmQAB,Transport UK Group,Type,,Prospect
+001bV00001VpwznQAB,Ultrapar Participações,Type,,Prospect
+001bV00001VpwzoQAB,UnitedHealth Group,Type,,Prospect
+001bV00001VpwzpQAB,University of Tennessee System,Type,,Prospect
+001bV00001VpwzqQAB,VINCI,Type,,Prospect
+001bV00001VpwzrQAB,Ziggo Group (VodafoneZiggo),Type,,Prospect
+001bV00001VpwzsQAB,Wesfarmers,Type,,Prospect
+001bV00001VpxZxQAJ,WT Microelectronics,Type,,Prospect
+001bV00001VpxZyQAJ,Yageo Corporation,Type,,Prospect
+001bV00001VpxZzQAJ,Yamaha Motor,Type,,Prospect
+001bV00001Vpxa0QAB,Yanmar Holdings,Type,,Prospect
+001bV00001Vpxa1QAB,Yazaki Corporation,Type,,Prospect
+001bV00001Vpxa2QAB,ZEISS Group,Type,,Prospect
+001bV00001VuzRVQAZ,Misto Holdings (formerly FILA Holdings),Type,,Prospect
+001bV00001VuzRWQAZ,Lotte Corporation,Type,,Prospect
+001bV00001VuzRXQAZ,AG Anadolu Grubu Holding,Type,,Prospect
+001bV00001VuzRYQAZ,Royal Golden Eagle (RGE),Type,,Prospect
+001bV00001VuzRZQAZ,APR Corporation,Type,,Prospect
+001bV00001VuzRaQAJ,Goodai Global,Type,,Prospect
+001bV00001VuzRbQAJ,Vitamin Well,Type,,Prospect
+001bV00001VuzRcQAJ,Siete Foods,Type,,Prospect
+001bV00001VuzRdQAJ,Huel,Type,,Prospect
+001bV00001VuzReQAJ,Grenade,Type,,Prospect
+001bV00001VuzRfQAJ,Bloom Nutrition,Type,,Prospect
+001bV00001VuzRgQAJ,GHOST,Type,,Prospect
+001bV00001VuzRhQAJ,Rhode,Type,,Prospect
+001bV00001VuzRiQAJ,Touchland,Type,,Prospect
+001bV00001VuzRjQAJ,Wild Refill,Type,,Prospect
+001bV00001VuzRkQAJ,Kylie Cosmetics,Type,,Prospect
+001bV00001VuzRlQAJ,Medik8,Type,,Prospect
+001bV00001VuzRmQAJ,K18,Type,,Prospect
+001bV00001VuzRnQAJ,Hero Cosmetics,Type,,Prospect
+001bV00001VuzRoQAJ,Liquid I.V.,Type,,Prospect
+001bV00001VuzRpQAJ,Orgain,Type,,Prospect
+001bV00001VuzRqQAJ,Built Brands,Type,,Prospect
+001bV00001VuzRrQAJ,Fulfil Nutrition,Type,,Prospect
+001bV00001VuzRsQAJ,LesserEvil,Type,,Prospect
+001bV00001VuzRtQAJ,BuzzBallz,Type,,Prospect
+001bV00001VuzRuQAJ,Boulder Canyon,Type,,Prospect
+001bV00001VuzRvQAJ,Cutwater Spirits,Type,,Prospect
+001bV00001VuzRwQAJ,BeatBox Beverages,Type,,Prospect
+001bV00001VuzRxQAJ,Myprotein,Type,,Prospect
+001bV00001VuzRyQAJ,Deliciously Ella,Type,,Prospect
+001bV00001VuzRzQAJ,yfood,Type,,Prospect
+001bV00001VuzS0QAJ,Kevin's Natural Foods,Type,,Prospect
+001bV00001VuzS1QAJ,Simple Mills,Type,,Prospect
+001bV00001VuzS2QAJ,Lily's Sweets,Type,,Prospect
+001bV00001VuzS3QAJ,Wonderbelly,Type,,Prospect
+001bV00001VuzS4QAJ,Power Crunch,Type,,Prospect
+001bV00001VuzS5QAJ,Graza,Type,,Prospect
+001bV00001VuzS6QAJ,Mid-Day Squares,Type,,Prospect
+001bV00001VuzS7QAJ,Magic Spoon,Type,,Prospect
+001bV00001VuzS8QAJ,Congo Brands,Type,,Prospect
+001bV00001VuzS9QAJ,Glossier,Type,,Prospect
+001bV00001VuzSAQAZ,Anua,Type,,Prospect
+001bV00001VuzSBQAZ,Summer Fridays,Type,,Prospect
+001bV00001VuzSCQAZ,Glow Recipe,Type,,Prospect
+001bV00001VuzSDQAZ,Tower 28,Type,,Prospect
+001bV00001VuzSEQAZ,Merit Beauty,Type,,Prospect
+001bV00001VuzSFQAZ,Supergoop!,Type,,Prospect
+001bV00001VuzSGQAZ,The Inkey List,Type,,Prospect
+001bV00001VuzSHQAZ,Byoma,Type,,Prospect
+001bV00001VuzSIQAZ,Phlur,Type,,Prospect
+001bV00001VuzSJQAZ,Maelys Cosmetics,Type,,Prospect
+001bV00001VuzSKQAZ,Starface,Type,,Prospect
+001bV00001VuzSLQAZ,Lume Deodorant,Type,,Prospect
+001bV00001VuzSMQAZ,Necessaire,Type,,Prospect
+001bV00001VuzSNQAZ,Oddity Tech (Il Makiage),Type,,Prospect
+001bV00001VuzSOQAZ,The Honest Company,Type,,Prospect
+001bV00001VuzSPQAZ,Gisou,Type,,Prospect
+001bV00001VuzSQQAZ,Prose,Type,,Prospect
+001bV00001VuzSRQAZ,Function of Beauty,Type,,Prospect
+001bV00001VuzSSQAZ,Bubble Skincare,Type,,Prospect
+001bV00001VuzSTQAZ,Topicals,Type,,Prospect
+001bV00001VuzSUQAZ,Ilia Beauty,Type,,Prospect
+001bV00001VuzSVQAZ,Salt & Stone,Type,,Prospect
+001bV00001VuzSWQAZ,111SKIN,Type,,Prospect
+001bV00001VuzSXQAZ,LMNT,Type,,Prospect
+001bV00001VuzSYQAZ,Ka'Chava,Type,,Prospect
+001bV00001VuzSZQAZ,Thorne,Type,,Prospect
+001bV00001VuzSaQAJ,Momentous,Type,,Prospect
+001bV00001VuzSbQAJ,Gruns,Type,,Prospect
+001bV00001VuzScQAJ,Cymbiotika,Type,,Prospect
+001bV00001VuzSdQAJ,OWYN,Type,,Prospect
+001bV00001VuzSeQAJ,Melinda's,Type,,Prospect
+001bV00001VuzSfQAJ,Samyang Foods,Type,,Prospect
+001bV00001VuzSgQAJ,GuruNanda,Type,,Prospect
+001bV00001VuzShQAJ,Huy Fong Foods,Type,,Prospect
+001bV00001VuzSiQAJ,Kendamil,Type,,Prospect
+001bV00001VuzSjQAJ,ByHeart,Type,,Prospect
+001bV00001VuzSkQAJ,Spindrift,Type,,Prospect
+001bV00001VuzSlQAJ,Health-Ade,Type,,Prospect
+001bV00001VuzSmQAJ,GT's Living Foods,Type,,Prospect
+001bV00001VuzSnQAJ,Recess,Type,,Prospect
+001bV00001VuzSoQAJ,Waterloo Sparkling Water,Type,,Prospect
+001bV00001VuzSpQAJ,Fevertree Drinks,Type,,Prospect
+001bV00001VuzSqQAJ,Lucky Saint,Type,,Prospect
+001bV00001VuzSrQAJ,Au Vodka,Type,,Prospect
+001bV00001VuzSsQAJ,Jason's Sourdough,Type,,Prospect
+001bV00001VuzStQAJ,Biotiful Gut Health,Type,,Prospect
+001bV00001VuzSuQAJ,Moju,Type,,Prospect
+001bV00001VuzSvQAJ,Tenzing,Type,,Prospect
+001bV00001VuzSwQAJ,Jimmy's Iced Coffee,Type,,Prospect
+001bV00001VuzSxQAJ,Pip & Nut,Type,,Prospect
+001bV00001VuzSyQAJ,Little Moons,Type,,Prospect
+001bV00001VuzSzQAJ,Dash Water,Type,,Prospect
+001bV00001VuzT0QAJ,Heights,Type,,Prospect
+001bV00001VuzT1QAJ,Tony's Chocolonely,Type,,Prospect
+001bV00001VuzT2QAJ,Holy Energy,Type,,Prospect
+001bV00001Vv5QSQAZ,Pemex,Type,,Prospect
+001bV00001Vv5QTQAZ,EP Group,Type,,Prospect
+001bV00001Vv5QUQAZ,Orlen,Type,,Prospect
+001bV00001Vv5QVQAZ,Coop Group,Type,,Prospect
+001bV00001Vv5QWQAZ,Jerónimo Martins,Type,,Prospect
+001bV00001Vv5QXQAZ,CFE,Type,,Prospect
+001bV00001Vv5QYQAZ,AutoNation,Type,,Prospect
+001bV00001Vv5QZQAZ,Group 1 Automotive,Type,,Prospect
+001bV00001Vv5QaQAJ,Sonic Automotive,Type,,Prospect
+001bV00001Vv5QbQAJ,Reliance,Type,,Prospect
+001bV00001Vv5QcQAJ,Public Service Enterprise Group,Type,,Prospect
+001bV00001Vv5QdQAJ,Motorola Solutions,Type,,Prospect
+001bV00001Vv5QeQAJ,Arista Networks,Type,,Prospect
+001bV00001Vv5QfQAJ,TransDigm Group,Type,,Prospect
+001bV00001Vv5QgQAJ,Amer Sports,Type,,Prospect
+001bV00001Vv5QhQAJ,California Dairies,Type,,Prospect
+001bV00001Vv5QiQAJ,Grassland Dairy Products,Type,,Prospect
+001bV00001Vv5QjQAJ,Leroy Seafood,Type,,Prospect
+001bV00001Vv5QkQAJ,Becle (Jose Cuervo),Type,,Prospect
+001bV00001Vv5QlQAJ,Canada Packers,Type,,Prospect
+001bV00001Vv5QmQAJ,Organic Valley (CROPP),Type,,Prospect
+001bV00001Vv5QnQAJ,Agri-Mark,Type,,Prospect
+001bV00001Vv5QoQAJ,Grupo Herdez,Type,,Prospect
+001bV00001Vv5QpQAJ,Kerry Dairy Ireland,Type,,Prospect
+001bV00001Vv5QqQAJ,Dawn Meats,Type,,Prospect
+001bV00001Vv5QrQAJ,Tirlán,Type,,Prospect
+001bV00001Vv5QsQAJ,Cremonini,Type,,Prospect
+001bV00001Vv5QtQAJ,PHW-Gruppe (Wiesenhof),Type,,Prospect
+001bV00001Vv5QuQAJ,Atria,Type,,Prospect
+001bV00001Vv5QvQAJ,Fazer,Type,,Prospect
+001bV00001Vv5QwQAJ,Maspex,Type,,Prospect
+001bV00001Vv5QxQAJ,Mlekovita,Type,,Prospect
+001bV00001Vv5QyQAJ,Diamond Pet Foods,Type,,Prospect
+001bV00001Vv5QzQAJ,SuKarne,Type,,Prospect
+001bV00001Vv5R0QAJ,Trafigura Group,Type,,Prospect
+001bV00001Vv5R1QAJ,Alibaba Group,Type,,Prospect
+001bV00001Vv5R2QAJ,Hengli Group,Type,,Prospect
+001bV00001Vv5R3QAJ,Taiwan Semiconductor Manufacturing,Type,,Prospect
+001bV00001Vv5R4QAJ,BYD,Type,,Prospect
+001bV00001Vv5R5QAJ,Zhejiang Rongsheng Holding Group,Type,,Prospect
+001bV00001Vv5R6QAJ,Indian Oil,Type,,Prospect
+001bV00001Vv5R7QAJ,Shandong Weiqiao Pioneering Group,Type,,Prospect
+001bV00001Vv5R8QAJ,Shenghong Holding Group,Type,,Prospect
+001bV00001Vv5R9QAJ,PTT,Type,,Prospect
+001bV00001Vv5RAQAZ,Kia,Type,,Prospect
+001bV00001Vv5RBQAZ,Pertamina,Type,,Prospect
+001bV00001Vv5RCQAZ,Wilmar International,Type,,Prospect
+001bV00001Vv5RDQAZ,Wistron,Type,,Prospect
+001bV00001Vv5REQAZ,Zhejiang Hengyi Group,Type,,Prospect
+001bV00001Vv5RFQAZ,Koç Holding,Type,,Prospect
+001bV00001Vv5RGQAZ,Oil & Natural Gas,Type,,Prospect
+001bV00001Vv5RHQAZ,Quanta Computer,Type,,Prospect
+001bV00001Vv5RIQAZ,Korea Electric Power,Type,,Prospect
+001bV00001Vv5RJQAZ,Xiaomi,Type,,Prospect
+001bV00001Vv5RKQAZ,Petronas,Type,,Prospect
+001bV00001Vv5RLQAZ,Tsingshan Holding Group,Type,,Prospect
+001bV00001Vv5RMQAZ,Contemporary Amperex Technology (CATL),Type,,Prospect
+001bV00001Vv5RNQAZ,Bharat Petroleum,Type,,Prospect
+001bV00001Vv5ROQAZ,Jingye Group,Type,,Prospect
+001bV00001Vv5RPQAZ,BHP Group,Type,,Prospect
+001bV00001Vv5RQQAZ,HD Hyundai,Type,,Prospect
+001bV00001Vv5RRQAZ,POSCO Holdings,Type,,Prospect
+001bV00001Vv5RSQAZ,Luxshare Precision Industry,Type,,Prospect
+001bV00001Vv5RTQAZ,S.F. Holding,Type,,Prospect
+001bV00001Vv5RUQAZ,KDDI,Type,,Prospect
+001bV00001Vv5RVQAZ,Hailiang Group,Type,,Prospect
+001bV00001Vv5RWQAZ,Jiangsu Shagang Group,Type,,Prospect
+001bV00001Vv5RXQAZ,Pegatron,Type,,Prospect
+001bV00001Vv5RYQAZ,Perusahaan Listrik Negara,Type,,Prospect
+001bV00001Vv5RZQAZ,Delong Steel Industry Group,Type,,Prospect
+001bV00001Vv5RaQAJ,New Hope Holding Group,Type,,Prospect
+001bV00001Vv5RbQAJ,Jardine Matheson,Type,,Prospect
+001bV00001Vv5RcQAJ,Beijing Jianlong Heavy Industry Group,Type,,Prospect
+001bV00001Vv5RdQAJ,Vibra Energia,Type,,Prospect
+001bV00001Vv5ReQAJ,Gree Electric,Type,,Prospect
+001bV00001Vv5RfQAJ,Uni-President Enterprises,Type,,Prospect
+001bV00001Vv5RgQAJ,Charoen Pokphand Foods,Type,,Prospect
+001bV00001Vv5RhQAJ,Yili Group,Type,,Prospect
+001bV00001Vv5RiQAJ,China Mengniu Dairy,Type,,Prospect
+001bV00001Vv5RjQAJ,Anta Sports,Type,,Prospect
+001bV00001Vv5RkQAJ,Tingyi (Master Kong),Type,,Prospect
+001bV00001Vv5RlQAJ,Minerva Foods,Type,,Prospect
+001bV00001Vv5RmQAJ,Thai Beverage,Type,,Prospect
+001bV00001Vv5RnQAJ,ITC Limited,Type,,Prospect
+001bV00001Vv5RoQAJ,Bandai Namco,Type,,Prospect
+001bV00001Vv5RpQAJ,Nongfu Spring,Type,,Prospect
+001bV00001Vv5RqQAJ,Savola Group,Type,,Prospect
+001bV00001Vv5RrQAJ,Shanxi Xinghuacun Fen Wine,Type,,Prospect
+001bV00001Vv5RsQAJ,Foshan Haitian Flavouring and Food,Type,,Prospect
+001bV00001Vv5RtQAJ,Thai Union Group,Type,,Prospect
+001bV00001Vv5RuQAJ,Want Want China,Type,,Prospect
+001bV00001Vv5RvQAJ,Toyo Suisan,Type,,Prospect
+001bV00001Vv5RwQAJ,CCU (Compañía Cervecerías Unidas),Type,,Prospect
+001bV00001Vv5RxQAJ,Amorepacific,Type,,Prospect
+001bV00001Vv5RyQAJ,Shimano,Type,,Prospect
+001bV00001Vv5RzQAJ,Lion Corporation,Type,,Prospect
+001bV00001Vv5S0QAJ,Vinamilk,Type,,Prospect
+001bV00001VvT1JQAV,Bega Cheese,Type,,Prospect
+001bV00001VvT1KQAV,Ottogi,Type,,Prospect
+001bV00001VvT1LQAV,Nongshim,Type,,Prospect
+001bV00001VvT1MQAV,Orion Corp,Type,,Prospect
+001bV00001VvT1NQAV,Eastroc Beverage,Type,,Prospect
+001bV00001VvT1OQAV,Inghams Group,Type,,Prospect
+001bV00001VvT1PQAV,Tiger Brands,Type,,Prospect
+001bV00001VvT1QQAV,Tomy Company,Type,,Prospect
+001bV00001VvT1RQAV,HiteJinro,Type,,Prospect
+001bV00001VvT1SQAV,Amul (GCMMF),Type,,Prospect
+001bV00001VvT1TQAV,Arcor,Type,,Prospect
+001bV00001VvT1UQAV,M. Dias Branco,Type,,Prospect
+001bV00001VvT1VQAV,Camil Alimentos,Type,,Prospect
+001bV00001VvT1WQAV,Aurora Coop,Type,,Prospect
+001bV00001VvT1XQAV,Daesang,Type,,Prospect
+001bV00001VvT1YQAV,Ülker Bisküvi,Type,,Prospect
+001bV00001VvT1ZQAV,MHP,Type,,Prospect
+001bV00001VvT1aQAF,Pola Orbis,Type,,Prospect
+001bV00001VvT1bQAF,Grupo Boticário,Type,,Prospect
+001bV00001VvT1cQAF,Hengan International,Type,,Prospect
+001bV00001VvT1dQAF,Proya Cosmetics,Type,,Prospect
+001bV00001VvT1eQAF,Hypera Pharma,Type,,Prospect
+001bV00001VvT1fQAF,Dali Foods Group,Type,,Prospect
+001bV00001VvT1gQAF,Feihe International,Type,,Prospect
+001bV00001VvT1hQAF,Angel Yeast,Type,,Prospect
+001bV00001VvT1iQAF,Agrosuper,Type,,Prospect
+001bV00001VvT1jQAF,Empresas Carozzi,Type,,Prospect
+001bV00001VvT1kQAF,Grupo 3corações,Type,,Prospect
+001bV00001VvT1lQAF,First Pacific Company,Type,,Prospect
+001bV00001VvT1mQAF,JG Summit Holdings,Type,,Prospect
+001bV00001VvTMHQA3,Oatside,Type,,Prospect
+001bV00001VvTMIQA3,FAGE,Type,,Prospect
+001bV00001VvTMJQA3,Goodles,Type,,Prospect
+001bV00001VvTMKQA3,Fishwife,Type,,Prospect
+001bV00001VvTMLQA3,Fly By Jing,Type,,Prospect
+001bV00001VvTMMQA3,Truff,Type,,Prospect
+001bV00001VvTMNQA3,Carbone Fine Food,Type,,Prospect
+001bV00001VvTMOQA3,Partake Foods,Type,,Prospect
+001bV00001VvTMPQA3,Catalina Crunch,Type,,Prospect
+001bV00001VvTMQQA3,Three Wishes,Type,,Prospect
+001bV00001VvTMRQA3,Purely Elizabeth,Type,,Prospect
+001bV00001VvTMSQA3,Clio Snacks,Type,,Prospect
+001bV00001VvTMTQA3,Unreal Snacks,Type,,Prospect
+001bV00001VvTMUQA3,SkinnyDipped,Type,,Prospect
+001bV00001VvTMVQA3,Legendary Foods,Type,,Prospect
+001bV00001VvTMWQA3,BRC Inc. (Black Rifle Coffee),Type,,Prospect
+001bV00001VvTMXQA3,Ollie,Type,,Prospect
+001bV00001VvTMYQA3,Open Farm,Type,,Prospect
+001bV00001VvTMZQA3,Stella & Chewy's,Type,,Prospect
+001bV00001VvTMaQAN,Smalls,Type,,Prospect
+001bV00001VvTMbQAN,BARK,Type,,Prospect
+001bV00001VvTMcQAN,Blueland,Type,,Prospect
+001bV00001VvTMdQAN,Grove Collaborative,Type,,Prospect
+001bV00001VvTMeQAN,Smol,Type,,Prospect
+001bV00001VvTMfQAN,Dropps,Type,,Prospect
+001bV00001VvTMgQAN,Cerebelly,Type,,Prospect
+001bV00001VvTMhQAN,Serenity Kids,Type,,Prospect
+001bV00001VvTMiQAN,Country Archer,Type,,Prospect
+001bV00001VvTMjQAN,Kinisla (formerly Kerry Dairy Ireland),Type,,Prospect
+001bV00001VvTMkQAN,PDD Holdings,Type,,Prospect
+001bV00001VvTMlQAN,Orkla,Type,,Prospect
+001bV00001VvTSjQAN,Acushnet,Type,,Prospect
+001bV00001VvTSkQAN,Indofood,Type,,Prospect
+001bV00001VvTSlQAN,Anadolu Efes,Type,,Prospect
+001bV00001VvTSmQAN,Universal Robina,Type,,Prospect
+001bV00001VvTSnQAN,Lotte Wellfood,Type,,Prospect
+001bV00001VvTSoQAN,Lotte Chilsung Beverage,Type,,Prospect
+001bV00001VvTSpQAN,Vinda International,Type,,Prospect
+001bV00001VvTSqQAN,Medicube,Type,,Prospect
+001bV00001VvTSrQAN,COSRX,Type,,Prospect
+001bV00001VvTSsQAN,Beauty of Joseon,Type,,Prospect
+001bV00001VvTStQAN,Barebells,Type,,Prospect

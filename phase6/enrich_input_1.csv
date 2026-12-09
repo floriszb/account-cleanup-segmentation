@@ -1,0 +1,231 @@
+Id,Name,Domain,ParentName,HasParent,Country,Industry,AnnualRevenue,RevenueSource,LinkedIn,Ownership,Type,lane
+001bV00001VfXyaQAF,NCR Atleos,ncratleos.com,,N,,,,,,,Prospect,round3_parent
+001bV00001VfqgEQAR,Fuse Energy,fuseenergy.com,,N,,,,,,,Prospect,round3_parent
+001bV00001VhHeMQAV,TMC Group,,,N,,,,,,,Prospect,round3_parent
+001bV00001ViZMIQA3,Biomel,biomel.life,,N,United Kingdom,Consumer Products,3000000,Estimate,https://www.linkedin.com/company/biomel-probiotic-shots-drinks,VC,Prospect,round3_parent
+001bV00001ViZMJQA3,CRC Evans,crcevans.com,,N,United Kingdom,Energy & Utilities,750000000,Estimate,https://www.linkedin.com/company/crcevansglobal,Privately held,Prospect,round3_parent
+001bV00001ViZMKQA3,DCS Group,dcsgroup.com,,N,United Kingdom,Retail & Distribution,380000000,Estimate,https://www.linkedin.com/company/dcs-group-uk,Privately held,Prospect,round3_parent
+001bV00001ViZMLQA3,Epson Europe B.V.,epson.eu,Seiko Epson,Y,Netherlands,High-tech & Electronics,1000000000,Estimate,https://www.linkedin.com/company/epson-europe-b-v-,Subsidiary,Prospect,round3_parent
+001bV00001ViZMMQA3,Nelsons,nelsons.com,,N,United Kingdom,Consumer Products,50000000,Estimate,https://www.linkedin.com/company/nelsons,Privately held,Prospect,round3_parent
+001bV00001ViZMNQA3,PerfectTed,perfectted.com,,N,United Kingdom,Consumer Products,50000000,Estimate,,VC,Prospect,round3_parent
+001bV00001ViZMOQA3,Pharmacierge,pharmacierge.com,,N,United Kingdom,Out of ICP,7500000,Estimate,https://www.linkedin.com/company/pharmacierge,Privately held,Prospect,round3_parent
+001bV00001ViZMPQA3,SFI Health,sfihealth.com,,N,Australia,Consumer Products,50000000,Estimate,https://www.linkedin.com/company/sfi-health,Privately held,Prospect,round3_parent
+001bV00001ViZMQQA3,Suntory Beverage & Food Europe,suntorybeverageandfood-europe.com,Suntory Holdings Limited,Y,United Kingdom,Consumer Products,,Unknown,,Subsidiary,Prospect,round3_parent
+001bV00001ViZMRQA3,Tootilab,tootilab.com,,N,United Kingdom,Consumer Products,750000,Estimate,https://www.linkedin.com/company/tootilab,Privately held,Prospect,round3_parent
+001bV00001ViZMSQA3,Vibrant Foods,vibrantfoods.com,,N,United Kingdom,Consumer Products,215000000,Estimate,https://www.linkedin.com/company/vibrant-foods,PE-backed,Prospect,round3_parent
+001bV00001VoZLPQA3,Decathlon,decathlon.com,,N,France,Retail & Distribution,18961625282,Reported,,,,round3_parent
+001bV00001VoZLQQA3,EDF,edf.fr,,N,France,Energy & Utilities,127878103837,Reported,,,,round3_parent
+001bV00001VoZLRQA3,ESB Group,esb.ie,,N,Ireland,Energy & Utilities,7562076749,Reported,,,,round3_parent
+001bV00001VoZLSQA3,Delta Electronics,deltaww.com,,N,Taiwan,High-tech & Electronics,17803766805,Reported,,,,round3_parent
+001bV00001VoZLTQA3,Austal,austal.com,,N,Australia,Discrete Manufacturing,1175564152,Reported,,,,round3_parent
+001bV00001VoZLUQA3,Chesapeake Utilities,chpk.com,,N,United States,Energy & Utilities,930000000,Reported,,,,round3_parent
+001bV00001VoZLVQA3,Fortive,fortive.com,,N,United States,Discrete Manufacturing,4160000000,Reported,,,,round3_parent
+001bV00001VoZLWQA3,Beijer Alma,beijeralma.se,,N,Sweden,Discrete Manufacturing,681005956,Reported,,,,round3_parent
+001bV00001VoZLXQA3,Berkshire Hathaway,berkshirehathaway.com,,N,United States,Discrete Manufacturing,371444000000,Reported,,,,round3_parent
+001bV00001VoZLYQA3,Bertelsmann,bertelsmann.com,,N,Germany,Out of ICP,20549783550,Reported,,,,round3_parent
+001bV00001VoZLZQA3,BlueScope,bluescope.com,,N,Australia,Process Manufacturing,10478916828,Reported,,,,round3_parent
+001bV00001VoZLaQAN,Bouygues,bouygues.com,,N,France,Process Manufacturing,64221218962,Reported,,,,round3_parent
+001bV00001VoZLbQAN,Cheng Shin Rubber (Maxxis),cst.com.tw,,N,Taiwan,Discrete Manufacturing,2912696121,Reported,,,,round3_parent
+001bV00001VoZLcQAN,CJ CheilJedang,cj.co.kr,,N,South Korea,Consumer Products,19231258867,Reported,,,,round3_parent
+001bV00001VoZLdQAN,Cognizant,cognizant.com,,N,United States,High-tech & Electronics,21108000000,Reported,,,,round3_parent
+001bV00001VoZLeQAN,Daiichi Sankyo,daiichisankyo.com,,N,Japan,Pharma & Life Sciences,14188141574,Reported,,,,round3_parent
+001bV00001VoZLfQAN,Daikin Industries,daikin.com,,N,Japan,Discrete Manufacturing,31399014225,Reported,,,,round3_parent
+001bV00001VoZLgQAN,Drax Group,drax.com,,N,United Kingdom,Energy & Utilities,7055862978,Reported,,,,round3_parent
+001bV00001VoZLhQAN,Eni,eni.com,,N,Italy,Energy & Utilities,92721218962,Reported,,,,round3_parent
+001bV00001VoZLiQAN,FEMSA,femsa.com,,N,Mexico,Retail & Distribution,42639661757,Reported,,,,round3_parent
+001bV00001VoZLjQAN,Flix,flix.com,,N,Germany,Out of ICP,2576975169,Reported,,,,round3_parent
+001bV00001VoZLkQAN,GEA Group,gea.com,,N,Germany,Discrete Manufacturing,5867965368,Reported,,,,round3_parent
+001bV00001VoZLlQAN,Alkhorayef Group,alkhorayef.com,,N,Saudi Arabia,Discrete Manufacturing,,,,,,round3_parent
+001bV00001VoZLmQAN,Artera Services,artera.com,,N,United States,Energy & Utilities,,,,,,round3_parent
+001bV00001VoZLnQAN,Authentic Brands Group,authentic.com,,N,United States,Retail & Distribution,,,,,,round3_parent
+001bV00001VoZLoQAN,The Brock Group,brockgroup.com,,N,United States,Out of ICP,,,,,,round3_parent
+001bV00001VoZLpQAN,CFAO Group,cfaogroup.com,,N,France,Retail & Distribution,9090909091,Reported,,,,round3_parent
+001bV00001VoZLqQAN,Christof Group,christof-group.com,,N,Austria,Discrete Manufacturing,,,,,,round3_parent
+001bV00001VoZLrQAN,CKA Birla Group,ckbirlagroup.com,,N,India,Discrete Manufacturing,3000000000,Reported,,,,round3_parent
+001bV00001VoZLsQAN,COFCO Corporation,cofco.com,,N,China,Process Manufacturing,81954700000,Reported,,,,round3_parent
+001bV00001VoZLtQAN,Fayat,fayat.com,,N,France,Discrete Manufacturing,,,,,,round3_parent
+001bV00001VoZLuQAN,Fontana Gruppo,gruppofontana.it,,N,Italy,Discrete Manufacturing,919913420,Reported,,,,round3_parent
+001bV00001VoZLvQAN,Greenyard,greenyard.group,,N,Belgium,Retail & Distribution,5768398268,Reported,,,,round3_parent
+001bV00001VoZLwQAN,GRUMA,gruma.com,,N,Mexico,Consumer Products,6375000000,Reported,,,,round3_parent
+001bV00001VoZLxQAN,Haier Smart Home,haier.com,,N,China,Consumer Products,42064000000,Reported,,,,round3_parent
+001bV00001VoZLyQAN,Hilton Food Group,hiltonfoods.com,,N,United Kingdom,Consumer Products,5551000000,Reported,,,,round3_parent
+001bV00001VoZLzQAN,Hitachi Construction Machinery,hitachicm.com,,N,Japan,Discrete Manufacturing,9324000000,Reported,,,,round3_parent
+001bV00001VoZM0QAN,Iberdrola,iberdrola.com,,N,Spain,Energy & Utilities,49691000000,Reported,,,,round3_parent
+001bV00001VoZM1QAN,IBM,ibm.com,,N,United States,High-tech & Electronics,67535000000,Reported,,,,round3_parent
+001bV00001VoZM2QAN,IMI plc,imiplc.com,,N,United Kingdom,Discrete Manufacturing,3034000000,Reported,,,,round3_parent
+001bV00001VoZM3QAN,Japan Tobacco (JT Group),jt.com,,N,Japan,Consumer Products,23167000000,Reported,,,,round3_parent
+001bV00001VoZM4QAN,JBS N.V.,jbs.com.br,,N,Netherlands,Consumer Products,86184000000,Reported,,,,round3_parent
+001bV00001VoZM5QAN,Lagardère,lagardere.com,,N,France,Retail & Distribution,10623000000,Reported,,,,round3_parent
+001bV00001VoZM6QAN,LCI Industries,lci1.com,,N,United States,Discrete Manufacturing,4122000000,Reported,,,,round3_parent
+001bV00001VoZM7QAN,Liberty Latin America,lla.com,,N,United States,Telecommunications,4442000000,Reported,,,,round3_parent
+001bV00001VoZM8QAN,Linamar Corporation,linamar.com,,N,Canada,Discrete Manufacturing,7318000000,Reported,,,,round3_parent
+001bV00001VoZM9QAN,LyondellBasell Industries,lyondellbasell.com,,N,United States,Process Manufacturing,30153000000,Reported,,,,round3_parent
+001bV00001VoZMAQA3,MiTAC Holdings,mitac.com,,N,Taiwan,High-tech & Electronics,3388000000,Reported,,,,round3_parent
+001bV00001VoZMBQA3,Murata Manufacturing,murata.com,,N,Japan,High-tech & Electronics,12146000000,Reported,,,,round3_parent
+001bV00001VoZMCQA3,Nichiha Corporation,nichiha.co.jp,,N,Japan,Process Manufacturing,954000000,Reported,,,,round3_parent
+001bV00001VoZMDQA3,Nidec Corporation,nidec.com,,N,Japan,High-tech & Electronics,17970000000,Reported,,,,round3_parent
+001bV00001VoZMEQA3,Nikon Corporation,nikon.com,,N,Japan,High-tech & Electronics,4492000000,Reported,,,,round3_parent
+001bV00001VoZMFQA3,Ningbo Joyson Electronic,joyson.cn,,N,China,Discrete Manufacturing,8512000000,Reported,,,,round3_parent
+001bV00001VoZMGQA3,Nintendo,nintendo.co.jp,,N,Japan,Consumer Products,15345000000,Reported,,,,round3_parent
+001bV00001VoZMHQA3,Nippon Paper Industries,nipponpapergroup.com,,N,Japan,Process Manufacturing,7912000000,Reported,,,,round3_parent
+001bV00001VoZMIQA3,Nippon Sanso Holdings,nipponsanso-hd.co.jp,,N,Japan,Process Manufacturing,9020000000,Reported,,,,round3_parent
+001bV00001VoZMJQA3,Nippon Steel Corporation,nipponsteel.com,,N,Japan,Process Manufacturing,66760000000,Reported,,,,round3_parent
+001bV00001VoZMKQA3,Nitto Denko Corporation,nitto.com,,N,Japan,Process Manufacturing,6821000000,Reported,,,,round3_parent
+001bV00001VoZMLQA3,Noritz Corporation,noritz.co.jp,,N,Japan,Consumer Products,1350000000,Reported,,,,round3_parent
+001bV00001VoZMMQA3,"NTT, Inc.",group.ntt,,N,Japan,Telecommunications,95591000000,Reported,,,,round3_parent
+001bV00001VoZMNQA3,Orient Overseas (OOIL),ooilgroup.com,,N,Hong Kong,Logistics & 3PL,9722000000,Reported,,,,round3_parent
+001bV00001VoZMOQA3,Orbia Advance Corporation,orbia.com,,N,Mexico,Process Manufacturing,7619000000,Reported,,,,round3_parent
+001bV00001VoZMPQA3,Groupe Castel,castel.fr,,N,France,Consumer Products,7034000000,Estimate,,,,round3_parent
+001bV00001VoZMQQA3,Grupo Kaltex,kaltex.com,,N,Mexico,Retail & Distribution,,,,,,round3_parent
+001bV00001VoZMRQA3,Harbor Foods,harborfoods.com,,N,United States,Retail & Distribution,,,,,,round3_parent
+001bV00001VoZMSQA3,Hendrix Genetics,hendrix-genetics.com,,N,Netherlands,Process Manufacturing,695000000,Estimate,,,,round3_parent
+001bV00001VoZMTQA3,HOLT Group,holtgrp.com,,N,United States,Retail & Distribution,,,,,,round3_parent
+001bV00001VoZMUQA3,Hunter Douglas,hunterdouglasgroup.com,,N,Netherlands,Consumer Products,,,,,,round3_parent
+001bV00001VoZMVQA3,Hutchison Ports,hutchisonports.com,,N,Hong Kong,Logistics & 3PL,5803000000,Reported,,,,round3_parent
+001bV00001VoZMWQA3,IBG Industrie-Beteiligungs-Gesellschaft (ABICOR),abicor-group.com,,N,Germany,Discrete Manufacturing,,,,,,round3_parent
+001bV00001VoZMXQA3,Industrias Bachoco,bachoco.com,,N,Mexico,Consumer Products,5423000000,Reported,,,,round3_parent
+001bV00001VoZMYQA3,INEOS,ineos.com,,N,United Kingdom,Process Manufacturing,50000000000,Estimate,,,,round3_parent
+001bV00001VoZMZQA3,Ingram Industries,ingramindustries.com,,N,United States,Logistics & 3PL,,,,,,round3_parent
+001bV00001VoZMaQAN,JCB,jcb.com,,N,United Kingdom,Discrete Manufacturing,7507000000,Reported,,,,round3_parent
+001bV00001VoZMbQAN,JERA,jera.co.jp,,N,Japan,Energy & Utilities,22015000000,Reported,,,,round3_parent
+001bV00001VoZMcQAN,John Lewis Partnership,johnlewispartnership.co.uk,,N,United Kingdom,Retail & Distribution,16320000000,Reported,,,,round3_parent
+001bV00001VoZMdQAN,Jumbo Groep Holding,jumbo.com,,N,Netherlands,Retail & Distribution,11995000000,Reported,,,,round3_parent
+001bV00001VoZMeQAN,Liebherr Group,liebherr.com,,N,Switzerland,Discrete Manufacturing,16654000000,Reported,,,,round3_parent
+001bV00001VoZMfQAN,Loews Corporation,loews.com,,N,United States,Out of ICP,18454000000,Reported,,,,round3_parent
+001bV00001VoZMgQAN,LS Cable & System,lscns.com,,N,South Korea,High-tech & Electronics,5337000000,Reported,,,,round3_parent
+001bV00001VoZMhQAN,Mack Group,mack.com,,N,United States,Discrete Manufacturing,500000000,Estimate,,,,round3_parent
+001bV00001VoZMiQAN,Madison Industries,madisonindustries.com,,N,United States,Discrete Manufacturing,,,,,,round3_parent
+001bV00001VoZMjQAN,Massy Group,massygroup.com,,N,Trinidad and Tobago,Retail & Distribution,2336000000,Reported,,,,round3_parent
+001bV00001VoZMkQAN,Mavis Tire Express Services,mavis.com,,N,United States,Retail & Distribution,,,,,,round3_parent
+001bV00001VoZMlQAN,MBDA,mbda-systems.com,,N,France,Discrete Manufacturing,6539000000,Reported,,,,round3_parent
+001bV00001VoZMmQAN,Fortidia (MBE Worldwide),mbeglobal.com,,N,Italy,Logistics & 3PL,1650000000,Estimate,,,,round3_parent
+001bV00001Vptg1QAB,AD Ports Group,adportsgroup.com,,N,United Arab Emirates,Logistics & 3PL,5662945821,Reported,,,,round3_parent
+001bV00001Vptg2QAB,AGC,agc.com,,N,Japan,Process Manufacturing,13759088965,Reported,,,,round3_parent
+001bV00001Vptg3QAB,Agrolimen,,,N,Spain,Consumer Products,2590043290,Reported,,,,round3_parent
+001bV00001Vptg4QAB,Air France-KLM,airfranceklm.com,,N,France,Logistics & 3PL,37253950339,Reported,,,,round3_parent
+001bV00001Vptg5QAB,Handtmann Group,handtmann.com,,N,Germany,Discrete Manufacturing,1580135440,Reported,,,,round3_parent
+001bV00001Vptg6QAB,Alps Alpine,alpsalpine.com,,N,Japan,High-tech & Electronics,6813108159,Reported,,,,round3_parent
+001bV00001Vptg7QAB,América Movil,americamovil.com,,N,Mexico,Telecommunications,49117114304,Reported,,,,round3_parent
+001bV00001Vptg8QAB,ANDRITZ,andritz.com,,N,Austria,Discrete Manufacturing,8897291196,Reported,,,,round3_parent
+001bV00001Vptg9QAB,Asahi Group Holdings,asahigroup-holdings.com,,N,Japan,Consumer Products,19345300470,Reported,,,,round3_parent
+001bV00001VptgAQAR,A.S. Watson Group,aswatson.com,,N,Hong Kong,Retail & Distribution,26842868138,Reported,,,,round3_parent
+001bV00001VptgBQAR,Auchan Retail International,auchan-retail.com,,N,France,Retail & Distribution,36230248307,Reported,,,,round3_parent
+001bV00001VptgCQAR,APA Corporation,apacorp.com,,N,United States,Energy & Utilities,8920000000,Reported,,,,round3_parent
+001bV00001VptgDQAR,Bending Spoons,bendingspoons.com,,N,Italy,High-tech & Electronics,1310000000,Estimate,,,,round3_parent
+001bV00001VptgEQAR,Booking Holdings,bookingholdings.com,,N,United States,Out of ICP,26917000000,Reported,,,,round3_parent
+001bV00001VptgFQAR,CACI International,caci.com,,N,United States,High-tech & Electronics,9567800000,Reported,,,,round3_parent
+001bV00001VptgGQAR,Canon,global.canon,,N,Japan,High-tech & Electronics,30907339339,Reported,,,,round3_parent
+001bV00001VptgHQAR,Beast Industries,,,N,United States,Consumer Products,473000000,Estimate,,,,round3_parent
+001bV00001VptgIQAR,Geopost,geopost.com,,N,France,Logistics & 3PL,17832957111,Reported,,,,round3_parent
+001bV00001VptgJQAR,Getlink,getlinkgroup.com,,N,France,Logistics & 3PL,1800225734,Reported,,,,round3_parent
+001bV00001VptgKQAR,Colruyt Group,colruytgroup.com,,N,Belgium,Retail & Distribution,11963882619,Reported,,,,round3_parent
+001bV00001VpwyrQAB,Mean Well Enterprises,meanwell.com,,N,Taiwan,High-tech & Electronics,1186000000,Reported,,,,round3_parent
+001bV00001VpwysQAB,MEIKO Group,meiko.com,,N,Germany,Discrete Manufacturing,,,,,,round3_parent
+001bV00001VpwytQAB,Menarini Group,menarini.com,,N,Italy,Pharma & Life Sciences,5502000000,Reported,,,,round3_parent
+001bV00001VpwyuQAB,Merz Group,merz.com,,N,Germany,Pharma & Life Sciences,,,,,,round3_parent
+001bV00001VpwyvQAB,Novamex,novamex.com,,N,United States,Consumer Products,,,,,,round3_parent
+001bV00001VpwywQAB,ÖBB-Holding AG,oebb.at,,N,Austria,Logistics & 3PL,6940000000,Reported,,,,round3_parent
+001bV00001VpwyxQAB,Penske Corporation,penske.com,,N,United States,Logistics & 3PL,,,,,,round3_parent
+001bV00001VpwyyQAB,Petroineos,petroineos.com,,N,United Kingdom,Energy & Utilities,,,,,,round3_parent
+001bV00001VpwyzQAB,Plansee Group,plansee-group.com,,N,Austria,Process Manufacturing,2706000000,Reported,,,,round3_parent
+001bV00001Vpwz0QAB,Pon Holdings,pon.com,,N,Netherlands,Retail & Distribution,10713000000,Reported,,,,round3_parent
+001bV00001Vpwz1QAB,PSA International,globalpsa.com,,N,Singapore,Logistics & 3PL,6322000000,Reported,,,,round3_parent
+001bV00001Vpwz2QAB,Quorum Software,quorumsoftware.com,,N,United States,High-tech & Electronics,,,,,,round3_parent
+001bV00001Vpwz3QAB,RECARO Group,recaro.com,,N,Germany,Discrete Manufacturing,815000000,Reported,,,,round3_parent
+001bV00001Vpwz4QAB,Resonac Holdings,resonac.com,,N,Japan,Process Manufacturing,9000000000,Reported,,,,round3_parent
+001bV00001Vpwz5QAB,Omni Retail Enterprises,,,N,United States,Retail & Distribution,,,,,,round3_parent
+001bV00001Vpwz6QAB,Revvity,revvity.com,,N,United States,Pharma & Life Sciences,2900000000,Reported,,,,round3_parent
+001bV00001Vpwz7QAB,Ricoh,ricoh.com,,N,Japan,High-tech & Electronics,17304000000,Reported,,,,round3_parent
+001bV00001Vpwz8QAB,RR Global,rrglobal.com,,N,India,High-tech & Electronics,1600000000,Estimate,,,,round3_parent
+001bV00001Vpwz9QAB,RXO,rxo.com,,N,United States,Logistics & 3PL,5742000000,Reported,,,,round3_parent
+001bV00001VpwzAQAR,Safran,safran-group.com,,N,France,Discrete Manufacturing,35310000000,Reported,,,,round3_parent
+001bV00001VpwzBQAR,Sakata INX Corporation,inx.co.jp,,N,Japan,Process Manufacturing,1721000000,Reported,,,,round3_parent
+001bV00001VpwzCQAR,Exemplar Luxury Group (Saks Global),exemplarluxurygroup.com,,N,United States,Retail & Distribution,,,,,,round3_parent
+001bV00001VpwzDQAR,Samvardhana Motherson International,motherson.com,,N,India,Discrete Manufacturing,14268000000,Reported,,,,round3_parent
+001bV00001VpwzEQAR,San Miguel Corporation,sanmiguel.com.ph,,N,Philippines,Energy & Utilities,26082000000,Reported,,,,round3_parent
+001bV00001VpwzFQAR,Sany Heavy Industry,sanyglobal.com,,N,China,Discrete Manufacturing,12479000000,Reported,,,,round3_parent
+001bV00001VpwzGQAR,Savencia Fromage & Dairy,savencia.com,,N,France,Consumer Products,8681000000,Reported,,,,round3_parent
+001bV00001VpwzHQAR,Sea Limited,sea.com,,N,Singapore,Retail & Distribution,22900000000,Reported,,,,round3_parent
+001bV00001VpwzIQAR,Seaboard Transport Group,seaboardtransportgroup.com,,N,Canada,Logistics & 3PL,,,,,,round3_parent
+001bV00001VpwzJQAR,The Washington Companies,washingtoncompanies.com,,N,United States,Logistics & 3PL,,,,,,round3_parent
+001bV00001VpwzKQAR,Serco Group plc,serco.com,,N,United Kingdom,Out of ICP,6423000000,Reported,,,,round3_parent
+001bV00001VpwzLQAR,SHEIN,sheingroup.com,,N,Singapore,Retail & Distribution,38000000000,Estimate,,,,round3_parent
+001bV00001VpwzMQAR,SHV Holdings,shv.nl,,N,Netherlands,Energy & Utilities,20519000000,Reported,,,,round3_parent
+001bV00001VpwzNQAR,Sigdo Koppers,sigdokoppers.cl,,N,Chile,Process Manufacturing,4119000000,Reported,,,,round3_parent
+001bV00001VpwzOQAR,Simpson Manufacturing,simpsonmfg.com,,N,United States,Process Manufacturing,2330000000,Reported,,,,round3_parent
+001bV00001VpwzPQAR,SK Inc.,sk-inc.com,,N,South Korea,Energy & Utilities,86303000000,Reported,,,,round3_parent
+001bV00001VpwzQQAR,SK hynix,skhynix.com,,N,South Korea,High-tech & Electronics,68332000000,Reported,,,,round3_parent
+001bV00001VpwzRQAR,SK Innovation,skinnovation.com,,N,South Korea,Energy & Utilities,56478000000,Reported,,,,round3_parent
+001bV00001VpwzSQAR,SNCF Group,groupe-sncf.com,,N,France,Logistics & 3PL,48478000000,Reported,,,,round3_parent
+001bV00001VpwzTQAR,Solar A/S,,,N,Denmark,Retail & Distribution,1773000000,Reported,,,,round3_parent
+001bV00001VpwzUQAR,Sonepar,sonepar.com,,N,France,Retail & Distribution,37880000000,Reported,,,,round3_parent
+001bV00001VpwzVQAR,SOPREMA Group,soprema.fr,,N,France,Process Manufacturing,5868000000,Reported,,,,round3_parent
+001bV00001VpwzWQAR,SPIE SA,spie.com,,N,France,Out of ICP,11702000000,Reported,,,,round3_parent
+001bV00001VpwzXQAR,SRM Concrete,smyrnareadymix.com,,N,United States,Process Manufacturing,,,,,,round3_parent
+001bV00001VpwzYQAR,Sumitomo Rubber Industries,srigroup.co.jp,,N,Japan,Discrete Manufacturing,8064000000,Reported,,,,round3_parent
+001bV00001VpwzZQAR,Sun Pharmaceutical Industries Ltd,sunpharma.com,,N,India,Pharma & Life Sciences,6614000000,Reported,,,,round3_parent
+001bV00001VpwzaQAB,TCC Group (Taiwan Cement),taiwancement.com,,N,Taiwan,Process Manufacturing,4815000000,Reported,,,,round3_parent
+001bV00001VpwzbQAB,Tata Steel Limited,tatasteel.com,,N,India,Process Manufacturing,26265000000,Reported,,,,round3_parent
+001bV00001VpwzcQAB,Techtronic Industries,ttigroup.com,,N,Hong Kong,Discrete Manufacturing,15300000000,Reported,,,,round3_parent
+001bV00001VpwzdQAB,Tecnoglass,tecnoglass.com,,N,Colombia,Process Manufacturing,983600000,Reported,,,,round3_parent
+001bV00001VpwzeQAB,Telefónica S.A.,telefonica.com,,N,Spain,Telecommunications,39594000000,Reported,,,,round3_parent
+001bV00001VpwzfQAB,Telephone and Data Systems (TDS),tdsinc.com,,N,United States,Telecommunications,1228200000,Reported,,,,round3_parent
+001bV00001VpwzgQAB,Tenaris,tenaris.com,,N,Luxembourg,Process Manufacturing,11981000000,Reported,,,,round3_parent
+001bV00001VpwzhQAB,Terumo Corporation,terumo.com,,N,Japan,Pharma & Life Sciences,6797000000,Reported,,,,round3_parent
+001bV00001VpwziQAB,Tokyo Electron Limited,tel.com,,N,Japan,High-tech & Electronics,16211000000,Reported,,,,round3_parent
+001bV00001VpwzjQAB,Toyota Tsusho Corporation,toyota-tsusho.com,,N,Japan,Retail & Distribution,76703000000,Reported,,,,round3_parent
+001bV00001VpwzkQAB,Transat A.T. Inc.,transat.com,,N,Canada,Logistics & 3PL,2430000000,Reported,,,,round3_parent
+001bV00001VpwzlQAB,Transgourmet,transgourmet.com,,N,Switzerland,Retail & Distribution,14315000000,Reported,,,,round3_parent
+001bV00001VpwzmQAB,Transport UK Group,,,N,United Kingdom,Out of ICP,,,,,,round3_parent
+001bV00001VpwznQAB,Ultrapar Participações,ultra.com.br,,N,Brazil,Energy & Utilities,25460000000,Reported,,,,round3_parent
+001bV00001VpwzoQAB,UnitedHealth Group,unitedhealthgroup.com,,N,United States,Out of ICP,447600000000,Reported,,,,round3_parent
+001bV00001VpwzpQAB,University of Tennessee System,tennessee.edu,,N,United States,Out of ICP,3382800000,Reported,,,,round3_parent
+001bV00001VpwzqQAB,VINCI,vinci.com,,N,France,Out of ICP,84103000000,Reported,,,,round3_parent
+001bV00001VpwzrQAB,Ziggo Group (VodafoneZiggo),vodafoneziggo.nl,,N,Netherlands,Telecommunications,4437000000,Reported,,,,round3_parent
+001bV00001VpwzsQAB,Wesfarmers,wesfarmers.com.au,,N,Australia,Retail & Distribution,32022000000,Reported,,,,round3_parent
+001bV00001VpxZxQAJ,WT Microelectronics,wtmec.com,,N,Taiwan,Retail & Distribution,37796000000,Reported,,,,round3_parent
+001bV00001VpxZyQAJ,Yageo Corporation,yageogroup.com,,N,Taiwan,High-tech & Electronics,4265000000,Reported,,,,round3_parent
+001bV00001VpxZzQAJ,Yamaha Motor,global.yamaha-motor.com,,N,Japan,Discrete Manufacturing,16930000000,Reported,,,,round3_parent
+001bV00001Vpxa0QAB,Yanmar Holdings,yanmar.com,,N,Japan,Discrete Manufacturing,8107000000,Reported,,,,round3_parent
+001bV00001Vpxa1QAB,Yazaki Corporation,yazaki-group.com,,N,Japan,Discrete Manufacturing,,,,,,round3_parent
+001bV00001Vpxa2QAB,ZEISS Group,zeiss.com,,N,Germany,High-tech & Electronics,13130000000,Reported,,,,round3_parent
+001bV00001VuzRVQAZ,Misto Holdings (formerly FILA Holdings),mistoholdings.com,,N,South Korea,Retail & Distribution,3129576979,Reported,,,,1b
+001bV00001VuzRWQAZ,Lotte Corporation,lotte.co.kr,,N,South Korea,Consumer Products,,,,,,1b
+001bV00001VuzRXQAZ,AG Anadolu Grubu Holding,anadolugrubu.com.tr,,N,Turkey,Consumer Products,,,,,,1b
+001bV00001VuzRYQAZ,Royal Golden Eagle (RGE),rgei.com,,N,Singapore,Process Manufacturing,,,,,,1b
+001bV00001VuzRZQAZ,APR Corporation,apr-in.com,,N,South Korea,Consumer Products,1050000000,Reported,,,,challenger
+001bV00001VuzRaQAJ,Goodai Global,goodaiglobal.com,,N,South Korea,Consumer Products,1035000000,Reported,,,,challenger
+001bV00001VuzRbQAJ,Vitamin Well,vitaminwell.com,,N,Sweden,Consumer Products,,,,,,challenger
+001bV00001VuzRcQAJ,Siete Foods,sietefoods.com,PepsiCo,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRdQAJ,Huel,huel.com,Danone,Y,United Kingdom,Consumer Products,270700000,Reported,,,,challenger
+001bV00001VuzReQAJ,Grenade,grenade.com,Mondelēz International,Y,United Kingdom,Consumer Products,,,,,,challenger
+001bV00001VuzRfQAJ,Bloom Nutrition,bloomnu.com,Nutrabolt / C4 Energy,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRgQAJ,GHOST,ghostlifestyle.com,Keurig Dr Pepper,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRhQAJ,Rhode,rhodeskin.com,"e.l.f. Cosmetics, Inc.",Y,United States,Consumer Products,212000000,Reported,,,,challenger
+001bV00001VuzRiQAJ,Touchland,touchland.com,Church & Dwight,Y,United States,Consumer Products,115000000,Reported,,,,challenger
+001bV00001VuzRjQAJ,Wild Refill,wearewild.com,Unilever Headquarter,Y,United Kingdom,Consumer Products,,,,,,challenger
+001bV00001VuzRkQAJ,Kylie Cosmetics,kyliecosmetics.com,Coty,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRlQAJ,Medik8,medik8.com,L'Oréal,Y,United Kingdom,Consumer Products,,,,,,challenger
+001bV00001VuzRmQAJ,K18,k18hair.com,Unilever Headquarter,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRnQAJ,Hero Cosmetics,herocosmetics.us,Church & Dwight,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRoQAJ,Liquid I.V.,liquid-iv.com,Unilever Headquarter,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRpQAJ,Orgain,orgain.com,Nestlé Health Science,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRqQAJ,Built Brands,built.com,,N,United States,Consumer Products,500000000,Estimate,,,,challenger
+001bV00001VuzRrQAJ,Fulfil Nutrition,fulfilnutrition.com,The Hershey Company,Y,Ireland,Consumer Products,,,,,,challenger
+001bV00001VuzRsQAJ,LesserEvil,lesserevil.com,The Hershey Company,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRtQAJ,BuzzBallz,buzzballz.com,Sazerac Company,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRuQAJ,Boulder Canyon,bouldercanyonfoods.com,"Utz Brands, Inc.",Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRvQAJ,Cutwater Spirits,cutwaterspirits.com,AB InBev,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRwQAJ,BeatBox Beverages,beatboxbeverages.com,AB InBev,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzRxQAJ,Myprotein,myprotein.com,THG,Y,United Kingdom,Consumer Products,,,,,,challenger
+001bV00001VuzRyQAJ,Deliciously Ella,deliciouslyella.com,Hero Group,Y,United Kingdom,Consumer Products,,,,,,challenger
+001bV00001VuzRzQAJ,yfood,yfood.com,Nestlé Europe,Y,Germany,Consumer Products,,,,,,challenger
+001bV00001VuzS0QAJ,Kevin's Natural Foods,kevinsnaturalfoods.com,Mars,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzS1QAJ,Simple Mills,simplemills.com,Flowers Foods & Subsidiaries,Y,United States,Consumer Products,240000000,Estimate,,,,challenger
+001bV00001VuzS2QAJ,Lily's Sweets,lilys.com,The Hershey Company,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzS3QAJ,Wonderbelly,wonderbelly.com,Procter & Gamble,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzS4QAJ,Power Crunch,powercrunch.com,Ferrero,Y,United States,Consumer Products,,,,,,challenger
+001bV00001VuzS5QAJ,Graza,graza.co,,N,United States,Consumer Products,200000000,Estimate,,,,challenger
+001bV00001VuzS6QAJ,Mid-Day Squares,middaysquares.com,,N,Canada,Consumer Products,,,,,,challenger
+001bV00001VuzS7QAJ,Magic Spoon,magicspoon.com,,N,United States,Consumer Products,,,,,,challenger
+001bV00001VuzS8QAJ,Congo Brands,congobrands.com,,N,United States,Consumer Products,,,,,,challenger
