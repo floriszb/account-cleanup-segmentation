@@ -1,0 +1,45 @@
+company,list_revenue_usd_m,list_year,source_url,implied_tier,sf_top_id,sf_top_name,sf_top_revenue_m,sf_top_tier,family_size,family_max_revenue_m,family_max_account,matched_account,matched_type
+CVS Health,402067,FY2025,https://fortune.com/ranking/fortune500/2026/,Whale,001bV000015aOArQAM,CVS Health,394,Plankton,1,394,CVS Health,CVS Health,Prospect
+REWE Group,102755,FY2025,https://fortune.com/ranking/global500/2026/,Whale,001bV000018yJ0aQAE,Rewe,3342,Swordfish,1,3342,Rewe,Rewe,Prospect
+Carrefour,98381,FY2025,https://fortune.com/ranking/global500/2026/,Whale,001bV00001Dwt2LQAR,Carrefour Group,0,Unclassified,1,0,Carrefour Group,Carrefour Group,
+PDD Holdings,60081,FY2025,https://fortune.com/ranking/global500/2026/,Whale,001bV000018yIeLQAU,Temu,1046,Swordfish,1,1046,Temu,Temu,Prospect
+Cisco Systems,56654,FY2025,https://fortune.com/ranking/fortune500/2026/,Whale,001bV000015a9XxQAI,Cisco,58,Plankton,1,58,Cisco,Cisco,Prospect
+Dollar General,42724,FY2025,https://fortune.com/ranking/fortune500/2026/,Whale,001bV000015a9YcQAI,Dollar General,42,Plankton,1,42,Dollar General,Dollar General,Prospect
+Lactalis USA,36701,2025,https://www.foodprocessing.com/top100/2026,Whale,001bV000017GdsLQAS,Lactalis American Group,386,Plankton,1,386,Lactalis American Group,Lactalis American Group,Prospect
+Aisin,33958,FY2025,https://fortune.com/ranking/global500/2026/,Whale,001bV000018yIzNQAU,AISIN GROUP,3023,Swordfish,1,3023,AISIN GROUP,AISIN GROUP,Prospect
+Coca-Cola Europacific Partners,24523,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Whale,001bV000015a1hsQAA,Coca-Cola Europacific Partners,575,Plankton,2,1625,Coca-Cola Deutschland,Coca-Cola Europacific Partners,Prospect
+W.W. Grainger,17942,FY2025,https://fortune.com/ranking/fortune500/2026/,Whale,001bV000015a9Z2QAI,Grainger,18,Plankton,1,18,Grainger,Grainger,Prospect
+Whirlpool,15524,2025,https://fortune.com/ranking/fortune500/2026/,Whale,001bV000015a9Z5QAI,Whirlpool Corporation,16,Plankton,1,16,Whirlpool Corporation,Whirlpool Corporation,Prospect
+Gap,15366,FY2025,https://fortune.com/ranking/fortune500/2026/,Whale,001bV000015a1hgQAA,Gap Inc.,595,Plankton,1,595,Gap Inc.,Gap Inc.,Prospect
+Carlsberg,13997,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Whale,001bV000015aNxsQAE,Carlsberg Group,8786,Orca,1,8786,Carlsberg Group,Carlsberg Group,Prospect
+The Hershey Company,11692,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Whale,001bV000015aNxiQAE,The Hershey Company,8970,Orca,1,8970,The Hershey Company,The Hershey Company,Prospect
+Molson Coors,11140,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Whale,001bV000015aODKQA2,Molson Coors Beverage Company,11,Plankton,1,11,Molson Coors Beverage Company,Molson Coors Beverage Company,Prospect
+Constellation Brands,10956,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Whale,001bV000015aNxgQAE,Constellation Brands,9000,Orca,1,9000,Constellation Brands,Constellation Brands,Prospect
+Delek US Holdings,10723,FY2025,https://fortune.com/ranking/fortune500/2026/,Whale,001bV000017Gd7yQAC,Delek US,750,Plankton,1,750,Delek US,Delek US,Prospect
+Accendra Health,10672,FY2025,https://fortune.com/ranking/fortune500/2026/,Whale,001bV000015ZxBIQA0,Owens & Minor,2762,Swordfish,1,2762,Owens & Minor,Owens & Minor,Customer
+Campbell's,10253,FY2025,https://fortune.com/ranking/fortune500/2026/,Whale,001bV000019wERmQAM,Sovos / Rao's,900,Plankton,1,900,Sovos / Rao's,Sovos / Rao's,
+The Magnum Ice Cream Company,9269,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Orca,001bV000018yOoSQAU,The Magnum Ice Cream Company,26,Plankton,2,400,Ben & Jerry's,The Magnum Ice Cream Company,Prospect
+Monster Beverage,8294,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Orca,001bV000015aO53QAE,Monster Energy,2109,Swordfish,1,2109,Monster Energy,Monster Energy,Prospect
+Sodiaal,7274,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Orca,001bV000018yGz8QAE,Sodiaal,4056,Swordfish,1,4056,Sodiaal,Sodiaal,Prospect
+Orkla,6890,2025,https://www.forbes.com/lists/global2000/,Orca,001bV000017lfT3QAI,Orkla Snacks,1095,Swordfish,1,1095,Orkla Snacks,Orkla Snacks,Prospect
+Itoham Yonekyu,6835,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Orca,001bV000018yJ0rQAE,ITOHAM FOODS,3441,Swordfish,1,3441,ITOHAM FOODS,ITOHAM FOODS,Prospect
+Shiseido,6400,TTM (late 2025),https://companiesmarketcap.com/shiseido/revenue/,Orca,001bV000018yIAAQA2,Shiseido,617,Plankton,2,617,Shiseido,Shiseido,Prospect
+Emmi,5990,TTM (late 2025),https://companiesmarketcap.com/emmi-ag/revenue/,Orca,001bV000018yJ2GQAU,Emmi Group,4640,Swordfish,1,4640,Emmi Group,Emmi Group,Prospect
+Puig,5920,TTM (late 2025),https://companiesmarketcap.com/puig-brands/revenue/,Orca,001bV000015ZxAMQA0,Puig,3142,Swordfish,1,3142,Puig,Puig,Prospect
+Rich Products,5800,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Orca,001bV000015aO0WQAU,Rich Products Corporation,3800,Swordfish,1,3800,Rich Products Corporation,Rich Products Corporation,Prospect
+Asics,5792,2025,https://www.forbes.com/lists/global2000/,Orca,001bV000015aFnZQAU,ASICS,4345,Swordfish,1,4345,ASICS,ASICS,Prospect
+Coca-Cola Bottlers Japan,5702,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Orca,001bV000015aG1CQAU,CCBJ,942,Plankton,1,942,CCBJ,CCBJ,Prospect
+Almarai,5673,2024,https://www.forbes.com/lists/global2000/,Orca,001bV000015aO0pQAE,Almarai,3654,Swordfish,1,3654,Almarai,Almarai,Prospect
+Mattel,5348,2025,https://fortune.com/ranking/fortune500/2026/,Orca,001bV000015aO8fQAE,"Mattel, Inc.",885,Plankton,1,885,"Mattel, Inc.","Mattel, Inc.",Prospect
+Herbalife,5270,TTM (late 2025),https://companiesmarketcap.com/herbalife/revenue/,Orca,001bV000018y6p2QAA,Herbalife International,1066,Swordfish,1,1066,Herbalife International,Herbalife International,Prospect
+Galderma,5240,TTM (late 2025),https://companiesmarketcap.com/galderma-group/revenue/,Orca,001bV000015aFnTQAU,Galderma,4082,Swordfish,1,4082,Galderma,Galderma,Prospect
+Grupo Nutresa,5079,2025,https://www.forbes.com/lists/global2000/,Orca,001bV000018yIzfQAE,Grupo Nutresa S.A.,3100,Swordfish,1,3100,Grupo Nutresa S.A.,Grupo Nutresa S.A.,Prospect
+Nissin Foods Holdings,5028,2025,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Orca,001bV000018yIfeQAE,Nissin,1179,Swordfish,1,1179,Nissin,Nissin,Prospect
+Del Monte Foods,4074,2025,https://www.foodprocessing.com/top100/2026,Swordfish,001bV000018yOnsQAE,Del Monte,8,Plankton,1,8,Del Monte,Del Monte,Prospect
+Darigold,2100,2025,https://www.foodprocessing.com/top100/2026,Swordfish,001bV000015aHYTQA2,Darigold,933,Plankton,1,933,Darigold,Darigold,Prospect
+Butterball,2088,2025,https://www.foodprocessing.com/top100/2026,Swordfish,001bV000017Gdn0QAC,Butterball,618,Plankton,1,618,Butterball,Butterball,Prospect
+Triumph Foods,1900,2025,https://www.foodprocessing.com/top100/2026,Swordfish,001bV000017Gdq2QAC,"Triumph Foods, L.L.C.",476,Plankton,1,476,"Triumph Foods, L.L.C.","Triumph Foods, L.L.C.",Prospect
+Foremost Farms,1700,2025,https://www.foodprocessing.com/top100/2026,Swordfish,001bV000017GdqLQAS,Foremost Farms USA,465,Plankton,1,465,Foremost Farms USA,Foremost Farms USA,Prospect
+Monogram Foods,1417,2025,https://www.foodprocessing.com/top100/2026,Swordfish,001bV000017GdjeQAC,Monogram Foods,819,Plankton,1,819,Monogram Foods,Monogram Foods,Prospect
+Case Farms,1266,2025,https://www.foodprocessing.com/top100/2026,Swordfish,001bV000017G9pcQAC,"Case Farms, Inc.",305,Plankton,1,305,"Case Farms, Inc.","Case Farms, Inc.",Prospect
+SugarCreek,1087,2025,https://www.foodprocessing.com/top100/2026,Swordfish,001bV000018xWh7QAE,SugarCreek,842,Plankton,1,842,SugarCreek,SugarCreek,Prospect

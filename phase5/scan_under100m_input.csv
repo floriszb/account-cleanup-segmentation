@@ -1,0 +1,612 @@
+Id,Name,Domain,AnnualRevenue,Type,Tier,Industry,Country
+001bV000015a9XfQAI,Ariat International,ariat.com,95000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9XgQAI,JR286,jr286.com,88000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9XhQAI,MìLà,eatmila.com,86904000,Prospect,Plankton,Consumer Products,United States
+001bV000015a9XiQAI,Cacique Foods,cacique.com,86000000,Prospect,Plankton,Consumer Products,United States
+001bV000015a9XjQAI,JustFoodforDogs,justfoodfordogs.com,84373000,Prospect,Plankton,Process Manufacturing,United States
+001bV000015a9XmQAI,Paper Source,papersource.com,80000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9XnQAI,Horizon Organic,horizon.com,78000000,Prospect,Plankton,Consumer Products,United States
+001bV000015a9XpQAI,ecoATM Gazelle,ecoatm.com,75000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9XqQAI,xAI,x.ai,75000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9XrQAI,AB Vista,abvista.com,75000000,Prospect,Plankton,Pharma & Life Sciences,United Kingdom
+001bV000015a9XsQAI,Keune Haircosmetics,keune.com,75000000,Prospect,Plankton,Consumer Products,Netherlands
+001bV000015a9XxQAI,Cisco,cisco.com,57696003,Prospect,Plankton,High-tech & Electronics,United States
+001bV000015a9XyQAI,Ashby Inc,ashbyhq.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9XzQAI,Sprinto Inc,sprinto.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9Y0QAI,CHAMPRO,champrosports.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9Y1QAI,Business Reporter,business-reporter.com,50000000,Prospect,Plankton,Out of ICP,United Kingdom
+001bV000015a9Y2QAI,BCI Global,bciglobal.com,50000000,Partner,Plankton,Out of ICP,NL
+001bV000015a9Y3QAI,BizClik Media,bizclikmedia.com,50000000,Prospect,Plankton,Out of ICP,United Kingdom
+001bV000015a9Y4QAI,SMC3,smc3.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015a9Y5QAI,Gregory FCA,gregoryfca.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9Y6QAI,Executive Platforms Inc,executiveplatforms.com,50000000,Prospect,Plankton,Out of ICP,Canada
+001bV000015a9Y7QAI,FreightWaves,freightwaves.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9Y9QAI,Planview,planview.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YAQAY,Konverge AI,konverge.ai,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YBQAY,Purdue for Life Foundation,purdueforlife.org,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YCQAY,Gurobi Optimization,gurobi.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YDQAY,The Millennium Alliance,mill-all.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YEQAY,Pendulum,pendulum.co,50000000,Prospect,Plankton,Pharma & Life Sciences,United States
+001bV000015a9YFQAY,BLOX,bloxbuilt.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YGQAY,Deposco,deposco.com,50000000,Competitor,Plankton,Out of ICP,US
+001bV000015a9YHQAY,Lighthouse Publications,lighthouse.us,50000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015a9YIQAY,Mark Anthony Brands International,markanthonyintl.com,50000000,Prospect,Plankton,Consumer Products,Ireland
+001bV000015a9YJQAY,Green Mountain Technology,greenmountaintechnology.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015a9YKQAY,Stellium,stellium.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YLQAY,GAINS,gainsystems.com,50000000,Competitor,Plankton,Out of ICP,US
+001bV000015a9YMQAY,Resilinc,resilinc.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YNQAY,Nexterus,nexterus.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015a9YOQAY,Yamato Transport U.S.A.,yamatoamerica.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015a9YPQAY,EdgeLogistics,edgelogistics.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015a9YQQAY,Fetzer Vineyards,vct-usa.com,50000000,Prospect,Plankton,Consumer Products,United States
+001bV000015a9YRQAY,Oceano Hotel and Spa,oceanohalfmoonbay.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YSQAY,Chick-fil-A Supply,cfa-supply.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015a9YTQAY,Sheer Logistics,sheerlogistics.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015a9YUQAY,GHX,ghx.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YVQAY,Generation Investment Management,generationim.com,50000000,Prospect,Plankton,Out of ICP,United Kingdom
+001bV000015a9YWQAY,University of San Francisco,usfca.edu,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YXQAY,Nexera,nexerainc.com,50000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YYQAY,Pigment,gopigment.com,50000000,Prospect,Plankton,Out of ICP,France
+001bV000015a9YZQAY,Pando,pando.ai,50000000,Prospect,Plankton,Out of ICP,India
+001bV000015a9YaQAI,Backcountry,backcountry.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9YbQAI,Blistex,blistex.com,50000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015a9YcQAI,Dollar General,dollargeneral.com,42117665,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9YeQAI,H-E-B,heb.com,38900000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9YhQAI,Justin Winery,justinwine.com,35000000,Prospect,Plankton,Consumer Products,United States
+001bV000015a9YjQAI,Tammer Brands,tammerbrands.fi,30000000,Prospect,Plankton,Consumer Products,Finland
+001bV000015a9YkQAI,Zoetis UK,zoetis.co.uk,30000000,Prospect,Plankton,Pharma & Life Sciences,United Kingdom
+001bV000015a9YlQAI,RapidRatings,rapidratings.com,30000000,Prospect,Plankton,Out of ICP,United States
+001bV000015a9YoQAI,Century Snacks,centurysnacks.com,27000000,Prospect,Plankton,Consumer Products,United States
+001bV000015a9YpQAI,Instant Pot Brands,instantpot.com,26500000,Prospect,Plankton,Consumer Products,United States
+001bV000015a9YqQAI,Amylu Foods,amylufoods.com,25400000,Prospect,Plankton,Consumer Products,United States
+001bV000015a9YrQAI,Lightology,lightology.com,25000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9YtQAI,"Nalco Water, An Ecolab Company",nalco.com,22962295,Prospect,Plankton,Process Manufacturing,United States
+001bV000015a9YyQAI,Truper,truper.com,19824000,Prospect,Plankton,Discrete Manufacturing,Mexico
+001bV000015a9Z1QAI,Cytokinetics,cytokinetics.com,18474000,Prospect,Plankton,Pharma & Life Sciences,United States
+001bV000015a9Z2QAI,Grainger,grainger.com,17750000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9Z4QAI,Indorama Ventures,indoramaventures.com,16006915,Prospect,Plankton,Process Manufacturing,Thailand
+001bV000015a9Z5QAI,Whirlpool Corporation,whirlpool.com,15738000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015a9Z8QAI,Butera Market,buteramarket.com,13569000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9ZBQAY,Central States,centralstatesinc.com,11868000,Prospect,Plankton,Process Manufacturing,United States
+001bV000015a9ZCQAY,Chipotle Mexican Grill,chipotle.com,11787400,Prospect,Plankton,Retail & Distribution,United States
+001bV000015a9ZDQAY,Michaels Stores,michaels.com,11590950,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aHYRQA2,SupplyLogix,supplylogix.com,1000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aOAeQAM,Arden Companies (Central Home Brands),ardencompanies.com,63500000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015aOBhQAM,LiquidPower Specialty Products Inc,liquidpower.com,40500000,Prospect,Plankton,Energy & Utilities,United States
+001bV000015aOBkQAM,American Society of Safety Professionals,assp.org,18200000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODKQA2,Molson Coors Beverage Company,molsoncoors.com,11214001,Prospect,Plankton,Consumer Products,United States
+001bV000015aODLQA2,Michelin North America,michelin.com,10800000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015aODPQA2,Loadsmart,loadsmart.com,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015aODQQA2,SalesOps.io,salesops.io,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODRQA2,Dandelion Health Inc,dandelionhealth.ai,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODSQA2,Bay Grove,bay-grove.com,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015aODTQA2,Vouch,vouch.us,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODUQA2,March Capital,marchcp.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODVQA2,A Hundred Monkeys,ahundredmonkeys.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODWQA2,RFG Logistics,rfglogistics.com,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015aODXQA2,Chicago Partners Wealth Advisors,chicagopartnersllc.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODYQA2,Baton,baton.io,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODZQA2,Standvast Fulfillment,standvast.com,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015aODaQAM,Kinetic,wearkinetic.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODbQAM,Presidio Legal,presidio.legal,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODcQAM,ReachISO,reachiso.com,10000000,Prospect,Plankton,Out of ICP,India
+001bV000015aODdQAM,Nonni's Foods,nonnis.com,10000000,Prospect,Plankton,Consumer Products,United States
+001bV000015aODeQAM,MMI Textiles,mmitextiles.com,10000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015aODfQAM,Jenni Bick Custom Journals,jennibick.com,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aODgQAM,Prime Circuit Electrical,circut.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODhQAM,Atlas Print Solutions,atlasprintsolutions.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODiQAM,Pickle Robot,picklerobot.com,10000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015aODjQAM,SupplyChainInsights,supplychaininsights.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODkQAM,Sparq,sparq360.com,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015aODlQAM,MxD,mxdusa.org,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODmQAM,Clearpath Global,clearpathglobal.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODnQAM,Zero100,zero100.com,10000000,Partner,Plankton,Out of ICP,GB
+001bV000015aODoQAM,Fin Capital,fin.capital,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODpQAM,Sepio Capital,sepiocap.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODqQAM,Gattorna Alignment,gattornaalignment.com,10000000,Partner,Plankton,Logistics & 3PL,AU
+001bV000015aODrQAM,LifeWork Search,lifeworksearch.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODsQAM,The Emily Hotel,emilyhotel.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODtQAM,Jettywave Recent,jettywave.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODuQAM,The Cannon Project,thecannonproject.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODvQAM,Holland America Group,hollandamericagroup.com,10000000,Prospect,Plankton,Out of ICP,United States
+001bV000015aODwQAM,Clover Imaging Group,cloverimaging.com,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aODxQAM,Tupperware,tupperware.com,9869000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aODzQAM,Tovala,tovala.com,9600000,Prospect,Plankton,Consumer Products,United States
+001bV000015aOE4QAM,Foot Locker,footlocker.com,7860000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aOE5QAM,The Walsh Group,walshgroup.com,7690600,Prospect,Plankton,Out of ICP,United States
+001bV000015aOE8QAM,Bass Pro Shops,basspro.com,7347222,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aOEBQA2,Luxor Workspaces,luxorworkspaces.com,6400000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aOEDQA2,Beyond Better Foods,eatenlightened.com,6032000,Customer,Plankton,Consumer Products,United States
+001bV000015aOEFQA2,Niagara Bottling,niagarawater.com,5729773,Customer,Plankton,Consumer Products,US
+001bV000015aOEIQA2,Vanguard Safety,vanguardsafety.com,5000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015aOENQA2,GlobalTranz,globaltranz.com,4400000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015aOEOQA2,CHEP,chep.com,4082202,Prospect,Plankton,Logistics & 3PL,United Kingdom
+001bV000015aOEPQA2,BioCareSD,biocaresd.com,3980000,Prospect,Plankton,Out of ICP,United States
+001bV000015aOERQA2,Hanesbrands,hanes.com,3531625,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015aOEVQA2,Amsted Industries,amstedauto.com,3100000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000015aOEYQA2,MISUMI Group,misumiusa.com,2595547,Prospect,Plankton,Discrete Manufacturing,Japan
+001bV000015aOEZQA2,Peloton Interactive,onepeloton.com,2490800,Prospect,Plankton,Consumer Products,United States
+001bV000015aOEaQAM,Parts Town,partstown.com,2300000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aRCUQA2,Brondell,brondell.com,50000000,Prospect,Plankton,Consumer Products,United States
+001bV000015aRCVQA2,Consolidated Hospitality Supplies,ch-supplies.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aRCWQA2,Half Moon Bay Brewing,hmbbrewingco.com,50000000,Prospect,Plankton,Consumer Products,United States
+001bV000015aRCXQA2,Atomic Hospitality Group,atomichg.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aRCYQA2,Thistle,thistle.co,23500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aRCZQA2,Imbibe,imbibeinc.com,21350000,Prospect,Plankton,Process Manufacturing,United States
+001bV000015aRCaQAM,X Delivery,xdelivery.ai,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015aRCbQAM,Monteverde Restaurant & Pastificio,monteverdechicago.com,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aRCcQAM,ohlogistics.com,ohlogistics.com,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000015aRCdQAM,Vosges Haut-Chocolat,vosgeschocolate.com,10000000,Prospect,Plankton,Consumer Products,United States
+001bV000015aRCeQAM,Pausa Bar & Cookery,pausasanmateo.com,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000015aRCfQAM,Phusion Projects,phusionprojects.com,8000000,Prospect,Plankton,Consumer Products,United States
+001bV000015aRCgQAM,Nature's Fynd,naturesfynd.com,5000000,Prospect,Plankton,Consumer Products,United States
+001bV000015b3gQQAQ,Satellite Industries,satelliteindustries.com,35000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000017FitYQAS,Nidec Mobility America Corporation,nidec.com,26700000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000017FzhuQAC,PORTS,ports1961.com,73347178,Prospect,Plankton,Retail & Distribution,Italy
+001bV000017FzhvQAC,It Works! Global,itworks.com,49768846,Prospect,Plankton,Retail & Distribution,United States
+001bV000017FzhwQAC,NAPA Canada,napacanada.com,44000000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000017FzhxQAC,"Treasure Garden, Inc.",treasuregarden.com,14921241,Prospect,Plankton,Retail & Distribution,United States
+001bV000017FzhyQAC,Festival Foods,festfoods.com,10083917,Prospect,Plankton,Retail & Distribution,United States
+001bV000017FzhzQAC,Papaya Clothing,papayaclothing.com,9414639,Prospect,Plankton,Retail & Distribution,United States
+001bV000017Fzi0QAC,"Air Distribution Technologies, Inc.",airdistribution.com,8074000,Prospect,Plankton,Retail & Distribution,United States
+001bV000017G5qxQAC,JCB Maquinaria,jcb.com,32500000,Prospect,Plankton,Discrete Manufacturing,Spain
+001bV000017G5rlQAC,Babcock France,babcockinternational.com,59000000,Prospect,Plankton,Discrete Manufacturing,France
+001bV000018a6WQQAY,ThinkJinx,thinkjinx.com,14000000,Prospect,Plankton,Retail & Distribution,
+001bV000018xLOPQA2,Little Spoon,littlespoon.com,22000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLOQQA2,The Black Tux,theblacktux.com,22000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLORQA2,Domino's Pizza of Canada,dominos.ca,22490000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018xLOSQA2,novica,novica.com,23000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOTQA2,Stampin'​ Up!,stampinup.com,23450000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOUQA2,Laura Canada,laura.ca,23803000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018xLOVQA2,Blue Chip Group,bluechipgroup.net,24095000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018xLOWQA2,Bread Alone Bakery,breadalone.com,24783000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018xLOXQA2,GRUPO RUZ,gruporuz.com.mx,25000000,Prospect,Plankton,Retail & Distribution,Mexico
+001bV000018xLOYQA2,Mahaska,mahaska.com,25000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOZQA2,Peter Millar,petermillar.com,25000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOaQAM,Kao Chemicals,kaochemicals.de,25300000,Prospect,Plankton,Process Manufacturing,Germany
+001bV000018xLObQAM,Honeylove,honeylove.com,25700000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOcQAM,Short Story,shortstorybox.com,27600000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOdQAM,Chicago Rivet & Machine Co.,chicagorivet.com,27890000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xLOeQAM,Bricktown Brewery,bricktownbrewery.com,28100000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOfQAM,FreshRealm,freshrealm.com,28600000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018xLOgQAM,KEH Camera,keh.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOhQAM,Cartridge World North America,cartridgeworldusa.com,30912000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOiQAM,Darn Tough Vermont®,darntough.com,31000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOkQAM,Matouk,matouk.com,32000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLOlQAM,5 Star Nutrition,5starnutrition.com,34500000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLOmQAM,ColdTrack,coldtrack.com,35000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xLOnQAM,Solarus,solarus.net,35000000,Prospect,Plankton,Telecommunications,United States
+001bV000018xLOoQAM,Marine Layer,marinelayer.com,35300000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOpQAM,Hudsonville Creamery and Ice Cream Company,hudsonvilleicecream.com,35805000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLOqQAM,3Z Brands,3zbrands.com,37700000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLOrQAM,GoldBug,goldbug.com,37900000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOsQAM,School Outfitters,schooloutfitters.com,38000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOtQAM,RG Group,rg-group.com,38700000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xLOuQAM,2nd Swing Golf,2ndswing.com,40000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOvQAM,TRB Chemedica International,trbchemedica.com,40000000,Prospect,Plankton,Pharma & Life Sciences,Switzerland
+001bV000018xLOwQAM,Vilore Foods Company Inc,vilore.com,41400000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOxQAM,TransAct® Technologies,transact-tech.com,43384000,Prospect,Plankton,High-tech & Electronics,United States
+001bV000018xLOyQAM,Bookshop.org,bookshop.org,45000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLOzQAM,AjMadison,ajmadison.com,45500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLP0QAM,FUN.com,fun.com,46090000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLP1QAM,Colbea Enterprises | Seasons Corner Market,eastsideenterprise.com,46900000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLP2QAM,Fooda,fooda.com,48300000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLP3QAM,D.M.C. Group,dmc.com,48700000,Prospect,Plankton,Consumer Products,United Kingdom
+001bV000018xLP4QAM,McKay's Markets,mckaysmarket.com,49665000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLP5QAM,ALOM Technologies,alom.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xLP6QAM,Accelerated Services,autotrans.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xLP7QAM,Blockchain For Energy,blockchainforenergy.net,50000000,Prospect,Plankton,Energy & Utilities,United States
+001bV000018xLP8QAM,Bonded Logistics,bondedlogistics.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xLP9QAM,Buff City Soap,buffcitysoap.com,50000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPAQA2,Comtech Mobile Datacom,comtechmobile.com,50000000,Prospect,Plankton,Telecommunications,United States
+001bV000018xLPBQA2,Crown Awards,crownawards.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPCQA2,Emerge,emergemarket.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xLPDQA2,Foundry Brands,foundrybrands.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPEQA2,GLS Supply Chain Equipment,gls-equipment.com,50000000,Prospect,Plankton,Logistics & 3PL,South Africa
+001bV000018xLPFQA2,Gee Whiz,auvilfruit.com,50000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPGQA2,H.R. Spinner,hrspinner.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPHQA2,Hunter Fan,hunterfan.com,50000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPIQA2,Inhabitr,inhabitr.com,50000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPJQA2,Institution Food House,ifh.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPKQA2,Modern Meadow Inc,modernmeadow.com,50000000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018xLPLQA2,Nationwide Marketing Group,nationwidegroup.org,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPMQA2,SheerTrans Solutions,sheertrans.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xLPNQA2,Solucion,solucionllc.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xLPOQA2,Static Control,scc-inc.com,50000000,Prospect,Plankton,High-tech & Electronics,United States
+001bV000018xLPPQA2,Supply Source,supplysourceglobal.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPQQA2,Think Power Solutions,thinkpowersolutions.com,50000000,Prospect,Plankton,Energy & Utilities,United States
+001bV000018xLPRQA2,Volume Transportation,volinc.com,50000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xLPSQA2,Woodie's Auto Service & Repair,woodiesautoservice.com,50000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xLPTQA2,Entertainment Earth,entertainmentearth.com,51340000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPUQA2,V&V Supremo Foods,vvsupremo.com,51811569,Prospect,Plankton,Process Manufacturing,United States
+001bV000018xLPVQA2,Rebag,rebag.com,52000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPWQA2,Favor Delivery,favordelivery.com,55000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPXQA2,Scentbird,scentbird.com,55000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPYQA2,Thuma,thuma.co,55000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPZQA2,Optimum RV,optimumrv.com,55600000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPaQAM,The Wittern Group,wittern.com,56114000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xLPbQAM,Barco Uniforms Inc.,barcouniforms.com,56820000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPcQAM,Nova Lines,novalines.com,57400000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xLPdQAM,KIT + ACE,kitandace.com,59000000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018xLPeQAM,PFSbrands,pfsbrands.com,59000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPfQAM,OAK + FORT,oakandfort.com,60000000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018xLPgQAM,Savant Systems,savant.com,60000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPhQAM,"Spiraledge, Inc",spiraledge.com,60000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPiQAM,eero,eero.com,60000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPjQAM,Antelope Enterprise Holdings,aehltd.com,60822000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPkQAM,Wyze,wyze.com,61150000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPlQAM,"Elite Sportswear, LP",gkelite.com,62000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPmQAM,Ysabel Mora,ysabelmora.com,63000000,Prospect,Plankton,Retail & Distribution,Spain
+001bV000018xLPnQAM,Zyia Active,zyiaactive.com,64700000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPoQAM,Amerex Group LLC,amerexgroup.com,65000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xLPpQAM,Cloverdale Foods,cloverdalefoods.com,69000000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018xLPqQAM,Wellness Pet Company,wellnesspet.com,70000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xLPrQAM,Arteris,arteris.com,70579000,Prospect,Plankton,High-tech & Electronics,United States
+001bV000018xLPsQAM,1440 Foods,1440foods.com,71000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xV87QAE,NYK Group companies,nykeurope.com,30600000,Prospect,Plankton,Logistics & 3PL,United Kingdom
+001bV000018xVpIQAU,Mean Well USA,meanwellusa.com,7500000,Prospect,Plankton,High-tech & Electronics,United States
+001bV000018xVpKQAU,OPW Engineered Systems,opwglobal.com,50000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xVpXQAU,Westfall Technik,westfalltechnik.com,65500000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xVqKQAU,Zorlu USA,zorluusa.com,7300000,Prospect,Plankton,Consumer Products,United States
+001bV000018xWhqQAE,Ignite Power,ignite-power.com,28600000,Prospect,Plankton,Energy & Utilities,United Arab Emirates
+001bV000018xliFQAQ,Peimar,peimar.com,60000000,Prospect,Plankton,Energy & Utilities,Italy
+001bV000018xmOxQAI,ARRK,jp.arrk.com,74300000,Prospect,Plankton,Discrete Manufacturing,Japan
+001bV000018xo0tQAA,Eberspaecher Vecture,eberspaecher-vecture.com,3000000,Prospect,Plankton,Discrete Manufacturing,Canada
+001bV000018xo0yQAA,Matthews Marking Systems,matthewsmarking.com,74979000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018xoBqQAI,"Aura Home, Inc.",auraframes.com,1000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoBrQAI,Carbones-Imr,carbones-imr.com,1000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoBsQAI,Foodstuffs Cold Storage,foodstuffs-wgtn.co.nz,1000000,Prospect,Plankton,Retail & Distribution,New Zealand
+001bV000018xoBtQAI,Freight Handlers Incorporated,freighthandlers.com,1000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xoBvQAI,Heritage Water Systems,heritagewater.com,1000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoBwQAI,Mocxa,mocxa.com,1000000,Prospect,Plankton,Pharma & Life Sciences,India
+001bV000018xoBxQAI,Modern Toyota of Asheboro,asheboro.com,1000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xoByQAI,NURTURED 9,nurtured9.com,1000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoBzQAI,Plybon,plyboncompany.com,1000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoC0QAI,Qualle,qualle.co,1000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xoC2QAI,Scenic Technology,scenictechnology.com,1000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xoC3QAI,SimpleTire,simpletire.com,1000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoC4QAI,Surplus Solutions,surplussolutions.net,1000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoC5QAI,The Copy Specialist,thecopyspecialist.com,1000000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018xoC6QAI,FleetPride,fleetpride.com,1055556,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoC7QAI,Faherty Brand,fahertybrand.com,1238000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoC8QAI,Rowan,heyrowan.com,1300000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoC9QAI,ZIEHL,ziehl.com,5983000,Prospect,Plankton,Discrete Manufacturing,Germany
+001bV000018xoCAQAY,Morrison Express,morrisonexpress.com,1500000,Prospect,Plankton,Logistics & 3PL,Taiwan
+001bV000018xoCBQAY,Roadrunner Freight,rrts.com,1847862,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xoCCQAY,S. Martinelli & Company,martinellis.com,2011000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoCDQAY,LOJEL,lojel.com,2200000,Prospect,Plankton,Retail & Distribution,Hong Kong
+001bV000018xoCEQAY,SIGNA Sports United,signa-sportsunited.com,2340000,Prospect,Plankton,Retail & Distribution,Germany
+001bV000018xoCFQAY,LUMA Energy,lumapr.com,2844332,Prospect,Plankton,Energy & Utilities,United States
+001bV000018xoCGQAY,KITH,kith.com,3000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCHQAY,Birdman,birdman.com,3019000,Prospect,Plankton,Consumer Products,Mexico
+001bV000018xoCIQAY,Soccer Post,soccerpost.com,3060000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCJQAY,Cozy Earth,cozyearth.com,3142000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoCKQAY,"Bish's RV, Inc.",bishscareers.com,3550000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCLQAY,Tecma,tecma.com,3592704,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xoCMQAY,Bloomex Canada,bloomex.ca,3976000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018xoCNQAY,October's Very Own,octobersveryown.com,4311000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018xoCOQAY,Touchstone Crystal,touchstonecrystal.com,4313000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCPQAY,Red White & Blue Thrift,redwhiteandbluethriftstore.com,4440000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCQQAY,Greenworks,greenworkstools.com,4693000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xoCRQAY,Aroma360,aroma360.com,5000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoCSQAY,Generation Tux,generationtux.com,5000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCTQAY,Josera Petfood,josera.com,5000000,Prospect,Plankton,Process Manufacturing,Germany
+001bV000018xoCUQAY,Market Studios,marketstudios.com,5000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCVQAY,Rare Carat,rarecarat.com,5400000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCWQAY,RUDIS,rudis.com,5599000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCXQAY,Vander Haag's Inc.,vanderhaags.com,5631000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xoCYQAY,Office Essentials,offess.com,5750000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCZQAY,Newair,newair.com,5824000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoCaQAI,Earthbar,earthbar.com,6157000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCbQAI,Believer Meats,believermeats.com,6500000,Prospect,Plankton,Process Manufacturing,Israel
+001bV000018xoCcQAI,Dongwon group,dongwon.com,7000000,Prospect,Plankton,Consumer Products,South Korea
+001bV000018xoCdQAI,Pura,pura.com,7000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoCeQAI,AC Pro,acpro.com,7156000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCfQAI,Camper,camper.com,7983000,Prospect,Plankton,Retail & Distribution,Spain
+001bV000018xoCgQAI,FlynnO'Hara Uniforms,flynnohara.com,8016000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoChQAI,MISA Imports Inc.,misaimports.com,8048000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCiQAI,What Goes Around Comes Around,whatgoesaroundnyc.com,8314000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCjQAI,OneCart,onecart.co.za,8500000,Prospect,Plankton,Retail & Distribution,South Africa
+001bV000018xoCkQAI,Carewell,carewell.com,8700000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoClQAI,Vertical Supply Group,verticalsupplygroup.com,9000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xoCmQAI,Framework,frame.work,9200000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoCnQAI,Instant Imprints,instantimprints.com,9324000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCoQAI,Lamour,lamour.com,9392000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018xoCpQAI,Savvi,savvi.com,9916000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCqQAI,Acquire.com,acquire.com,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCrQAI,Aday,thisisaday.com,10000000,Prospect,Plankton,Retail & Distribution,United Kingdom
+001bV000018xoCsQAI,Blen,blen.com.mx,10000000,Prospect,Plankton,Consumer Products,Mexico
+001bV000018xoCtQAI,Bonfire,bonfire.com,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoCuQAI,Dufresne Furniture & Appliances,dufresne.ca,10000000,Prospect,Plankton,Consumer Products,Canada
+001bV000018xoCvQAI,Fellow,fellowproducts.com,10000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoCwQAI,Giftagram,giftagram.com,10000000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018xoCxQAI,GoodShip,goodship.io,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xoCyQAI,Hermann Hofmann Gruppe,hh-gruppe.de,10000000,Prospect,Plankton,Energy & Utilities,Germany
+001bV000018xoCzQAI,Hi-Tech Power Systems,hitechpowersystems.com,10000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xoD0QAI,Inspiren,inspiren.com,10000000,Prospect,Plankton,Pharma & Life Sciences,United States
+001bV000018xoD1QAI,Kin Khao,kinkhao.com,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoD2QAI,Laughing Monk,laughingmonkbrewing.com,10000000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoD3QAI,Leaf Logistics,leaflogistics.com,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xoD4QAI,Net.Com Sistemas,ix.netcom.com,10000000,Prospect,Plankton,Telecommunications,United States
+001bV000018xoD5QAI,Neudot Lifestyle,neudot.in,10000000,Prospect,Plankton,Consumer Products,India
+001bV000018xoD6QAI,Onward,onwarddelivery.com,10000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018xoD7QAI,PA Promotions,pa-promotions.co.uk,10000000,Prospect,Plankton,Retail & Distribution,United Kingdom
+001bV000018xoD8QAI,"Pak A Sak, Inc.",pakasak.net,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoD9QAI,RL MATUS,rlmatus.com,10000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xoDAQAY,Reynolda Manufacturing Solutions,reynolda.com,10000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018xoDBQAY,Savannah Distributing Co Inc,savdist.com,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoDCQAY,Taylor Richards & Conger,trcstyle.com,10000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoDDQAY,Xcell Biosciences,xcellbio.com,10000000,Prospect,Plankton,Pharma & Life Sciences,United States
+001bV000018xoDEQAY,Carolina West Wireless,carolinawest.com,10200000,Prospect,Plankton,Telecommunications,United States
+001bV000018xoDFQAY,inKind,inkind.com,10500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoDGQAY,Foodology Inc,foodology.com.co,10800000,Prospect,Plankton,Retail & Distribution,Colombia
+001bV000018xoDHQAY,Cobra Electronics,cobra.com,11200000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoDIQAY,JOI,addjoi.com,11200000,Prospect,Plankton,Consumer Products,United States
+001bV000018xoDJQAY,Plimpton & Hills Corporation,plimptonhills.com,11233000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoDKQAY,LAKE,lakepajamas.com,11600000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoDLQAY,"Asset Marketing Services, LLC.",amsi-corp.com,11925000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018xoDMQAY,AMain Sports & Hobbies,amainhobbies.com,12555000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018y8trQAA,Big Rock Sports,bigrocksports.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018y8yeQAA,Baxter Belgium,baxter.be,16120000,Prospect,Plankton,Pharma & Life Sciences,Belgium
+001bV000018yCzrQAE,SW Safety Solutions,swsafety.com,48200000,Prospect,Plankton,Pharma & Life Sciences,United States
+001bV000018yHldQAE,Pull-A-Part,pullapart.com,12555000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018yHleQAE,HUNGRY,tryhungry.com,13000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHlfQAE,Independent Purchasing Cooperative,ipcoop.com,13200000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHlhQAE,Grupo Monge.,grupom.net,13700000,Prospect,Plankton,Retail & Distribution,Costa Rica
+001bV000018yHliQAE,HOBO,hobobags.com,13700000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHljQAE,Dimmitt Automotive Group,dimmitt.com,13735000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018yHlkQAE,Framebridge,framebridge.com,14000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yHllQAE,American Exchange Group,axnygroup.com,15000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHlnQAE,PDC BRANDS,pdcwellness.com,15000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yHloQAE,Erie Meats,eriemeats.com,15349000,Prospect,Plankton,Process Manufacturing,Canada
+001bV000018yHlpQAE,Zepto Pvt ltd.,zeptonow.com,18000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHlqQAE,Steamworks Brewing Co.,steamworks.com,18405000,Prospect,Plankton,Consumer Products,Canada
+001bV000018yHlrQAE,Davidson's Inc.,davidsonsinc.com,18819000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHlsQAE,Sonance,sonance.com,19500000,Prospect,Plankton,Consumer Products,United States
+001bV000018yHltQAE,JanSport,jansport.com,19800000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHluQAE,DAILYLOOK,dailylook.com,20000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHlvQAE,Fat Tuesday,fattuesday.com,20000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHlwQAE,Hu,hukitchen.com,20000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yHlxQAE,M&M Food Market,mmfoodmarket.com,20000000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018yHlyQAE,Ya YA Foods Corp.,yayafoods.com,20000000,Prospect,Plankton,Process Manufacturing,Canada
+001bV000018yHlzQAE,Browne,browneco.com,20819000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018yHm1QAE,AERI,aeri.com,21700000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHnFQAU,L2 Brands,l2brands.com,71000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHnGQAU,NEXGEN Part of Trimco Group,nexgenpkg.com,72000000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yHnHQAU,Elte,elte.com,75000000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018yHnIQAU,Ethel M Chocolates,ethelm.com,75000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yHnJQAU,Hint Inc.,drinkhint.com,75000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yHnKQAU,Innovative,innovativeos.com,75000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHnLQAU,Red Sun Farms,redsunfarms.com,75000000,Prospect,Plankton,Consumer Products,Canada
+001bV000018yHnMQAU,Mission Restaurant Supply,missionrs.com,76479000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHnNQAU,Outdoor Research,outdoorresearch.com,76800000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHnOQAU,Unisync Group Limited,unisyncgroup.com,78921000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018yHnPQAU,Rogue Fitness,roguefitness.com,80000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018yHnQQAU,DeliverThat,ideliverthat.com,80549000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yHnRQAU,Natoora,natoora.com,81700000,Prospect,Plankton,Retail & Distribution,United Kingdom
+001bV000018yHryQAE,Armada,armada.ai,87500000,Prospect,Plankton,High-tech & Electronics,United States
+001bV000018yHrzQAE,Balsam Brands,balsambrands.com,90000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHs0QAE,Perfect Day,perfectday.com,90000000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yHs1QAE,Ziggi's Coffee,ziggiscoffee.com,90000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHs2QAE,Careismatic Brands,careismatic.com,93800000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHs3QAE,Remedy Drinks,remedydrinks.com,94000000,Prospect,Plankton,Consumer Products,Australia
+001bV000018yHs4QAE,Buck Mason,buckmason.com,95000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHs5QAE,"Eat Just, Inc.",ju.st,95204000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yHs6QAE,Gozney,gozney.com,97900000,Prospect,Plankton,Consumer Products,United Kingdom
+001bV000018yHs7QAE,Triad Manufacturing,triadmfg.com,99255000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018yHsBQAU,Crafty,craftydelivers.com,46600000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yHsEQAU,Kate Farms,katefarms.com,84400000,Prospect,Plankton,Consumer Products,United States
+001bV000018yHsLQAU,Puffco,puffco.com,34100000,Prospect,Plankton,Consumer Products,United States
+001bV000018yHsyQAE,Testek Solutions,testek.com,47500000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018yHtXQAU,Falcon Aviation Services,falconaviation.ae,27300000,Prospect,Plankton,Discrete Manufacturing,United Arab Emirates
+001bV000018yHtcQAE,botanictonics,botanictonics.com,40000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yHtiQAE,Tasty Brands,tastybrandsk12.com,8500000,Prospect,Plankton,Consumer Products,United States
+001bV000018yI0nQAE,ace Apparatebau construction & engineering,christof-group.com,50000000,Prospect,Plankton,Discrete Manufacturing,Austria
+001bV000018yIAhQAM,Steelhaus Technologies,steelhausinc.com,12500000,Prospect,Plankton,Energy & Utilities,Canada
+001bV000018yIGfQAM,URMET SpA,urmet.com,96000000,Prospect,Plankton,High-tech & Electronics,Italy
+001bV000018yIGrQAM,Emiza,emizainc.com,8520000,Prospect,Plankton,Logistics & 3PL,India
+001bV000018yIH3QAM,Unity Courier,unitycourier.com,58000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yIRsQAM,Husk Power Systems,huskpowersystems.com,10000000,Prospect,Plankton,Energy & Utilities,United States
+001bV000018yITWQA2,Cebi Motors SpA,cebi.com,90000000,Prospect,Plankton,Discrete Manufacturing,Luxembourg
+001bV000018yITaQAM,Goldwind Americas,goldwindamericas.com,72700000,Prospect,Plankton,Energy & Utilities,United States
+001bV000018yITzQAM,Videojet Technologies Netherlands,videojet.nl,24600000,Prospect,Plankton,Process Manufacturing,Netherlands
+001bV000018yIb9QAE,HUBNER Photonics,hubner-photonics.com,19700000,Prospect,Plankton,High-tech & Electronics,Germany
+001bV000018yIfKQAU,New Mexico Water Service,newmexicowater.com,8000000,Prospect,Plankton,Energy & Utilities,United States
+001bV000018yIfjQAE,Bgauss,bgauss.com,28000000,Prospect,Plankton,Discrete Manufacturing,India
+001bV000018yIgIQAU,Handtmann,handtmann.us,50000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018yJ5LQAU,GOCL Corporation Limited,gulfoilcorp.com,66000000,Prospect,Plankton,High-tech & Electronics,India
+001bV000018yOn9QAE,CantuStore,cantustore.com.br,1634000,Prospect,Plankton,Retail & Distribution,Brazil
+001bV000018yOnAQAU,Hager Sverige,hager.se,2178000,Prospect,Plankton,High-tech & Electronics,Sweden
+001bV000018yOnBQAU,LiquidSpace,liquidspace.com,2355023,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOnCQAU,Al Assas,alassas-tech.com,3000000,Prospect,Plankton,High-tech & Electronics,Saudi Arabia
+001bV000018yOnDQAU,BEARPAW,bearpawshoes.com,3000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOnEQAU,Delhaize Group,delhaizegroup.com,3000000,Prospect,Plankton,Retail & Distribution,Belgium
+001bV000018yOnFQAU,Douglas parfumerije,douglas.hr,3000000,Prospect,Plankton,Consumer Products,Croatia
+001bV000018yOnGQAU,Industrial Next,industrialnext.ai,3000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018yOnHQAU,Netera,netera.com,3000000,Prospect,Plankton,Telecommunications,South Korea
+001bV000018yOnIQAU,Rosemerta Technologies Private Limited,tech.com,3000000,Prospect,Plankton,Discrete Manufacturing,India
+001bV000018yOnJQAU,Seabourne Group,seabourne.co.za,3000000,Prospect,Plankton,Logistics & 3PL,South Africa
+001bV000018yOnKQAU,Miniso Mexico,miniso.com.mx,3492000,Prospect,Plankton,Retail & Distribution,Mexico
+001bV000018yOnLQAU,Mango Voice,mangovoice.com,4113000,Prospect,Plankton,Telecommunications,United States
+001bV000018yOnMQAU,Nanjing USA,nanjingusa.com,4600000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOnNQAU,Betafence Group,betafence.com,4691859,Prospect,Plankton,Process Manufacturing,Belgium
+001bV000018yOnOQAU,Trucksters,trucksters.io,5000000,Prospect,Plankton,Logistics & 3PL,Spain
+001bV000018yOnPQAU,Buttermilk Sky Pie,buttermilkskypie.com,5042000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOnQQAU,BEES,bees.com,5500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOnRQAU,Blaklader,blaklader.com,5500000,Prospect,Plankton,Retail & Distribution,Sweden
+001bV000018yOnSQAU,CAMP,camp.com,5500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOnTQAU,Cargo Movers,cargomovers.co.in,5500000,Prospect,Plankton,Logistics & 3PL,India
+001bV000018yOnUQAU,City Winery,citywinery.com,5500000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOnVQAU,Dandy,meetdandy.com,5500000,Prospect,Plankton,Pharma & Life Sciences,United States
+001bV000018yOnWQAU,ElasticRun,elastic.run,5500000,Prospect,Plankton,Logistics & 3PL,India
+001bV000018yOnXQAU,FS Fueling Sustainability,fs.agr.br,5500000,Prospect,Plankton,Energy & Utilities,Brazil
+001bV000018yOnYQAU,Fitmart,fitmart.de,5500000,Prospect,Plankton,Retail & Distribution,Germany
+001bV000018yOnZQAU,GRUPO CHARLY,charly.com,5500000,Prospect,Plankton,Retail & Distribution,Mexico
+001bV000018yOnaQAE,Homesense,homesense.com,5500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOnbQAE,INEOS Automotive,ineosgrenadier.com,5500000,Prospect,Plankton,Discrete Manufacturing,United Kingdom
+001bV000018yOncQAE,IUNGO,iungo.mx,5500000,Prospect,Plankton,Logistics & 3PL,Mexico
+001bV000018yOndQAE,Kargho,kargho.com,5500000,Prospect,Plankton,Logistics & 3PL,Argentina
+001bV000018yOneQAE,LifeStyles,lifestyles.com,5500000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOnfQAE,Maxson Associates,maxsonassociates.com,5500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOngQAE,Pollos El Cortijo,polloscortijo.com,5500000,Prospect,Plankton,Process Manufacturing,Honduras
+001bV000018yOnhQAE,Samora Group,samoragroup.co.id,5500000,Prospect,Plankton,Process Manufacturing,Indonesia
+001bV000018yOniQAE,Snibbs,snibbs.co,5500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOnjQAE,The Farmer's Dog,thefarmersdog.com,5500000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOnkQAE,UA Brands,uabrands.com,5500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOnlQAE,Velostics,velostics.com,5500000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOnmQAE,Wellbore Integrity,wellboreintegrity.com,5500000,Prospect,Plankton,Energy & Utilities,United States
+001bV000018yOnnQAE,natura oline cosmetico,natura.net,5500000,Prospect,Plankton,Consumer Products,Mexico
+001bV000018yOnoQAE,MBM Corporation,mbmcorp.com,6300000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018yOnpQAE,SPCO,sazehpouyesh.co,6680000,Prospect,Plankton,Discrete Manufacturing,Iran
+001bV000018yOnqQAE,Flavorcloud,flavorcloud.com,7110000,Prospect,Plankton,Logistics & 3PL,India
+001bV000018yOnrQAE,CSL Behring,cslbehring.com.au,7500000,Prospect,Plankton,Pharma & Life Sciences,Australia
+001bV000018yOnsQAE,Del Monte,delmontefoods.com,7500000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOntQAE,Dynamite,dynamite.ca,7500000,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018yOnuQAE,Florida Crystals,floridacrystals.com,7500000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOnvQAE,Foil Drive,foildrive.com,7500000,Prospect,Plankton,Consumer Products,Australia
+001bV000018yOnwQAE,Living Prana,livingprana.co,7500000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOnxQAE,INDORAMA POLYPET INDONESIA,indorama.net,8800000,Prospect,Plankton,Process Manufacturing,Indonesia
+001bV000018yOnyQAE,Trademark Transportation,trademarktrans.com,9293000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOnzQAE,TSL Healthcare,tslhealthcare.com,9697000,Prospect,Plankton,Consumer Products,United Kingdom
+001bV000018yOo0QAE,Seasons Corner Market,seasonscornermarket.com,9800000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOo1QAE,Sparta Commodities,spartacommodities.com,10000000,Prospect,Plankton,Energy & Utilities,Switzerland
+001bV000018yOo2QAE,Artificial Lift Systems,extractproduction.com,11480000,Prospect,Plankton,Energy & Utilities,United States
+001bV000018yOo4QAE,Pedersen Fine Foods S.A.,pedersenfinefoods.com,13000000,Prospect,Plankton,Retail & Distribution,Panama
+001bV000018yOo5QAE,Factors Group of Companies,factorsgroup.com,14844000,Prospect,Plankton,Consumer Products,Canada
+001bV000018yOo6QAE,Orveon Global,orveonglobal.com,16006000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOo7QAE,Angelini Fine Chemicals,angelini.it,17500000,Prospect,Plankton,Pharma & Life Sciences,Italy
+001bV000018yOo8QAE,Cola Holding,coca.cola.com,17500000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOo9QAE,Green Mountain,greenmt.com,17500000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOoAQAU,Hercegovinavino,hercegovinavino.ba,17500000,Prospect,Plankton,Consumer Products,Bosnia and Herzegovina
+001bV000018yOoBQAU,Instant Brands,corporate.instantbrands.com,17500000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOoCQAU,MONASTERY,monastery.com.co,17500000,Prospect,Plankton,Retail & Distribution,Colombia
+001bV000018yOoDQAU,Mariner Logistics,marinerlogistics.com,17500000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOoEQAU,Oliva,olivarestaurants.com,17500000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOoFQAU,Our Home,our-home.com,17500000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOoGQAU,Shekel,shekel.ai,17500000,Prospect,Plankton,High-tech & Electronics,Israel
+001bV000018yOoHQAU,Zeekr Europe,zeekr.eu,17500000,Prospect,Plankton,Discrete Manufacturing,Netherlands
+001bV000018yOoIQAU,Emjay,heyemjay.com,17600000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOoJQAU,NTCA–The Rural Broadband Association,ntca.org,17830214,Prospect,Plankton,Telecommunications,United States
+001bV000018yOoKQAU,Gstarr Europe,g-star.com,18581104,Prospect,Plankton,Retail & Distribution,Netherlands
+001bV000018yOoLQAU,Compana Pet Brands,companapetbrands.com,18737000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOoMQAU,PiVAL,pival.com,19548000,Prospect,Plankton,Logistics & 3PL,Canada
+001bV000018yOoNQAU,The Bouqs,thebouqs.com,21000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOoOQAU,Amphenol RF,amphenolrf.com,21616000,Prospect,Plankton,High-tech & Electronics,United States
+001bV000018yOoPQAU,Leiters,leiters.com,22000000,Prospect,Plankton,Pharma & Life Sciences,United States
+001bV000018yOoQQAU,Topo Designs,topodesigns.com,24000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOoRQAU,RGB Brands,rgbarry.com,24432217,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOoSQAU,The Magnum Ice Cream Company,magnumicecream.com,26441117,Prospect,Plankton,Consumer Products,Netherlands
+001bV000018yOoTQAU,Enfinity,enfinity.global,26512276,Prospect,Plankton,Energy & Utilities,United States
+001bV000018yOoUQAU,Sugaright,sugaright.com,27000000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOoVQAU,Häns Kissle,hanskissle.com,29414000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOoWQAU,APG eCommerce Solutions,apgecommerce.com,30000000,Prospect,Plankton,Logistics & 3PL,United Kingdom
+001bV000018yOoXQAU,Anko Retail Incorporated,anko.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOoYQAU,Athletic Greens,athleticgreens.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOoZQAU,Atlas copco rental solutions,atlascopcorental.com,30000000,Prospect,Plankton,Discrete Manufacturing,Sweden
+001bV000018yOoaQAE,Banza,eatbanza.com,30000000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOobQAE,Branded Bills,brandedbills.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOocQAE,Capris S.A.,capris.cr,30000000,Prospect,Plankton,Retail & Distribution,Costa Rica
+001bV000018yOodQAE,CassComm,casscomm.com,30000000,Prospect,Plankton,Telecommunications,United States
+001bV000018yOoeQAE,Castel Malawi Limited,castelmalawi.com,30000000,Prospect,Plankton,Consumer Products,Malawi
+001bV000018yOofQAE,CosmoProf,cosmoprofbeauty.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOogQAE,Defyned Brands,defynedbrands.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOohQAE,DeltaX,deltax.la,30000000,Prospect,Plankton,Logistics & 3PL,Bolivia
+001bV000018yOojQAE,Enru,enru.io,30000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOokQAE,Florida's Natural,floridasnatural.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOolQAE,Genuine Foods,genuinefoods.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOomQAE,Glaube Logistics,glaubelogistics.com,30000000,Prospect,Plankton,Logistics & 3PL,Saudi Arabia
+001bV000018yOonQAE,GolfWorks,golfworks.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOooQAE,Grupo de Tiendas Asociadas S.A,gta.com.gt,30000000,Prospect,Plankton,Retail & Distribution,Guatemala
+001bV000018yOopQAE,Hitachi VHT,hitachi-vht.com,30000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOoqQAE,KIND Snacks,creativesnacks.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOorQAE,Kosas,kosas.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOosQAE,LetsTransport,letstransport.in,30000000,Prospect,Plankton,Logistics & 3PL,India
+001bV000018yOotQAE,Lixibox,lixibox.com,30000000,Prospect,Plankton,Retail & Distribution,Vietnam
+001bV000018yOouQAE,MAC.BID,mac.bid,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOovQAE,Maxima Apparel,maximaapparel.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOowQAE,McDonald's Deutschland,mcdonalds.de,30000000,Prospect,Plankton,Retail & Distribution,Germany
+001bV000018yOoxQAE,Momentive Technologies,momentivetech.com,30000000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOoyQAE,Monolith,monolithbrands.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOp0QAE,Oats Overnight,oatsovernight.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOp1QAE,Onyx Coffee Lab,onyxcoffeelab.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOp2QAE,Open Compute Project,opencompute.org,30000000,Prospect,Plankton,High-tech & Electronics,United States
+001bV000018yOp3QAE,Partesa Srl,partesa.it,30000000,Prospect,Plankton,Retail & Distribution,Italy
+001bV000018yOp4QAE,Pasteurizadora de Leon,lecheleon.com,30000000,Prospect,Plankton,Consumer Products,Mexico
+001bV000018yOp5QAE,Plaza Lama,plazalama.com,30000000,Prospect,Plankton,Retail & Distribution,Dominican Republic
+001bV000018yOp6QAE,Psycho Bunny,psychobunny.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOp7QAE,QurAlis,quralis.com,30000000,Prospect,Plankton,Pharma & Life Sciences,United States
+001bV000018yOp8QAE,Refloor,refloor.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOp9QAE,RevZilla,revzilla.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOpAQAU,Robinson Fresh,robinsonfresh.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOpBQAU,Rolls-Royce SMR,rolls-royce-smr.com,30000000,Prospect,Plankton,Energy & Utilities,United Kingdom
+001bV000018yOpCQAU,SunCup Juice,suncupjuice.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOpDQAU,TOWN & COUNTRY LIVING,tncliving.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOpEQAU,Tactacam,tactacam.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOpFQAU,Tamarindo,tamarindo.com,30000000,Prospect,Plankton,Consumer Products,Mexico
+001bV000018yOpGQAU,The Wild Foods,thewildfoods.com,30000000,Prospect,Plankton,Consumer Products,Chile
+001bV000018yOpHQAU,Unilog,unilog.company,30000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOpIQAU,Waterbar,waterbarsf.com,30000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOpJQAU,Wow Bao,wowbao.com,30000000,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOpKQAU,Xiao Chi Jie,thexcj.com,30000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOpLQAU,ngroup,ngroup.biz,30000000,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOpMQAU,Chobani Australia,chobani.com.au,34876000,Prospect,Plankton,Consumer Products,Australia
+001bV000018yOpNQAU,Sovereign Brands,sovereignbrands.com,35000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOpOQAU,Bentex,bentex.com,37000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOpPQAU,EPOS,eposaudio.com,37500000,Prospect,Plankton,High-tech & Electronics,Denmark
+001bV000018yOpQQAU,EURONICS Deutschland,euronics.de,37500000,Prospect,Plankton,Retail & Distribution,Germany
+001bV000018yOpSQAU,Invitrogen,invitrogen.com,37500000,Prospect,Plankton,Pharma & Life Sciences,India
+001bV000018yOpTQAU,Jamieson Laboratories,jamiesonlabs.com,37500000,Prospect,Plankton,Consumer Products,Canada
+001bV000018yOpUQAU,WISTER,wister-sa.com,37500000,Prospect,Plankton,Retail & Distribution,Saudi Arabia
+001bV000018yOpVQAU,Zorlu Holding,zorlu.com,37500000,Prospect,Plankton,Consumer Products,Turkey
+001bV000018yOpWQAU,"Live Comfortably, LLC",livecomfortably.com,39473000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOpXQAU,Micross,micross.com,42919594,Prospect,Plankton,High-tech & Electronics,United States
+001bV000018yOpYQAU,Dexter Group,dextergroup.com,44000000,Prospect,Plankton,Discrete Manufacturing,United States
+001bV000018yOpZQAU,Salsa Jeans,salsajeans.com,45192202,Prospect,Plankton,Retail & Distribution,Portugal
+001bV000018yOpaQAE,DMSI,dmsi.net,46937371,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOpbQAE,Brasseler USA,brasselerusa.com,48552322,Prospect,Plankton,Pharma & Life Sciences,United States
+001bV000018yOpcQAE,"Cole’s Quality Foods, Inc",coles.com,48897282,Prospect,Plankton,Consumer Products,United States
+001bV000018yOpdQAE,cxczxc,saf.com,49036391,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOpeQAE,Fisher59,fisher59.com,49483912,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOpfQAE,DAT,dat.com,49647821,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOpgQAE,Century Distribution Systems,cds-net.com,49777062,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOpiQAE,Foley Family Wines & Spirits,ffws.com,50000000,Prospect,Plankton,Consumer Products,United States
+001bV000018yOpjQAE,SmartPak,smartpak.com,50000000,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOpkQAE,Vemco,vemcott.com,51760500,Prospect,Plankton,Process Manufacturing,Colombia
+001bV000018yOplQAE,Frisa Forjados,frisa.com,57579000,Prospect,Plankton,Process Manufacturing,Mexico
+001bV000018yOpmQAE,Capacity,capacityllc.com,62850115,Prospect,Plankton,Logistics & 3PL,United States
+001bV000018yOpnQAE,Shree Maruti,shreemaruti.com,70838879,Prospect,Plankton,Logistics & 3PL,India
+001bV000018yOpoQAE,Media-Saturn,media-saturn.com,75000000,Prospect,Plankton,Consumer Products,Germany
+001bV000018yOppQAE,Aubainerie,aubainerie.com,77433300,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018yOpqQAE,Lake County Press,lakecountypress.com,77628333,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOprQAE,Save A Lot,savealot.com,78615379,Prospect,Plankton,Retail & Distribution,United States
+001bV000018yOpsQAE,Diacetone Alcohol - Diethyl Thiophosphoryl Chloride (DETC),prasolchem.com,81447548,Prospect,Plankton,Process Manufacturing,India
+001bV000018yOptQAE,Pratts Wholesale Food Service,pratts.ca,81944088,Prospect,Plankton,Retail & Distribution,Canada
+001bV000018yOpuQAE,moo,moo.com,83138000,Prospect,Plankton,Retail & Distribution,United Kingdom
+001bV000018yOpvQAE,Lamart,lamartcorp.com,93678744,Prospect,Plankton,Process Manufacturing,United States
+001bV000018yOx3QAE,Royal Canin Japon,royalcanin.co,93200000,Prospect,Plankton,Process Manufacturing,Canada
+001bV00001Ali2hQAB,Andros North America,androsna.com,52300000,Prospect,Plankton,Consumer Products,United States
+001bV00001Bb0iDQAR,Autolus Therapeutics,autolus.com,75390000,Prospect,Plankton,Pharma & Life Sciences,United Kingdom
+001bV00001EnBN3QAN,Apotheke,apothekeco.com,1700000,Prospect,Plankton,Consumer Products,United States
+001bV00001EnBN7QAN,HOS Global Foods,hosindia.com,75300000,Prospect,Plankton,Retail & Distribution,United States
+001bV00001EnC4TQAV,TDP Bakery,tdpbakery.com,3800000,Prospect,Plankton,Consumer Products,United States
+001bV00001EnC4aQAF,Pero Family Farms Food Company LLC,perofamilyfarms.com,33000000,Prospect,Plankton,Consumer Products,United States
+001bV00001EnC4cQAF,Alaffia,alaffia.com,17000000,Prospect,Plankton,Consumer Products,United States
+001bV00001EnC4gQAF,Wonder Meats,wondermeats.com,20000000,Prospect,Plankton,Consumer Products,United States
+001bV00001EnC4kQAF,Fresh Prep,freshprep.ca,73000000,Prospect,Plankton,Consumer Products,Canada
+001bV00001EnWRJQA3,La Vie,laviefoods.com,20500000,Prospect,Plankton,Consumer Products,France
+001bV00001EnWRZQA3,Bakkerij Aernoudt,bakkerijaernoudt.be,54000000,Prospect,Plankton,Consumer Products,Belgium
+001bV00001EncwfQAB,Grycan,grycan.pl,13300000,Prospect,Plankton,Consumer Products,Poland
+001bV00001EncwoQAB,Alfa Pastry,alfapastry.com,83100000,Prospect,Plankton,Consumer Products,Greece
+001bV00001EncwuQAB,Cosmo Group (NEONAIL),cosmogroup.pl,77300000,Prospect,Plankton,Consumer Products,Poland
+001bV00001EninKQAR,Félegyházi Pékség Kft.,felegyhazipekseg.com,81000000,Prospect,Plankton,Consumer Products,Hungary
+001bV00001EninbQAB,Blue Skies,blueskies.com,76700000,Prospect,Plankton,Consumer Products,United Kingdom
+001bV00001EnindQAB,Crust & Crumb,crust-crumb.com,76800000,Prospect,Plankton,Consumer Products,United Kingdom
+001bV00001EnjrdQAB,Moguntia Food Group,moguntia.com,30000000,Prospect,Plankton,Consumer Products,Germany
+001bV00001EnjrtQAB,Niche Bakers Corp.,nichebakers.com,3500000,Prospect,Plankton,Consumer Products,Canada
+001bV00001HRlYTQA1,Danessa Myricks Beauty,danessamyricksbeauty.com,20000000,Prospect,Plankton,Consumer Products,United States
+001bV00001ViZMIQA3,Biomel,biomel.life,3000000,Prospect,Plankton,Consumer Products,United Kingdom
+001bV00001ViZMMQA3,Nelsons,nelsons.com,50000000,Prospect,Plankton,Consumer Products,United Kingdom
+001bV00001ViZMNQA3,PerfectTed,perfectted.com,50000000,Prospect,Plankton,Consumer Products,United Kingdom
+001bV00001ViZMOQA3,Pharmacierge,pharmacierge.com,7500000,Prospect,Plankton,Out of ICP,United Kingdom
+001bV00001ViZMPQA3,SFI Health,sfihealth.com,50000000,Prospect,Plankton,Consumer Products,Australia
+001bV00001ViZMRQA3,Tootilab,tootilab.com,750000,Prospect,Plankton,Consumer Products,United Kingdom
