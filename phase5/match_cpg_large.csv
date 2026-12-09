@@ -1,0 +1,477 @@
+name,domain,country,revenue_usd_m,revenue_year,acquirer,source_url,notes,match,sf_id,sf_name,sf_type,sf_tier
+Nestlé,nestle.com,Switzerland,112757,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015YHv9QAG,Nestlé Europe,Prospect,Whale
+PepsiCo,pepsico.com,United States,93925,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015YHvBQAW,PepsiCo,Customer,Whale
+JBS,jbs.com.br,Brazil,86184,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV00001VoZM4QAN,JBS N.V.,,Whale
+Bunge Global,bunge.com,United States,70329,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,includes Viterra (merged 2025); rev src: Food Engineering 2026 Top 100,domain,001bV000015YHvRQAW,Bunge,Prospect,Whale
+Mars,mars.com,United States,65000,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; acquired Kellanova 2025; rev src: Food Engineering 2026 Top 100,name,001bV000015YHvxQAG,Mars,Prospect,Whale
+Anheuser-Busch InBev,ab-inbev.com,Belgium,59320,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015YHvjQAG,AB InBev,Prospect,Whale
+Tyson Foods,tysonfoods.com,United States,54441,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015YHvcQAG,Tyson Foods,Prospect,Whale
+The Coca-Cola Company,coca-colacompany.com,United States,47941,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,name,001bV000015YHw3QAG,Coca Cola,Prospect,Whale
+Cargill,cargill.com,United States,154000,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015YHusQAG,Cargill,Prospect,Whale
+Heineken,theheinekencompany.com,Netherlands,40194,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,name,001bV000015YHwIQAW,The HEINEKEN Company,Prospect,Whale
+Archer Daniels Midland,adm.com,United States,80269,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015a9XlQAI,ADM,Prospect,Whale
+Mondelez International,mondelezinternational.com,United States,38537,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015a9YfQAI,Mondelēz International,Customer,Whale
+Lactalis,lactalis.com,France,36607,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain_root,001bV000017GdaTQAS,Lactalis Canada,Prospect,Swordfish
+Danone,danone.com,France,32011,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aKCfQAM,Danone,Prospect,Whale
+MBRF Global Foods (Marfrig + BRF),mbrf.com,Brazil,29726,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,BRF merged into Marfrig 2025; rev src: Food Engineering 2026 Top 100,none,,,,
+WH Group,wh-group.com,Hong Kong,28026,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,parent of Smithfield; rev src: Food Engineering 2026 Top 100,none,,,,
+Smithfield Foods,smithfieldfoods.com,United States,15531,2025,,https://www.foodprocessing.com/top100/2026,majority-owned by WH Group; rev src: Food Processing Top 100 2026,domain,001bV000015aBx4QAE,Smithfield Foods,Prospect,Whale
+CHS Inc.,chsinc.com,United States,35462,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aKCUQA2,CHS,Prospect,Whale
+Diageo,diageo.com,United Kingdom,27225,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aKCoQAM,Diageo NA,Prospect,Orca
+Kraft Heinz,kraftheinzcompany.com,United States,24942,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aRBCQA2,HJ Heinz France SAS,Prospect,Whale
+Kweichow Moutai,moutaichina.com,China,24127,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+Grupo Bimbo,grupobimbo.com,Mexico,23687,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNvGQAU,Grupo Bimbo,Prospect,Whale
+Dairy Farmers of America,dfamilk.com,United States,23016,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNuoQAE,Dairy Farmers of America,Prospect,Whale
+Ferrero,ferrero.com,Luxembourg,22645,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aNvEQAU,Ferrero,Prospect,Whale
+Olam Group,olamgroup.com,Singapore,52070,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015YHwRQAW,Olam,Prospect,Whale
+Suntory Holdings,suntory.com,Japan,21899,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aNwpQAE,Suntory Holdings Limited,Customer,Whale
+General Mills,generalmills.com,United States,19486,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNvMQAU,General Mills,Prospect,Whale
+Barry Callebaut,barry-callebaut.com,Switzerland,18634,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aBgCQAU,Barry Callebaut Group,Prospect,Whale
+Asahi Group Holdings,asahigroup-holdings.com,Japan,18468,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV00001Vptg9QAB,Asahi Group Holdings,,Whale
+Arla Foods,arla.com,Denmark,17677,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aBxDQAU,Arla Foods,Prospect,Whale
+Keurig Dr Pepper,keurigdrpepper.com,United States,16603,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aBx9QAE,Keurig Dr Pepper,Prospect,Whale
+Yili Group,yili.com,China,16567,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+Land O'Lakes,landolakesinc.com,United States,16000,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,name,001bV000015aBwmQAE,Land O'Lakes,Prospect,Whale
+FrieslandCampina,frieslandcampina.com,Netherlands,15714,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNvuQAE,FrieslandCampina,Prospect,Whale
+Unilever,unilever.com,United Kingdom,59251,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015YHvPQAW,Unilever Headquarter,Prospect,Whale
+Red Bull,redbull.com,Austria,14310,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aNwnQAE,Red Bull,Prospect,Whale
+Carlsberg,carlsberggroup.com,Denmark,13997,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNxsQAE,Carlsberg Group,Prospect,Orca
+Saputo,saputo.com,Canada,13888,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNvoQAE,Saputo Inc.,Prospect,Whale
+Fonterra,fonterra.com,New Zealand,13871,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000018yJ4dQAE,Fonterra,Prospect,Whale
+Associated British Foods,abf.co.uk,United Kingdom,25988,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000018yJ7vQAE,Associated British Foods,Prospect,Whale
+Pernod Ricard,pernod-ricard.com,France,12858,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNvyQAE,Pernod Ricard,Prospect,Whale
+Hormel Foods,hormelfoods.com,United States,12106,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNwWQAU,Hormel Foods,Prospect,Whale
+Müller Group,muellergroup.com,Germany,12085,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000017Gd7vQAC,Unternehmensgruppe Theo Müller,Prospect,Whale
+China Mengniu Dairy,mengniu.com.cn,China,11752,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+The Hershey Company,thehersheycompany.com,United States,11692,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,name,001bV000015aNxiQAE,The Hershey Company,Prospect,Orca
+McCain Foods,mccain.com,Canada,11658,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015ZwEcQAK,McCain Foods,Prospect,Whale
+JDE Peet's,jdepeets.com,Netherlands,11640,2025,Keurig Dr Pepper,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,KDP acquisition of JDE Peet's announced Aug 2025; rev src: Food Engineering 2026 Top 100,domain,001bV000018xv9wQAA,JDE Peet's,Prospect,Orca
+Conagra Brands,conagrabrands.com,United States,11612,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,name,001bV000015aNx0QAE,Conagra Brands,Prospect,Whale
+Molson Coors,molsoncoors.com,United States,11140,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aODKQA2,Molson Coors Beverage Company,Prospect,Plankton
+J.R. Simplot,simplot.com,United States,11000,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aNyqQAE,J.R. Simplot Company,Prospect,Whale
+Constellation Brands,cbrands.com,United States,10956,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNxgQAE,Constellation Brands,Prospect,Orca
+Kirin Holdings,kirinholdings.com,Japan,15525,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000018y8z8QAA,Kirin,Prospect,Whale
+Thai Beverage,thaibev.com,Thailand,10585,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+CJ CheilJedang,cj.co.kr,South Korea,31063,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV00001VoZLcQAN,CJ CheilJedang,,Whale
+Danish Crown,danishcrown.com,Denmark,10277,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,cooperative; rev src: Food Engineering 2026 Top 100,domain,001bV000015aNwrQAE,Danish Crown,Prospect,Whale
+Südzucker,suedzucker.de,Germany,10263,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain_root,001bV000017FyJyQAK,Südzucker,Prospect,Whale
+The Campbell's Company,campbellsoupcompany.com,United States,10253,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,name,001bV000015aBgIQAU,The Campbell's Company,Prospect,Whale
+Perdue Farms,perduefarms.com,United States,9800,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,name,001bV000015aNyQQAU,Perdue Farms,Prospect,Orca
+The Magnum Ice Cream Company,magnumicecream.com,Netherlands,9269,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,Unilever spin-off Dec 2025; rev src: Food Engineering 2026 Top 100,domain,001bV000018yOoSQAU,The Magnum Ice Cream Company,Prospect,Plankton
+Dole plc,doleplc.com,Ireland,9172,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000017Gd8UQAS,Dole plc,Prospect,Orca
+The J.M. Smucker Company,jmsmucker.com,United States,9051,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aNxvQAE,The J.M. Smucker Co.,Prospect,Orca
+NH Foods,nipponham.co.jp,Japan,9187,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000018xv9PQAQ,NH Foods,Prospect,Orca
+Charoen Pokphand Foods,cpfworldwide.com,Thailand,18139,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+Monster Beverage,monsterbevcorp.com,United States,8294,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+OSI Group,osigroup.com,United States,8200,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aNyXQAU,OSI Group,Prospect,Orca
+Savencia Fromage & Dairy,savencia-fromagedairy.com,France,8161,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000017G5qfQAC,Compagnie des Fromages & RichesMonts - Groupe SAVENCIA,Prospect,Orca
+Post Holdings,postholdings.com,United States,8158,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015ZwETQA0,Post Holdings,Prospect,Orca
+Kerry Group,kerry.com,Ireland,7928,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aBgPQAU,Kerry Group,Prospect,Whale
+Yamazaki Baking,yamazakipan.co.jp,Japan,8367,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000018xv9cQAA,Yamazaki Baking,Prospect,Orca
+Ajinomoto,ajinomoto.com,Japan,10104,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000018yJ5CQAU,Ajinomoto Group,Prospect,Whale
+Schreiber Foods,schreiberfoods.com,United States,7500,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015ZwEPQA0,Schreiber Foods,Prospect,Orca
+Lindt & Sprüngli,lindt-spruengli.com,Switzerland,7453,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000017G5rEQAS,Lindt & Sprüngli,Prospect,Orca
+Dr. Oetker (Oetker Group),oetker-gruppe.de,Germany,8340,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,none,,,,
+Sodiaal,sodiaal.coop,France,7274,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,cooperative; rev src: Food Engineering 2026 Top 100,domain_root,001bV000018yGz8QAE,Sodiaal,Prospect,Swordfish
+Ingredion,ingredion.com,United States,7219,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aOE9QAM,Ingredion,Customer,Orca
+Umios (formerly Maruha Nichiro),maruha-nichiro.com,Japan,7055,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,renamed 2026; rev src: Food Engineering 2026 Top 100,domain,001bV000018xv8ZQAQ,Maruha Nichiro,Prospect,Orca
+McCormick & Company,mccormickcorporation.com,United States,6840,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,name,001bV000015ZwEZQA0,McCormick & Company,Prospect,Orca
+Itoham Yonekyu,itoham-yonekyu-holdings.com,Japan,6835,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+Mowi,mowi.com,Norway,6711,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000017G5rgQAC,Mowi,Prospect,Orca
+Agropur,agropur.com,Canada,6516,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015ZwF5QAK,Agropur,Prospect,Orca
+Lamb Weston,lambweston.com,United States,6451,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aOEAQA2,Lamb Weston,Prospect,Orca
+Gruma,gruma.com,Mexico,6374,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000017G5rUQAS,"Azteca Milling, L.P.",Prospect,Orca
+DMK Deutsches Milchkontor,dmk.de,Germany,6217,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015ZwFLQA0,DMK Group,Prospect,Orca
+Meiji Holdings,meiji.com,Japan,7488,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000018xv9CQAQ,Meiji Holdings,Prospect,Orca
+The Wonderful Company,wonderful.com,United States,6000,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aFo6QAE,Wonderful Company,Prospect,Orca
+Uni-President Enterprises,uni-president.com.tw,Taiwan,21437,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+Rich Products,richs.com,United States,5800,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,name,001bV000015aO0WQAU,Rich Products Corporation,Prospect,Swordfish
+Wuliangye Yibin,wuliangye.com.cn,China,5791,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+Anadolu Efes,anadoluefes.com,Turkey,5677,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+Barilla,barillagroup.com,Italy,5674,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aO4EQAU,Barilla Group,Prospect,Orca
+Nissui,nissui.co.jp,Japan,5941,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000018xo1zQAA,Nissui,Prospect,Orca
+Koch Foods,kochfoods.com,United States,5500,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aO18QAE,Koch Foods,Prospect,Orca
+Flowers Foods,flowersfoods.com,United States,5256,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,none,,,,
+Nisshin Seifun Group,nisshin.com,Japan,5519,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000018yJ2pQAE,Nisshin Seifun Group,Prospect,Orca
+Brown-Forman,brown-forman.com,United States,5082,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,domain,001bV000015aO0CQAU,Brown-Forman,Prospect,Orca
+Nissin Foods Holdings,nissin.com,Japan,5028,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100,name,001bV000018yIfeQAE,Nissin,Prospect,Swordfish
+E. & J. Gallo Winery,gallo.com,United States,5000,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aO0GQAU,GALLO,Prospect,Orca
+Bacardi,bacardilimited.com,Bermuda,4600,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,private; rev src: Food Engineering 2026 Top 100,domain,001bV000015aFzeQAE,Bacardi,Prospect,Orca
+Louis Dreyfus Company,ldc.com,Netherlands,53197,2025,,https://fortune.com/ranking/global500/2026/,rev src: Fortune 2026,domain,001bV000015aO76QAE,Louis Dreyfus,Prospect,Whale
+Wilmar International,wilmar-international.com,Singapore,70416,2025,,https://fortune.com/ranking/global500/2026/,rev src: Fortune 2026,none,,,,
+Foshan Haitian Flavouring and Food,haitian-food.com,China,4176,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,none,,,,
+Tingyi (Master Kong),masterkong.com.cn,China,10997,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,none,,,,
+Nongfu Spring,nongfuspring.com,China,7312,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,none,,,,
+China Resources Beer,crbeer.com.hk,China,5368,2024,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025,none,,,,
+Want Want China,want-want.com,China,3530,TTM (late 2025),,https://companiesmarketcap.com/want-want-china/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Tsingtao Brewery,tsingtao.com.cn,China,4560,TTM (late 2025),,https://companiesmarketcap.com/tsingtao/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Shanxi Xinghuacun Fen Wine,fenjiu.com.cn,China,5226,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,none,,,,
+Luzhou Laojiao,lzlj.com,China,3282,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,none,,,,
+Jiangsu Yanghe Brewery,chinayanghe.com,China,3551,2024,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025,none,,,,
+Eastroc Beverage,szeastroc.com,China,2360,2024,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025,none,,,,
+Indofood,indofood.com,Indonesia,10233,2025,,https://www.forbes.com/lists/global2000/,parent First Pacific (Forbes revenue); rev src: Forbes Global 2000 2026,none,,,,
+Britannia Industries,britannia.co.in,India,2140,TTM (late 2025),,https://companiesmarketcap.com/britannia-industries/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIsAQAU,Britannia,Prospect,Swordfish
+Nestlé India,nestle.in,India,2590,TTM (late 2025),,https://companiesmarketcap.com/nestle-india/revenue/,subsidiary of Nestlé; rev src: companiesmarketcap.com revenue ranking,domain_root,001bV000015YHv9QAG,Nestlé Europe,Prospect,Whale
+Tata Consumer Products,tataconsumer.com,India,2300,TTM (late 2025),,https://companiesmarketcap.com/tata-consumer-products/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aO6IQAU,Tata Consumer Products,Prospect,Swordfish
+ITC Limited,itcportal.com,India,9156,2025,,https://www.forbes.com/lists/global2000/,FMCG/tobacco conglomerate; rev src: Forbes Global 2000 2026,name,001bV000017GdYUQA0,ITC Holdings Corp.,Prospect,Swordfish
+Hindustan Unilever,hul.co.in,India,7230,TTM (late 2025),,https://companiesmarketcap.com/hindustan-unilever/revenue/,subsidiary of Unilever; rev src: companiesmarketcap.com revenue ranking,none,,,,
+Dabur India,dabur.com,India,1480,TTM (late 2025),,https://companiesmarketcap.com/dabur/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIkDQAU,Dabur,Prospect,Swordfish
+Marico,marico.com,India,1570,TTM (late 2025),,https://companiesmarketcap.com/marico/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIfQQAU,Marico,Prospect,Swordfish
+Godrej Consumer Products,godrejcp.com,India,1770,TTM (late 2025),,https://companiesmarketcap.com/godrej/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aO6YQAU,Godrej Consumer Products,Prospect,Swordfish
+Adani Wilmar (AWL Agri Business),adaniwilmar.com,India,8790,TTM (late 2025),,https://companiesmarketcap.com/adani-wilmar/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yJ3RQAU,Adani Wilmar,Prospect,Orca
+Amul (GCMMF),amul.com,India,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Parle Products,parleproducts.com,India,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yIz8QAE,Parle Products,Prospect,Swordfish
+Orkla,orkla.com,Norway,6890,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,none,,,,
+Grupo Nutresa,gruponutresa.com,Colombia,5079,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000018yIzfQAE,Grupo Nutresa S.A.,Prospect,Swordfish
+Arcor,arcor.com,Argentina,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Alpina,alpina.com,Colombia,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Sigma Alimentos,sigma-alimentos.com,Mexico,9273,2025,,https://www.foodprocessing.com/top100/2026,subsidiary of Alfa (now Sigma Foods); rev src: Food Processing Top 100 2026,domain,001bV000015ZwEVQA0,Sigma,Prospect,Orca
+Grupo Lala,grupolala.com,Mexico,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),name,001bV000018yGz1QAE,Grupo Lala,Prospect,Swordfish
+Grupo Herdez,grupoherdez.com.mx,Mexico,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Minerva Foods,minervafoods.com,Brazil,10700,TTM (late 2025),,https://companiesmarketcap.com/minerva-sa/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+M. Dias Branco,mdiasbranco.com.br,Brazil,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Camil Alimentos,camil.com.br,Brazil,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Ambev,ambev.com.br,Brazil,16910,TTM (late 2025),,https://companiesmarketcap.com/ambev/revenue/,subsidiary of AB InBev; rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yJ4YQAU,Ambev,Prospect,Whale
+Aurora Coop,auroracoop.com.br,Brazil,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Lotte Wellfood,lottewellfood.com,South Korea,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Nongshim,nongshim.com,South Korea,2530,TTM (late 2025),,https://companiesmarketcap.com/nongshim/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Orion Corp,orionworld.com,South Korea,2510,TTM (late 2025),,https://companiesmarketcap.com/orion/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Ottogi,ottogi.co.kr,South Korea,2580,TTM (late 2025),,https://companiesmarketcap.com/ottogi/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Daesang,daesang.com,South Korea,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Lotte Chilsung Beverage,lottechilsung.co.kr,South Korea,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+HiteJinro,hitejinro.com,South Korea,1650,TTM (late 2025),,https://companiesmarketcap.com/hitejinro/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Samyang Foods,samyangfoods.com,South Korea,1990,TTM (late 2025),,https://companiesmarketcap.com/samyang-foods/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Calbee,calbee.co.jp,Japan,2200,TTM (late 2025),,https://companiesmarketcap.com/calbee-inc/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIu8QAE,Calbee,Prospect,Swordfish
+Kikkoman,kikkoman.com,Japan,4990,TTM (late 2025),,https://companiesmarketcap.com/kikkoman/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yJ24QAE,Kikkoman Corporation,Prospect,Swordfish
+Morinaga Milk Industry,morinagamilk.co.jp,Japan,3640,TTM (late 2025),,https://companiesmarketcap.com/morinaga-milk-industry/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yGyJQAU,Morinaga Milk,Prospect,Swordfish
+Ezaki Glico,glico.com,Japan,2370,TTM (late 2025),,https://companiesmarketcap.com/ezaki-glico/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yItuQAE,Ezaki Glico USA,Prospect,Swordfish
+Megmilk Snow Brand,meg-snow.com,Japan,3890,TTM (late 2025),,https://companiesmarketcap.com/megmilk-snow-brand/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yJ1QQAU,Megmilk Snow Brand,Prospect,Swordfish
+Kewpie,kewpie.com,Japan,3380,TTM (late 2025),,https://companiesmarketcap.com/kewpie-corporation/revenue/,rev src: companiesmarketcap.com revenue ranking,domain_root,001bV000018yJ0NQAU,KEWPIE,Prospect,Swordfish
+Prima Meat Packers,primaham.co.jp,Japan,3070,TTM (late 2025),,https://companiesmarketcap.com/prima-meat-packers/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIzkQAE,Prima Meat Packers,Prospect,Swordfish
+Toyo Suisan,maruchan.co.jp,Japan,3490,TTM (late 2025),,https://companiesmarketcap.com/toyo-suisan/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Kagome,kagome.co.jp,Japan,1910,TTM (late 2025),,https://companiesmarketcap.com/kagome/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIniQAE,Kagome Co.,Prospect,Swordfish
+Sapporo Holdings,sapporoholdings.jp,Japan,3090,TTM (late 2025),,https://companiesmarketcap.com/sapporo/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yGy5QAE,SAPPORO HOLDINGS,Prospect,Swordfish
+Takara Holdings,takara.co.jp,Japan,2590,TTM (late 2025),,https://companiesmarketcap.com/takara-holdings/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018xiQaQAI,Takara Holdings,Prospect,Swordfish
+Ito En,itoen-global.com,Japan,3220,TTM (late 2025),,https://companiesmarketcap.com/ito-en/revenue/,rev src: companiesmarketcap.com revenue ranking,name,001bV000018yIzmQAE,ITO EN,Prospect,Swordfish
+Suntory Beverage & Food,suntory.com/softdrink,Japan,11200,2024,,https://www.forbes.com/lists/global2000/,Suntory subsidiary; rev src: Forbes Global 2000 2025,domain,001bV000015aNwpQAE,Suntory Holdings Limited,Customer,Whale
+Nichirei,nichirei.co.jp,Japan,4940,TTM (late 2025),,https://companiesmarketcap.com/nichirei-corporation/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yJ2QQAU,Nichirei,Prospect,Swordfish
+Fuji Oil Holdings,fujioilholdings.com,Japan,4770,TTM (late 2025),,https://companiesmarketcap.com/fuji-oil-holdings/revenue/,rev src: companiesmarketcap.com revenue ranking,name,001bV000018xo0sQAA,Fuji Oil,Prospect,Orca
+Treasury Wine Estates,tweglobal.com,Australia,1770,TTM (late 2025),,https://companiesmarketcap.com/treasury-wine-estates/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIrfQAE,Treasury Wine Estates,Prospect,Swordfish
+Inghams Group,inghams.com.au,Australia,2230,TTM (late 2025),,https://companiesmarketcap.com/inghams-group/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Bega Cheese,begagroup.com.au,Australia,2610,TTM (late 2025),,https://companiesmarketcap.com/bega-cheese/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+a2 Milk Company,thea2milkcompany.com,New Zealand,1110,TTM (late 2025),,https://companiesmarketcap.com/the-a2-milk-company/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIfAQAU,The a2 Milk Company,Prospect,Swordfish
+Pilgrim's Pride,pilgrims.com,United States,17878,2024,,https://www.foodprocessing.com/top100/2025,JBS majority-owned; rev src: Food Processing Top 100 2025,domain,001bV000015aBwJQAU,Pilgrim's,Prospect,Whale
+National Beef Packing,nationalbeef.com,United States,29728,2025,,https://www.foodprocessing.com/top100/2026,Marfrig/MBRF majority-owned; rev src: Food Processing Top 100 2026,domain,001bV000017Gd7iQAC,National Beef Packing Company LLC,Prospect,Whale
+Wayne-Sanderson Farms,waynesandersonfarms.com,United States,8800,2025,,https://www.foodprocessing.com/top100/2026,Cargill/Continental Grain JV; rev src: Food Processing Top 100 2026,domain,001bV000017Gd8jQAC,Wayne Farms,Prospect,Orca
+Bimbo Bakeries USA,bimbobakeriesusa.com,United States,23751,2025,,https://www.foodprocessing.com/top100/2026,Grupo Bimbo subsidiary; rev src: Food Processing Top 100 2026,domain,001bV000015aNy5QAE,Bimbo Bakeries USA,Prospect,Orca
+Lactalis USA,lactalisamericangroup.com,United States,36701,2025,,https://www.foodprocessing.com/top100/2026,Lactalis subsidiary; rev src: Food Processing Top 100 2026,domain,001bV000017GdsLQAS,Lactalis American Group,Prospect,Plankton
+Danone North America,danonenorthamerica.com,United States,32093,2025,,https://www.foodprocessing.com/top100/2026,Danone subsidiary; rev src: Food Processing Top 100 2026,domain,001bV000015aO6dQAE,Danone North America,Prospect,Swordfish
+Golden State Foods,goldenstatefoods.com,United States,5000,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000015ZxANQA0,Golden State Foods,Prospect,Orca
+Prairie Farms Dairy,prairiefarms.com,United States,4690,2025,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026,domain,001bV000015aFmvQAE,Prairie Farms,Prospect,Swordfish
+Great Lakes Cheese,greatlakescheese.com,United States,4000,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000017FueFQAS,Great Lakes Cheese,Prospect,Swordfish
+Mountaire Farms,mountaire.com,United States,3800,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000017FuegQAC,Mountaire Farms,Prospect,Swordfish
+Premium Brands Holdings,premiumbrandsholdings.com,Canada,5461,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,domain,001bV000017GdCgQAK,Premium Brands Holdings Corporation,Prospect,Orca
+Grassland Dairy Products,grassland.com,United States,3500,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,none,,,,
+HP Hood,hood.com,United States,3500,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000018yGxgQAE,Hood,Prospect,Swordfish
+Schwan's Company,schwans.com,United States,3500,2025,,https://www.foodprocessing.com/top100/2026,CJ CheilJedang subsidiary; rev src: Food Processing Top 100 2026,name,001bV000015ZxAgQAK,Schwan's Company,Prospect,Swordfish
+Suntory Global Spirits,suntoryglobalspirits.com,United States,21972,2025,,https://www.foodprocessing.com/top100/2026,Suntory subsidiary; rev src: Food Processing Top 100 2026,name,001bV000015ZxAWQA0,Suntory Global Spirits,Customer,Swordfish
+California Dairies,californiadairies.com,United States,4300,2025,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026,none,,,,
+Chobani,chobani.com,United States,3200,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000015aRBYQA2,Chobani,Prospect,Swordfish
+Shamrock Foods,shamrockfoods.com,United States,3100,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000015aRBRQA2,Shamrock Foods Company,Prospect,Orca
+American Foods Group,americanfoodsgroup.com,United States,4000,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000017GdaZQAS,American Foods Group,Prospect,Swordfish
+Tropicana Brands Group,tropicanabrandsgroup.com,United States,3000,2025,,https://www.foodprocessing.com/top100/2026,private (PAI/PepsiCo); rev src: Food Processing Top 100 2026,domain,001bV000015aO9XQAU,Tropicana Brands Group,Prospect,Swordfish
+Arizona Beverages,drinkarizona.com,United States,2500,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000018yIsGQAU,AriZona Beverage Co.,Prospect,Swordfish
+Cal-Maine Foods,calmainefoods.com,United States,4262,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000017FudoQAC,"Cal-Maine Foods, Inc.",Prospect,Swordfish
+Maker's Pride (formerly Hearthside),makerspride.com,United States,2900,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000015aFo3QAE,Maker's Pride,Prospect,Swordfish
+Maple Leaf Foods,mapleleaffoods.com,Canada,2857,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,name,001bV000015aO10QAE,Maple Leaf Foods Inc,Prospect,Swordfish
+Foster Farms,fosterfarms.com,United States,2500,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000017GdUTQA0,Foster Farms,Prospect,Swordfish
+TreeHouse Foods,treehousefoods.com,United States,2500,2025,Investindustrial,https://www.foodprocessing.com/top100/2026,taken private by Investindustrial 2026; rev src: Food Processing Top 100 2026,domain,001bV000015aO1hQAE,"TreeHouse Foods, Inc.",Customer,Swordfish
+Froneri (Dreyer's),froneri.com,United Kingdom,6538,2025,,https://www.foodprocessing.com/top100/2026,private JV; rev src: Food Processing Top 100 2026,domain,001bV000017G5rwQAC,Froneri,Prospect,Orca
+BellRing Brands,bellring.com,United States,2317,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,domain,001bV000018xiQMQAY,BellRing Brands (Premier Protein),Prospect,Swordfish
+Hilmar Cheese,hilmarcheese.com,United States,2800,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000018yIy2QAE,Hilmar Cheese,Prospect,Swordfish
+Ferrara Candy,ferrarausa.com,United States,2200,2025,,https://www.foodprocessing.com/top100/2026,Ferrero group; rev src: Food Processing Top 100 2026,name,001bV000015aO63QAE,Ferrara Candy,Prospect,Swordfish
+Butterball,butterball.com,United States,2088,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000017Gdn0QAC,Butterball,Prospect,Plankton
+Seaboard Corp,seaboardcorp.com,United States,9746,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000018yJ4TQAU,Seaboard,Prospect,Orca
+Del Monte Foods,delmonte.com,United States,4074,2025,,https://www.foodprocessing.com/top100/2026,Chapter 11 2025; assets sold; rev src: Food Processing Top 100 2026,name,001bV000018yOnsQAE,Del Monte,Prospect,Plankton
+Reser's Fine Foods,resers.com,United States,2000,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000015aO6SQAU,Reser's Fine Foods,Prospect,Swordfish
+Boston Beer Company,bostonbeer.com,United States,1965,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,domain,001bV000015aO5GQAU,The Boston Beer Company,Prospect,Swordfish
+Marzetti Company (Lancaster Colony),marzetti.com,United States,1909,2025,,https://www.foodprocessing.com/top100/2026,renamed from Lancaster Colony 2025; rev src: Food Processing Top 100 2026,none,,,,
+Triumph Foods,triumphfoods.com,United States,1900,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000017Gdq2QAC,"Triumph Foods, L.L.C.",Prospect,Plankton
+B&G Foods,bgfoods.com,United States,1829,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,domain,001bV000015aO5iQAE,B&G,Prospect,Swordfish
+Leprino Foods,leprinofoods.com,United States,3600,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000018yIkKQAU,Leprino Foods,Prospect,Swordfish
+Sargento Foods,sargento.com,United States,1700,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000015aG0JQAU,Sargento,Prospect,Swordfish
+Seneca Foods,senecafoods.com,United States,1660,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,domain,001bV000017Fw6kQAC,Seneca Foods Corporation,Prospect,Swordfish
+Kellanova,kellanova.com,United States,12749,2024,Mars,https://www.foodprocessing.com/top100/2025,acquired by Mars Dec 2025; rev src: Food Processing Top 100 2025,domain,001bV000015aNw3QAE,Kellanova,Prospect,Whale
+WK Kellogg Co,wkkellogg.com,United States,2708,2024,Ferrero,https://www.foodprocessing.com/top100/2025,acquired by Ferrero 2025; rev src: Food Processing Top 100 2025,domain,001bV000015ZxBRQA0,WK Kellogg Co,Prospect,Swordfish
+J&J Snack Foods,jjsnack.com,United States,1583,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,domain,001bV000015aO6sQAE,J&J Snack Foods Corp,Prospect,Swordfish
+Utz Brands,utzsnacks.com,United States,1439,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,domain,001bV000015aO7HQAU,"Utz Brands, Inc.",Prospect,Swordfish
+McKee Foods,mckeefoods.com,United States,1400,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000015aO6AQAU,McKee Foods Corporation,Prospect,Swordfish
+National Beverage Corp,nationalbeverage.com,United States,1181,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,domain,001bV000018yIfvQAE,National Beverage,Prospect,Swordfish
+American Crystal Sugar,crystalsugar.com,United States,1200,2025,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026,domain,001bV000017Fw5wQAC,American Crystal Sugar Company,Prospect,Swordfish
+Organic Valley (CROPP),organicvalley.coop,United States,1200,2025,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026,none,,,,
+Darigold,darigold.com,United States,2100,2025,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026,domain,001bV000015aHYTQA2,Darigold,Prospect,Plankton
+Hain Celestial,hain.com,United States,1736,2024,,https://www.foodprocessing.com/top100/2025,rev src: Food Processing Top 100 2025,domain,001bV000015aO6mQAE,Hain Celestial,Prospect,Swordfish
+SugarCreek,sugarcreek.com,United States,1087,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000018xWh7QAE,SugarCreek,Prospect,Plankton
+Monogram Foods,monogramfoods.com,United States,1417,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000017GdjeQAC,Monogram Foods,Prospect,Plankton
+Case Farms,casefarms.com,United States,1266,2025,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026,domain,001bV000017G9pcQAC,"Case Farms, Inc.",Prospect,Plankton
+Agri-Mark,agrimark.net,United States,1000,2025,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026,none,,,,
+Foremost Farms,foremostfarms.com,United States,1700,2025,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026,domain,001bV000017GdqLQAS,Foremost Farms USA,Prospect,Plankton
+Borden Dairy,bordendairy.com,United States,1200,2024,,https://www.foodprocessing.com/top100/2025,private; rev src: Food Processing Top 100 2025,domain,001bV000018y6pvQAA,Borden Dairy,Prospect,Swordfish
+Associated Milk Producers,ampi.com,United States,1300,2025,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026,domain,001bV000018yIsFQAU,AMPI,Prospect,Swordfish
+Sazerac,sazerac.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GN7jQAG,Sazerac Company,Prospect,Swordfish
+Primo Brands,primobrands.com,United States,6664,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aNzKQAU,Primo Brands,Prospect,Orca
+Celsius Holdings,celsius.com,United States,3160,TTM (late 2025),,https://companiesmarketcap.com/celsius-holdings/revenue/,rev src: companiesmarketcap.com revenue ranking,name,001bV000015ZxAlQAK,Celsius Holdings,Prospect,Swordfish
+Simply Good Foods,thesimplygoodfoodcompany.com,United States,1451,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,name,001bV000018yIjLQAU,Simply Good,Prospect,Swordfish
+Hostess Brands,hostessbrands.com,United States,,,J.M. Smucker,,acquired by Smucker 2023; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV00001DykEhQAJ,Hostess Brands,,Unclassified
+Sovos Brands,sovosbrands.com,United States,,,Campbell's,,acquired by Campbell's 2024; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Blue Diamond Growers,bluediamond.com,United States,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aRBvQAM,Blue Diamond Growers,Prospect,Swordfish
+Mission Produce,missionproduce.com,United States,1330,TTM (late 2025),,https://companiesmarketcap.com/mission-produce/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yHmoQAE,Mission Produce®,Prospect,Swordfish
+Fresh Del Monte Produce,freshdelmonte.com,United States,4074,2025,,https://www.foodprocessing.com/top100/2026,rev src: Food Processing Top 100 2026,domain,001bV000015aFncQAE,Fresh Del Monte,Prospect,Swordfish
+Tillamook County Creamery,tillamook.com,United States,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO9lQAE,Tillamook,Prospect,Plankton
+Johnsonville,johnsonville.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aG0FQAU,Johnsonville,Prospect,Swordfish
+Pladis,pladisglobal.com,United Kingdom,,,,,Yildiz Holding; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO9dQAE,pladis,Prospect,Plankton
+Yildiz Holding,yildizholding.com.tr,Turkey,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Ülker Bisküvi,ulker.com.tr,Turkey,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Premier Foods,premierfoods.co.uk,United Kingdom,1550,TTM (late 2025),,https://companiesmarketcap.com/premier-foods/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIkJQAU,Premier Foods,Prospect,Swordfish
+Tate & Lyle,tateandlyle.com,United Kingdom,2650,TTM (late 2025),,https://companiesmarketcap.com/tate-lyle/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018xiQSQAY,Tate & Lyle,Prospect,Swordfish
+Cranswick,cranswick.plc.uk,United Kingdom,3940,TTM (late 2025),,https://companiesmarketcap.com/cranswick/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yJ0oQAE,Cranswick,Prospect,Swordfish
+Greencore,greencore.com,Ireland,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO4FQAU,Greencore,Prospect,Swordfish
+Bakkavor,bakkavor.com,United Kingdom,,,Greencore,,acquired by Greencore 2026; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yIylQAE,Bakkavor Group,Prospect,Swordfish
+Britvic,britvic.com,United Kingdom,,,Carlsberg,,acquired by Carlsberg Jan 2025; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yIncQAE,Britvic,Prospect,Swordfish
+AG Barr,agbarr.co.uk,United Kingdom,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aOAOQA2,A.G. Barr,Prospect,Plankton
+Hilton Foods,hiltonfoods.com,United Kingdom,5670,TTM (late 2025),,https://companiesmarketcap.com/hilton-food-group-plc/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdCTQA0,Hilton Foods Ireland,Prospect,Plankton
+2 Sisters Food Group,2sfg.com,United Kingdom,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yIslQAE,2SFG,Prospect,Swordfish
+Samworth Brothers,samworthbrothers.co.uk,United Kingdom,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yIhaQAE,Samworth Brothers,Prospect,Swordfish
+Warburtons,warburtons.co.uk,United Kingdom,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yIOFQA2,Warburtons,Prospect,Plankton
+Glanbia,glanbia.com,Ireland,3940,TTM (late 2025),,https://companiesmarketcap.com/glanbia-plc/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aNzdQAE,Glanbia,Prospect,Orca
+Kerry Dairy Ireland,kerrydairyireland.com,Ireland,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Ornua,ornua.com,Ireland,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO1ZQAU,Ornua,Prospect,Swordfish
+Dawn Meats,dawnmeats.com,Ireland,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+ABP Food Group,abpfoodgroup.com,Ireland,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdCNQA0,ABP Food Group,Prospect,Orca
+Tirlán,tirlan.com,Ireland,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Bonduelle,bonduelle.com,France,2490,TTM (late 2025),,https://companiesmarketcap.com/bonduelle/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdWGQA0,Bonduelle,Prospect,Swordfish
+Bigard,bigard.fr,France,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yJ38QAE,Bigard,Prospect,Orca
+LDC (Lambert Dodard Chancereul),ldc.fr,France,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017G5rSQAS,Groupe LDC,Prospect,Orca
+Bel Group,groupe-bel.com,France,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV00001AQAIPQA5,Groupe Bel,Prospect,Swordfish
+Lesaffre,lesaffre.com,France,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO1tQAE,Lesaffre,Prospect,Swordfish
+Tereos,tereos.com,France,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017G5reQAC,Tereos,Prospect,Orca
+Agrial,agrial.com,France,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017G5qhQAC,Agrial,Prospect,Orca
+Rémy Cointreau,remy-cointreau.com,France,1080,TTM (late 2025),,https://companiesmarketcap.com/remy-cointreau/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aFzrQAE,Rémy Cointreau,Prospect,Swordfish
+LVMH Moët Hennessy,lvmh.com,France,94811,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,wine & spirits division; rev src: Food Engineering 2026 Top 100,domain,001bV000015YHvDQAW,LVMH,Prospect,Whale
+Andros,andros.fr,France,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV00001AmJVAQA3,Andros Food Global,Prospect,Swordfish
+Campari Group,camparigroup.com,Italy,3460,TTM (late 2025),,https://companiesmarketcap.com/campari/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015ZxAbQAK,Campari Group,Prospect,Swordfish
+Lavazza,lavazzagroup.com,Italy,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),name,001bV000015aO1TQAU,Lavazza,Prospect,Swordfish
+Granarolo,granarolo.it,Italy,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yOpRQAU,Granarolo,Prospect,Swordfish
+Cremonini,cremonini.it,Italy,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Veronesi Group (AIA),gruppoveronesi.it,Italy,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yGybQAE,Gruppo Veronesi,Prospect,Swordfish
+Ebro Foods,ebrofoods.es,Spain,3540,TTM (late 2025),,https://companiesmarketcap.com/ebro-foods/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdI9QAK,Ebro Foods S.A,Prospect,Swordfish
+Mahou San Miguel,mahou-sanmiguel.com,Spain,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aRBnQAM,Mahou San Miguel,Prospect,Swordfish
+Damm,damm.com,Spain,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),name,001bV000018xiQnQAI,Damm,Prospect,Swordfish
+Grupo Fuertes (ElPozo),grupofuertes.com,Spain,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yI4lQAE,Grupo Fuertes,Prospect,Plankton
+Vall Companys,vallcompanys.es,Spain,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Viscofan,viscofan.com,Spain,1470,TTM (late 2025),,https://companiesmarketcap.com/viscofan/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdbPQAS,Viscofan,Prospect,Swordfish
+Tönnies,toennies.de,Germany,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017G5rIQAS,Tönnies group of companies,Prospect,Orca
+Westfleisch,westfleisch.de,Germany,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdH4QAK,WESTFLEISCH,Prospect,Swordfish
+PHW Gruppe (Wiesenhof),phw-gruppe.de,Germany,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Vion Food Group,vionfoodgroup.com,Netherlands,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdX1QAK,Vion Food Group,Prospect,Swordfish
+Hochland,hochland-group.com,Germany,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdW6QAK,Hochland,Prospect,Swordfish
+Ehrmann,ehrmann.de,Germany,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain_root,001bV000018yIiXQAU,Ehrmann,Prospect,Swordfish
+Haribo,haribo.com,Germany,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015ZxAuQAK,Haribo,Prospect,Swordfish
+August Storck,storck.com,Germany,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015ZxBPQA0,Storck,Prospect,Swordfish
+Emmi,emmi.com,Switzerland,5990,TTM (late 2025),,https://companiesmarketcap.com/emmi-ag/revenue/,rev src: companiesmarketcap.com revenue ranking,domain_root,001bV000018yJ2GQAU,Emmi Group,Prospect,Swordfish
+Bell Food Group,bellfoodgroup.com,Switzerland,6170,TTM (late 2025),,https://companiesmarketcap.com/bell-food-group/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdCjQAK,Bell Food Group AG,Prospect,Orca
+Vandemoortele,vandemoortele.com,Belgium,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdX2QAK,Vandemoortele,Prospect,Swordfish
+Lotus Bakeries,lotusbakeries.com,Belgium,1590,TTM (late 2025),,https://companiesmarketcap.com/lotus-bakeries/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017Fw7AQAS,Lotus Bakeries,Prospect,Swordfish
+Puratos,puratos.com,Belgium,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015ZxB4QAK,Puratos,Prospect,Swordfish
+Agristo,agristo.com,Belgium,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdbkQAC,Agristo,Prospect,Swordfish
+Royal Cosun,cosun.com,Netherlands,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdHQQA0,Royal Cosun,Prospect,Swordfish
+Upfield,upfield.com,Netherlands,,,,,private (KKR); revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Valio,valio.com,Finland,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdVWQA0,Valio,Prospect,Swordfish
+Atria,atria.com,Finland,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),fuzzy,001bV000017GdiWQAS,Patria,Prospect,Plankton
+Fazer,fazergroup.com,Finland,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Paulig,pauliggroup.com,Finland,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017mcKzQAI,Paulig Group,Prospect,Swordfish
+Royal Unibrew,royalunibrew.com,Denmark,2440,TTM (late 2025),,https://companiesmarketcap.com/royal-unibrew/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yItgQAE,Royal Unibrew A/S,Prospect,Swordfish
+Lantmännen,lantmannen.com,Sweden,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017G5rfQAC,Lantmännen,Prospect,Orca
+AAK,aak.com,Sweden,4790,TTM (late 2025),,https://companiesmarketcap.com/aak/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aFntQAE,AAK,Prospect,Swordfish
+Leroy Seafood,leroyseafood.com,Norway,3390,TTM (late 2025),,https://companiesmarketcap.com/leroy-seafood/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+SalMar,salmar.no,Norway,3150,TTM (late 2025),,https://companiesmarketcap.com/salmar/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdVmQAK,SalMar,Prospect,Swordfish
+Nortura,nortura.no,Norway,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018xv9bQAA,Nortura,Prospect,Orca
+TINE,tine.no,Norway,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdVdQAK,TINE,Prospect,Swordfish
+Maspex,maspex.com,Poland,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Animex/ Cedrob,cedrob.com.pl,Poland,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV00001EninVQAR,Cedrob S.A.,Prospect,Swordfish
+Mlekovita,mlekovita.com.pl,Poland,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+MHP,mhp.com.ua,Ukraine,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Coca-Cola Europacific Partners,cocacolaep.com,United Kingdom,24523,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,COKE_BOTTLER; rev src: Food Engineering 2026 Top 100,name,001bV000015a1hsQAA,Coca-Cola Europacific Partners,Prospect,Plankton
+Coca-Cola HBC,coca-colahellenic.com,Switzerland,13604,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,COKE_BOTTLER; rev src: Food Engineering 2026 Top 100,name,001bV000015aNwmQAE,Coca-Cola HBC,Prospect,Whale
+Coca-Cola FEMSA,coca-colafemsa.com,Mexico,16152,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,COKE_BOTTLER; rev src: Food Engineering 2026 Top 100,name,001bV000015aNvwQAE,Coca-Cola FEMSA,Prospect,Whale
+FEMSA,femsa.com,Mexico,43778,2025,,https://fortune.com/ranking/global500/2026/,COKE_BOTTLER parent (also OXXO retail); rev src: Fortune 2026,domain,001bV000015aNvwQAE,Coca-Cola FEMSA,Prospect,Whale
+Arca Continental,arcacontal.com,Mexico,13524,2025,,https://www.forbes.com/lists/global2000/,COKE_BOTTLER; rev src: Forbes Global 2000 2026,domain,001bV000015aNwgQAE,Arca Continental,Prospect,Whale
+Coca-Cola Consolidated,cokeconsolidated.com,United States,7228,2025,,https://fortune.com/ranking/fortune500/2026/,COKE_BOTTLER; rev src: Fortune 2026,name,001bV000015ZwEYQA0,Coca-Cola Consolidated,Customer,Orca
+Coca-Cola Bottlers Japan,ccbji.co.jp,Japan,5702,2025,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,COKE_BOTTLER; rev src: Food Engineering 2026 Top 100,domain,001bV000015aG1CQAU,CCBJ,Prospect,Plankton
+Swire Coca-Cola,swirecocacola.com,Hong Kong,,,,,COKE_BOTTLER; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aOAaQAM,Swire Coca-Cola LTD - China,Prospect,Plankton
+Coca-Cola İçecek,cci.com.tr,Turkey,4990,TTM (late 2025),,https://companiesmarketcap.com/coca-cola-icecek/revenue/,COKE_BOTTLER; rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aBh1QAE,Coca-Cola CCI,Prospect,Whale
+Embotelladora Andina,koandina.com,Chile,,,,,COKE_BOTTLER; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Reyes Coca-Cola Bottling,reyescocacola.com,United States,,,,,COKE_BOTTLER; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO5nQAE,Reyes Coca-Cola Bottling,Customer,Swordfish
+Coca-Cola Beverages Africa,ccbagroup.com,South Africa,,,,,COKE_BOTTLER; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aBh2QAE,Coca-Cola Beverages Africa,Prospect,Whale
+Liberty Coca-Cola Beverages,libertycoke.com,United States,,,,,COKE_BOTTLER; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO7eQAE,Liberty Coca-Cola Beverages,Prospect,Swordfish
+Coca-Cola UNITED,cocacolaunited.com,United States,,,,,COKE_BOTTLER; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015ZwEfQAK,"Coca-Cola Bottling Company UNITED, Inc.",Prospect,Orca
+Coca-Cola Beverages Florida,cocacolaflorida.com,United States,,,,,COKE_BOTTLER; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO68QAE,Coca-Cola Beverages Florida,Prospect,Swordfish
+Coca-Cola Southwest Beverages,cocacolaswb.com,United States,,,,,COKE_BOTTLER; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aFn6QAE,Coca-Cola Southwest Beverages,Prospect,Swordfish
+Hindustan Coca-Cola Beverages,hccb.in,India,,,,,COKE_BOTTLER; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yIyZQAU,Hindustan Coca-Cola Beverages,Prospect,Swordfish
+Procter & Gamble,pg.com,United States,84284,2025,,https://fortune.com/ranking/global500/2026/,rev src: Fortune 2026,name,001bV000015a9XkQAI,Procter & Gamble,Prospect,Whale
+L'Oréal,loreal.com,France,49687,2025,,https://fortune.com/ranking/global500/2026/,rev src: Fortune 2026,domain,001bV000015YHw6QAG,L'Oréal,Prospect,Whale
+Colgate-Palmolive,colgatepalmolive.com,United States,20382,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aNv6QAE,Colgate-Palmolive,Prospect,Whale
+Kimberly-Clark,kimberly-clark.com,United States,19701,2025,,https://fortune.com/ranking/fortune500/2026/,acquiring Kenvue (announced Nov 2025); rev src: Fortune 2026,domain,001bV000015aBwgQAE,Kimberly-Clark,Prospect,Whale
+Kenvue,kenvue.com,United States,15124,2025,Kimberly-Clark,https://fortune.com/ranking/fortune500/2026/,acquisition by Kimberly-Clark announced Nov 2025; rev src: Fortune 2026,domain,001bV000015aBxGQAU,Kenvue,Prospect,Whale
+Haleon,haleon.com,United Kingdom,14536,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000015aBxLQAU,Haleon,Prospect,Whale
+Reckitt,reckitt.com,United Kingdom,18721,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000015aBxSQAU,Reckitt,Prospect,Whale
+Henkel,henkel.com,Germany,23130,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000015aNuYQAU,Henkel,Prospect,Whale
+Beiersdorf,beiersdorf.com,Germany,11119,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000015aBg9QAE,Beiersdorf,Prospect,Whale
+Essity,essity.com,Sweden,14487,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000015aG0pQAE,Essity,Prospect,Whale
+Kao,kao.com,Japan,11361,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000015aNx1QAE,Kao,Prospect,Whale
+Unicharm,unicharm.co.jp,Japan,6528,2024,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025,domain,001bV000018yJ3vQAE,Unicharm,Prospect,Orca
+Shiseido,shiseido.com,Japan,6400,TTM (late 2025),,https://companiesmarketcap.com/shiseido/revenue/,rev src: companiesmarketcap.com revenue ranking,domain_root,001bV000018yIAAQA2,Shiseido,Prospect,Plankton
+Lion Corporation,lion.co.jp,Japan,2780,TTM (late 2025),,https://companiesmarketcap.com/lion/revenue/,rev src: companiesmarketcap.com revenue ranking,name,001bV000018y8ygQAA,Food Lion,Prospect,Whale
+Kobayashi Pharmaceutical,kobayashi.co.jp,Japan,1050,TTM (late 2025),,https://companiesmarketcap.com/kobayashi/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIfwQAE,Kobayashi Pharmaceutical,Prospect,Swordfish
+Kosé,kose.co.jp,Japan,2130,TTM (late 2025),,https://companiesmarketcap.com/kose/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIuEQAU,Maison Kose,Prospect,Swordfish
+Pola Orbis,po-holdings.co.jp,Japan,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Rohto Pharmaceutical,rohto.co.jp,Japan,2250,TTM (late 2025),,https://companiesmarketcap.com/rohto-pharmaceutical/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yIrLQAU,Rohto Pharmaceutical,Prospect,Swordfish
+Amorepacific,apgroup.com,South Korea,3150,TTM (late 2025),,https://companiesmarketcap.com/amorepacific/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+LG H&H,lghnh.com,South Korea,4300,TTM (late 2025),,https://companiesmarketcap.com/ls-household-health-care/revenue/,rev src: companiesmarketcap.com revenue ranking,name,001bV000018yJ1pQAE,LG H&H,Prospect,Swordfish
+APR (Medicube),apr-in.com,South Korea,1840,TTM (late 2025),,https://companiesmarketcap.com/apr-co-ltd/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Estée Lauder Companies,elcompanies.com,United States,14326,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,name,001bV000015aBhOQAU,Estee Lauder,Customer,Whale
+Coty,coty.com,United States,5893,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aNz3QAE,Coty,Prospect,Orca
+Church & Dwight,churchdwight.com,United States,6203,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015ZwFGQA0,Church & Dwight,Prospect,Orca
+Clorox,thecloroxcompany.com,United States,7104,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,name,001bV000015aBhLQAU,The Clorox Company,Prospect,Orca
+Edgewell Personal Care,edgewell.com,United States,1990,TTM (late 2025),,https://companiesmarketcap.com/edgewell-personal-care/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aO4kQAE,Edgewell Personal Care,Prospect,Swordfish
+Energizer Holdings,energizerholdings.com,United States,2953,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,name,001bV000015aO4eQAE,Energizer Holdings,Prospect,Swordfish
+Spectrum Brands,spectrumbrands.com,United States,2809,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015ZxAyQAK,Spectrum Brands,Prospect,Swordfish
+Central Garden & Pet,central.com,United States,3129,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015ZxAPQA0,Central Garden & Pet,Prospect,Swordfish
+Prestige Consumer Healthcare,prestigeconsumerhealthcare.com,United States,1160,TTM (late 2025),,https://companiesmarketcap.com/prestige-consumer-healthcare/revenue/,rev src: companiesmarketcap.com revenue ranking,name,001bV000017GdfQQAS,Prestige Consumer Healthcare,Prospect,Swordfish
+Perrigo,perrigo.com,Ireland,4090,TTM (late 2025),,https://companiesmarketcap.com/perrigo/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aFnbQAE,Perrigo Company plc,Prospect,Swordfish
+e.l.f. Beauty,elfbeauty.com,United States,1930,TTM (late 2025),,https://companiesmarketcap.com/elf-cosmetics/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aO7oQAE,"e.l.f. Cosmetics, Inc.",Customer,Swordfish
+Revlon,revlon.com,United States,,,,,private post-bankruptcy; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO4jQAE,Revlon,Prospect,Swordfish
+Inter Parfums,interparfumsinc.com,United States,1500,TTM (late 2025),,https://companiesmarketcap.com/interparfums/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdakQAC,Inter Parfums,Prospect,Swordfish
+Puig,puig.com,Spain,5920,TTM (late 2025),,https://companiesmarketcap.com/puig-brands/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015ZxAMQA0,Puig,Prospect,Swordfish
+Natura &Co,naturaeco.com,Brazil,4010,TTM (late 2025),,https://companiesmarketcap.com/natura-cosmeticos/revenue/,rev src: companiesmarketcap.com revenue ranking,name,001bV000015aG0PQAU,Natura,Prospect,Swordfish
+O Boticário (Grupo Boticário),grupoboticario.com.br,Brazil,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Amway,amway.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015ZwE5QAK,Amway,Prospect,Orca
+Herbalife,herbalife.com,United States,5270,TTM (late 2025),,https://companiesmarketcap.com/herbalife/revenue/,rev src: companiesmarketcap.com revenue ranking,domain_root,001bV000018y6p2QAA,Herbalife International,Prospect,Swordfish
+Nu Skin,nuskin.com,United States,1320,TTM (late 2025),,https://companiesmarketcap.com/nu-skin/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdalQAC,Nu Skin,Prospect,Swordfish
+Mary Kay,marykay.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO44QAE,Mary Kay,Prospect,Swordfish
+Chanel,chanel.com,France,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aBw9QAE,Chanel,Prospect,Whale
+Clarins,clarins.com,France,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO4GQAU,Clarins,Prospect,Swordfish
+Pierre Fabre,pierre-fabre.com,France,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO1eQAE,Pierre Fabre,Prospect,Swordfish
+L'Occitane,loccitane.com,Luxembourg,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015a1hOQAQ,L'Occitane,Prospect,Swordfish
+Wella Company,wellacompany.com,United States,,,,,private (KKR); revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015ZxBAQA0,Wella Company,Prospect,Swordfish
+Galderma,galderma.com,Switzerland,5240,TTM (late 2025),,https://companiesmarketcap.com/galderma-group/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aFnTQAU,Galderma,Prospect,Swordfish
+Sanofi Consumer Healthcare (Opella),opella.com,France,,,,,CD&R-controlled since 2025; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aNzYQAU,Opella Health,Prospect,Orca
+Stada,stada.com,Germany,,,,,private (CapVest deal 2025); revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aFndQAE,STADA Group,Prospect,Swordfish
+Hengan International,hengan.com,China,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Vinda International,vinda.com,China,,,,,Royal Golden Eagle; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Proya Cosmetics,proya.com,China,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Emami,emamiltd.in,India,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),name,001bV000018yOoiQAE,Emami Group,Prospect,Swordfish
+Kimberly-Clark de México,kimberly-clark.com.mx,Mexico,3140,TTM (late 2025),,https://companiesmarketcap.com/kimberly-clark-de-mexico/revenue/,rev src: companiesmarketcap.com revenue ranking,domain_root,001bV000015aBwgQAE,Kimberly-Clark,Prospect,Whale
+Ontex,ontex.com,Belgium,1090,TTM (late 2025),,https://companiesmarketcap.com/ontex-group/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aO1AQAU,Ontex,Prospect,Swordfish
+Hypermarcas/Hypera Pharma,hypera.com.br,Brazil,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+S.C. Johnson & Son,scjohnson.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aNwaQAE,SC Johnson,Prospect,Whale
+Hill's Pet Nutrition,hillspet.com,United States,,,,,Colgate subsidiary; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO7AQAU,Hills Pet,Prospect,Swordfish
+Freshpet,freshpet.com,United States,1200,TTM (late 2025),,https://companiesmarketcap.com/freshpet/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdfjQAC,Freshpet,Prospect,Swordfish
+Diamond Pet Foods (Schell & Kampeter),diamondpet.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Partner in Pet Food,ppf-europe.com,Hungary,,,,,private (Cinven); revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Affinity Petcare,affinity-petcare.com,Spain,,,,,Agrolimen; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aRC4QAM,Affinity Petcare,Prospect,Plankton
+Midea Group,midea.com,China,63790,2025,,https://fortune.com/ranking/global500/2026/,small/major appliances; rev src: Fortune 2026,domain,001bV000017Gd8WQAS,Midea America,Prospect,Plankton
+Haier Smart Home,haier.net,China,42065,2025,,https://fortune.com/ranking/global500/2026/,rev src: Fortune 2026,domain_root,001bV00001VoZLxQAN,Haier Smart Home,,Whale
+Gree Electric,gree.com,China,24294,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,none,,,,
+Whirlpool,whirlpoolcorp.com,United States,15524,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,name,001bV000015a9Z5QAI,Whirlpool Corporation,Prospect,Plankton
+Electrolux,electroluxgroup.com,Sweden,13640,TTM (late 2025),,https://companiesmarketcap.com/electrolux/revenue/,rev src: companiesmarketcap.com revenue ranking,name,001bV000015aBxOQAU,Electrolux,Prospect,Whale
+SharkNinja,sharkninja.com,United States,6589,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000015aNzRQAU,SharkNinja,Prospect,Orca
+Groupe SEB,groupeseb.com,France,9590,TTM (late 2025),,https://companiesmarketcap.com/groupe-seb/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aNy8QAE,Groupe SEB,Prospect,Orca
+De'Longhi,delonghigroup.com,Italy,4550,TTM (late 2025),,https://companiesmarketcap.com/delonghi/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000018yJ0jQAE,De' Longhi Group,Prospect,Swordfish
+Newell Brands,newellbrands.com,United States,7204,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aOE7QAM,Newell Brands,Prospect,Orca
+Helen of Troy,helenoftroy.com,United States,1820,TTM (late 2025),,https://companiesmarketcap.com/helen-of-troy/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdXbQAK,Helen of Troy,Prospect,Swordfish
+Conair,conair.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO7ZQAU,Conair Corporation,Prospect,Swordfish
+Breville Group,brevillegroup.com,Australia,1250,TTM (late 2025),,https://companiesmarketcap.com/breville-group/revenue/,rev src: companiesmarketcap.com revenue ranking,name,001bV000018xV8xQAE,Breville,Prospect,Swordfish
+Dyson,dyson.com,Singapore,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aNxHQAU,Dyson,Prospect,Orca
+Versuni,versuni.com,Netherlands,,,,,private (Philips domestic appliances); revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017Fw6aQAC,Versuni,Prospect,Swordfish
+BSH Hausgeräte,bsh-group.com,Germany,,,,,Bosch subsidiary; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aBwkQAE,BSH Hausgeräte AG,Prospect,Whale
+Miele,miele.com,Germany,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdCQQA0,Miele,Prospect,Orca
+Arçelik / Beko,arcelikglobal.com,Turkey,12160,TTM (late 2025),,https://companiesmarketcap.com/arcelik/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Vorwerk,vorwerk.com,Germany,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),name,001bV000017GdHyQAK,Vorwerk Group,Prospect,Swordfish
+YETI Holdings,yeti.com,United States,1950,TTM (late 2025),,https://companiesmarketcap.com/yeti/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aO5xQAE,YETI,Prospect,Swordfish
+Somnigroup International (Tempur Sealy),somnigroup.com,United States,7476,2025,,https://fortune.com/ranking/fortune500/2026/,acquired Mattress Firm 2025; rev src: Fortune 2026,domain,001bV000015aOEJQA2,Somnigroup,Prospect,Orca
+Sleep Number,sleepnumber.com,United States,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO6QQAU,Sleep Number Corporation,Prospect,Swordfish
+La-Z-Boy,la-z-boy.com,United States,2110,TTM (late 2025),,https://companiesmarketcap.com/la-z-boy/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aO54QAE,La-Z-Boy Incorporated,Prospect,Swordfish
+Ashley Furniture,ashleyfurniture.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO0HQAU,Ashley Furniture Industries,Prospect,Orca
+Mohawk Industries,mohawkind.com,United States,10785,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aBfzQAE,Mohawk Industries,Prospect,Whale
+Leggett & Platt,leggett.com,United States,4055,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aFneQAE,Leggett & Platt,Prospect,Swordfish
+MillerKnoll,millerknoll.com,United States,3670,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000018yGy6QAE,MillerKnoll,Prospect,Swordfish
+HNI Corp,hnicorp.com,United States,2839,2025,,https://fortune.com/ranking/fortune500/2026/,acquired Steelcase Dec 2025; rev src: Fortune 2026,domain,001bV000017GdV2QAK,HNI Corporation,Prospect,Swordfish
+Steelcase,steelcase.com,United States,,,HNI,,acquired by HNI Dec 2025; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GdU8QAK,Steelcase,Prospect,Swordfish
+Masco,masco.com,United States,7562,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000017G5qpQAC,Masco Corporation,Prospect,Orca
+Fortune Brands Innovations,fbin.com,United States,4463,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aFnJQAU,Fortune Brands Innovations,Prospect,Swordfish
+Serta Simmons Bedding,sertasimmons.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yOwlQAE,Serta Simmons Bedding,Prospect,Swordfish
+Mattel,mattel.com,United States,5348,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,name,001bV000015aO8fQAE,"Mattel, Inc.",Prospect,Plankton
+Hasbro,hasbro.com,United States,4701,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aFmuQAE,Hasbro,Prospect,Swordfish
+LEGO Group,lego.com,Denmark,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aBhTQAU,the LEGO Group,Prospect,Whale
+Spin Master,spinmaster.com,Canada,2110,TTM (late 2025),,https://companiesmarketcap.com/spin-master/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GUBUQA4,Spin Master,Prospect,Swordfish
+Bandai Namco,bandainamco.co.jp,Japan,8947,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,none,,,,
+Nike,nike.com,United States,46309,2025,,https://fortune.com/ranking/global500/2026/,apparel/footwear brand; rev src: Fortune 2026,domain,001bV000015YHvkQAG,Nike,Former Customer,Whale
+Adidas,adidas.com,Germany,29258,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000015aNu3QAE,adidas,Prospect,Whale
+Puma,puma.com,Germany,7650,TTM (late 2025),,https://companiesmarketcap.com/puma/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aNxbQAE,PUMA Group,Prospect,Orca
+Amer Sports,amersports.com,Finland,7840,TTM (late 2025),,https://companiesmarketcap.com/amer-sports/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Anta Sports,anta.com,China,11163,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,none,,,,
+Asics,asics.com,Japan,5792,2025,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026,domain,001bV000015aFnZQAU,ASICS,Prospect,Swordfish
+Topgolf Callaway Brands,topgolfcallawaybrands.com,United States,3948,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aFnpQAE,Topgolf Callaway Brands,Prospect,Swordfish
+Acushnet,acushnetholdingscorp.com,United States,2690,TTM (late 2025),,https://companiesmarketcap.com/acushnet/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Brunswick,brunswick.com,United States,5363,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aNzjQAE,Brunswick,Prospect,Orca
+Shimano,shimano.com,Japan,3080,TTM (late 2025),,https://companiesmarketcap.com/shimano/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Under Armour,underarmour.com,United States,5164,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aO00QAE,Under Armour,Prospect,Orca
+Skechers,skechers.com,United States,,,3G Capital,,taken private by 3G Capital 2025; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aNxeQAE,Skechers,Prospect,Orca
+Columbia Sportswear,columbia.com,United States,3397,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aO1bQAE,Columbia Sportswear Company,Prospect,Swordfish
+Savola Group,savola.com,Saudi Arabia,6392,2024,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025,none,,,,
+Almarai,almarai.com,Saudi Arabia,5673,2024,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025,domain,001bV000015aO0pQAE,Almarai,Prospect,Swordfish
+Tiger Brands,tigerbrands.com,South Africa,1990,TTM (late 2025),,https://companiesmarketcap.com/tiger-brands/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Universal Robina,urc.com.ph,Philippines,2860,TTM (late 2025),,https://companiesmarketcap.com/universal-robina-corporation/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+San Miguel Food and Beverage,smfb.com.ph,Philippines,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Thai Union Group,thaiunion.com,Thailand,4170,TTM (late 2025),,https://companiesmarketcap.com/thai-union-group/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Vinamilk,vinamilk.com.vn,Vietnam,2620,TTM (late 2025),,https://companiesmarketcap.com/vinamilk-vietnam-dairy-products/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Dali Foods Group,daligroup.com,China,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),fuzzy,001bV000018yIh0QAE,Dalli Group,Prospect,Swordfish
+Bright Dairy,brightdairy.com,China,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Feihe International,feihe.com,China,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Angel Yeast,angelyeast.com,China,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Budweiser Brewing APAC,budweiserapac.com,China,6120,TTM (late 2025),,https://companiesmarketcap.com/budweiser-apac/revenue/,AB InBev subsidiary; rev src: companiesmarketcap.com revenue ranking,none,,,,
+Nomad Foods,nomadfoods.com,United Kingdom,3430,TTM (late 2025),,https://companiesmarketcap.com/nomad-foods/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aO15QAE,Nomad Foods,Prospect,Swordfish
+Aryzta,aryzta.com,Switzerland,2610,TTM (late 2025),,https://companiesmarketcap.com/aryzta-ag/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GdWmQAK,ARYZTA,Prospect,Swordfish
+Ocean Spray,oceanspray.com,United States,,,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aRBKQA2,Ocean Spray,Prospect,Whale
+Driscoll's,driscolls.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aRBjQAM,Driscoll's,Prospect,Swordfish
+Chiquita Brands,chiquita.com,Switzerland,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aNzbQAE,Chiquita,Prospect,Swordfish
+John B. Sanfilippo & Son,jbssinc.com,United States,1160,TTM (late 2025),,https://companiesmarketcap.com/john-b-sanfilippo-son/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aFzwQAE,John B Sanfilippo & Son,Prospect,Swordfish
+Heaven Hill Brands,heavenhill.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000018yIN3QAM,Heaven Hill Brands,Prospect,Plankton
+Shearer's Foods,shearers.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO52QAE,Shearer's Foods,Prospect,Swordfish
+George's Inc.,georgesinc.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017Fw5mQAC,"George's, Inc.",Prospect,Swordfish
+Simmons Foods,simmonsfoods.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO0wQAE,Simmons Foods,Prospect,Swordfish
+Reynolds Consumer Products,reynoldsconsumerproducts.com,United States,3790,TTM (late 2025),,https://companiesmarketcap.com/reynolds-consumer/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000015aO0hQAE,Reynolds Consumer Products,Prospect,Swordfish
+Scotts Miracle-Gro,scottsmiraclegro.com,United States,3413,2025,,https://fortune.com/ranking/fortune500/2026/,rev src: Fortune 2026,domain,001bV000015aO1UQAU,The Scotts Miracle-Gro Company,Prospect,Swordfish
+Bissell,bissell.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO9rQAE,"BISSELL Homecare, Inc.",Prospect,Swordfish
+Groupe Rocher (Yves Rocher),groupe-rocher.com,France,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aNyMQAU,Groupe Rocher,Prospect,Orca
+Becle (Jose Cuervo),cuervo.com.mx,Mexico,2100,TTM (late 2025),,https://companiesmarketcap.com/becle/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Industrias Bachoco,bachoco.com.mx,Mexico,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain_root,001bV00001VoZMXQA3,Industrias Bachoco,,Orca
+SuKarne,sukarne.com,Mexico,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+CCU (Compañía Cervecerías Unidas),ccu.cl,Chile,3270,TTM (late 2025),,https://companiesmarketcap.com/ccu/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+Agrosuper,agrosuper.com,Chile,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Empresas Carozzi,carozzicorp.com,Chile,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Grupo 3corações,3coracoes.com.br,Brazil,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Grupo Petrópolis,grupopetropolis.com.br,Brazil,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),none,,,,
+Olymel,olymel.com,Canada,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain_root,001bV000015aO1rQAE,Olymel,Prospect,Swordfish
+Sofina Foods,sofinafoods.com,Canada,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO17QAE,Sofina Foods,Prospect,Swordfish
+Lassonde Industries,lassonde.com,Canada,2050,TTM (late 2025),,https://companiesmarketcap.com/lassonde-industries/revenue/,rev src: companiesmarketcap.com revenue ranking,domain,001bV000017GUBZQA4,Lassonde,Prospect,Swordfish
+Cavendish Farms,cavendishfarms.com,Canada,,,,,Irving group; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000015aO51QAE,Cavendish Farms,Prospect,Swordfish
+Cooke Inc.,cookeseafood.com,Canada,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017G9qYQAS,Cooke Inc.,Prospect,Plankton
+Dorel Industries,dorel.com,Canada,,,,,revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017GN8qQAG,Dorel Industries,Prospect,Swordfish
+Tomy Company,takaratomy.co.jp,Japan,1840,TTM (late 2025),,https://companiesmarketcap.com/tomy-company/revenue/,rev src: companiesmarketcap.com revenue ranking,none,,,,
+MGA Entertainment,mgae.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017G9pTQAS,MGA Entertainment,Prospect,Plankton
+Weber Inc.,weber.com,United States,,,,,private; revenue not sourced from a ranked list (believed >=$1B; verify),domain,001bV000017FyJQQA0,Weber LLC,Prospect,Plankton
+Ferrero North America,ferrero.com,United States,13500,2024,,https://www.foodprocessing.com/top100/2025,Ferrero subsidiary; rev src: Food Processing Top 100 2025,domain,001bV000015aNvEQAU,Ferrero,Prospect,Whale
+Viterra,viterra.com,Netherlands,,,Bunge,,merged into Bunge Jul 2025; revenue not sourced from a ranked list (believed >=$1B; verify),domain_root,001bV000018xmP2QAI,Vittera,Prospect,Plankton
+Canada Packers,canadapackers.com,Canada,1341,2025,,https://www.foodprocessing.com/top100/2026,pork spin-off from Maple Leaf Foods 2025; rev src: Food Processing Top 100 2026,none,,,,
