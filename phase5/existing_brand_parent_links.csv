@@ -1,0 +1,12 @@
+brand_sf_id,brand_name,parent_sf_id_or_create_key,ownership_note,source_url,confidence
+001bV000018yIakQAE,Prime Hydration,congo,"Prime Hydration LLC is owned by Congo Brands (being created, key congo).",https://www.foodrepublic.com/1333160/strange-question-ownership-behind-prime-hydration,Medium
+001bV000017GUAWQA4,MARR S.P.A.,cremonini,Listed foodservice distributor; Cremonini group holds ~50% and consolidates (stake % not re-verified this session).,https://www.quotidiano.net/economia/lavoro/i-ricavi-del-gruppo-crescono-50546cc4,Medium
+001bV000019wERdQAM,Alani Nu,001bV000015ZxAlQAK,Owner already in SF (ParentId blank): Celsius Holdings acquired Alani Nutrition 1-Apr-2025.,https://www.bevnet.com/magazine/issue/2026/bevscape-the-latest-beverage-brand-news-45,High
+001bV000019wERYQA2,Olaplex,001bV000015aNuYQAU,Owner already in SF (ParentId blank): Henkel closed take-private 7-Jul-2026.,https://www.henkel-northamerica.com/press/press-releases-and-kits/2026-07-07-henkel-successfully-closes-acquisition-of-premium-hair-care-brand-olaplex-2193832,High
+001bV000019wERcQAM,Drunk Elephant,001bV000018yIAAQA2,Owner already in SF (ParentId blank): Shiseido since 2019.,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,High
+001bV000019wERtQAM,Dr. Squatch,001bV000015YHvPQAW,Owner already in SF (ParentId blank): Unilever acquired 2025; international brand so HQ account.,https://www.cosmeticsbusiness.com/the-biggest-beauty-brand-acquisitions-of-2025,High
+001bV000015aOBXQA2,Nutrafol,001bV000015YHvYQAW,Owner already in SF (ParentId blank): Unilever majority since 2022; US-centric business so Unilever USA.,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,Medium
+001bV000018yINYQA2,Charlotte Tilbury,001bV000015ZxAMQA0,Owner already in SF (ParentId blank): Puig majority since 2020.,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,High
+001bV000018yHsEQAU,Kate Farms,001bV000015aO6dQAE,Owner already in SF (ParentId blank): Danone acquired 2025; US-only business so Danone North America (child of Danone).,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,Medium
+001bV000019wERmQAM,Sovos / Rao's,001bV000015aBgIQAU,Owner already in SF (ParentId blank): Campbell's acquired Sovos Brands Mar-2024.,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,High
+001bV000018yHlwQAE,Hu,001bV000015a9YfQAI,Owner already in SF (ParentId blank): Mondelez acquired Hu 2021.,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,High
