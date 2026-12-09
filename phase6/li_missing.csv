@@ -1,0 +1,41 @@
+Id,Name,Domain,Country,ParentName,prior_candidate,prior_note
+001bV00001VfqgEQAR,Fuse Energy,fuseenergy.com,,,,"CB Insights estimate; company cites ~$400M ARR (Dec 2025) run-rate, statutory revenue lower; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted"
+001bV00001ViZMNQA3,PerfectTed,perfectted.com,United Kingdom,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VptgAQAR,A.S. Watson Group,aswatson.com,Hong Kong,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VptgCQAR,APA Corporation,apacorp.com,United States,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VptgHQAR,Beast Industries,,United States,,,No domain; LinkedIn not found within search budget
+001bV00001VoZLrQAN,CKA Birla Group,ckbirlagroup.com,India,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VoZMJQA3,Nippon Steel Corporation,nipponsteel.com,Japan,,https://www.linkedin.com/company/%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%89%84,LinkedIn page is not recognised as official by Nippon Steel
+001bV00001VoZMLQA3,Noritz Corporation,noritz.co.jp,Japan,,https://www.linkedin.com/company/noritz-corp-5943-,LinkedIn is small stock-ticker page
+001bV00001VoZMWQA3,IBG Industrie-Beteiligungs-Gesellschaft (ABICOR),abicor-group.com,Germany,,,"No published revenue found (group ~2,200 employees); LinkedIn not found"
+001bV00001VpwyxQAB,Penske Corporation,penske.com,United States,,,Company site: businesses with consolidated revenues >$43B (undated); PAG alone $31.8B 2025; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwyyQAB,Petroineos,petroineos.com,United Kingdom,,https://www.linkedin.com/company/petroineos-trading-limited,LinkedIn is Petroineos Trading Ltd page (no group page found); 2024 Companies House accounts (press reports $28.3bn; Craft $28.4B)
+001bV00001Vpwz5QAB,Omni Retail Enterprises,,United States,,,No domain; LinkedIn not found within search budget; No published revenue
+001bV00001VpwzJQAR,The Washington Companies,washingtoncompanies.com,United States,,https://www.linkedin.com/company/washington-corporations,LinkedIn is Washington Corporations (group services entity); Third-party: collective revenues approaching $2B; Clay bracket (10M-25M) reflects only the services entity
+001bV00001VpwzLQAR,SHEIN,sheingroup.com,Singapore,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzOQAR,Simpson Manufacturing,simpsonmfg.com,United States,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzPQAR,SK Inc.,sk-inc.com,South Korea,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzTQAR,Solar A/S,,Denmark,,,No domain; LinkedIn not found within search budget
+001bV00001VpwzVQAR,SOPREMA Group,soprema.fr,France,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzYQAR,Sumitomo Rubber Industries,srigroup.co.jp,Japan,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzlQAB,Transgourmet,transgourmet.com,Switzerland,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzmQAB,Transport UK Group,,United Kingdom,,,No domain; LinkedIn not found within search budget; No published revenue found
+001bV00001Vv5R8QAJ,Shenghong Holding Group,shenghonggroup.cn,China,,https://www.linkedin.com/company/shenghong-group-co-ltd-,LI: Several Shenghong pages (Jiangsu Shenghong Group / Shenghong Petrochemical); holding-group page unclear
+001bV00001Vv5RcQAJ,Beijing Jianlong Heavy Industry Group,ejianlong.com,China,,,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VvT1RQAV,HiteJinro,hitejinro.com,South Korea,,,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VvT1UQAV,M. Dias Branco,mdiasbranco.com.br,Brazil,,,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VvT1eQAF,Hypera Pharma,hypera.com.br,Brazil,,,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VvT1fQAF,Dali Foods Group,daligroup.com,China,,,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VvT1iQAF,Agrosuper,agrosuper.com,Chile,,,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VuzRWQAZ,Lotte Corporation,lotte.co.kr,South Korea,,,"Lotte Corp (holding, KRX:004990) consolidated revenue ~KRW15.8tn; converted ~1,364 KRW/USD; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted"
+001bV00001VuzRXQAZ,AG Anadolu Grubu Holding,anadolugrubu.com.tr,Turkey,,,"TRY563.8bn consolidated (KAP filings), USD per TraceNable conversion; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted"
+001bV00001VuzRaQAJ,Goodai Global,goodaiglobal.com,South Korea,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VuzRbQAJ,Vitamin Well,vitaminwell.com,Sweden,,,Turnover ~EUR517m (2024) per largestcompanies (unit x1000 EUR); converted; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VuzRrQAJ,Fulfil Nutrition,fulfilnutrition.com,Ireland,The Hershey Company,,Old estimate ~EUR100m sales 2019; NOTE press reports Ferrero agreed to acquire Fulfil (Hershey minority in NA business) - verify parent; LinkedIn: no reliable Clay match (only subsidiary/regional page
+001bV00001VuzRtQAJ,BuzzBallz,buzzballz.com,United States,Sazerac Company,,~$200M 2023 retail sales (other press estimates ~$500M revenue); ~6.6-7m cases; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VuzRuQAJ,Boulder Canyon,bouldercanyonfoods.com,United States,"Utz Brands, Inc.",,"Retail sales (not net sales): >$100M 2024, ~$200M expected 2025 per Utz; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted"
+001bV00001VvTMkQAN,PDD Holdings,pddholdings.com,China,,,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VvTSlQAN,Anadolu Efes,anadoluefes.com,Turkey,AG Anadolu Grubu Holding,,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VvTSoQAN,Lotte Chilsung Beverage,lottechilsung.co.kr,South Korea,Lotte Corporation,,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VvTSpQAN,Vinda International,vinda.com,China,Royal Golden Eagle (RGE),,LI: no reliable company page found (Clay returned only subsidiaries/none; web search budget exhausted)
+001bV00001VvTStQAN,Barebells,barebells.com,Sweden,Vitamin Well,https://www.linkedin.com/company/barebells,LI: Clay match Barebells (small page; medium) | Rev: No brand-level revenue published (part of Vitamin Well/Cinven); bracket likely understates; matched Clay page is small
