@@ -1,0 +1,296 @@
+name,domain,country,region,revenue_usd_m,revenue_year,implied_tier,lanes,acquirer,source_url,notes
+Pemex,pemex.com,Mexico,NA/Europe,79570.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#169"
+EP Group,epgroup.eu,Czech Republic,NA/Europe,75386.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#179
+Orlen,orlen.pl,Poland,NA/Europe,71276.9,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#193
+Coop Group,coop.ch,Switzerland,NA/Europe,42696.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#375 CORRECTED: match to Coop Danmark was wrong (Swiss Coop not in SF)
+Jerónimo Martins,jeronimomartins.com,Portugal,NA/Europe,40594.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#398
+CFE,cfe.mx,Mexico,NA/Europe,35370.9,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#470
+AutoNation,autonation.com,United States,NA/Europe,27631.4,FY2025,Whale,fortune,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#166"
+Group 1 Automotive,group1auto.com,United States,NA/Europe,22571.4,FY2025,Whale,fortune,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#204 CORRECTED: fuzzy match to TI Automotive was wrong"
+Sonic Automotive,sonicautomotive.com,United States,NA/Europe,15153.6,FY2025,Whale,fortune,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#297"
+Reliance,reliance.com,United States,NA/Europe,14294.3,FY2025,Whale,fortune,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Metals | F500#320
+Public Service Enterprise Group,pseg.com,United States,NA/Europe,12168,FY2025,Whale,fortune,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#360
+Motorola Solutions,motorolasolutions.com,United States,NA/Europe,11682,FY2025,Whale,fortune,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Network and Other Communications Equipment | F500#378 possible: SF has ""Motorola"" (motorola.com = Motorola Mobility/Lenovo), not Motorola Solutions"
+Avis Budget Group,avisbudgetgroup.com,United States,NA/Europe,11652,FY2025,Whale,fortune,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#380"
+Gold.com,gold.com,United States,NA/Europe,10978.6,FY2025,Whale,fortune,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#398
+Palo Alto Networks,paloaltonetworks.com,United States,NA/Europe,9221.5,FY2025,Orca,fortune,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Network and Other Communications Equipment | F500#437
+Arista Networks,arista.com,United States,NA/Europe,9005.7,FY2025,Orca,fortune,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Network and Other Communications Equipment | F500#444
+TransDigm Group,transdigm.com,United States,NA/Europe,8831,FY2025,Orca,fortune,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#449
+Amer Sports,amersports.com,Finland,NA/Europe,7840,TTM (late 2025),Orca,cpg_large,,https://companiesmarketcap.com/amer-sports/revenue/,rev src: companiesmarketcap.com revenue ranking
+California Dairies,californiadairies.com,United States,NA/Europe,4300,2025,Swordfish,cpg_large,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026
+Grassland Dairy Products,grassland.com,United States,NA/Europe,3500,2025,Swordfish,cpg_large,,https://www.foodprocessing.com/top100/2026,private; rev src: Food Processing Top 100 2026
+Leroy Seafood,leroyseafood.com,Norway,NA/Europe,3390,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/leroy-seafood/revenue/,rev src: companiesmarketcap.com revenue ranking
+Acushnet,acushnetholdingscorp.com,United States,NA/Europe,2690,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/acushnet/revenue/,rev src: companiesmarketcap.com revenue ranking
+Becle (Jose Cuervo),cuervo.com.mx,Mexico,NA/Europe,2100,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/becle/revenue/,rev src: companiesmarketcap.com revenue ranking
+Canada Packers,canadapackers.com,Canada,NA/Europe,1341,2025,Swordfish,cpg_large,,https://www.foodprocessing.com/top100/2026,pork spin-off from Maple Leaf Foods 2025; rev src: Food Processing Top 100 2026
+Organic Valley (CROPP),organicvalley.coop,United States,NA/Europe,1200,2025,Swordfish,cpg_large,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026
+Agri-Mark,agrimark.net,United States,NA/Europe,1000,2025,Swordfish,cpg_large,,https://www.foodprocessing.com/top100/2026,cooperative; rev src: Food Processing Top 100 2026
+Black Rifle Coffee (BRC),blackriflecoffee.com,US,NA/Europe,396,2024,Plankton,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K
+The Honest Company,honest.com,US,NA/Europe,378,2024,Plankton,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,10-K
+Grove Collaborative,grove.com,US,NA/Europe,203,2024,Plankton,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K
+Graza,graza.co,US,NA/Europe,200,2026,Plankton,cpg_growth,,https://www.inc.com/david-lidsky/inc-cpg-investors-of-the-year-14-firms-won-2026/91422047,squeeze olive oil; Inc reports $200M; exploring sale (Lazard)
+Mid-Day Squares,middaysquares.com,Canada,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,chocolate
+Magic Spoon,magicspoon.com,US,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,protein cereal
+Congo Brands,congobrands.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,"owner of Prime, 3D Energy, Alani Nu (sold)"
+Glossier,glossier.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,DTC beauty
+Summer Fridays,summerfridays.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Glow Recipe,glowrecipe.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Tower 28,tower28beauty.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Merit Beauty,meritbeauty.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Supergoop,supergoop.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+The Inkey List,theinkeylist.com,UK,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Byoma,byoma.com,UK,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Phlur,phlur.com,US,NA/Europe,,,,cpg_growth,,https://www.beautyindependent.com/rhode-maelys-phlur-consumer-edge-fastest-growing-dtc,Consumer Edge fastest DTC beauty 2025
+Maelys Cosmetics,maelys.com,US,NA/Europe,,,,cpg_growth,,https://www.beautyindependent.com/rhode-maelys-phlur-consumer-edge-fastest-growing-dtc,Consumer Edge fastest DTC beauty 2025
+Starface,starface.world,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,pimple patches
+Lume Deodorant,lumedeodorant.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Necessaire,necessaire.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Gisou,gisou.com,Netherlands,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Prose,prose.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Function of Beauty,functionofbeauty.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Bubble Skincare,hellobubble.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Topicals,mytopicals.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Ilia Beauty,iliabeauty.com,US,NA/Europe,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,
+Salt & Stone,saltandstone.com,US,NA/Europe,,,,cpg_growth,,https://cosmeticsbusiness.com/beauty-industry-biggest-deals-m&a-2026-olaplex-henkel-saltstone-elc-forest-essentials,2026 deal per Cosmetics Business
+111SKIN,111skin.com,UK,NA/Europe,,,,cpg_growth,Estee Lauder (minority),https://cosmeticsbusiness.com/beauty-industry-biggest-deals-m&a-2026-olaplex-henkel-saltstone-elc-forest-essentials,Estee Lauder minority stake only; brand missing
+LMNT,drinklmnt.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,electrolytes
+Ka'Chava,kachava.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Thorne,thorne.com,US,NA/Europe,,,,cpg_growth,L Catterton,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,take-private 2023 PE-owned; owner not an SF account
+Momentous,livemomentous.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Grüns,gruns.co,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,gummy greens
+Cymbiotika,cymbiotika.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+OWYN,owyn.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,plant protein
+Barebells,barebells.com,Sweden,NA/Europe,,,,cpg_growth,,https://www.numerator.com/?p=40277,Numerator 2026 fastest growing
+Melinda's,melindas.com,US,NA/Europe,,,,cpg_growth,,https://www.numerator.com/resources/blog/brands-to-watch-2025,#1 Numerator 2025
+GuruNanda,gurunanda.com,US,NA/Europe,,,,cpg_growth,,https://www.numerator.com/resources/blog/brands-to-watch-2025,Numerator top 10
+Huy Fong Foods,huyfong.com,US,NA/Europe,,,,cpg_growth,,https://www.numerator.com/resources/blog/brands-to-watch-2025,Numerator top 10
+Kendamil,kendamil.com,UK,NA/Europe,,,,cpg_growth,,https://www.preparedfoods.com/articles/131617-circana-highlights-2025-cpg-pacesetters,#1 Circana pacesetter 2025; $303M US launch-yr retail sales
+ByHeart,byheart.com,US,NA/Europe,,,,cpg_growth,,https://www.preparedfoods.com/articles/131617-circana-highlights-2025-cpg-pacesetters,infant formula
+Spindrift,drinkspindrift.com,US,NA/Europe,,,,cpg_growth,Gryphon Investors,https://www.foodnavigator-usa.com/Article/2025/07/11/top-food-drink-ma-deals-2025-health-growth-lead/,Gryphon ~$650M 2025 PE-owned; owner not an SF account
+Health-Ade,health-ade.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,kombucha
+GT's Living Foods,gtslivingfoods.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,kombucha
+Recess,takearecess.com,US,NA/Europe,,,,cpg_growth,,https://www.bevnet.com/magazine/issue/2026/bevnet-best-of-2025,
+Waterloo Sparkling Water,drinkwaterloo.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Sun Cruiser,suncruiser.com,US,NA/Europe,,,,cpg_growth,,https://www.beveragedaily.com/Article/2025/12/16/ma-the-beverage-deals-that-shook-up-the-industry-in-2025,RTD iced tea vodka
+Fever-Tree,fever-tree.com,UK,NA/Europe,,,,cpg_growth,,https://www.beveragedaily.com/Article/2025/12/16/ma-the-beverage-deals-that-shook-up-the-industry-in-2025,Molson Coors 8.5% stake 2025; FY24 GBP368M Molson Coors minority stake only
+Lucky Saint,luckysaint.co.uk,UK,NA/Europe,,,,cpg_growth,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,UK NA beer
+Au Vodka,auvodka.co.uk,UK,NA/Europe,,,,cpg_growth,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,#1 Challenger 50 2025
+Jason's Sourdough,jasonssourdough.co.uk,UK,NA/Europe,,,,cpg_growth,,https://www.thegrocer.co.uk/rankings/britains-biggest-brands-2026-the-challengers-threatening-the-top-100/716578.article,Grocer challenger
+Biotiful Gut Health,biotifulguthealth.com,UK,NA/Europe,,,,cpg_growth,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,kefir; reported acquired 2025 (acquirer not verified)
+Moju,mojudrinks.com,UK,NA/Europe,,,,cpg_growth,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,shots
+Tenzing,tenzingnatural.com,UK,NA/Europe,,,,cpg_growth,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,energy
+Jimmy's Iced Coffee,jimmysicedcoffee.com,UK,NA/Europe,,,,cpg_growth,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,
+Pip & Nut,pipandnut.com,UK,NA/Europe,,,,cpg_growth,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,
+Little Moons,littlemoons.com,UK,NA/Europe,,,,cpg_growth,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,mochi
+Dash Water,dashwater.com,UK,NA/Europe,,,,cpg_growth,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,TM100 list
+Heights,yourheights.com,UK,NA/Europe,,,,cpg_growth,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,supplements
+Tony's Chocolonely,tonyschocolonely.com,Netherlands,NA/Europe,,,,cpg_growth,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,
+Holy Energy,weareholy.com,Germany,NA/Europe,,,,cpg_growth,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,
+Goodles,goodles.com,US,NA/Europe,,,,cpg_growth,,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,exit reported 2026
+Fishwife,eatfishwife.com,US,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,tinned fish
+Fly By Jing,flybyjing.com,US,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,
+Truff,truff.com,US,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,
+Carbone Fine Food,carbonefinefood.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,pasta sauce
+Partake Foods,partakefoods.com,US,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,
+Catalina Crunch,catalinacrunch.com,US,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,
+Three Wishes,threewishescereal.com,US,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,
+Purely Elizabeth,purelyelizabeth.com,US,NA/Europe,,,,cpg_growth,,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,exit 2026 reported
+Clio Snacks,cliosnacks.com,US,NA/Europe,,,,cpg_growth,,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,exit 2026 reported
+Unreal Snacks,getunreal.com,US,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,
+Skinny Dipped,skinnydipped.com,US,NA/Europe,,,,cpg_growth,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,
+Legendary Foods,eatlegendary.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Ollie,myollie.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Open Farm,openfarmpet.com,Canada,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Stella & Chewy's,stellaandchewys.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Smalls,smalls.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,fresh cat food
+BARK,bark.co,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Blueland,blueland.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,household
+Smol,smolproducts.com,UK,NA/Europe,,,,cpg_growth,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,household
+Dropps,dropps.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Cerebelly,cerebelly.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Serenity Kids,myserenitykids.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Country Archer,countryarcher.com,US,NA/Europe,,,,cpg_growth,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,
+Grupo Herdez,grupoherdez.com.mx,Mexico,NA/Europe,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Kerry Dairy Ireland,kerrydairyireland.com,Ireland,NA/Europe,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Dawn Meats,dawnmeats.com,Ireland,NA/Europe,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+Tirlán,tirlan.com,Ireland,NA/Europe,,,,cpg_large,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify)
+Cremonini,cremonini.it,Italy,NA/Europe,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+PHW Gruppe (Wiesenhof),phw-gruppe.de,Germany,NA/Europe,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+Upfield,upfield.com,Netherlands,NA/Europe,,,,cpg_large,,,private (KKR); revenue not sourced from a ranked list (believed >=$1B; verify)
+Atria,atria.com,Finland,NA/Europe,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify) fuzzy match to Patria (Finnish defence) was wrong
+Fazer,fazergroup.com,Finland,NA/Europe,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+Maspex,maspex.com,Poland,NA/Europe,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+Mlekovita,mlekovita.com.pl,Poland,NA/Europe,,,,cpg_large,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify)
+Diamond Pet Foods (Schell & Kampeter),diamondpet.com,United States,NA/Europe,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+SuKarne,sukarne.com,Mexico,NA/Europe,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+State Grid,sgcc.com.cn,China,China SOE,555371.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#3 | China SOE
+China National Petroleum,cnpc.com.cn,China,China SOE,401927,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#10 | China SOE
+Sinopec Group,sinopec.com,China,China SOE,364032.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#12 | China SOE
+Trafigura Group,trafigura.com,Singapore,Rest of world,240268,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#25
+China Mobile Communications,10086.cn,China,China SOE,146550.2,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#53 | China SOE
+Alibaba Group,alibabagroup.com,China,Rest of world,144169.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | G500#56 | China private/HK
+Hengli Group,hengli.com,China,Rest of world,125084.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing | Fortune industry: Textiles | G500#78 | China private/HK SF ""Hengli America"" is a different company (hydraulics)"
+Taiwan Semiconductor Manufacturing,tsmc.com,Taiwan,Rest of world,122258.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | G500#82
+China National Offshore Oil,cnooc.com.cn,China,China SOE,120914.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#83 | China SOE"
+China Southern Power Grid,csg.cn,China,China SOE,118796.7,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#86 | China SOE
+Shandong Energy Group,shandong-energy.com,China,China SOE,116559.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#87 | China SOE"
+Gazprom,gazprom.com,Russia,Rest of world,114868.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#89
+BYD,bydglobal.com,China,Rest of world,111853.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#91 | China private/HK
+China Minmetals,minmetals.com,China,China SOE,104139.2,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#99 | China SOE
+China Baowu Steel Group,baowugroup.com,China,China SOE,102980,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#100 | China SOE
+China Energy Investment,ceic.com,China,China SOE,98343.9,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#108 | China SOE
+Rosneft Oil,rosneft.com,Russia,Rest of world,98222.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#109
+Xiamen C&D,chinacdc.com,China,China SOE,97028.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#112 | China SOE
+Zhejiang Rongsheng Holding Group,rong-sheng.com,China,Rest of world,94831.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Chemicals | G500#115 | China private/HK
+China Post Group,chinapost.com.cn,China,China SOE,94215.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Logistics & 3PL | Fortune industry: Mail, Package, and Freight Delivery | G500#119 | China SOE"
+SAIC Motor,saicmotor.com,China,China SOE,91301.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#125 | China SOE
+Sinopharm,sinopharm.com,China,China SOE,89352.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Health Care | G500#129 | China SOE
+Indian Oil,iocl.com,India,Rest of world,89248.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#130
+China Telecommunications,chinatelecom.com.cn,China,China SOE,88630.7,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#134 | China SOE
+Wuchan Zhongda Group,wzgroup.cn,China,China SOE,82984.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#154 | China SOE
+Shandong Weiqiao Pioneering Group,weiqiaocy.com,China,Rest of world,82302.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Textiles | G500#156 | China private/HK
+Shenghong Holding Group,shenghonggroup.cn,China,Rest of world,81810.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Chemicals | G500#158 | China private/HK
+PTT,pttplc.com,Thailand,Rest of world,81038.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#161
+Jiangxi Copper,jxcc.com,China,China SOE,80487.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#164 | China SOE
+Kia,kia.com,South Korea,Rest of world,80292.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#166 only parent-affiliate Hyundai Motor Company in SF
+China FAW Group,faw.com.cn,China,China SOE,74397.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#183 | China SOE
+Pertamina,pertamina.com,Indonesia,Rest of world,70894,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#194
+Wilmar International,wilmar-international.com,Singapore,Rest of world,70416,2025,Whale,cpg_large;fortune,,https://fortune.com/ranking/global500/2026/,rev src: Fortune 2026
+Wistron,wistron.com,Taiwan,Rest of world,70180.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | G500#198"
+Zhejiang Hengyi Group,hengyi.com,China,Rest of world,69781.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Chemicals | G500#201 | China private/HK
+Koç Holding,koc.com.tr,Turkey,Rest of world,69742.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#203
+Aluminum Corp. of China,chinalco.com.cn,China,China SOE,68909.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#207 | China SOE
+Oil & Natural Gas,ongcindia.com,India,Rest of world,68886.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#208"
+Quanta Computer,quantatw.com,Taiwan,Rest of world,68163.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | G500#211"
+Jinchuan Group,jnmc.com,China,China SOE,68116.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#213 | China SOE
+Korea Electric Power,kepco.co.kr,South Korea,Rest of world,67930.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#214 CORRECTED: domain_root match to Kansai Electric Power (kepco.co.jp) was wrong
+XMXYG,xiangyu-group.com,China,China SOE,64537.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#227 | China SOE
+Xiaomi,mi.com,China,Rest of world,63621,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#232 | China private/HK"
+COSCO Shipping,coscoshipping.com,China,China SOE,63201.9,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Logistics & 3PL | Fortune industry: Shipping | G500#237 | China SOE
+Lukoil,lukoil.com,Russia,Rest of world,62643.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#239
+Petronas,petronas.com,Malaysia,Rest of world,62172.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#242
+Shaanxi Coal & Chemical Industry,shccig.com,China,China SOE,60538.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#249 | China SOE"
+Xiamen ITG Holding Group,itgholding.com.cn,China,China SOE,60296.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#252 | China SOE
+Tsingshan Holding Group,tssgroup.com.cn,China,Rest of world,60130.7,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#254 | China private/HK
+Contemporary Amperex Technology (CATL),catl.com,China,Rest of world,58948.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#260 | China private/HK
+HBIS Group,hbisco.com,China,China SOE,57303.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#266 | China SOE
+State Power Investment,spic.com.cn,China,China SOE,56220.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#271 | China SOE
+X5 Group,x5.ru,Russia,Rest of world,55361,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Food and Grocery | G500#275
+China United Network Communications,chinaunicom-a.com,China,China SOE,54568.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#281 | China SOE
+China Huaneng Group,chng.com.cn,China,China SOE,53840.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#285 | China SOE
+Bharat Petroleum,bharatpetroleum.in,India,Rest of world,51894.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#298
+Guangzhou Automobile Industry Group,gac.com.cn,China,China SOE,51836.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#299 | China SOE
+SoftBank Group,group.softbank,Japan,Rest of world,51745.7,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#300 CORRECTED: domain_root match to NTT was wrong
+Jingye Group,hbjyjt.com,China,Rest of world,51354.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#306 | China private/HK
+BHP Group,bhp.com,Australia,Rest of world,51262,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#307"
+HD Hyundai,hd-hyundai.com,South Korea,Rest of world,50127.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#314
+Dongfeng Motor,dfmc.com.cn,China,China SOE,49247.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#319 | China SOE
+Zijin Mining Group,zjky.cn,China,China SOE,48566.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#325 | China SOE
+POSCO Holdings,posco-inc.com,South Korea,Rest of world,48528.9,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#326
+Luxshare Precision Industry,luxshare-ict.com,China,Rest of world,46238.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#337 | China private/HK"
+China General Technology,gt.cn,China,China SOE,44032.9,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#361 | China SOE
+China Huadian,chd.com.cn,China,China SOE,43412.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#366 | China SOE
+Russian Railways,erzd.ru,Russia,Rest of world,43385.7,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Logistics & 3PL | Fortune industry: Railroads | G500#367
+S.F. Holding,sf-express.com,China,Rest of world,42882.7,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Logistics & 3PL | Fortune industry: Transportation and Logistics | G500#372 | China private/HK
+Sinomach,sinomach.com.cn,China,China SOE,42444.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#377 | China SOE
+Magnit,magnit.com,Russia,Rest of world,41851.1,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#382
+Chery Automobile,chery-auto.com,China,China SOE,41778,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#383 | China SOE
+Guangzhou Industrial Investment Holdings,giihg.com,China,China SOE,41181,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#389 | China SOE
+Jinneng Holding Group,jnkgjtnews.com,China,China SOE,41130.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#390 | China SOE"
+China National Building Material Group,cnbm.com.cn,China,China SOE,40975.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing | Fortune industry: Building Materials, Glass | G500#392 | China SOE"
+Shaanxi Yanchang Petroleum (Group),sxycpc.com,China,China SOE,40812.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#393 | China SOE"
+KDDI,kddi.com,Japan,Rest of world,40288.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#401
+CRRC Group,crrcgc.cc,China,China SOE,39502.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#410 | China SOE
+Shanghai Pharmaceuticals Holding,sphchina.com,China,China SOE,39453.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Health Care | G500#411 | China SOE CORRECTED: fuzzy match to ANI Pharmaceuticals was wrong
+Beijing Automotive Group,baicgroup.com.cn,China,China SOE,39392.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#413 | China SOE
+Hangzhou Iron and Steel Group,hzsteel.com,China,China SOE,39235.9,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#415 | China SOE
+Shandong Gold Group,sd-gold.com,China,China SOE,37936.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#428 | China SOE
+Hailiang Group,hailiang.com,China,Rest of world,37472.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#433 | China private/HK
+TongLing Nonferrous Metals Group,tnmg.com.cn,China,China SOE,37391.2,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#436 | China SOE
+Jiangsu Shagang Group,shasteel.cn,China,Rest of world,36982.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#450 | China private/HK
+China Electronics,cec.com.cn,China,China SOE,36980.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#451 | China SOE"
+China Datang,china-cdt.com,China,China SOE,36173.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#456 | China SOE
+Pegatron,pegatroncorp.com,Taiwan,Rest of world,35857.3,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#459"
+Hunan Iron & Steel Group,chinavalin.com,China,China SOE,35622.5,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#463 | China SOE
+Guangzhou Pharmaceutical Holdings,gpc.com.cn,China,China SOE,35509.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | G500#467 | China SOE
+Perusahaan Listrik Negara,pln.co.id,Indonesia,Rest of world,35408,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#469
+Delong Steel Industry Group,dlsteelgroup.com,China,Rest of world,34925.6,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#475 | China private/HK
+New Hope Holding Group,newhopegroup.com,China,Rest of world,34462,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Food Production | G500#480 | China private/HK
+Jardine Matheson,jardines.com,Hong Kong,Rest of world,34217,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#483 | China private/HK
+Beijing Jianlong Heavy Industry Group,ejianlong.com,China,Rest of world,34202.4,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#484 | China private/HK
+Ansteel Group,ansteel.cn,China,China SOE,33893.7,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#491 | China SOE
+Vibra Energia,vibraenergia.com.br,Brazil,Rest of world,33855.8,FY2025,Whale,fortune,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#492 not Petrobras (separate since 2021)
+Gree Electric,gree.com,China,Rest of world,24294,2025,Whale,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026
+Kweichow Moutai,moutaichina.com,China,Rest of world,24127,2025,Whale,cpg_large,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100
+Uni-President Enterprises,uni-president.com.tw,Taiwan,Rest of world,21437,2025,Whale,cpg_large,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100
+Charoen Pokphand Foods,cpfworldwide.com,Thailand,Rest of world,18139,2025,Whale,cpg_large,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100
+Yili Group,yili.com,China,Rest of world,16567,2025,Whale,cpg_large,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100
+China Mengniu Dairy,mengniu.com.cn,China,Rest of world,11752,2025,Whale,cpg_large,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100
+Anta Sports,anta.com,China,Rest of world,11163,2025,Whale,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026
+Tingyi (Master Kong),masterkong.com.cn,China,Rest of world,10997,2025,Whale,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026
+Minerva Foods,minervafoods.com,Brazil,Rest of world,10700,TTM (late 2025),Whale,cpg_large,,https://companiesmarketcap.com/minerva-sa/revenue/,rev src: companiesmarketcap.com revenue ranking
+Thai Beverage,thaibev.com,Thailand,Rest of world,10585,2025,Whale,cpg_large,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100
+Indofood,indofood.com,Indonesia,Rest of world,10233,2025,Whale,cpg_large,,https://www.forbes.com/lists/global2000/,parent First Pacific (Forbes revenue); rev src: Forbes Global 2000 2026
+ITC Limited,itcportal.com,India,Rest of world,9156,2025,Orca,cpg_large,,https://www.forbes.com/lists/global2000/,FMCG/tobacco conglomerate; rev src: Forbes Global 2000 2026 name match to ITC Holdings Corp (US utility) was wrong
+Bandai Namco,bandainamco.co.jp,Japan,Rest of world,8947,2025,Orca,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026
+Nongfu Spring,nongfuspring.com,China,Rest of world,7312,2025,Orca,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026
+Savola Group,savola.com,Saudi Arabia,Rest of world,6392,2024,Orca,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025
+Wuliangye Yibin,wuliangye.com.cn,China,Rest of world,5791,2025,Orca,cpg_large,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100
+Anadolu Efes,anadoluefes.com,Turkey,Rest of world,5677,2025,Orca,cpg_large,,https://www.foodengineeringmag.com/articles/103878-food-engineerings-2026-top-100-food-and-beverage-companies,rev src: Food Engineering 2026 Top 100
+China Resources Beer,crbeer.com.hk,China,Rest of world,5368,2024,Orca,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025
+Shanxi Xinghuacun Fen Wine,fenjiu.com.cn,China,Rest of world,5226,2025,Orca,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026
+Tsingtao Brewery,tsingtao.com.cn,China,Rest of world,4560,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/tsingtao/revenue/,rev src: companiesmarketcap.com revenue ranking
+Foshan Haitian Flavouring and Food,haitian-food.com,China,Rest of world,4176,2025,Swordfish,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026
+Thai Union Group,thaiunion.com,Thailand,Rest of world,4170,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/thai-union-group/revenue/,rev src: companiesmarketcap.com revenue ranking
+Jiangsu Yanghe Brewery,chinayanghe.com,China,Rest of world,3551,2024,Swordfish,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025
+Want Want China,want-want.com,China,Rest of world,3530,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/want-want-china/revenue/,rev src: companiesmarketcap.com revenue ranking
+Toyo Suisan,maruchan.co.jp,Japan,Rest of world,3490,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/toyo-suisan/revenue/,rev src: companiesmarketcap.com revenue ranking
+Luzhou Laojiao,lzlj.com,China,Rest of world,3282,2025,Swordfish,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2026
+CCU (Compañía Cervecerías Unidas),ccu.cl,Chile,Rest of world,3270,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/ccu/revenue/,rev src: companiesmarketcap.com revenue ranking
+Amorepacific,apgroup.com,South Korea,Rest of world,3150,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/amorepacific/revenue/,rev src: companiesmarketcap.com revenue ranking
+Shimano,shimano.com,Japan,Rest of world,3080,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/shimano/revenue/,rev src: companiesmarketcap.com revenue ranking
+Universal Robina,urc.com.ph,Philippines,Rest of world,2860,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/universal-robina-corporation/revenue/,rev src: companiesmarketcap.com revenue ranking
+Lion Corporation,lion.co.jp,Japan,Rest of world,2780,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/lion/revenue/,"rev src: companiesmarketcap.com revenue ranking name match to Food Lion was wrong; ""Lion"" account is Lion Australia (Kirin), not Lion Corp Japan"
+Vinamilk,vinamilk.com.vn,Vietnam,Rest of world,2620,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/vinamilk-vietnam-dairy-products/revenue/,rev src: companiesmarketcap.com revenue ranking
+Bega Cheese,begagroup.com.au,Australia,Rest of world,2610,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/bega-cheese/revenue/,rev src: companiesmarketcap.com revenue ranking
+Ottogi,ottogi.co.kr,South Korea,Rest of world,2580,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/ottogi/revenue/,rev src: companiesmarketcap.com revenue ranking
+Nongshim,nongshim.com,South Korea,Rest of world,2530,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/nongshim/revenue/,rev src: companiesmarketcap.com revenue ranking
+Orion Corp,orionworld.com,South Korea,Rest of world,2510,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/orion/revenue/,rev src: companiesmarketcap.com revenue ranking
+Eastroc Beverage,szeastroc.com,China,Rest of world,2360,2024,Swordfish,cpg_large,,https://www.forbes.com/lists/global2000/,rev src: Forbes Global 2000 2025
+Inghams Group,inghams.com.au,Australia,Rest of world,2230,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/inghams-group/revenue/,rev src: companiesmarketcap.com revenue ranking
+Tiger Brands,tigerbrands.com,South Africa,Rest of world,1990,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/tiger-brands/revenue/,rev src: companiesmarketcap.com revenue ranking
+Tomy Company,takaratomy.co.jp,Japan,Rest of world,1840,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/tomy-company/revenue/,rev src: companiesmarketcap.com revenue ranking
+HiteJinro,hitejinro.com,South Korea,Rest of world,1650,TTM (late 2025),Swordfish,cpg_large,,https://companiesmarketcap.com/hitejinro/revenue/,rev src: companiesmarketcap.com revenue ranking
+Oddity Tech (Il Makiage),oddity.com,Israel,Rest of world,647,2024,Plankton,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,10-K
+Medicube (APR Corp),apr-in.com,South Korea,Rest of world,,,,cpg_growth;cpg_large,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,K-beauty; Spate #1 growth 2025; KRW reporting
+COSRX,cosrx.com,South Korea,Rest of world,,,,cpg_growth,Amorepacific,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,acq Amorepacific 2024 acquirer Amorepacific also not in SF
+Beauty of Joseon,beautyofjoseon.com,South Korea,Rest of world,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,K-beauty
+Anua,anua.us,South Korea,Rest of world,,,,cpg_growth,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,K-beauty
+Samyang (Buldak),samyangfoods.com,South Korea,Rest of world,,,,cpg_growth;cpg_large,,https://www.numerator.com/resources/blog/brands-to-watch-2025,fastest Gen Alpha brand
+Oatside,oatside.com,Singapore,Rest of world,,,,cpg_growth,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,
+Fage,fage.eu,Greece,Rest of world,,,,cpg_growth,,https://www.thegrocer.co.uk/rankings/britains-biggest-brands-2026-the-challengers-threatening-the-top-100/716578.article,fastest riser UK BBB 2026
+Amul (GCMMF),amul.com,India,Rest of world,,,,cpg_large,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify)
+Arcor,arcor.com,Argentina,Rest of world,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+Alpina,alpina.com,Colombia,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+M. Dias Branco,mdiasbranco.com.br,Brazil,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Camil Alimentos,camil.com.br,Brazil,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Aurora Coop,auroracoop.com.br,Brazil,Rest of world,,,,cpg_large,,,cooperative; revenue not sourced from a ranked list (believed >=$1B; verify)
+Lotte Wellfood,lottewellfood.com,South Korea,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Daesang,daesang.com,South Korea,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Lotte Chilsung Beverage,lottechilsung.co.kr,South Korea,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Ülker Bisküvi,ulker.com.tr,Turkey,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+MHP,mhp.com.ua,Ukraine,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Pola Orbis,po-holdings.co.jp,Japan,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+O Boticário (Grupo Boticário),grupoboticario.com.br,Brazil,Rest of world,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+Hengan International,hengan.com,China,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Vinda International,vinda.com,China,Rest of world,,,,cpg_large,,,Royal Golden Eagle; revenue not sourced from a ranked list (believed >=$1B; verify)
+Proya Cosmetics,proya.com,China,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Hypermarcas/Hypera Pharma,hypera.com.br,Brazil,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Dali Foods Group,daligroup.com,China,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify) fuzzy match to Dalli Group (German detergents) was wrong
+Bright Dairy,brightdairy.com,China,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Feihe International,feihe.com,China,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Angel Yeast,angelyeast.com,China,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Agrosuper,agrosuper.com,Chile,Rest of world,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+Empresas Carozzi,carozzicorp.com,Chile,Rest of world,,,,cpg_large,,,revenue not sourced from a ranked list (believed >=$1B; verify)
+Grupo 3corações,3coracoes.com.br,Brazil,Rest of world,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
+Grupo Petrópolis,grupopetropolis.com.br,Brazil,Rest of world,,,,cpg_large,,,private; revenue not sourced from a ranked list (believed >=$1B; verify)
