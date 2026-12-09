@@ -1,0 +1,210 @@
+id,name,field,current_value,proposed_value,confidence,source_url,note
+001bV000018LAdaQAG,Oura,BillingCountry,,Finland,Medium,https://techcrunch.com/2026/09/03/oura-files-to-go-public/,"Founded in Finland 2013 (Oura Health Oy, Oulu); US office in San Francisco. Confirm domicile in IPO filing."
+001bV000018LAdaQAG,Oura,AnnualRevenue,,1000000000,Medium,https://techcrunch.com/2026/09/03/oura-files-to-go-public/,CY2025 ~USD 1.0B (2024: $500M); 9M to 30-Jun-2026 $1.2B. Fiscal-year figure in IPO filing may differ (~$908M reported by some sources).
+001bV000018LAdaQAG,Oura,Revenue_Data_Source__c,,Estimate,Medium,https://techcrunch.com/2026/09/03/oura-files-to-go-public/,Rounded press figure; replace with S-1 audited figure when checked
+001bV000018LAdaQAG,Oura,Lyric_Sub_Industry__c,,Consumer Electronics,High,https://ouraring.com,Smart ring wearable; industry already Consumer Products
+001bV000018R6ImQAK,Epos Audio,BillingCountry,,Denmark,High,https://companydata.dk/en/virksomhed/39820242-epos-group-a-s,"EPOS Group A/S, Danish company"
+001bV000018R6ImQAK,Epos Audio,AnnualRevenue,,80000000,Medium,https://www.nasdaq.com/press-release/acco-brands-acquire-epos-2025-12-22,ACCO Brands states EPOS ~USD 80M annual revenue
+001bV000018R6ImQAK,Epos Audio,Revenue_Data_Source__c,,Reported,Medium,https://www.nasdaq.com/press-release/acco-brands-acquire-epos-2025-12-22,"Figure published by acquirer, approximate"
+001bV000018R6ImQAK,Epos Audio,Lyric_Industry__c,,Consumer Products,Medium,https://www.nasdaq.com/press-release/acco-brands-acquire-epos-2025-12-22,Enterprise/gaming headsets
+001bV000018R6ImQAK,Epos Audio,Lyric_Sub_Industry__c,,Consumer Electronics,Medium,https://www.nasdaq.com/press-release/acco-brands-acquire-epos-2025-12-22,
+001bV000018R6ImQAK,Epos Audio,Website,,Needs research,Low,,"Likely eposaudio.com, not verified"
+001bV000018R6ImQAK,Epos Audio,note,,"ACQUIRED: Demant sold EPOS to ACCO Brands (announced 22-Dec-2025, closed ~29/30-Jan-2026). Now part of ACCO Brands (Kensington).",High,https://www.businesswire.com/news/home/20260129423189/en/ACCO-Brands-Announces-the-Closing-of-the-EPOS-Acquisition,Customer record - check with owner
+001bV000018R6IsQAK,Cervello,BillingCountry,,United States,Low,https://www.consultancy.uk/news/20000/at-kearney-buys-analytics-firm-with-offices-in-us-uk-and-india,Assumes the record is Cervello analytics consultancy (offices US/UK/India); name-only match
+001bV000018R6IsQAK,Cervello,AnnualRevenue,,Needs research,,,No revenue found; standalone figures not published since acquisition
+001bV000018R6IsQAK,Cervello,Lyric_Industry__c,,Out of ICP,Medium,https://prnewswire.com/news-releases/at-kearney-acquires-business-analytics-consultancy-cervello-300779548.html,Data/analytics consultancy
+001bV000018R6IsQAK,Cervello,Lyric_Sub_Industry__c,,Out of ICP,Medium,https://prnewswire.com/news-releases/at-kearney-acquires-business-analytics-consultancy-cervello-300779548.html,
+001bV000018R6IsQAK,Cervello,note,,"ACQUIRED: Cervello acquired by A.T. Kearney (Jan 2019); operates as 'Cervello, a Kearney company'. Possible duplicate of Kearney.",Medium,https://www.consultingmag.com/amp/2019/01/17/a-t-kearney-acquires-cervello/,No website on record; identity not confirmed
+001bV000018R6J1QAK,Koch Enterprises,BillingCountry,,United States,High,https://www.insideindianabusiness.com/articles/celebrating-150-years-of-success-a-qa-with-robert-koch-of-koch-enterprises,"Evansville, Indiana (not Koch Industries)"
+001bV000018R6J1QAK,Koch Enterprises,AnnualRevenue,,Needs research,,https://www.ibisworld.com/united-states/supplieriq/koch-enterprises-inc/10152/,Private; third-party estimates conflict widely ($200M-$8.4B); no reliable figure
+001bV000018R6J1QAK,Koch Enterprises,Lyric_Industry__c,,Discrete Manufacturing,Low,https://www.insideindianabusiness.com/articles/celebrating-150-years-of-success-a-qa-with-robert-koch-of-koch-enterprises,"Diversified holding: Gibbs (die casting), Audubon Metals (aluminium), Koch Air (HVAC distribution), Koch Finishing Systems, Brake Supply"
+001bV000018R6J1QAK,Koch Enterprises,Lyric_Sub_Industry__c,,Auto & Auto Suppliers,Low,https://www.insideindianabusiness.com/articles/celebrating-150-years-of-success-a-qa-with-robert-koch-of-koch-enterprises,Gibbs die casting serves auto; conglomerate - review
+001bV000018R6J1QAK,Koch Enterprises,Website,,Needs research,Low,,"kochenterprises.com seen in directory listings, not verified"
+001bV000018R6J3QAK,M2Federal,BillingCountry,,United States,Low,https://www.highergov.com/awardee/m2-federal-inc-10009853,"Best match: M2 Federal Inc., San Marcos TX (SDVOSB federal contractor); name-only match"
+001bV000018R6J3QAK,M2Federal,AnnualRevenue,,Needs research,,,No revenue found
+001bV000018R6J3QAK,M2Federal,Lyric_Industry__c,,Out of ICP,Low,https://www.highergov.com/awardee/m2-federal-inc-10009853,Government contracting/services (logistics commodity supply to military)
+001bV000018R6J3QAK,M2Federal,Lyric_Sub_Industry__c,,Out of ICP,Low,https://www.highergov.com/awardee/m2-federal-inc-10009853,
+001bV000018a6WQQAY,ThinkJinx,BillingCountry,,United States,Low,https://www.thinkjinx.com,"thinkjinx.com is Jinx premium dog/cat food (sold via Walmart, Chewy, Amazon; US focus). CONFLICT: a London AI market-research startup 'ThinkJinx' (Antler) also exists. Existing industry Grocery & Food Retail looks wrong; pet food fits Consumer Products/Food & Beverages; existing rev 14M unsourced"
+001bV000018yIdRQAU,National Beverage Company (NBC),none,,,,https://coca-colacompany.com/about-us/coca-cola-system/national-beverage-company,"Country 'Palestine' is correct (Ramallah HQ, Coca-Cola bottler) - region 'Unclassified' likely due to region mapping missing Palestine; add to Middle East mapping. Existing $1B revenue unsourced and looks high for 4-plant bottler; no figure found. Do not confuse with National Beverage Corp (FIZZ, US)."
+001bV000019ax7AQAQ,Mission Foods,BillingCountry,,United States,Medium,https://www.gruma.com/en/investors/investors-gruma/news/2025/gruma-reports-fourth-quarter-2025-results.aspx,"Mission Foods US = Gruma USA (Irving, TX). Parent Gruma is Mexican."
+001bV000019ax7AQAQ,Mission Foods,AnnualRevenue,,3450000000,Medium,https://www.foodbusinessnews.net/articles/29861-foodservice-channel-struggles-hurt-earnings-at-gruma-usa,Gruma USA segment net sales FY2025 $3.45B (Gruma total $6.37B)
+001bV000019ax7AQAQ,Mission Foods,Revenue_Data_Source__c,,Reported,Medium,https://gruma.com/media/731217/4q25-gruma.pdf,Segment figure from Gruma 4Q25 report
+001bV000019ax7AQAQ,Mission Foods,note,,DUPLICATE/UNIT: Mission Foods is a brand/unit of Gruma S.A.B. de C.V. (Mexico). Check for a Gruma account.,High,https://gruma.com/media/731217/4q25-gruma.pdf,
+001bV00001APoMlQAL,Pharvaris,BillingCountry,United States,Netherlands,High,https://www.biospace.com/press-releases/pharvaris-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-business-update,"HQ Leiden, Netherlands (Pharvaris N.V., 20-F filer)"
+001bV00001APoMlQAL,Pharvaris,AnnualRevenue,0,0,High,https://www.chartmill.com/news/PHVS/Chartmill-44960-Pharvaris-NV-NASDAQPHVS-Reports-Q4-2025-Financial-Results-and-Key-Pipeline-Milestones,"Clinical-stage, no revenue FY2025 - 0 is correct; Tier will stay blank unless rule handles pre-revenue"
+001bV00001APoMlQAL,Pharvaris,Revenue_Data_Source__c,,Reported,High,https://www.biospace.com/press-releases/pharvaris-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-business-update,
+001bV00001APuTnQAL,Danish MoD (FMI),AnnualRevenue,,Needs research,,https://www.fmn.dk/globalassets/fmn/dokumenter/aarsrapporter/2023/-2022-aarsberetning-forsvarsministeriets-materiel-og-indkoebsstyrelse-.pdf,Government procurement agency - no revenue; administers up to ~DKK 14bn of defence budget (2022). Consider budget as proxy or Out of ICP per policy.
+001bV00001Akt8CQAR,Johnson & Johnson - Depuy Synthes,AnnualRevenue,,9260000000,Medium,https://finance.yahoo.com/news/j-j-cardiovascular-business-boosts-121100266.html,J&J Orthopaedics (DePuy Synthes) FY2025 sales ~$9.26B (+1.1%)
+001bV00001Akt8CQAR,Johnson & Johnson - Depuy Synthes,Revenue_Data_Source__c,,Reported,Medium,https://finance.yahoo.com/news/j-j-cardiovascular-business-boosts-121100266.html,Segment figure from J&J FY2025 results
+001bV00001Akt8CQAR,Johnson & Johnson - Depuy Synthes,Website,,Needs research,Low,,"depuysynthes.com likely, not verified"
+001bV00001Akt8CQAR,Johnson & Johnson - Depuy Synthes,note,,DUPLICATE/UNIT: DePuy Synthes is J&J's orthopaedics business; J&J plans to separate it as standalone company (~mid-2027).,Medium,https://www.massdevice.com/johnson-johnson-medtech-sales-up-7-5-in-q4/,Check for J&J parent account
+001bV00001Dwt2IQAR,Weee!,BillingCountry,,United States,High,https://yespress.io/weee,"HQ Fremont, California"
+001bV00001Dwt2IQAR,Weee!,AnnualRevenue,,1013000000,Medium,https://sacra.com/c/weee,Sacra est. 2024 revenue $1.013B; company said annualized >$1B (Feb 2026)
+001bV00001Dwt2IQAR,Weee!,Revenue_Data_Source__c,,Estimate,Medium,https://sacra.com/c/weee,
+001bV00001Dwt2JQAR,GOJO Industries,BillingCountry,,United States,High,https://investors.thecloroxcompany.com/news/news-details/2026/Clorox-Announces-Acquisition-of-GOJO-Industries-Makers-of-Purell-Market-Leader-in-Skin-Health-and-Hygiene/,"Akron, Ohio"
+001bV00001Dwt2JQAR,GOJO Industries,AnnualRevenue,,800000000,Medium,https://investors.thecloroxcompany.com/news/news-details/2026/Clorox-Announces-Acquisition-of-GOJO-Industries-Makers-of-Purell-Market-Leader-in-Skin-Health-and-Hygiene/,'Nearly $800M annual sales' per Clorox (Jan 2026)
+001bV00001Dwt2JQAR,GOJO Industries,Revenue_Data_Source__c,,Reported,Medium,https://investors.thecloroxcompany.com/news/news-details/2026/Clorox-Announces-Acquisition-of-GOJO-Industries-Makers-of-Purell-Market-Leader-in-Skin-Health-and-Hygiene/,"Approximate, published by acquirer"
+001bV00001Dwt2JQAR,GOJO Industries,Lyric_Industry__c,,Consumer Products,High,https://investors.thecloroxcompany.com/news/news-details/2026/Clorox-Announces-Acquisition-of-GOJO-Industries-Makers-of-Purell-Market-Leader-in-Skin-Health-and-Hygiene/,Purell hand hygiene
+001bV00001Dwt2JQAR,GOJO Industries,Lyric_Sub_Industry__c,,Home & Personal Care & Beauty,High,https://investors.thecloroxcompany.com/news/news-details/2026/Clorox-Announces-Acquisition-of-GOJO-Industries-Makers-of-Purell-Market-Leader-in-Skin-Health-and-Hygiene/,
+001bV00001Dwt2JQAR,GOJO Industries,note,,"ACQUIRED: Clorox acquired GOJO for $2.25B (announced 22-Jan-2026, closed 1-Apr-2026); now 'Clorox Purell'. Possible duplicate of Clorox.",High,https://www.issa.com/industry-news/clorox-completes-acquisition-of-gojo-industries/,
+001bV00001Dwt2KQAR,Zebra Technologies,BillingCountry,,United States,High,https://stockanalysis.com/stocks/zbra/revenue/,"US SEC filer (Lincolnshire, IL)"
+001bV00001Dwt2KQAR,Zebra Technologies,AnnualRevenue,,5400000000,High,https://stockanalysis.com/stocks/zbra/revenue/,FY2025 (Dec-2025) $5.40B; TTM to Oct-2026 $6.14B
+001bV00001Dwt2KQAR,Zebra Technologies,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/zbra/revenue/,From 10-K
+001bV00001Dwt2KQAR,Zebra Technologies,Lyric_Industry__c,,High-tech & Electronics,High,https://stockanalysis.com/stocks/zbra/revenue/,Barcode/RFID/mobile computing hardware
+001bV00001Dwt2KQAR,Zebra Technologies,Lyric_Sub_Industry__c,,Electronics Manufacturing,Medium,https://stockanalysis.com/stocks/zbra/revenue/,
+001bV00001Dwt2LQAR,Carrefour Group,BillingCountry,,France,High,https://www.carrefour.com/sites/default/files/2026-02/Press%20release%20Carrefour%20Q4%2BFY%202025_1.pdf,Existing revenue 98.4B kept (FY2025 net sales EUR 82.1B / sales incl VAT EUR 91.5B for reference)
+001bV00001Dwt2MQAR,Toyota North America,BillingCountry,,United States,High,https://en.wikipedia.org/wiki/Toyota_Motor_North_America,"Plano, Texas"
+001bV00001Dwt2MQAR,Toyota North America,AnnualRevenue,,Needs research,,,No standalone TMNA revenue published; Toyota reports North America geographic segment (not retrieved)
+001bV00001Dwt2MQAR,Toyota North America,Lyric_Industry__c,,Discrete Manufacturing,High,https://en.wikipedia.org/wiki/Toyota_Motor_North_America,
+001bV00001Dwt2MQAR,Toyota North America,Lyric_Sub_Industry__c,,Auto & Auto Suppliers,High,https://en.wikipedia.org/wiki/Toyota_Motor_North_America,
+001bV00001Dwt2MQAR,Toyota North America,note,,DUPLICATE/UNIT: Toyota Motor North America is an operating subsidiary of Toyota Motor Corporation (Japan).,High,https://en.wikipedia.org/wiki/Toyota_Motor_North_America,Check for Toyota parent account
+001bV00001Dwt2NQAR,Michelin Group,BillingCountry,,France,High,https://www.michelin.com/en/publications/group/financial-information-december-31-2025,Clermont-Ferrand
+001bV00001Dwt2NQAR,Michelin Group,AnnualRevenue,,29370000000,High,https://www.michelin.com/en/publications/group/financial-information-december-31-2025,"FY2025 sales EUR 25,992M x 1.13 = $29.37B. FX approx 2025 avg: EUR/USD 1.13, GBP/USD 1.32 (1.33 for Apr25-Mar26), USD/CAD 1.397 (CAD/USD 0.716), USD/BRL 5.58"
+001bV00001Dwt2NQAR,Michelin Group,Revenue_Data_Source__c,,Reported,High,https://www.michelin.com/en/publications/group/financial-information-december-31-2025,
+001bV00001Dwt2NQAR,Michelin Group,Lyric_Industry__c,,Discrete Manufacturing,High,https://www.michelin.com/en/publications/group/financial-information-december-31-2025,Tyres
+001bV00001Dwt2NQAR,Michelin Group,Lyric_Sub_Industry__c,,Auto & Auto Suppliers,High,https://www.michelin.com/en/publications/group/financial-information-december-31-2025,
+001bV00001Dwt2OQAR,Chipotle,BillingCountry,,United States,High,https://stockanalysis.com/stocks/cmg/revenue/,"US SEC filer (Newport Beach, CA)"
+001bV00001Dwt2OQAR,Chipotle,AnnualRevenue,,11930000000,High,https://stockanalysis.com/stocks/cmg/revenue/,FY2025 (Dec-2025) $11.93B
+001bV00001Dwt2OQAR,Chipotle,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/cmg/revenue/,
+001bV00001Dwt2OQAR,Chipotle,Lyric_Industry__c,,Retail & Distribution,High,https://stockanalysis.com/stocks/cmg/revenue/,
+001bV00001Dwt2OQAR,Chipotle,Lyric_Sub_Industry__c,,Restaurants/QSR,High,https://stockanalysis.com/stocks/cmg/revenue/,
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),BillingCountry,,United States,High,https://stockanalysis.com/stocks/k/revenue/,"Chicago, IL"
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),AnnualRevenue,,12750000000,High,https://stockanalysis.com/stocks/k/revenue/,Last reported FY2024 (Dec-2024) $12.75B; no later standalone filing
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/k/revenue/,
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),Lyric_Industry__c,,Consumer Products,High,https://stockanalysis.com/stocks/k/revenue/,Snacks/cereal
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),Lyric_Sub_Industry__c,,Food & Beverages,High,https://stockanalysis.com/stocks/k/revenue/,
+001bV00001Dwt2PQAR,Kellanova (Kellogg Company),note,,ACQUIRED: Mars completed acquisition of Kellanova on 11-Dec-2025 (~$35.9B); delisted. Now part of Mars Snacking.,High,https://www.foodbusinessnews.net/articles/29495-mars-completes-acquisition-of-kellanova,Check for Mars account
+001bV00001Dwt2RQAR,Abbott Laboratories,BillingCountry,,United States,High,https://stockanalysis.com/stocks/abt/revenue/,"Abbott Park, IL"
+001bV00001Dwt2RQAR,Abbott Laboratories,AnnualRevenue,,44330000000,High,https://stockanalysis.com/stocks/abt/revenue/,FY2025 (Dec-2025) $44.33B
+001bV00001Dwt2RQAR,Abbott Laboratories,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/abt/revenue/,
+001bV00001Dwt2RQAR,Abbott Laboratories,Lyric_Industry__c,,Pharma & Life Sciences,High,https://stockanalysis.com/stocks/abt/revenue/,
+001bV00001Dwt2RQAR,Abbott Laboratories,Lyric_Sub_Industry__c,,Medical Devices & Supply,Medium,https://stockanalysis.com/stocks/abt/revenue/,"Largest segment is medical devices; also diagnostics, nutrition, pharma"
+001bV00001Dwt2SQAR,H-E-B Grocery Company,BillingCountry,,United States,High,https://www.fox4news.com/news/h-e-b-named-largest-private-company-texas-forbes-2026-list,"San Antonio, TX"
+001bV00001Dwt2SQAR,H-E-B Grocery Company,AnnualRevenue,,52500000000,Medium,https://www.fox4news.com/news/h-e-b-named-largest-private-company-texas-forbes-2026-list,Forbes 2026 private companies list: $52.5B latest fiscal year
+001bV00001Dwt2SQAR,H-E-B Grocery Company,Revenue_Data_Source__c,,Estimate,Medium,https://www.fox4news.com/news/h-e-b-named-largest-private-company-texas-forbes-2026-list,Forbes estimate for private company
+001bV00001Dwt2SQAR,H-E-B Grocery Company,Lyric_Industry__c,,Retail & Distribution,High,https://www.fox4news.com/news/h-e-b-named-largest-private-company-texas-forbes-2026-list,
+001bV00001Dwt2SQAR,H-E-B Grocery Company,Lyric_Sub_Industry__c,,Grocery & Food Retail,High,https://www.fox4news.com/news/h-e-b-named-largest-private-company-texas-forbes-2026-list,
+001bV00001Dwt2TQAR,Dow Chemical,BillingCountry,,United States,High,https://stockanalysis.com/stocks/dow/revenue/,"Midland, MI"
+001bV00001Dwt2TQAR,Dow Chemical,AnnualRevenue,,39970000000,High,https://stockanalysis.com/stocks/dow/revenue/,FY2025 (Dec-2025) $39.97B (Dow Inc.)
+001bV00001Dwt2TQAR,Dow Chemical,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/dow/revenue/,
+001bV00001DykEUQAZ,Marks & Spencer (M&S),BillingCountry,,United Kingdom,High,https://corporate.marksandspencer.com/newsroom/press-releases/full-year-results-52-weeks-ended-28-march-2026,London
+001bV00001DykEUQAZ,Marks & Spencer (M&S),AnnualRevenue,,22970000000,High,https://corporate.marksandspencer.com/newsroom/press-releases/full-year-results-52-weeks-ended-28-march-2026,"FY to 28-Mar-2026 statutory revenue GBP 17,273.6M x 1.33 = $22.97B (incl. Ocado Retail consolidation; ex-Ocado sales GBP 14.18B). FX approx 2025 avg: EUR/USD 1.13, GBP/USD 1.32 (1.33 for Apr25-Mar26), USD/CAD 1.397 (CAD/USD 0.716), USD/BRL 5.58"
+001bV00001DykEUQAZ,Marks & Spencer (M&S),Revenue_Data_Source__c,,Reported,High,https://corporate.marksandspencer.com/newsroom/press-releases/full-year-results-52-weeks-ended-28-march-2026,
+001bV00001DykEUQAZ,Marks & Spencer (M&S),Lyric_Industry__c,,Retail & Distribution,High,https://corporate.marksandspencer.com/newsroom/press-releases/full-year-results-52-weeks-ended-28-march-2026,
+001bV00001DykEUQAZ,Marks & Spencer (M&S),Lyric_Sub_Industry__c,,Grocery & Food Retail,Medium,https://corporate.marksandspencer.com/newsroom/press-releases/full-year-results-52-weeks-ended-28-march-2026,Food is largest segment; also Fashion & Home
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),BillingCountry,,United Kingdom,High,https://reckitt.com/news/full-year-results-2025/,Slough/London
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),AnnualRevenue,,18750000000,High,https://www.reckitt.com/media/pkomsyoc/reckitt-fy-2025-results-announcement.pdf,"FY2025 net revenue GBP 14,205M x 1.32 = $18.75B. FX approx 2025 avg: EUR/USD 1.13, GBP/USD 1.32 (1.33 for Apr25-Mar26), USD/CAD 1.397 (CAD/USD 0.716), USD/BRL 5.58"
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),Revenue_Data_Source__c,,Reported,High,https://www.reckitt.com/media/pkomsyoc/reckitt-fy-2025-results-announcement.pdf,
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),Lyric_Industry__c,,Consumer Products,High,https://reckitt.com/news/full-year-results-2025/,
+001bV00001DykEVQAZ,Reckitt Benckiser (RB),Lyric_Sub_Industry__c,,Home & Personal Care & Beauty,Medium,https://reckitt.com/news/full-year-results-2025/,Hygiene/home care plus consumer health (Consumer Health also plausible)
+001bV00001DykEWQAZ,J.B. Hunt Transport,BillingCountry,,United States,High,https://stockanalysis.com/stocks/jbht/revenue/,"Lowell, AR"
+001bV00001DykEWQAZ,J.B. Hunt Transport,AnnualRevenue,,12000000000,High,https://stockanalysis.com/stocks/jbht/revenue/,FY2025 (Dec-2025) $12.00B
+001bV00001DykEWQAZ,J.B. Hunt Transport,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/jbht/revenue/,
+001bV00001DykEWQAZ,J.B. Hunt Transport,Lyric_Industry__c,,Logistics & 3PL,High,https://stockanalysis.com/stocks/jbht/revenue/,
+001bV00001DykEWQAZ,J.B. Hunt Transport,Lyric_Sub_Industry__c,,Asset-Based Carriers,High,https://stockanalysis.com/stocks/jbht/revenue/,
+001bV00001DykEZQAZ,Walgreens Boots Alliance,BillingCountry,,United States,High,https://stockanalysis.com/stocks/wba/revenue/,"Deerfield, IL"
+001bV00001DykEZQAZ,Walgreens Boots Alliance,AnnualRevenue,,147660000000,High,https://stockanalysis.com/stocks/wba/revenue/,Last reported FY ended 31-Aug-2024 $147.66B; taken private before FY2025 10-K
+001bV00001DykEZQAZ,Walgreens Boots Alliance,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/wba/revenue/,
+001bV00001DykEZQAZ,Walgreens Boots Alliance,note,,ACQUIRED: Sycamore Partners completed take-private 28-Aug-2025; split into 5 companies incl. separate Boots Group. Existing sub-industry Grocery & Food Retail questionable (pharmacy retail).,High,https://www.businesswire.com/news/home/20250827891313/en,
+001bV00001DykEaQAJ,Energizer Batteries,BillingCountry,,United States,High,https://stockanalysis.com/stocks/enr/revenue/,"St. Louis, MO"
+001bV00001DykEaQAJ,Energizer Batteries,AnnualRevenue,,2950000000,High,https://stockanalysis.com/stocks/enr/revenue/,FY ended 30-Sep-2026 $2.95B
+001bV00001DykEaQAJ,Energizer Batteries,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/enr/revenue/,
+001bV00001DykEaQAJ,Energizer Batteries,Lyric_Industry__c,,Consumer Products,High,https://stockanalysis.com/stocks/enr/revenue/,"Batteries, lights, auto care"
+001bV00001DykEaQAJ,Energizer Batteries,Lyric_Sub_Industry__c,,Consumer Electronics,Low,https://stockanalysis.com/stocks/enr/revenue/,Batteries closest to consumer electronics; review
+001bV00001DykEbQAJ,Banana Republic,BillingCountry,,United States,High,https://investors.gapinc.com/press-releases/news-details/2026/Gap-Inc--Reports-Fourth-Quarter-and-Fiscal-2025-Results-Provides-Fiscal-2026-Outlook/default.aspx,"Gap Inc., San Francisco"
+001bV00001DykEbQAJ,Banana Republic,AnnualRevenue,,1900000000,High,https://investors.gapinc.com/press-releases/news-details/2026/Gap-Inc--Reports-Fourth-Quarter-and-Fiscal-2025-Results-Provides-Fiscal-2026-Outlook/default.aspx,Banana Republic brand FY2025 net sales $1.9B (Gap Inc total $15.4B)
+001bV00001DykEbQAJ,Banana Republic,Revenue_Data_Source__c,,Reported,High,https://investors.gapinc.com/press-releases/news-details/2026/Gap-Inc--Reports-Fourth-Quarter-and-Fiscal-2025-Results-Provides-Fiscal-2026-Outlook/default.aspx,Brand-level figure
+001bV00001DykEbQAJ,Banana Republic,Lyric_Industry__c,,Retail & Distribution,High,https://investors.gapinc.com/press-releases/news-details/2026/Gap-Inc--Reports-Fourth-Quarter-and-Fiscal-2025-Results-Provides-Fiscal-2026-Outlook/default.aspx,
+001bV00001DykEbQAJ,Banana Republic,Lyric_Sub_Industry__c,,"Fashion, Apparel & Footwear",High,https://investors.gapinc.com/press-releases/news-details/2026/Gap-Inc--Reports-Fourth-Quarter-and-Fiscal-2025-Results-Provides-Fiscal-2026-Outlook/default.aspx,
+001bV00001DykEbQAJ,Banana Republic,note,,DUPLICATE/UNIT: Banana Republic is a brand of Gap Inc.,High,https://investors.gapinc.com/press-releases/news-details/2026/Gap-Inc--Reports-Fourth-Quarter-and-Fiscal-2025-Results-Provides-Fiscal-2026-Outlook/default.aspx,Check for Gap Inc account
+001bV00001DykEcQAJ,Emerson Electric,BillingCountry,,United States,High,https://stockanalysis.com/stocks/emr/revenue/,"St. Louis, MO"
+001bV00001DykEcQAJ,Emerson Electric,AnnualRevenue,,18980000000,High,https://stockanalysis.com/stocks/emr/revenue/,FY ended 30-Sep-2026 $18.98B
+001bV00001DykEcQAJ,Emerson Electric,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/emr/revenue/,
+001bV00001DykEcQAJ,Emerson Electric,Lyric_Industry__c,,Discrete Manufacturing,Medium,https://stockanalysis.com/stocks/emr/revenue/,Industrial automation
+001bV00001DykEcQAJ,Emerson Electric,Lyric_Sub_Industry__c,,Industrial & Heavy Equipment,Medium,https://stockanalysis.com/stocks/emr/revenue/,
+001bV00001DykEdQAJ,Wright Medical Group,BillingCountry,,Needs research,,,"Was Wright Medical Group N.V. (Dutch domicile, operational HQ Memphis TN) - not verified this run"
+001bV00001DykEdQAJ,Wright Medical Group,AnnualRevenue,,Needs research,,,No longer reports standalone
+001bV00001DykEdQAJ,Wright Medical Group,Lyric_Industry__c,,Pharma & Life Sciences,Medium,https://wright.com,Orthopaedic implants
+001bV00001DykEdQAJ,Wright Medical Group,Lyric_Sub_Industry__c,,Medical Devices & Supply,Medium,https://wright.com,
+001bV00001DykEdQAJ,Wright Medical Group,note,,ACQUIRED: Wright Medical acquired by Stryker (Nov 2020) per brief; source not re-verified this run (search budget exhausted).,Medium,,Record likely redundant with Stryker
+001bV00001DykEeQAJ,SUEZ Group,BillingCountry,,France,High,https://www.suez.com/en/group/finance,Paris
+001bV00001DykEeQAJ,SUEZ Group,AnnualRevenue,,10760000000,High,https://www.suez.com/-/media/suez-global/files/publication/annual-report/suez-sa-consolidated-financial-statements-year-ended-december-31-2025.pdf,"FY2025 revenue EUR 9,520M x 1.13 = $10.76B. FX approx 2025 avg: EUR/USD 1.13, GBP/USD 1.32 (1.33 for Apr25-Mar26), USD/CAD 1.397 (CAD/USD 0.716), USD/BRL 5.58"
+001bV00001DykEeQAJ,SUEZ Group,Revenue_Data_Source__c,,Reported,High,https://www.suez.com/-/media/suez-global/files/publication/annual-report/suez-sa-consolidated-financial-statements-year-ended-december-31-2025.pdf,
+001bV00001DykEeQAJ,SUEZ Group,Lyric_Industry__c,,Energy & Utilities,Low,https://www.suez.com/en/africa/about-us,Water & waste services; no exact water/waste pair - could be Out of ICP
+001bV00001DykEeQAJ,SUEZ Group,Lyric_Sub_Industry__c,,Conventional Power & Utilities,Low,https://www.suez.com/en/africa/about-us,
+001bV00001DykEfQAJ,Unfi Canada,BillingCountry,,Canada,High,https://www.unfi.com/ca/en/news-and-resources/articles/news/UNFI-Canada-Sharpens-Focus-on-Grocery.html,
+001bV00001DykEfQAJ,Unfi Canada,AnnualRevenue,,Needs research,,,Standalone revenue not disclosed by UNFI
+001bV00001DykEfQAJ,Unfi Canada,Lyric_Industry__c,,Retail & Distribution,High,https://www.unfi.com/ca/en/news-and-resources/articles/news/UNFI-Canada-Sharpens-Focus-on-Grocery.html,Grocery wholesale
+001bV00001DykEfQAJ,Unfi Canada,Lyric_Sub_Industry__c,,Food Distribution,High,https://www.unfi.com/ca/en/news-and-resources/articles/news/UNFI-Canada-Sharpens-Focus-on-Grocery.html,
+001bV00001DykEfQAJ,Unfi Canada,note,,DUPLICATE/UNIT: subsidiary of United Natural Foods Inc (US). Produce division sold to FDP Group effective 12-Dec-2025.,High,https://canadiangrocer.com/unfi-sells-produce-business-fdp-group,Check for UNFI parent account
+001bV00001DykEgQAJ,Fluke Corporation,BillingCountry,,United States,High,https://www.heraldnet.com/news/by-every-measure-everett-tech-powerhouse-fluke-celebrates-75-years,"Everett, WA"
+001bV00001DykEgQAJ,Fluke Corporation,AnnualRevenue,,Needs research,,,No standalone revenue; part of Fortive segment reporting
+001bV00001DykEgQAJ,Fluke Corporation,Lyric_Industry__c,,Discrete Manufacturing,High,https://www.heraldnet.com/news/by-every-measure-everett-tech-powerhouse-fluke-celebrates-75-years,Electronic test & measurement tools
+001bV00001DykEgQAJ,Fluke Corporation,Lyric_Sub_Industry__c,,Professional & Industrial Tools,High,https://www.heraldnet.com/news/by-every-measure-everett-tech-powerhouse-fluke-celebrates-75-years,
+001bV00001DykEgQAJ,Fluke Corporation,note,,DUPLICATE/UNIT: Fluke is an operating company of Fortive Corporation.,High,https://www.heraldnet.com/business/new-fluke-corp-parent-based-in-everett-has-a-name-fortive,Check for Fortive account
+001bV00001DykEhQAJ,Hostess Brands,BillingCountry,,United States,High,https://stockanalysis.com/stocks/twnk/revenue/,"Lenexa, KS"
+001bV00001DykEhQAJ,Hostess Brands,AnnualRevenue,,1360000000,Medium,https://stockanalysis.com/stocks/twnk/revenue/,Last reported FY2022 $1.36B (historical)
+001bV00001DykEhQAJ,Hostess Brands,Revenue_Data_Source__c,,Reported,Medium,https://stockanalysis.com/stocks/twnk/revenue/,
+001bV00001DykEhQAJ,Hostess Brands,Lyric_Industry__c,,Consumer Products,High,https://stockanalysis.com/stocks/twnk/revenue/,Packaged baked goods
+001bV00001DykEhQAJ,Hostess Brands,Lyric_Sub_Industry__c,,Food & Beverages,High,https://stockanalysis.com/stocks/twnk/revenue/,
+001bV00001DykEhQAJ,Hostess Brands,note,,ACQUIRED: J.M. Smucker acquired Hostess Brands; delisted 7-Nov-2023.,High,https://stockanalysis.com/stocks/twnk/revenue/,Check for J.M. Smucker account
+001bV00001DykEiQAJ,Valvoline Inc.,BillingCountry,,United States,High,https://stockanalysis.com/stocks/vvv/revenue/,"Lexington, KY"
+001bV00001DykEiQAJ,Valvoline Inc.,AnnualRevenue,,2060000000,High,https://stockanalysis.com/stocks/vvv/revenue/,FY ended 30-Sep-2026 $2.06B
+001bV00001DykEiQAJ,Valvoline Inc.,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/vvv/revenue/,
+001bV00001DykEiQAJ,Valvoline Inc.,Lyric_Industry__c,,Out of ICP,Low,https://stockanalysis.com/stocks/vvv/revenue/,Valvoline Inc. is now retail quick-lube services (Instant Oil Change); products business sold to Aramco 2023 - review
+001bV00001DykEiQAJ,Valvoline Inc.,Lyric_Sub_Industry__c,,Out of ICP,Low,https://stockanalysis.com/stocks/vvv/revenue/,
+001bV00001DykEmQAJ,Schneider US,BillingCountry,,United States,High,https://stockanalysis.com/stocks/sndr/revenue/,"Schneider National, Green Bay, WI"
+001bV00001DykEmQAJ,Schneider US,AnnualRevenue,,5670000000,High,https://stockanalysis.com/stocks/sndr/revenue/,FY2025 (Dec-2025) $5.67B
+001bV00001DykEmQAJ,Schneider US,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/sndr/revenue/,
+001bV00001DykEmQAJ,Schneider US,Lyric_Industry__c,,Logistics & 3PL,High,https://stockanalysis.com/stocks/sndr/revenue/,Truckload/intermodal
+001bV00001DykEmQAJ,Schneider US,Lyric_Sub_Industry__c,,Asset-Based Carriers,High,https://stockanalysis.com/stocks/sndr/revenue/,
+001bV00001DykEnQAJ,The ODP Corporation,BillingCountry,,United States,High,https://stockanalysis.com/stocks/odp/revenue/,"Boca Raton, FL"
+001bV00001DykEnQAJ,The ODP Corporation,AnnualRevenue,,6990000000,High,https://stockanalysis.com/stocks/odp/revenue/,Last reported FY2024 (28-Dec-2024) $6.99B
+001bV00001DykEnQAJ,The ODP Corporation,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/stocks/odp/revenue/,
+001bV00001DykEnQAJ,The ODP Corporation,note,,ACQUIRED: ODP acquired by Atlas Holdings; delisted 10-Dec-2025.,High,https://stockanalysis.com/stocks/odp/revenue/,
+001bV00001DykEpQAJ,DCP Midstream,BillingCountry,,United States,High,https://en.wikipedia.org/wiki/DCP_Midstream,"Denver, CO"
+001bV00001DykEpQAJ,DCP Midstream,AnnualRevenue,,Needs research,,,Last standalone revenue not retrieved
+001bV00001DykEpQAJ,DCP Midstream,Lyric_Industry__c,,Energy & Utilities,High,https://en.wikipedia.org/wiki/DCP_Midstream,Midstream gas
+001bV00001DykEpQAJ,DCP Midstream,Lyric_Sub_Industry__c,,Oil & Gas,High,https://en.wikipedia.org/wiki/DCP_Midstream,
+001bV00001DykEpQAJ,DCP Midstream,note,,"ACQUIRED: Phillips 66 bought DCP public units (~$3.8B, completed Jun 2023); successor Phillips 66.",High,https://en.wikipedia.org/wiki/DCP_Midstream,Check for Phillips 66 account
+001bV00001DykErQAJ,Finning Cat,BillingCountry,,Canada,High,https://www.finning.com/content/dam/finning/Shared/ir-events-attachments/q4-2025-interim-report.pdf,"Vancouver, BC (TSX: FTT)"
+001bV00001DykErQAJ,Finning Cat,AnnualRevenue,,7580000000,High,https://www.finning.com/content/dam/finning/Shared/ir-events-attachments/q4-2025-interim-report.pdf,"FY2025 revenue CAD 10,591M x 0.716 = $7.58B. FX approx 2025 avg: EUR/USD 1.13, GBP/USD 1.32 (1.33 for Apr25-Mar26), USD/CAD 1.397 (CAD/USD 0.716), USD/BRL 5.58"
+001bV00001DykErQAJ,Finning Cat,Revenue_Data_Source__c,,Reported,High,https://www.finning.com/content/dam/finning/Shared/ir-events-attachments/q4-2025-interim-report.pdf,
+001bV00001DykErQAJ,Finning Cat,Lyric_Industry__c,,Retail & Distribution,Medium,https://www.finning.com/content/dam/finning/Shared/ir-events-attachments/q4-2025-interim-report.pdf,Caterpillar equipment dealer
+001bV00001DykErQAJ,Finning Cat,Lyric_Sub_Industry__c,,Distributors,Medium,https://www.finning.com/content/dam/finning/Shared/ir-events-attachments/q4-2025-interim-report.pdf,
+001bV00001DykEtQAJ,SABMiller,BillingCountry,,United Kingdom,High,https://en.wikipedia.org/wiki/SABMiller,London/Woking
+001bV00001DykEtQAJ,SABMiller,AnnualRevenue,,Needs research,,,Last standalone revenue not retrieved; company no longer exists
+001bV00001DykEtQAJ,SABMiller,Lyric_Industry__c,,Consumer Products,High,https://en.wikipedia.org/wiki/SABMiller,Brewer
+001bV00001DykEtQAJ,SABMiller,Lyric_Sub_Industry__c,,Food & Beverages,High,https://en.wikipedia.org/wiki/SABMiller,
+001bV00001DykEtQAJ,SABMiller,note,,ACQUIRED: SABMiller acquired by AB InBev on 10-Oct-2016; no longer exists.,High,https://en.wikipedia.org/wiki/SABMiller,Check for AB InBev account
+001bV00001EMRVfQAP,Barentz,BillingCountry,,Netherlands,Medium,https://www.foodingredientsfirst.com/profile-directory/barentz-international.html,Barentz International (Hoofddorp); Cinven-owned
+001bV00001EMRVfQAP,Barentz,AnnualRevenue,,2830000000,Medium,https://brasil.barentz.com/en,"Company site: revenue EUR 2.5B (year not stated) x 1.13 = $2.83B. FX approx 2025 avg: EUR/USD 1.13, GBP/USD 1.32 (1.33 for Apr25-Mar26), USD/CAD 1.397 (CAD/USD 0.716), USD/BRL 5.58"
+001bV00001EMRVfQAP,Barentz,Revenue_Data_Source__c,,Reported,Medium,https://brasil.barentz.com/en,"Company's own figure, undated"
+001bV00001EMRVfQAP,Barentz,Lyric_Industry__c,,Retail & Distribution,High,https://www.foodingredientsfirst.com/profile-directory/barentz-international.html,Ingredients distributor
+001bV00001EMRVfQAP,Barentz,Lyric_Sub_Industry__c,,Distributors,High,https://www.foodingredientsfirst.com/profile-directory/barentz-international.html,
+001bV00001EnBMrQAN,Avatar Natural Foods,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnBMzQAN,"Jasmine Vineyards, Inc",AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnBNHQA3,Fresh Directions International (LUV),AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnC4RQAV,Oasis Date,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnC4hQAF,Develey Mustard & Condiments Corporation,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnC4lQAF,Schwebel Baking Company,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnC4oQAF,"Peter Pan Seafood Co., LLC",AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnWRhQAN,Pastificio Rana,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EncwVQAR,Grupo Empresarial Costa,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EninZQAR,FirstWave Group,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EninjQAB,Naturuel Corporación Agroalimentaria,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnjrcQAB,Indigo Food Group Limited,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnjruQAB,Quinlan,AnnualRevenue,,Needs research,,,Private company; not researched to a sourced figure this run (shared web-search budget exhausted)
+001bV00001EnC4pQAF,The C. F. Sauer Company,AnnualRevenue,,Needs research,,,No revenue figure found
+001bV00001EnC4pQAF,The C. F. Sauer Company,note,,"OWNERSHIP CHANGE: C.F. Sauer acquired by Falfurrias Capital (2019) -> Sauer Brands; Advent International announced acquisition Feb 2025; after divesting spice business, operates as Duke's Mayo Company (Oct 2026).",Medium,https://en.wikipedia.org/wiki/C.F._Sauer_Company,Consider renaming record
+001bV00001EncwiQAB,HKFoods,AnnualRevenue,,1126000000,High,https://stockanalysis.com/quote/hel/HKFOODS/revenue/,"FY2025 revenue EUR 996.4M x 1.13 = $1.126B. FX approx 2025 avg: EUR/USD 1.13, GBP/USD 1.32 (1.33 for Apr25-Mar26), USD/CAD 1.397 (CAD/USD 0.716), USD/BRL 5.58"
+001bV00001EncwiQAB,HKFoods,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/quote/hel/HKFOODS/revenue/,Listed (Nasdaq Helsinki)
+001bV00001HJVfPQAX,MBRF,AnnualRevenue,,29380000000,High,https://stockanalysis.com/quote/bvmf/MBRF3/revenue/,"FY2025 revenue BRL 163.96B / 5.58 = $29.38B. FX approx 2025 avg: EUR/USD 1.13, GBP/USD 1.32 (1.33 for Apr25-Mar26), USD/CAD 1.397 (CAD/USD 0.716), USD/BRL 5.58"
+001bV00001HJVfPQAX,MBRF,Revenue_Data_Source__c,,Reported,High,https://stockanalysis.com/quote/bvmf/MBRF3/revenue/,B3-listed MBRF3
+001bV00001HJVfPQAX,MBRF,Lyric_Industry__c,,Consumer Products,Medium,https://stockanalysis.com/quote/bvmf/MBRF3/revenue/,MBRF Global Foods = Marfrig + BRF merger (meat/protein foods)
+001bV00001HJVfPQAX,MBRF,Lyric_Sub_Industry__c,,Food & Beverages,Medium,https://stockanalysis.com/quote/bvmf/MBRF3/revenue/,
+001bV00001HJVfPQAX,MBRF,Website,,Needs research,,,
+001bV00001HJVfPQAX,MBRF,note,,MERGER: MBRF Global Foods formed from Marfrig and BRF combination; check for separate Marfrig/BRF accounts.,Medium,https://stockanalysis.com/quote/bvmf/MBRF3/revenue/,
+001bV00001HJVfQQAX,Walraven,AnnualRevenue,,Needs research,,,Not found this run
+001bV00001HJVfQQAX,Walraven,Lyric_Industry__c,,Needs research,,,"Believed to be Walraven Group (Mijdrecht, NL; installation fixing systems) - unverified"
+001bV00001HJVfQQAX,Walraven,Website,,Needs research,Low,https://www.walraven.com,walraven.com exists (403 on fetch); confirm it is the same company
