@@ -6,3 +6,25 @@ Id,Name,Field,OldValue,NewValue
 001bV00001DykEgQAJ,Fluke Corporation,ParentId,,001bV00001VoZLVQA3
 001bV000015b3gPQAQ,Leidos UK and Europe,ParentId,,001bV000018y8zKQAQ
 001bV00001Dwt2MQAR,Toyota North America,ParentId,,001bV000015aODMQA2
+001bV00001Dwt2HQAR,ARMADA Supply Chain Solutions,Type,,Prospect
+001bV00001Dwt2HQAR,ARMADA Supply Chain Solutions,Lyric_Industry__c,,Logistics & 3PL
+001bV00001Dwt2HQAR,ARMADA Supply Chain Solutions,Lyric_Sub_Industry__c,,Freight Forwarding & 3PL
+001bV00001Dwt2HQAR,ARMADA Supply Chain Solutions,BillingCountry,,United States
+001bV00001Dwt2HQAR,ARMADA Supply Chain Solutions,AnnualRevenue,,6000000000
+001bV00001Dwt2HQAR,ARMADA Supply Chain Solutions,Revenue_Data_Source__c,,Estimate
+001bV00001Dwt2HQAR,ARMADA Supply Chain Solutions,ParentId,,001bV000018xo1uQAA
+001bV00001DykEvQAJ,The Adecco Group,Type,,Prospect
+001bV00001DykEvQAJ,The Adecco Group,Lyric_Industry__c,,Out of ICP
+001bV00001DykEvQAJ,The Adecco Group,Lyric_Sub_Industry__c,,Out of ICP
+001bV00001DykEvQAJ,The Adecco Group,BillingCountry,,Switzerland
+001bV00001DykEvQAJ,The Adecco Group,AnnualRevenue,,26080000000
+001bV00001DykEvQAJ,The Adecco Group,Revenue_Data_Source__c,,Reported
+001bV000015aBhKQAU,Lenovo,AnnualRevenue,10000000000,83075000000
+001bV000015aBhKQAU,Lenovo,Revenue_Data_Source__c,,Reported
+001bV000015aNvpQAE,Motorola Mobility,Revenue_Data_Source__c,,Estimate
+001bV000015aNw3QAE,Kellanova,ParentId,,001bV000015YHvxQAG
+001bV00001VuzSZQAZ,Thorne,ParentId,,001bV000015a9XkQAI
+001bV00001VvTMRQA3,Purely Elizabeth,ParentId,,001bV000015aNvEQAU
+001bV000017FitmQAC,"Impact Biomedicines, Inc.",ParentId,,001bV000015YHvqQAG
+001bV000015aNuGQAU,Siemens Healthineers,ParentId,,001bV000015aO6oQAE
+001bV000017Gd7TQAS,Motherson SAS,ParentId,,001bV00001VpwzDQAR

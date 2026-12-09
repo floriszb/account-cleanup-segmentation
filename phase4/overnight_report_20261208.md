@@ -236,3 +236,11 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Coca-Cola function proxies researched (phase9/budgets_tccc_out.csv); not written, awaiting decision.
 - Coca-Cola function proxies written as Estimate (approved "Write all five proxies as estimates"): CPS $28.29B (concentrate operations 59% of FY2025 net revenues), Customer Ops $19.59B (North America segment), Global Supply Chain $18.40B (consolidated COGS), GLS $9.44B (North America COGS), NPSG $7.23B (Coca-Cola Consolidated net sales, floor). All Whale/Orca, Surround; children of The Coca-Cola Company. Rollback: phase3/direct/rollback_20261209_tccc_proxies.csv.
 - Readback: 3 accounts left without revenue (Pharvaris $0 by design, Daxium, Omni Retail Enterprises).
+
+## 9 Dec evening: defence, review rows, no-Type accounts, older items
+- Defence: U.S. Department of Defense and Danish MoD (FMI) set to Lyric Industry / Sub Industry Out of ICP (strategy now No focus). US Army left as is (open opportunity; Floris decided no).
+- Review rows (Cleanup D15): 15 duplicate pairs merged by Floris with phase3/merge/merge_review.apex; verified all 15 losers deleted with the planned MasterRecordId and no contacts left on them. Backup: phase3/merge/ROLLBACK_merge_review_20261209.md.
+- Parent links: Fluke Corporation -> Fortive, Leidos UK and Europe -> Leidos, Toyota North America -> Toyota Motor Corporation, Kellanova -> Mars (closed 11 Dec 2025), Thorne -> Procter & Gamble (closed 1 Oct 2026), Purely Elizabeth -> Ferrero (closed 1 Oct 2026), Impact Biomedicines -> Bristol Myers Squibb, Siemens Healthineers -> Siemens (~67%), Motherson SAS -> Samvardhana Motherson International.
+- No-Type accounts (approved by Floris): ARMADA Supply Chain Solutions -> Prospect, Logistics & 3PL / Freight Forwarding & 3PL, United States, $6.0B Estimate (Axios / Pittsburgh Business Times), parent Armada Sunset Holdings. The Adecco Group -> Prospect, Out of ICP, Switzerland, EUR 23.082B FY2025 = $26.08B at 1.13 (Reported, adeccogroup.com). Miralel left: company not found; ask Jon Payne.
+- Lenovo revenue $10B -> $83.075B FY25/26 Reported (investor.lenovo.com). Motorola Mobility source set to Estimate (Lenovo does not disclose smartphone revenue).
+- Rollback: phase3/direct/rollback_20261209_evening.csv. All writes read back.
