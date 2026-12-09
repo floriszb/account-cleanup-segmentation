@@ -1,0 +1,8 @@
+Id,Name,Field,OldValue,NewValue
+001bV00001PSjcpQAD,Mitteldeutsche Erfrischungsgetränke (MEG),AnnualRevenue,,644000000
+001bV00001PSjcpQAD,Mitteldeutsche Erfrischungsgetränke (MEG),Revenue_Data_Source__c,,Reported
+001bV00001SUUMiQAP,Sindra Group,AnnualRevenue,,2110000000
+001bV00001SUUMiQAP,Sindra Group,Revenue_Data_Source__c,,Reported
+001bV00001VpwzmQAB,Transport UK Group,AnnualRevenue,,1100000000
+001bV00001VpwzmQAB,Transport UK Group,Revenue_Data_Source__c,,Estimate
+001bV00001JDNxtQAH,Cyncly,BillingCountry,,United Kingdom
