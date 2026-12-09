@@ -167,3 +167,4 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Types (approved): Partner on Alvarez & Marsal, Merkle, Tompkins Solutions, Relanto; Investor on H.I.G. Capital. Meta and Disney left blank: 'Other' is not an active Type value. Pinnacle Foods moved under Conagra Brands; 'Conagara Brands' (empty duplicate) deleted. Native (P&G) website cloudnative-pg.io → nativecos.com. Verified. Rollback: phase3/direct/rollback_20261209_types_conagra.csv.
 - Meta and The Walt Disney Company set to Type Prospect (approved), verified. Blank Type left on 3: The Adecco Group, Miralel, ARMADA Supply Chain Solutions.
 - Meta Lyric Industry/Sub-Industry set to Out of ICP (approved); strategy now Out of scope.
+- Review sheet refreshed again (9 Dec, later): Changes 9 Dec rows for older-account Types, Native website, Meta Out of ICP, Conagara deletion; Pinnacle Foods link added; Open items updated (7 revenues, 3 blank Types).
