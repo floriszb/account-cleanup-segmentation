@@ -1,0 +1,10 @@
+Id,Name,Field,OldValue,NewValue
+001bV000015aOEJQA2,Tempur Sealy,Website,tempursealy.com,somnigroup.com
+001bV000015aOEJQA2,Tempur Sealy,AnnualRevenue,519213565,7476500000
+001bV000015aOEJQA2,Tempur Sealy,Revenue_Data_Source__c,,Reported
+001bV000015aOEJQA2,Tempur Sealy,Other_Email_Domains__c,,;tempursealy.com;
+001bV000015aFnWQAU,Mattress Firm,ParentId,,001bV000015aOEJQA2
+001bV000017Gd7rQAC,Kirkland Lake Gold (KL),BillingCountry,United States,Canada
+001bV000017Gd7rQAC,Kirkland Lake Gold (KL),Revenue_Data_Source__c,,Reported
+001bV000017Gd7rQAC,Kirkland Lake Gold (KL),Linkedn_URL__c,https://www.linkedin.com/company/kirkland-lake-gold,https://www.linkedin.com/company/agnico-eagle-mines
+001bV000015aBx9QAE,Keurig Dr Pepper Emerging Brands,Revenue_Data_Source__c,,Reported

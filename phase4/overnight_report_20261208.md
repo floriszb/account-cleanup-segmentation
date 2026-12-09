@@ -129,3 +129,11 @@ Every write had a rollback file made from the pre-write state and was checked by
 - **Not merged (40)**: see `phase3/merge/not_merged.csv`: 18 not defunct, 9 no successor in Salesforce, 6 junk records with no target (hold real contacts), 3 unverified (Terremark, Eni, BiFab), 3 ids not found, 1 kept by design (KIOXIA Holdings is the parent of KIOXIA).
 - Renames you need to do by hand (Name is outside the fields I may write): Tempur Sealy → Somnigroup, Keurig Dr Pepper Emerging Brands → Keurig Dr Pepper, Kirkland Lake Gold → Agnico Eagle.
 - Undo: merges can't be reversed by API. Deleted accounts sit in the Recycle Bin for 15 days; full pre-merge snapshots of every merged account and its children are in `phase0/merge_backup/`.
+
+### Rename follow-ups written 2026-12-09 (approved by Floris)
+- Tempur Sealy (→ Somnigroup): Website somnigroup.com, Revenue $7,476.5M FY2025 Reported, Other Email Domains ;tempursealy.com;. Tier now Orca, Strategy Surround.
+- Mattress Firm: parent = Somnigroup (Tempur Sealy record).
+- Kirkland Lake Gold (→ Agnico Eagle): Country Canada, Revenue Data Source Reported, LinkedIn agnico-eagle-mines (Medium).
+- Keurig Dr Pepper Emerging Brands: Revenue Data Source Reported (has an open opp; user approved).
+- Somnigroup LinkedIn: Needs research (still the tempur-pedic page).
+- Rollback: phase3/direct/rollback_20261209_renames.csv. Names still to be changed by Floris.
