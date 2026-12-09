@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lyric TAM Explorer</title>
+<meta name="claude:search" content="Lyric TAM explorer: Salesforce account segmentation by tier, strategy, region, industry, ownership and target list, with live refresh and CSV download">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{
+  --surface-default:#FFFFFF; --surface-hover:#F7F8FA; --surface-active:#F2F3F5;
+  --surface-elevated:#F7F8FA; --surface-elevated-active:#E0E1E5;
+  --border-light:#F2F3F5; --border-default:#E0E1E5;
+  --text-default:#2C2D30; --text-helper:#5E6066; --text-subtle:#9C9EA3;
+  --primary:#735385; --primary-subtle:#F5F3F6; --primary-fg:#FFFFFF; --bar:#735385;
+  --success:#1F9254; --warning:#B7791F; --failure:#C0392B;
+  --success-bg:#E8F5EE; --warning-bg:#FBF3E6; --failure-bg:#FBEAE8;
+  --radius:0.125rem;
+  --sp-xxxxs:4px; --sp-xxs:8px; --sp-xs:10px; --sp-sm:12px; --sp-md:16px;
+  --header-h:48px; --sidebar-w:236px; --footer-h:36px; --grid-gutter:16px;
+  --font:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+/*DARK*/
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--surface-default);font-family:var(--font);
+  color:var(--text-default);-webkit-font-smoothing:antialiased;font-size:14px}
+button,input,select{font-family:var(--font)}
+.app{display:flex;flex-direction:column;height:100vh;width:100%;overflow:hidden;background:var(--surface-default)}
+
+/* header */
+.hdr{position:relative;z-index:6;height:var(--header-h);flex-shrink:0;display:flex;align-items:center;
+  justify-content:space-between;padding:var(--sp-xxs);gap:var(--sp-sm);background:var(--surface-default)}
+.hdr-l,.hdr-r{display:flex;align-items:center;gap:var(--sp-xs);min-width:0}
+.hdr-l{padding:0 var(--sp-xxxxs)}
+.logo{display:flex;align-items:center;height:20px;color:var(--text-default)}
+.logo svg{height:18px;width:auto}
+.vr{width:1px;height:16px;background:var(--border-default);flex:none}
+.crumb{display:flex;align-items:center;gap:6px;min-width:0}
+.crumb-app{font-size:16px;font-weight:500;color:var(--text-helper);white-space:nowrap}
+.crumb-sep{font-size:14px;color:var(--text-subtle)}
+.crumb-page{font-size:16px;font-weight:600;color:var(--text-default);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wf{font-size:13px;color:var(--text-subtle);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wf b{font-weight:500;color:var(--text-helper)}
+.wf .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--text-subtle);margin-right:6px;vertical-align:middle}
+.wf .dot.live{background:var(--success)}
+.fbtn{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;
+  border:1px solid var(--border-default);border-radius:var(--radius);background:var(--surface-default);
+  font-size:13px;color:var(--text-default);cursor:pointer;white-space:nowrap}
+.fbtn:hover{background:var(--surface-hover)}
+.fbtn:disabled{opacity:.55;cursor:default}
+.fbtn.on{border-color:var(--primary);color:var(--primary);background:var(--primary-subtle)}
+.fbtn .n{font-size:11px;font-weight:600;background:var(--primary);color:var(--primary-fg);border-radius:9px;padding:0 6px;line-height:16px}
+.fbtn svg{flex:none}
+.act{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border:none;
+  border-radius:var(--radius);background:var(--primary);color:var(--primary-fg);
+  font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap}
+.act:hover{filter:brightness(.94)}
+.act:disabled{opacity:.6;cursor:default}
+
+/* filter bar at the top */
+.fbar{flex-shrink:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px var(--sp-xxs) 8px;
+  border-top:1px solid var(--border-light);border-bottom:1px solid var(--border-default);background:var(--surface-default);position:relative;z-index:5}
+.fbar .srch{position:relative}
+.fbar .srch input{height:28px;width:200px;padding:0 8px 0 26px;border:1px solid var(--border-default);
+  border-radius:var(--radius);background:var(--surface-default);font-size:13px;color:var(--text-default)}
+.fbar .srch svg{position:absolute;left:7px;top:50%;transform:translateY(-50%);color:var(--text-subtle)}
+.tgl{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--text-helper);cursor:pointer;padding:0 6px;height:28px;white-space:nowrap}
+.tgl input{accent-color:var(--primary);margin:0}
+.clr{border:none;background:none;font-size:12px;color:var(--primary);cursor:pointer;padding:0 6px;height:28px}
+.chips{flex-basis:100%;display:flex;flex-wrap:wrap;gap:4px}
+.chips:empty{display:none}
+.fchip{display:inline-flex;align-items:center;gap:4px;padding:1px 6px;border-radius:2px;
+  background:var(--primary-subtle);color:var(--primary);font-size:11px;line-height:18px}
+.fchip button{border:none;background:none;color:inherit;cursor:pointer;padding:0;font-size:13px;line-height:1}
+
+/* dropdown */
+.dd{position:fixed;z-index:20;width:280px;max-height:min(420px,70vh);display:flex;flex-direction:column;
+  background:var(--surface-default);border:1px solid var(--border-default);border-radius:var(--radius);
+  box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.dd[hidden]{display:none}
+.dd-hd{display:flex;align-items:center;gap:6px;padding:8px;border-bottom:1px solid var(--border-light)}
+.dd-hd input{flex:1;height:26px;padding:0 8px;border:1px solid var(--border-default);border-radius:var(--radius);
+  background:var(--surface-default);color:var(--text-default);font-size:12px;min-width:0}
+.dd-hd button{border:none;background:none;color:var(--primary);font-size:12px;cursor:pointer;padding:0 2px}
+.dd-list{overflow:auto;padding:4px 0}
+.dd-it{display:flex;align-items:center;gap:8px;padding:5px 10px;font-size:13px;color:var(--text-default);cursor:pointer}
+.dd-it:hover{background:var(--surface-hover)}
+.dd-it input{accent-color:var(--primary);margin:0;flex:none}
+.dd-it .l{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dd-it .c{font-size:11px;color:var(--text-subtle);font-variant-numeric:tabular-nums}
+.dd-it.zero .l{color:var(--text-subtle)}
+
+/* body */
+.body{display:flex;flex:1 1 0;min-height:0}
+.sb{width:var(--sidebar-w);flex-shrink:0;display:flex;flex-direction:column;justify-content:space-between;
+  background:var(--surface-elevated);margin:var(--sp-xxs) 0 0 var(--sp-xxs);border-radius:var(--radius);overflow:hidden}
+.sb-list{flex:1;overflow:auto;padding:var(--sp-xxs)}
+.nav{display:flex;align-items:center;gap:var(--sp-xxs);padding:6px 8px;border-radius:var(--radius);
+  font-size:14px;color:var(--text-default);cursor:pointer;border:none;background:none;width:100%;text-align:left}
+.nav:hover{background:var(--surface-active)}
+.nav.on{background:var(--surface-elevated-active);font-weight:500}
+.nav-grp{padding:10px 8px 4px;font-size:12px;color:var(--text-subtle)}
+.nav svg{width:16px;height:16px;flex:none;color:var(--text-helper)}
+.sb-foot{padding:var(--sp-xs);border-top:1px solid var(--border-default);font-size:12px;color:var(--text-subtle);line-height:1.5}
+.main{flex:1 1 0;min-width:0;overflow:auto;background:var(--surface-default);padding:0 var(--sp-xs) var(--sp-xs) 0}
+.page[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--grid-gutter);padding:var(--grid-gutter) 0 0 var(--sp-xs)}
+.w{grid-column:span 12;display:flex;flex-direction:column;min-height:0;min-width:0;background:var(--surface-default);
+  border:1px solid var(--border-light);border-radius:var(--radius);overflow:hidden}
+.w:hover{border-color:var(--border-default);box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.w--2{grid-column:span 2}.w--3{grid-column:span 3}.w--4{grid-column:span 4}.w--6{grid-column:span 6}.w--8{grid-column:span 8}
+.w-hdr{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:38px;flex-shrink:0;
+  padding:var(--sp-xs);border-bottom:1px solid var(--border-light)}
+.w-title{font-size:14px;font-weight:600;color:var(--text-default)}
+.w-sub{font-size:12px;font-weight:400;color:var(--text-subtle);margin-left:8px}
+.w-body{flex:1;min-height:0;padding:var(--sp-sm) var(--sp-md)}
+.w-body--flush{padding:0;overflow:auto}
+.kpi{padding:var(--sp-md);display:flex;flex-direction:column;gap:6px;cursor:default}
+.kpi.click{cursor:pointer}
+.kpi-lbl{font-size:13px;color:var(--text-helper)}
+.kpi-val{font-size:28px;font-weight:600;color:var(--text-default);line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi-meta{font-size:12px;color:var(--text-subtle)}
+
+/* bars */
+.bars{display:flex;flex-direction:column;gap:2px}
+.bar{display:grid;grid-template-columns:minmax(90px,38%) 1fr 92px;align-items:center;gap:8px;
+  padding:3px 4px;border-radius:var(--radius);cursor:pointer;font-size:12px}
+.bar:hover{background:var(--surface-hover)}
+.bar.sel{background:var(--primary-subtle)}
+.bar .l{color:var(--text-default);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .tr{height:12px;position:relative}
+.bar .f{position:absolute;left:0;top:0;bottom:0;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar.dim .f{opacity:.28}
+.bar .v{text-align:right;color:var(--text-helper);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .v span{color:var(--text-subtle);margin-left:4px}
+.more{border:none;background:none;color:var(--primary);font-size:12px;cursor:pointer;padding:6px 4px 0}
+
+/* matrix */
+.mx{border-collapse:separate;border-spacing:2px;width:100%;font-size:12px}
+.mx th{font-weight:500;color:var(--text-helper);padding:4px 6px;text-align:right;white-space:nowrap}
+.mx th.rl{text-align:left;max-width:200px;overflow:hidden;text-overflow:ellipsis}
+.mx td{text-align:center;padding:0;height:28px;min-width:58px;border-radius:2px;cursor:pointer;
+  font-variant-numeric:tabular-nums;color:var(--text-default)}
+.mx td.z{color:var(--text-subtle);cursor:default}
+.mx td.hi{color:var(--primary-fg)}
+.mx td:not(.z):hover{outline:2px solid var(--text-default);outline-offset:-2px}
+.mx td.tot,.mx th.tot{font-weight:600;background:none !important;color:var(--text-helper)}
+.mxwrap{overflow:auto}
+.legend{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--text-subtle);margin-top:8px}
+.legend .ramp{width:120px;height:8px;border-radius:2px;background:linear-gradient(90deg,var(--mx0),var(--primary))}
+
+/* table */
+table.t{width:100%;border-collapse:collapse;font-size:13px}
+table.t thead th{position:sticky;top:0;z-index:1;height:36px;padding:0 12px;text-align:left;font-weight:500;font-size:12px;
+  color:var(--text-helper);background:var(--surface-elevated);border-bottom:1px solid var(--border-default);
+  border-right:1px solid var(--border-default);white-space:nowrap;cursor:pointer;user-select:none}
+table.t thead th.num{text-align:right}
+table.t thead th .ar{color:var(--primary);margin-left:4px}
+table.t thead th:last-child{border-right:0}
+table.t tbody td{white-space:nowrap;padding:0 12px;height:32px;color:var(--text-helper);
+  border-bottom:1px solid var(--border-default);border-right:1px solid var(--border-default);max-width:260px;overflow:hidden;text-overflow:ellipsis}
+table.t tbody td:last-child{border-right:0}
+table.t tbody tr:hover td{background:var(--surface-hover)}
+table.t td.nm{color:var(--text-default);font-weight:500}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+table.t a{color:var(--primary);text-decoration:none}
+table.t a:hover{text-decoration:underline}
+.pill{display:inline-block;padding:1px 6px;border-radius:2px;font-size:11px;font-weight:500;background:var(--surface-active);color:var(--text-helper)}
+.pill--ok{background:var(--success-bg);color:var(--success)}
+.pill--warn{background:var(--warning-bg);color:var(--warning)}
+.pg{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px var(--sp-xs);
+  border-top:1px solid var(--border-light);font-size:12px;color:var(--text-subtle);flex-wrap:wrap}
+.pg div{display:flex;gap:4px;align-items:center}
+.tblw{flex:1;min-height:0}
+.acc-page{display:flex;flex-direction:column;height:100%;padding:var(--grid-gutter) 0 0 var(--sp-xs)}
+.acc-page .w{flex:1;min-height:0}
+
+/* notes */
+.notes{font-size:13px;line-height:1.6;color:var(--text-helper);max-width:820px}
+.notes h3{font-size:14px;color:var(--text-default);margin:18px 0 4px}
+.notes h3:first-child{margin-top:0}
+.notes table{border-collapse:collapse;font-size:12px;margin:6px 0}
+.notes td,.notes th{border:1px solid var(--border-default);padding:4px 10px;text-align:left}
+.notes th{background:var(--surface-elevated);font-weight:500}
+.notes td.num{text-align:right}
+
+.msg{font-size:12px;padding:6px 10px;border-radius:var(--radius);display:none}
+.msg.show{display:block}
+.msg.warn{background:var(--warning-bg);color:var(--warning)}
+.msg.info{background:var(--primary-subtle);color:var(--primary)}
+.msg.ok{background:var(--success-bg);color:var(--success)}
+.ftr{height:var(--footer-h);flex-shrink:0;display:flex;align-items:center;justify-content:space-between;gap:var(--sp-xxs);
+  padding:0 var(--sp-md);background:var(--surface-default);border-top:1px solid var(--border-default);overflow:hidden}
+.ftr span{font-size:12px;color:var(--text-subtle);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs{display:none;gap:4px}
+.empty{padding:24px;text-align:center;color:var(--text-subtle);font-size:13px}
+.loading{padding:40px;text-align:center;color:var(--text-subtle)}
+
+.fmore{display:none !important}
+@media (max-width:1100px){
+  .w--2{grid-column:span 4}.w--3{grid-column:span 6}.w--4{grid-column:span 6}.w--8{grid-column:span 12}
+}
+@media (max-width:900px){
+  .sb{display:none}
+  .tabs{display:flex}
+  .crumb-app,.crumb-sep{display:none}
+}
+@media (max-width:640px){
+  .w--2,.w--3{grid-column:span 6}.w--4,.w--6{grid-column:span 12}
+  .wf{display:none}
+  .fbar .srch input{width:150px}
+  .hdr .act .t,.hdr .fbtn .t{display:none}
+  .grid{gap:10px}
+  .kpi-val{font-size:22px}
+  .ftr span.r{display:none}
+  .vr,.logo,.crumb{display:none}
+  .tabs .fbtn{padding:0 7px}
+  .hdr{gap:6px}
+  .fmore{display:inline-flex !important}
+  .fbar:not(.open) #fbtns,.fbar:not(.open) .tgl,.fbar:not(.open) .clr{display:none !important}
+}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="hdr">
+    <div class="hdr-l">
+      <span class="logo" aria-label="Lyric">/*LOGO*/</span>
+      <span class="vr"></span>
+      <nav class="crumb"><span class="crumb-app">Account Segmentation</span><span class="crumb-sep">/</span><span class="crumb-page">TAM Explorer</span></nav>
+      <div class="tabs" id="tabs"></div>
+    </div>
+    <div class="hdr-r">
+      <span class="wf" id="fresh"><span class="dot"></span>Loading…</span>
+      <button class="fbtn" id="refresh" disabled title="Reload every account from Salesforce with your own Salesforce access">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+        <span class="t">Refresh from Salesforce</span></button>
+      <button class="act" id="dl" title="Download the filtered accounts as CSV">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        <span class="t">Download CSV</span></button>
+    </div>
+  </header>
+  <div class="fbar" id="fbar">
+    <span class="srch"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search account, parent, website" aria-label="Search accounts"></span>
+    <button class="fbtn fmore" id="fmore" aria-expanded="false">Filters</button>
+    <span id="fbtns" style="display:contents"></span>
+    <label class="tgl" title="Hide subsidiaries whose parent is also in the list, so groups and their revenue are counted once"><input type="checkbox" id="top" checked> Count groups once</label>
+    <button class="clr" id="clear">Clear all</button>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="msg" id="msg" role="status"></div>
+  <div class="body">
+    <aside class="sb">
+      <div class="sb-list" id="nav">
+        <div class="nav-grp">Pages</div>
+      </div>
+      <div class="sb-foot" id="sbfoot">Firmographic data only. No ARR, contract values or opportunity details.</div>
+    </aside>
+    <main class="main" id="main">
+      <section class="page" id="pg-overview"><div class="loading">Loading accounts…</div></section>
+      <section class="page" id="pg-accounts" hidden></section>
+      <section class="page" id="pg-notes" hidden></section>
+    </main>
+  </div>
+  <footer class="ftr"><span id="fcount"></span><span class="r">Source: Salesforce Account · Type is Prospect, Customer or Former Customer</span></footer>
+</div>
+<div class="dd" id="dd" hidden></div>
+
+<script>
+"use strict";
+const SNAPSHOT_AT = "/*SNAPAT*/";
+const LEFT = new Set(["Gunther Martin","Richie Estrella","Patrick Searles"]);
+const FIELDS = "Id, Name, Website, Type, BillingCountry, Account_Region__c, Lyric_Industry__c, Lyric_Sub_Industry__c, AnnualRevenue, Revenue_Data_Source__c, Account_Tier__c, Strategy__c, TAM_Bucket__c, ParentId, Parent.Name, Parent_Tier__c, Account_Ownership_Type__c, Target_List__c, Has_LlamaSoft__c, Has_Optilogic__c, Modeling_Use_Cases__c, Planning_Use_Cases__c, Owner.Name, Linkedn_URL__c";
+const SCOPE = "Type IN ('Prospect','Customer','Former Customer')";
+const BLANK = "(blank)";
+const BANDS = ["$25B+","$5B–25B","$1B–5B","$500M–1B","$100M–500M","Under $100M","No revenue figure"];
+
+const DIMS = [
+  {k:"tier",  label:"Tier",          order:["Whale","Orca","Swordfish","Plankton","Unclassified"]},
+  {k:"strat", label:"Strategy",      order:["Surround","Replace","No focus","None","Out of scope"]},
+  {k:"region",label:"Region",        order:["NA","EMEA","APAC","LATAM","Unclassified"]},
+  {k:"ind",   label:"Industry"},
+  {k:"sub",   label:"Sub-industry"},
+  {k:"country",label:"Country"},
+  {k:"band",  label:"Revenue",       order:BANDS},
+  {k:"tam",   label:"TAM bucket",    order:["Active client","Qualified pipeline","Contacted & shaping","Contacted - Nurturing","Contacted, no near-term intent","No active conversation yet"]},
+  {k:"own",   label:"Ownership"},
+  {k:"tl",    label:"Target list"},
+  {k:"type",  label:"Type",          order:["Prospect","Customer","Former Customer"]},
+  {k:"owner", label:"Account owner"},
+  {k:"revsrc",label:"Revenue source",order:["Reported","Estimate","Unknown","Not labelled"]},
+];
+const DIMK = Object.fromEntries(DIMS.map(d=>[d.k,d]));
+
+let ALL = [], IDS = new Set(), VIEW = [], LIVE = null;
+const F = {}; DIMS.forEach(d=>F[d.k]=new Set());
+let Q = "", TOP = true, PAGE = "overview";
+let sortK = "rev", sortDir = -1, pageNo = 0; const PER = 50;
+
+/* ---------- helpers ---------- */
+function h(tag, attrs, ...kids){
+  const e = document.createElement(tag);
+  if (attrs) for (const [k,v] of Object.entries(attrs)){
+    if (v==null || v===false) continue;
+    if (k==="class") e.className=v; else if (k==="style") e.style.cssText=v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (k==="text") e.textContent=v;
+    else e.setAttribute(k, v===true?"":v);
+  }
+  for (const c of kids.flat()) if (c!=null && c!==false) e.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  return e;
+}
+const fmtN = n => n.toLocaleString("en-US");
+function fmtRev(v){
+  if (v==null || !isFinite(v) || v<=0) return "—";
+  if (v>=1e12) return "$"+(v/1e12).toFixed(2)+"T";
+  if (v>=1e9)  return "$"+(v/1e9).toFixed(v>=1e10?0:1)+"B";
+  if (v>=1e6)  return "$"+(v/1e6).toFixed(0)+"M";
+  return "$"+fmtN(Math.round(v));
+}
+const pct = (a,b) => b ? Math.round(a*100/b)+"%" : "–";
+function band(v){
+  if (v==null || !(v>0)) return "No revenue figure";
+  if (v>=25e9) return "$25B+"; if (v>=5e9) return "$5B–25B"; if (v>=1e9) return "$1B–5B";
+  if (v>=5e8) return "$500M–1B"; if (v>=1e8) return "$100M–500M"; return "Under $100M";
+}
+function ownerLabel(o){ if(!o) return BLANK; return LEFT.has(o) ? o+" (left)" : o; }
+
+/* one Salesforce record -> one compact row (same shape as data/accounts.json) */
+function fromSf(r){
+  return {id:r.Id,name:r.Name,web:r.Website,type:r.Type,country:r.BillingCountry,region:r.Account_Region__c,
+    ind:r.Lyric_Industry__c,sub:r.Lyric_Sub_Industry__c,rev:r.AnnualRevenue,revsrc:r.Revenue_Data_Source__c,
+    tier:r.Account_Tier__c,strat:r.Strategy__c,tam:r.TAM_Bucket__c,pid:r.ParentId,pname:r.Parent?r.Parent.Name:null,
+    ptier:r.Parent_Tier__c,own:r.Account_Ownership_Type__c,tl:r.Target_List__c,llama:r.Has_LlamaSoft__c,opti:r.Has_Optilogic__c,
+    mod:r.Modeling_Use_Cases__c,plan:r.Planning_Use_Cases__c,owner:r.Owner?r.Owner.Name:null,li:r.Linkedn_URL__c};
+}
+/* derive the filterable values once per load */
+function prep(rows){
+  for (const r of rows){
+    r._v = {
+      tier:r.tier||BLANK, strat:r.strat||BLANK, region:r.region||BLANK, ind:r.ind||BLANK, sub:r.sub||BLANK,
+      country:r.country||BLANK, band:band(r.rev), tam:r.tam||BLANK, own:r.own||BLANK, tl:r.tl||"Not on a list",
+      type:r.type||BLANK, owner:ownerLabel(r.owner), revsrc:r.revsrc||"Not labelled"
+    };
+    r._s = ((r.name||"")+" "+(r.pname||"")+" "+(r.web||"")).toLowerCase();
+  }
+  ALL = rows; IDS = new Set(rows.map(r=>r.id));
+  for (const r of rows) r._child = !!(r.pid && IDS.has(r.pid));
+}
+
+/* ---------- filtering ---------- */
+function passes(r, skip){
+  if (TOP && r._child) return false;
+  if (Q && !r._s.includes(Q)) return false;
+  for (const d of DIMS){
+    if (d.k===skip) continue;
+    const s = F[d.k]; if (s.size && !s.has(r._v[d.k])) return false;
+  }
+  return true;
+}
+function counts(rows, k){
+  const m = new Map(); for (const r of rows){ const v=r._v[k]; m.set(v,(m.get(v)||0)+1); } return m;
+}
+function ordered(k, m){
+  const d = DIMK[k]; const keys=[...m.keys()];
+  if (d && d.order){ const o=d.order; return keys.sort((a,b)=>{const ia=o.indexOf(a),ib=o.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib)||m.get(b)-m.get(a);}); }
+  return keys.sort((a,b)=>(a===BLANK)-(b===BLANK) || m.get(b)-m.get(a) || a.localeCompare(b));
+}
+function toggle(k, v, only){
+  const s=F[k];
+  if (only){ const was = s.size===1 && s.has(v); s.clear(); if(!was) s.add(v); }
+  else s.has(v)?s.delete(v):s.add(v);
+  pageNo=0; render();
+}
+
+/* ---------- top filter bar ---------- */
+const dd = document.getElementById("dd"); let ddKey=null;
+function buildFilterButtons(){
+  const box=document.getElementById("fbtns"); box.textContent="";
+  for (const d of DIMS){
+    const n=F[d.k].size;
+    box.append(h("button",{class:"fbtn"+(n?" on":""),"data-k":d.k,onclick:e=>openDD(d.k,e.currentTarget),"aria-haspopup":"listbox"},
+      d.label, n?h("span",{class:"n"},String(n)):null,
+      h("svg",{width:10,height:10,viewBox:"0 0 24 24",fill:"none",stroke:"currentColor","stroke-width":2.5},[])));
+    const sv=box.lastChild.lastChild; sv.innerHTML='<path d="m6 9 6 6 6-6"/>';
+  }
+  const na=DIMS.reduce((a,d)=>a+F[d.k].size,0); const fm=document.getElementById("fmore"); fm.textContent=na?"Filters ("+na+")":"Filters";
+  const chips=document.getElementById("chips"); chips.textContent="";
+  for (const d of DIMS) for (const v of F[d.k])
+    chips.append(h("span",{class:"fchip"},d.label+": "+v, h("button",{"aria-label":"Remove "+d.label+" "+v,onclick:()=>toggle(d.k,v)},"×")));
+  if (Q) chips.append(h("span",{class:"fchip"},"Search: "+Q, h("button",{"aria-label":"Clear search",onclick:()=>{Q="";document.getElementById("q").value="";render();}},"×")));
+}
+function openDD(k, btn){
+  if (ddKey===k && !dd.hidden){ closeDD(); return; }
+  ddKey=k; const d=DIMK[k];
+  const base = ALL.filter(r=>passes(r,k));
+  const m = counts(base,k);
+  for (const r of ALL){ const v=r._v[k]; if(!m.has(v)) m.set(v,0); }
+  for (const v of F[k]) if(!m.has(v)) m.set(v,0);
+  const keys = ordered(k,m);
+  dd.textContent="";
+  const inp=h("input",{type:"search",placeholder:"Find "+d.label.toLowerCase()});
+  const list=h("div",{class:"dd-list",role:"listbox"});
+  const draw=()=>{
+    list.textContent=""; const f=inp.value.toLowerCase();
+    for (const v of keys){
+      if (f && !v.toLowerCase().includes(f)) continue;
+      const c=m.get(v);
+      const cb=h("input",{type:"checkbox"}); cb.checked=F[k].has(v);
+      list.append(h("label",{class:"dd-it"+(c?"":" zero")},cb,h("span",{class:"l",title:v},v),h("span",{class:"c"},fmtN(c))));
+      cb.addEventListener("change",()=>{ toggle(k,v); });
+    }
+  };
+  dd.append(h("div",{class:"dd-hd"},inp,h("button",{onclick:()=>{F[k].clear();pageNo=0;render();draw();}},"Clear")), list);
+  inp.addEventListener("input",draw); draw();
+  const b=btn.getBoundingClientRect();
+  dd.style.left=Math.max(4,Math.min(b.left, innerWidth-288))+"px"; dd.style.top=(b.bottom+4)+"px";
+  dd.hidden=false; if (keys.length>10) inp.focus();
+}
+function closeDD(){ dd.hidden=true; ddKey=null; }
+document.addEventListener("mousedown",e=>{ if(!dd.hidden && !dd.contains(e.target) && !e.target.closest(".fbtn[data-k]")) closeDD(); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeDD(); });
+
+/* ---------- widgets ---------- */
+function widget(cls, title, sub, body, flush){
+  return h("div",{class:"w "+cls},
+    title?h("div",{class:"w-hdr"},h("div",null,h("span",{class:"w-title"},title),sub?h("span",{class:"w-sub"},sub):null)):null,
+    h("div",{class:"w-body"+(flush?" w-body--flush":"")},body));
+}
+function kpi(label, val, meta, onclick){
+  return h("div",{class:"w w--2"},h("div",{class:"kpi"+(onclick?" click":""),onclick,title:onclick?"Click to filter":null},
+    h("div",{class:"kpi-lbl"},label),h("div",{class:"kpi-val"},val),h("div",{class:"kpi-meta"},meta)));
+}
+function bars(k, rows, opts={}){
+  const m=counts(rows,k); let keys=ordered(k,m); const total=rows.length;
+  const limit=opts.limit||99; const wrap=h("div",{class:"bars"});
+  const max=Math.max(1,...keys.map(x=>m.get(x)));
+  const sel=F[k];
+  const shown = keys.slice(0, limit);
+  for (const v of shown){
+    const c=m.get(v);
+    const row=h("div",{class:"bar"+(sel.has(v)?" sel":"")+(sel.size&&!sel.has(v)?" dim":""),role:"button",tabindex:0,
+      title:v+": "+fmtN(c)+" accounts ("+pct(c,total)+"). Click to filter.",onclick:e=>toggle(k,v,!(e.metaKey||e.ctrlKey||e.shiftKey))},
+      h("span",{class:"l"},v),
+      h("span",{class:"tr"},h("span",{class:"f",style:"width:"+(c*100/max).toFixed(1)+"%"})),
+      h("span",{class:"v"},fmtN(c),h("span",null,pct(c,total))));
+    row.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){e.preventDefault();row.click();} });
+    wrap.append(row);
+  }
+  if (!keys.length) wrap.append(h("div",{class:"empty"},"No accounts match"));
+  if (keys.length>limit) wrap.append(h("div",{class:"kpi-meta",style:"padding:6px 4px 0"},"+ "+(keys.length-limit)+" more in the "+DIMK[k].label+" filter"));
+  return wrap;
+}
+function matrix(rows){
+  const tiers=["Whale","Orca","Swordfish","Plankton","Unclassified"];
+  const im=counts(rows,"ind"); const inds=ordered("ind",im);
+  const cell=new Map(); let max=1;
+  for (const r of rows){ const key=r._v.ind+"|"+r._v.tier; const c=(cell.get(key)||0)+1; cell.set(key,c); if(c>max)max=c; }
+  const tcount=counts(rows,"tier");
+  const t=h("table",{class:"mx"});
+  t.append(h("thead",null,h("tr",null,h("th",{class:"rl"},"Industry"),tiers.map(x=>h("th",null,x)),h("th",{class:"tot"},"Total"))));
+  const tb=h("tbody");
+  for (const ind of inds){
+    const tr=h("tr",null,h("th",{class:"rl",title:ind},ind));
+    for (const ti of tiers){
+      const c=cell.get(ind+"|"+ti)||0; const a=c? 8+Math.round(Math.sqrt(c/max)*86):0;
+      const td=h("td",{class:c?(a>52?"hi":""):"z",title:c?ind+" · "+ti+": "+fmtN(c)+" accounts. Click to filter.":null,
+        style:c?"background:color-mix(in srgb, var(--primary) "+a+"%, var(--mx0))":null},c?fmtN(c):"·");
+      if (c) td.addEventListener("click",()=>{ F.ind.clear();F.ind.add(ind);F.tier.clear();F.tier.add(ti);pageNo=0;render(); });
+      tr.append(td);
+    }
+    tr.append(h("td",{class:"tot"},fmtN(im.get(ind)))); tb.append(tr);
+  }
+  tb.append(h("tr",null,h("th",{class:"rl tot"},"Total"),tiers.map(ti=>h("td",{class:"tot"},fmtN(tcount.get(ti)||0))),h("td",{class:"tot"},fmtN(rows.length))));
+  t.append(tb);
+  return h("div",null,h("div",{class:"mxwrap"},t),h("div",{class:"legend"},"Fewer",h("span",{class:"ramp"}),"More accounts · click a cell to filter"));
+}
+
+function renderOverview(){
+  const pg=document.getElementById("pg-overview"); pg.textContent="";
+  const R=VIEW, n=R.length;
+  const tc=counts(R,"tier"), sc=counts(R,"strat");
+  const engaged=R.filter(r=>r._v.tam!=="No active conversation yet" && r._v.tam!==BLANK).length;
+  const revSum=R.reduce((s,r)=>s+(r.rev>0?r.rev:0),0);
+  const focus=(sc.get("Surround")||0)+(sc.get("Replace")||0);
+  const hidden = TOP ? ALL.filter(r=>r._child && passes(Object.assign({},r,{_child:false}))).length : 0;
+  const g=h("div",{class:"grid"});
+  g.append(
+    kpi("Accounts", fmtN(n), TOP? fmtN(hidden)+" subsidiaries folded into their group" : "Groups and subsidiaries both counted"),
+    kpi("Whale", fmtN(tc.get("Whale")||0), pct(tc.get("Whale")||0,n)+" of accounts", ()=>toggle("tier","Whale",true)),
+    kpi("Orca", fmtN(tc.get("Orca")||0), pct(tc.get("Orca")||0,n)+" of accounts", ()=>toggle("tier","Orca",true)),
+    kpi("Swordfish", fmtN(tc.get("Swordfish")||0), pct(tc.get("Swordfish")||0,n)+" of accounts", ()=>toggle("tier","Swordfish",true)),
+    kpi("Surround or Replace", fmtN(focus), pct(focus,n)+" are in a focus strategy", ()=>{F.strat.clear();F.strat.add("Surround");F.strat.add("Replace");pageNo=0;render();}),
+    kpi("In conversation", fmtN(engaged), pct(engaged,n)+" have a TAM bucket beyond “no conversation”")
+  );
+  g.append(
+    widget("w--8","Tier by industry","accounts", matrix(R)),
+    widget("w--4","Strategy","Surround and Replace are the focus", bars("strat",R)),
+    widget("w--4","Region","", bars("region",R)),
+    widget("w--4","TAM bucket","where we are with each account", bars("tam",R)),
+    widget("w--4","Company revenue","annual revenue, not ARR", h("div",null,bars("band",R),h("div",{class:"kpi-meta",style:"padding:8px 4px 0"},"Combined annual revenue in view: "+fmtRev(revSum)))),
+    widget("w--4","Revenue source","how the revenue figure was obtained", bars("revsrc",R)),
+    widget("w--4","Ownership","", bars("own",R)),
+    widget("w--4","Target list","", bars("tl",R)),
+    widget("w--6","Sub-industry","top 15", bars("sub",R,{limit:15})),
+    widget("w--6","Country","top 15", bars("country",R,{limit:15})),
+    widget("w--6","Account owner","“(left)” marks owners who have left Lyric", bars("owner",R,{limit:15})),
+    widget("w--6","Largest accounts in view","by annual revenue", topList(R))
+  );
+  pg.append(g);
+}
+function topList(R){
+  const top=[...R].filter(r=>r.rev>0).sort((a,b)=>b.rev-a.rev).slice(0,12);
+  const t=h("table",{class:"t"});
+  t.append(h("thead",null,h("tr",null,h("th",null,"Account"),h("th",null,"Tier"),h("th",null,"Industry"),h("th",{class:"num"},"Revenue"))));
+  const tb=h("tbody"); for (const r of top) tb.append(h("tr",null,h("td",{class:"nm",title:r.name},r.name),h("td",null,r.tier||"—"),h("td",null,r.ind||"—"),h("td",{class:"num"},fmtRev(r.rev))));
+  t.append(tb);
+  const w=h("div",null,t,h("div",{class:"pg"},h("span",null,"Showing "+top.length+" of "+fmtN(R.length)),h("button",{class:"fbtn",onclick:()=>go("accounts")},"Open the account list")));
+  return w;
+}
+
+/* ---------- account table ---------- */
+const COLS = [
+  {k:"name",l:"Account"},{k:"tier",l:"Tier"},{k:"strat",l:"Strategy"},{k:"ind",l:"Industry"},{k:"sub",l:"Sub-industry"},
+  {k:"region",l:"Region"},{k:"country",l:"Country"},{k:"rev",l:"Revenue",num:true},{k:"revsrc",l:"Rev. source"},
+  {k:"own",l:"Ownership"},{k:"pname",l:"Parent"},{k:"ptier",l:"Parent tier"},{k:"tam",l:"TAM bucket"},{k:"tl",l:"Target list"},
+  {k:"owner",l:"Owner"},{k:"type",l:"Type"},{k:"web",l:"Website"},{k:"li",l:"LinkedIn"}
+];
+function sortRows(R){
+  const k=sortK, d=sortDir;
+  return [...R].sort((a,b)=>{
+    let x=a[k], y=b[k];
+    if (k==="rev"){ x=x>0?x:-1; y=y>0?y:-1; return (x-y)*d; }
+    x=x==null?"":String(x); y=y==null?"":String(y);
+    if (!x && y) return 1; if (x && !y) return -1;
+    return x.localeCompare(y)*d;
+  });
+}
+function safeWeb(w){
+  if (!w) return null; let s=String(w).trim();
+  if (/^https:\/\//i.test(s)) return s;
+  s=s.replace(/^http:\/\//i,"");
+  return /^[a-z0-9.-]+\.[a-z]{2,}(\/[^\s"'<>]*)?$/i.test(s) ? "https://"+s : null;
+}
+function renderAccounts(){
+  const pg=document.getElementById("pg-accounts"); pg.textContent="";
+  const S=sortRows(VIEW), pages=Math.max(1,Math.ceil(S.length/PER)); if(pageNo>=pages) pageNo=pages-1;
+  const slice=S.slice(pageNo*PER,(pageNo+1)*PER);
+  const t=h("table",{class:"t"});
+  const tr=h("tr");
+  for (const c of COLS){
+    tr.append(h("th",{class:c.num?"num":null,onclick:()=>{ if(sortK===c.k) sortDir=-sortDir; else {sortK=c.k;sortDir=c.num?-1:1;} pageNo=0; renderAccounts(); }},
+      c.l, sortK===c.k?h("span",{class:"ar"},sortDir>0?"▲":"▼"):null));
+  }
+  t.append(h("thead",null,tr));
+  const tb=h("tbody");
+  for (const r of slice){
+    const row=h("tr");
+    for (const c of COLS){
+      let v=r[c.k];
+      if (c.k==="rev") row.append(h("td",{class:"num"},fmtRev(v)));
+      else if (c.k==="name") row.append(h("td",{class:"nm",title:v||""},v||"—"));
+      else if (c.k==="owner") row.append(h("td",null,r.owner?ownerLabel(r.owner):"—"));
+      else if (c.k==="revsrc") row.append(h("td",null,v?h("span",{class:"pill"+(v==="Reported"?" pill--ok":v==="Estimate"?" pill--warn":"")},v):"—"));
+      else if (c.k==="web"){ const u=safeWeb(v); row.append(h("td",null,u?h("a",{href:u,target:"_blank",rel:"noopener noreferrer"},v):(v||"—"))); }
+      else if (c.k==="li"){ const ok=v&&/^https:\/\//i.test(v); row.append(h("td",null,ok?h("a",{href:v,target:"_blank",rel:"noopener noreferrer"},"LinkedIn"):"—")); }
+      else if (c.k==="ptier") row.append(h("td",null,r.pid?(v||"—"):"—"));
+      else row.append(h("td",{title:v||""},v||"—"));
+    }
+    tb.append(row);
+  }
+  t.append(tb);
+  if (!slice.length) tb.append(h("tr",null,h("td",{colspan:COLS.length,class:"empty"},"No accounts match these filters")));
+  const pager=h("div",{class:"pg"},
+    h("span",null,fmtN(S.length)+" accounts · page "+(pageNo+1)+" of "+fmtN(pages)),
+    h("div",null,
+      h("button",{class:"fbtn",disabled:pageNo===0,onclick:()=>{pageNo=0;renderAccounts();}},"First"),
+      h("button",{class:"fbtn",disabled:pageNo===0,onclick:()=>{pageNo--;renderAccounts();}},"Previous"),
+      h("button",{class:"fbtn",disabled:pageNo>=pages-1,onclick:()=>{pageNo++;renderAccounts();}},"Next")));
+  const w=h("div",{class:"w"},
+    h("div",{class:"w-hdr"},h("div",null,h("span",{class:"w-title"},"Accounts"),h("span",{class:"w-sub"},"click a column to sort · download exports every filtered row")),
+      h("button",{class:"fbtn",onclick:downloadCsv},"Download "+fmtN(S.length)+" rows")),
+    h("div",{class:"w-body w-body--flush tblw"},t), pager);
+  pg.append(h("div",{class:"acc-page"},w));
+}
+
+/* ---------- notes ---------- */
+function renderNotes(){
+  const pg=document.getElementById("pg-notes"); pg.textContent="";
+  const rng=new Map();
+  for (const r of ALL){ if(!(r.rev>0)) continue; const t=r.tier||BLANK; const x=rng.get(t)||[Infinity,0,0]; x[0]=Math.min(x[0],r.rev);x[1]=Math.max(x[1],r.rev);x[2]++; rng.set(t,x); }
+  const rt=h("table",null,h("tr",null,h("th",null,"Tier"),h("th",null,"Accounts with revenue"),h("th",null,"Lowest"),h("th",null,"Highest")));
+  for (const t of ["Whale","Orca","Swordfish","Plankton","Unclassified"]){ const x=rng.get(t); if(!x) continue; rt.append(h("tr",null,h("td",null,t),h("td",{class:"num"},fmtN(x[2])),h("td",{class:"num"},fmtRev(x[0])),h("td",{class:"num"},fmtRev(x[1])))); }
+  const src=counts(ALL,"revsrc");
+  const n=h("div",{class:"notes"},
+    h("h3",null,"What is in this page"),
+    h("p",null,"Every Salesforce account whose Type is Prospect, Customer or Former Customer ("+fmtN(ALL.length)+" accounts in the data loaded now). The page carries firmographic fields only: name, website, country, region, Lyric industry and sub-industry, annual company revenue and its source, tier, strategy, TAM bucket, parent, ownership type, target list, owner and LinkedIn page. It holds no ARR, contract values or opportunity details."),
+    h("h3",null,"Live data"),
+    h("p",null,"The page opens on a snapshot taken from Salesforce on "+new Date(SNAPSHOT_AT).toUTCString().replace(":00 GMT"," UTC")+". “Refresh from Salesforce” reloads every account with your own Salesforce connector in Claude, so you see what your Salesforce access allows. The header shows which data is on screen and when it was read. A small live check also compares the number of accounts in Salesforce with the number on screen."),
+    h("h3",null,"Count groups once"),
+    h("p",null,"Some accounts are business units of a group that is also in the list (for example a regional unit under its global parent). With “Count groups once” on, those units are hidden, so a group and its revenue are counted once. Turn it off to see and download every unit."),
+    h("h3",null,"Tiers and strategy"),
+    h("p",null,"Tier, Strategy, Region, TAM bucket and Parent tier are formula fields in Salesforce; this page shows them as Salesforce calculates them. Revenue ranges per tier in the loaded data:"),
+    rt,
+    h("p",null,"Retail companies under $5B revenue carry the strategy “No focus”. The Coca-Cola bottler universe is parked and keeps its current values."),
+    h("h3",null,"Revenue source"),
+    h("p",null,"Reported: taken from a filing or the company's own published figure ("+fmtN(src.get("Reported")||0)+"). Estimate: a researched estimate ("+fmtN(src.get("Estimate")||0)+"). Unknown: a figure exists but its origin could not be traced ("+fmtN(src.get("Unknown")||0)+"). Not labelled: the source has not been recorded yet ("+fmtN(src.get("Not labelled")||0)+"); treat these figures as indicative."),
+    h("h3",null,"Owners"),
+    h("p",null,"Owners marked “(left)” have left Lyric; their accounts need reassigning."),
+    h("h3",null,"Download"),
+    h("p",null,"“Download CSV” saves the rows that match the current filters, search and the groups toggle. Clear all filters and turn the toggle off to download the full dataset.")
+  );
+  pg.append(h("div",{class:"grid"},widget("","About the data","",n)));
+}
+
+/* ---------- render ---------- */
+function render(){
+  VIEW = ALL.filter(r=>passes(r));
+  buildFilterButtons();
+  if (PAGE==="overview") renderOverview();
+  if (PAGE==="accounts") renderAccounts();
+  if (PAGE==="notes") renderNotes();
+  document.getElementById("fcount").textContent = fmtN(VIEW.length)+" of "+fmtN(ALL.length)+" accounts match"+(TOP?" · groups counted once":"");
+  if (!dd.hidden && ddKey){ const b=document.querySelector('.fbtn[data-k="'+ddKey+'"]'); const k=ddKey; ddKey=null; if(b) openDD(k,b); }
+}
+const PAGES=[["overview","Overview",'<rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/>'],
+             ["accounts","Account list",'<path d="M3 6h18M3 12h18M3 18h18"/>'],
+             ["notes","About the data",'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>']];
+function go(p){ PAGE=p; for(const [k] of PAGES){ document.getElementById("pg-"+k).hidden = k!==p; } drawNav(); render(); document.getElementById("main").scrollTop=0; }
+function drawNav(){
+  const nav=document.getElementById("nav"); nav.textContent=""; nav.append(h("div",{class:"nav-grp"},"Pages"));
+  const tabs=document.getElementById("tabs"); tabs.textContent="";
+  for (const [k,l,ic] of PAGES){
+    const b=h("button",{class:"nav"+(PAGE===k?" on":""),onclick:()=>go(k)}); const s=document.createElementNS("http://www.w3.org/2000/svg","svg");
+    s.setAttribute("viewBox","0 0 24 24"); s.setAttribute("fill","none"); s.setAttribute("stroke","currentColor"); s.setAttribute("stroke-width","1.6"); s.innerHTML=ic;
+    b.append(s, l); nav.append(b);
+    tabs.append(h("button",{class:"fbtn"+(PAGE===k?" on":""),onclick:()=>go(k)},l.split(" ")[0]==="About"?"About":l.split(" ")[0]==="Account"?"Accounts":l));
+  }
+}
+
+/* ---------- messages & freshness ---------- */
+function say(text, kind){ const m=document.getElementById("msg"); m.textContent=text||""; m.className="msg"+(text?" show "+(kind||"info"):""); }
+function setFresh(){
+  const f=document.getElementById("fresh"); f.textContent="";
+  const at = LIVE ? new Date(LIVE) : new Date(SNAPSHOT_AT);
+  const s = at.toLocaleString(undefined,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+  f.append(h("span",{class:"dot"+(LIVE?" live":"")}), LIVE?"Live from Salesforce · read ":"Snapshot · ", h("b",null,s));
+  if (sfCount!=null && sfCount!==ALL.length) f.append(" · Salesforce now has "+fmtN(sfCount)+" accounts");
+}
+
+/* ---------- CSV download (downloads capability) ---------- */
+function csvCell(v){
+  if (v==null) return "";
+  let s=String(v);
+  if (/^[=+\-@\t\r]/.test(s)) s="'"+s;
+  return /[",\n\r]/.test(s) ? '"'+s.replace(/"/g,'""')+'"' : s;
+}
+async function downloadCsv(){
+  const rows=sortRows(VIEW);
+  const head=["Salesforce Id","Account","Type","Tier","Strategy","Lyric Industry","Lyric Sub-Industry","Region","Country","Annual revenue (USD)","Revenue source","Ownership","Parent","Parent tier","TAM bucket","Target list","Owner","Website","LinkedIn"];
+  const lines=[head.join(",")];
+  for (const r of rows) lines.push([r.id,r.name,r.type,r.tier,r.strat,r.ind,r.sub,r.region,r.country,r.rev>0?Math.round(r.rev):"",r.revsrc,r.own,r.pname,r.pid?r.ptier:"",r.tam,r.tl,r.owner?ownerLabel(r.owner):"",r.web,r.li].map(csvCell).join(","));
+  const data="﻿"+lines.join("\r\n");
+  const d=new Date(); const fn="lyric_tam_accounts_"+d.toISOString().slice(0,10)+".csv";
+  let downloads=null; try{ downloads=await claude.use("downloads"); }catch(e){}
+  if (!downloads){ say("Downloading is not available in this view. Open the page on claude.ai to download the CSV.","warn"); return; }
+  try{ await downloads.save({filename:fn, data}); say("Saved "+fmtN(rows.length)+" accounts to "+fn+".","ok"); }
+  catch(e){ say(e && e.code==="cancelled" || (e&&/declin|cancel/i.test(e.message||"")) ? "Download cancelled." : "The download did not complete"+(e&&e.message?": "+e.message:"")+".","warn"); }
+}
+
+/* ---------- live Salesforce (mcp capability) ---------- */
+const SF="Salesforce", TOOL="soqlQuery";
+let mcp=null, sfCount=null, busy=false;
+function errText(e){
+  const c=e&&e.code;
+  if (c==="needs_reauth") return "Your Salesforce connection has lapsed. Reconnect Salesforce in claude.ai Settings → Connectors, then refresh.";
+  if (c==="server_not_connected"||c==="server_not_found") return "Salesforce is not connected for you. Add Salesforce in claude.ai Settings → Connectors to load live data.";
+  if (c==="selection_required") return "You have more than one Salesforce connector. Choose one when Claude asks, then refresh.";
+  if (c==="not_in_manifest"||c==="approval_required"||c==="consent_required") return "This page needs your permission to read Salesforce. Click “Refresh from Salesforce” and allow it.";
+  if (c==="blocked_by_policy") return "Reading Salesforce is not available to this page for you.";
+  if (c==="not_granted"||c==="capability_disabled"||c==="capability_removed"||c==="held_export") return (e.message||"Live Salesforce data is not available in this view.");
+  if (c==="tool_error") return "Salesforce refused the query: "+(e.message||"no details")+".";
+  return "Salesforce could not be reached"+(e&&e.message?" ("+e.message+")":"")+". The snapshot is still shown.";
+}
+async function q(soql){
+  try { return (await mcp.callTool(SF,TOOL,{q:soql},{cache:false})).payload; }
+  catch(e){
+    if (e && e.retryable){ await new Promise(r=>setTimeout(r,(e.retryAfterMs||800)+Math.random()*700)); return (await mcp.callTool(SF,TOOL,{q:soql},{cache:false})).payload; }
+    throw e;
+  }
+}
+function asObj(p){ if (typeof p==="string"){ try{ return JSON.parse(p); }catch(e){ return null; } } return p; }
+async function refreshLive(){
+  if (busy || !mcp) return; busy=true;
+  const btn=document.getElementById("refresh"); btn.disabled=true;
+  const rows=[]; let last=""; let size=1000;
+  try{
+    for(;;){
+      say("Reading accounts from Salesforce… "+fmtN(rows.length)+" so far","info");
+      let p;
+      try{
+        p=asObj(await q("SELECT "+FIELDS+" FROM Account WHERE "+SCOPE+(last?" AND Id > '"+last+"'":"")+" ORDER BY Id LIMIT "+size));
+      }catch(e){
+        if (e && e.code==="response_too_large" && size>100){ size=Math.floor(size/2); continue; }
+        throw e;
+      }
+      const recs=(p&&p.records)||[];
+      if (!p || !Array.isArray(p.records)) throw {code:"upstream_error",message:"unexpected answer from Salesforce"};
+      for (const r of recs) rows.push(fromSf(r));
+      if (recs.length<size) break;
+      last=recs[recs.length-1].Id;
+      if (!/^[a-zA-Z0-9]{15,18}$/.test(last)) throw {code:"upstream_error",message:"unexpected record id"};
+    }
+    prep(rows); LIVE=Date.now(); sfCount=rows.length; setFresh(); render();
+    say("Loaded "+fmtN(rows.length)+" accounts live from Salesforce.","ok");
+    setTimeout(()=>say(""),6000);
+  }catch(e){ say(errText(e),"warn"); }
+  finally{ busy=false; btn.disabled=false; }
+}
+async function initLive(){
+  try{ mcp = await claude.use("mcp"); }catch(e){ mcp=null; }
+  const btn=document.getElementById("refresh");
+  if (!mcp){ btn.disabled=true; btn.title="Live Salesforce data is not available in this view"; return; }
+  btn.disabled=false; btn.addEventListener("click",refreshLive);
+  try{
+    mcp.watchTool(SF,TOOL,{q:"SELECT COUNT() FROM Account WHERE "+SCOPE},ev=>{
+      if (ev.type==="data"){ const p=asObj(ev.result.payload); if(p&&typeof p.totalSize==="number"){ sfCount=p.totalSize; setFresh(); } }
+      else { const c=ev.error&&ev.error.code; if (["needs_reauth","server_not_connected","blocked_by_policy","not_in_manifest","approval_required"].includes(c)){ sfCount=null; setFresh(); } }
+    },{refetchInterval:600000});
+  }catch(e){}
+}
+
+/* ---------- boot ---------- */
+document.getElementById("q").addEventListener("input",e=>{ Q=e.target.value.trim().toLowerCase(); pageNo=0; clearTimeout(window._qt); window._qt=setTimeout(render,150); });
+document.getElementById("top").addEventListener("change",e=>{ TOP=e.target.checked; pageNo=0; render(); });
+document.getElementById("clear").addEventListener("click",()=>{ DIMS.forEach(d=>F[d.k].clear()); Q=""; document.getElementById("q").value=""; pageNo=0; render(); });
+document.getElementById("dl").addEventListener("click",downloadCsv);
+document.getElementById("fmore").addEventListener("click",e=>{ const o=document.getElementById("fbar").classList.toggle("open"); e.currentTarget.setAttribute("aria-expanded",String(o)); });
+drawNav();
+fetch("data/accounts.json").then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+  .then(rows=>{ prep(rows); setFresh(); render(); })
+  .catch(e=>{ document.getElementById("pg-overview").textContent=""; document.getElementById("pg-overview").append(h("div",{class:"empty"},"The account snapshot could not be loaded ("+e.message+"). Try “Refresh from Salesforce”.")); });
+if (window.claude && typeof claude.use==="function") initLive();
+else { const b=document.getElementById("refresh"); b.title="Live Salesforce data is available when this page is opened in Claude"; }
+</script>
+</body>
+</html>

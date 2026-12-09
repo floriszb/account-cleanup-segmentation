@@ -172,3 +172,9 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Deleted (approved): EDF DÉMÁSZ, Daikin Open Innovation Lab Silicon Valley, Eni Energies et Services — empty copies of EDF, Daikin Industries, Eni. Verified IsDeleted (in Recycle Bin). Field backup in phase3/direct/rollback_20261209_parentweb.csv.
 - HJ Heinz France SAS merged into Kraft Heinz by Floris; verified (IsDeleted, MasterRecordId Kraft Heinz; 66 kraftheinzcompany.com contacts on Kraft Heinz). Kraft Heinz Other Email Domains set to ;kraftheinzcompany.com;.
 - Review sheet refreshed (9 Dec, final): Deleted 10, misnamed records fixed, websites corrected 3, Motorola Mobility link; Open items updated. Readiness check on Prospects (10,489): revenue 99%, Lyric industry 99%, country 99%, website 99.8%, LinkedIn 98%, ownership 98%; tier Unclassified 111; Surround/Replace 4,958; Out of ICP 202; Revenue Data Source labelled on 1,575 (rest unlabelled legacy).
+
+## 9 Dec: TAM Explorer prototype (read-only)
+- Published a private claude.ai page, "Lyric TAM Explorer": https://claude.ai/artifact/8EFNMdHRYzY2x9KZTjh7rW
+- Data: snapshot of 10,540 accounts (Type Prospect, Customer or Former Customer) read from Salesforce at 12:19 UTC; firmographic fields only, no ARR or opportunity data. File: phase7/tam_app/data/accounts.json (built by scripts/build_tam_data.py).
+- Live: "Refresh from Salesforce" re-reads all accounts through the viewer's own Salesforce connector (soqlQuery, keyset paging); a live count check shows when Salesforce differs from the data on screen. Nothing is written to Salesforce.
+- Download: CSV of the filtered rows through the page's downloads capability.
