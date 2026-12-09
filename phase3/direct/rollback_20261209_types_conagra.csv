@@ -9,3 +9,5 @@ Id,Name,Field,OldValue,NewValue
 001bV000018yIzHQAU,Pinnacle Foods,ParentId,001bV000018x6aaQAA,001bV000015aNx0QAE
 001bV000019wES5QAM,Native (P&G),Website,https://cloudnative-pg.io,nativecos.com
 001bV000018x6aaQAA,Conagara Brands,DELETE,"empty duplicate of Conagra Brands: no contacts/opps/tasks; Website blank; AnnualRevenue 11281600000; Type Prospect",
+001bV00001MDCB7QAP,Meta,Type,,Prospect
+001bV00001MVgsDQAT,The Walt Disney Company,Type,,Prospect
