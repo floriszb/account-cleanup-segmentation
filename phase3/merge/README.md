@@ -39,3 +39,7 @@ Batch 1 merged 10 of 25 pairs. The other 15 failed with "Can't merge accounts. T
 
 ## Update 2026-12-09: KIOXIA pair dropped
 `merge_d15_05` line KIOXIA Holdings (001bV000018xv8vQAA) → KIOXIA failed with "Records being merged into the principal are ancestors of the master". KIOXIA Holdings is the parent of KIOXIA (set in round 3), so both records are kept; nothing changed in Salesforce. No other pending pair has this conflict (checked all 184 survivors' parents).
+
+## Update 2026-12-09: final combined files
+`merge_final_01..03.apex` (32/32/30 pairs) replace `merge_d15_06..08`, `merge_set2_01..02` and `merge_retry_01`: same 94 pairs (`phase3/direct/merge_pairs_final.json`), same v3 script. Do not run the old files as well.
+If a run hits a governor limit, Salesforce rolls back the whole run (nothing half-merged); then tell Claude and the file is split smaller.
