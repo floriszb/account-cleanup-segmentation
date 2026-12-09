@@ -1,0 +1,7 @@
+Id,Name,Field,OldValue,NewValue
+001bV00001AsFGkQAN,TCCC - Commercial Product Supply (CPS),AnnualRevenue,,28285190000
+001bV00001As46qQAB,TCCC - Customer Ops,AnnualRevenue,,19586000000
+001bV00001EUN1wQAH,TCCC -  Global Supply Chain,AnnualRevenue,,18397000000
+001bV00001AsKjRQAV,TCCC - Global Logistics Services (GLS),AnnualRevenue,,9438000000
+001bV00001Arr82QAB,TCCC - National Product Supply Group (NPSG),AnnualRevenue,,7228100000
+# Revenue_Data_Source__c on all five: blank -> Estimate
