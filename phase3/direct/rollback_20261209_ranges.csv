@@ -1,0 +1,38 @@
+Id,Name,Field,OldValue,NewValue
+001bV000018R6J3QAK,M2Federal,AnnualRevenue,,8000000
+001bV000018R6J3QAK,M2Federal,Revenue_Data_Source__c,,Estimate
+001bV00001Arr82QAB,TCCC - National Product Supply Group (NPSG),Website,,coca-colacompany.com
+001bV00001As46qQAB,TCCC - Customer Ops,Website,,coca-colacompany.com
+001bV00001AsFGkQAN,TCCC - Commercial Product Supply (CPS),Website,,coca-colacompany.com
+001bV00001AsKjRQAV,TCCC - Global Logistics Services (GLS),Website,,coca-colacompany.com
+001bV00001AsL61QAF,TCCC - North America Operating Unit,AnnualRevenue,,19586000000
+001bV00001AsL61QAF,TCCC - North America Operating Unit,Revenue_Data_Source__c,,Reported
+001bV00001AsL61QAF,TCCC - North America Operating Unit,Website,,coca-colacompany.com
+001bV00001EUN1wQAH,TCCC -  Global Supply Chain,Website,,coca-colacompany.com
+001bV00001JDNxtQAH,Cyncly,AnnualRevenue,,400000000
+001bV00001JDNxtQAH,Cyncly,Revenue_Data_Source__c,,Estimate
+001bV00001Nt5SsQAJ,Watlow,AnnualRevenue,,900000000
+001bV00001Nt5SsQAJ,Watlow,Revenue_Data_Source__c,,Estimate
+001bV00001Nt5SsQAJ,Watlow,BillingCountry,,United States
+001bV00001Nt5StQAJ,Freeport LNG,AnnualRevenue,,3000000000
+001bV00001Nt5StQAJ,Freeport LNG,Revenue_Data_Source__c,,Estimate
+001bV00001QU28EQAT,PurposeBuilt Brands,AnnualRevenue,,265000000
+001bV00001QU28EQAT,PurposeBuilt Brands,Revenue_Data_Source__c,,Estimate
+001bV00001QU28EQAT,PurposeBuilt Brands,BillingCountry,,United States
+001bV00001SUUMjQAP,Cando Brands,AnnualRevenue,,60000000
+001bV00001SUUMjQAP,Cando Brands,Revenue_Data_Source__c,,Estimate
+001bV00001SUUMlQAP,Enviveo,BillingCountry,,United States
+001bV00001SUUMmQAP,Stomp Nutrition,AnnualRevenue,,100000
+001bV00001SUUMmQAP,Stomp Nutrition,Revenue_Data_Source__c,,Estimate
+001bV00001SY0WyQAL,Bionow,AnnualRevenue,,1000000
+001bV00001SY0WyQAL,Bionow,Revenue_Data_Source__c,,Estimate
+001bV00001SY0WyQAL,Bionow,Website,bionow.com,bionow.co.uk
+001bV00001SnW0oQAF,AGU,AnnualRevenue,,25000000
+001bV00001SnW0oQAF,AGU,Revenue_Data_Source__c,,Estimate
+001bV00001SnW0oQAF,AGU,Website,agu.nl,agu.com
+001bV00001SoeKzQAJ,Pearlman Group,AnnualRevenue,,100000000
+001bV00001SoeKzQAJ,Pearlman Group,Revenue_Data_Source__c,,Estimate
+001bV00001SoeKzQAJ,Pearlman Group,Website,,granquartz.com
+001bV00001SoeKzQAJ,Pearlman Group,BillingCountry,,United States
+001bV00001THYH1QAP,Apollo Mission Critical Engineering,AnnualRevenue,,12000000
+001bV00001THYH1QAP,Apollo Mission Critical Engineering,Revenue_Data_Source__c,,Estimate
