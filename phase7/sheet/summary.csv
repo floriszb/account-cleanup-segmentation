@@ -1,0 +1,12 @@
+Change,Count,Detail,Where to look,Rollback file
+Duplicates and defunct units merged,203,"202 merges verified (deleted, master = planned survivor, contacts kept), plus Del Monte merged into Fresh Del Monte","Cleanup (D15), column N",phase0/merge_backup/
+New accounts created,268,"138 companies over $1B, 125 challenger brands / smaller CPG, PDD Holdings, Orkla, Roper Technologies, DexKo Global, Greenworks (Jiangsu)",New accounts 9 Dec,phase3/direct/ROLLBACK_creates_20261209.md
+Revenue corrected,257,"Group-scale check, scans of accounts under $100M, re-research of weak figures, plus revenue on new accounts without one",Revenue changes 9 Dec,phase3/direct/rollback_20261209_*.csv
+Parent links set or corrected,44,"Units linked to their group, acquired brands linked to their owner",Parent links 9 Dec,phase3/direct/rollback_20261209_links*.csv
+Type set to Prospect,441,Accounts created 8-9 Dec that had no Type,New accounts 9 Dec,phase3/direct/rollback_20261209_type.csv
+LinkedIn URL filled,431,Accounts created 8-9 Dec,New accounts 9 Dec,"phase3/direct/rollback_20261209_enrich.csv, rollback_20261209_li2.csv"
+Ownership type filled,443,Accounts created 8-9 Dec,New accounts 9 Dec,phase3/direct/rollback_20261209_enrich.csv
+Target list High Potential CPG sub-$1B,81,Independent challenger brands under $1B (owned brands are reached via their parent),New accounts 9 Dec,phase3/direct/rollback_20261209_targetlist.csv
+Renamed,5,"Tempur Sealy to Somnigroup, Keurig Dr Pepper Emerging Brands to Keurig Dr Pepper, Kirkland Lake Gold to Agnico Eagle, LinkedIn group to LinkedIn, Self to University of Michigan",Cleanup (D15),phase3/direct/rollback_20261209_renames.csv
+Deleted,6,"Kerry Dairy Ireland (duplicate), Acme (Sample), Global Media (Sample), salesforce.com (Sample), Student, Test. Real contacts and their tasks were moved first",Cleanup (D15),phase3/direct/junk_cleanup_plan_20261209.json
+Contacts moved,16,"From junk records to their company accounts (Cisco, Dow, Salesforce and others), with 26 tasks re-pointed",,phase3/direct/junk_cleanup_plan_20261209.json

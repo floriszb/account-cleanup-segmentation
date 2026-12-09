@@ -1,0 +1,258 @@
+Batch,Account,Old revenue ($M),New revenue ($M),Salesforce Id
+Group-scale check,CVS Health,394.1,402067.0,001bV000015aOArQAM
+Group-scale check,Rewe,3342.0,102755.0,001bV000018yJ0aQAE
+Group-scale check,Carrefour Group,,98381.0,001bV00001Dwt2LQAR
+Group-scale check,Cisco,57.7,56654.0,001bV000015a9XxQAI
+Group-scale check,Dollar General,42.1,42724.0,001bV000015a9YcQAI
+Group-scale check,Grainger,17.8,17942.0,001bV000015a9Z2QAI
+Group-scale check,Whirlpool Corporation,15.7,15524.0,001bV000015a9Z5QAI
+Group-scale check,Gap Inc.,595.3,15366.0,001bV000015a1hgQAA
+Group-scale check,Carlsberg Group,8785.7,13997.0,001bV000015aNxsQAE
+Group-scale check,The Hershey Company,8970.0,11692.0,001bV000015aNxiQAE
+Group-scale check,Molson Coors Beverage Company,11.2,11140.0,001bV000015aODKQA2
+Group-scale check,Constellation Brands,9000.0,10956.0,001bV000015aNxgQAE
+Group-scale check,Delek US,750.0,10723.0,001bV000017Gd7yQAC
+Group-scale check,Owens & Minor,2762.0,10672.0,001bV000015ZxBIQA0
+Group-scale check,The Magnum Ice Cream Company,26.4,9269.0,001bV000018yOoSQAU
+Group-scale check,Monster Energy,2109.3,8294.0,001bV000015aO53QAE
+Group-scale check,Sodiaal,4056.2,7274.0,001bV000018yGz8QAE
+Group-scale check,ITOHAM FOODS,3440.9,6835.0,001bV000018yJ0rQAE
+Group-scale check,Emmi Group,4640.1,5990.0,001bV000018yJ2GQAU
+Group-scale check,Puig,3142.1,5920.0,001bV000015ZxAMQA0
+Group-scale check,Rich Products Corporation,3800.0,5800.0,001bV000015aO0WQAU
+Group-scale check,ASICS,4345.3,5792.0,001bV000015aFnZQAU
+Group-scale check,Almarai,3653.5,5673.0,001bV000015aO0pQAE
+Group-scale check,"Mattel, Inc.",884.6,5348.0,001bV000015aO8fQAE
+Group-scale check,Herbalife International,1066.0,5270.0,001bV000018y6p2QAA
+Group-scale check,Galderma,4082.0,5240.0,001bV000015aFnTQAU
+Group-scale check,Grupo Nutresa S.A.,3100.0,5079.0,001bV000018yIzfQAE
+Group-scale check,Nissin,1179.4,5028.0,001bV000018yIfeQAE
+Group-scale check,Darigold,932.7,2100.0,001bV000015aHYTQA2
+Group-scale check,Butterball,618.3,2088.0,001bV000017Gdn0QAC
+Group-scale check,"Triumph Foods, L.L.C.",475.8,1900.0,001bV000017Gdq2QAC
+Group-scale check,Foremost Farms USA,464.7,1700.0,001bV000017GdqLQAS
+Group-scale check,Monogram Foods,819.4,1417.0,001bV000017GdjeQAC
+Group-scale check,"Case Farms, Inc.",304.6,1266.0,001bV000017G9pcQAC
+Group-scale check,SugarCreek,842.4,1087.0,001bV000018xWh7QAE
+Under-$100M scan (High),H-E-B,38.9,52500.0,001bV000015a9YeQAI
+Under-$100M scan (High),Indorama Ventures,16.0,13550.0,001bV000015a9Z4QAI
+Under-$100M scan (High),Chipotle Mexican Grill,11.8,11900.0,001bV000015a9ZCQAY
+Under-$100M scan (High),Foot Locker,7.9,7988.0,001bV000015aOE4QAM
+Under-$100M scan (High),The Walsh Group,7.7,7690.6,001bV000015aOE5QAM
+Under-$100M scan (High),Dongwon group,7.0,6740.0,001bV000018xoCcQAI
+Under-$100M scan (High),Hanesbrands,3.5,3507.4,001bV000015aOERQA2
+Under-$100M scan (High),MISUMI Group,2.6,2636.0,001bV000015aOEYQA2
+Under-$100M scan (High),Parts Town,2.3,2500.0,001bV000015aOEaQAM
+Under-$100M scan (High),Peloton Interactive,2.5,2490.8,001bV000015aOEZQA2
+Under-$100M scan (High),FS Fueling Sustainability,5.5,1926.0,001bV000018yOnXQAU
+Under-$100M scan (High),Zepto Pvt ltd.,18.0,1143.0,001bV000018yHlpQAE
+Under-$100M scan (High),Dynamite,7.5,937.0,001bV000018yOntQAE
+Under-$100M scan (High),Jamieson Laboratories,37.5,588.0,001bV000018yOpTQAU
+Under-$100M scan (High),Camper,8.0,260.0,001bV000018xoCfQAI
+Weak revenue re-research,Harbor Foods,1000.0,1700.0,001bV00001VoZMRQA3
+Weak revenue re-research,Mavis Tire Express Services,1600.0,2700.0,001bV00001VoZMkQAN
+Weak revenue re-research,Yazaki Corporation,17600.0,17750.0,001bV00001Vpxa1QAB
+Weak revenue re-research,Siete Foods,400.0,260.0,001bV00001VuzRcQAJ
+Weak revenue re-research,GHOST,550.0,576.0,001bV00001VuzRgQAJ
+Weak revenue re-research,Liquid I.V.,1000.0,1000.0,001bV00001VuzRoQAJ
+Weak revenue re-research,BuzzBallz,200.0,340.0,001bV00001VuzRtQAJ
+Weak revenue re-research,Boulder Canyon,200.0,130.0,001bV00001VuzRuQAJ
+Weak revenue re-research,Cutwater Spirits,43.0,290.0,001bV00001VuzRvQAJ
+Weak revenue re-research,Deliciously Ella,2.2,29.9,001bV00001VuzRyQAJ
+Weak revenue re-research,Necessaire,11.0,40.0,001bV00001VuzSMQAZ
+Weak revenue re-research,Gisou,43.0,62.5,001bV00001VuzSPQAZ
+Weak revenue re-research,Bubble Skincare,100.0,125.0,001bV00001VuzSSQAZ
+Weak revenue re-research,Kendamil,69.0,114.8,001bV00001VuzSiQAJ
+Weak revenue re-research,Health-Ade,50.0,162.5,001bV00001VuzSlQAJ
+Weak revenue re-research,Lucky Saint,2.2,18.7,001bV00001VuzSqQAJ
+Weak revenue re-research,Moju,2.2,33.0,001bV00001VuzSuQAJ
+Weak revenue re-research,Tenzing,2.2,12.5,001bV00001VuzSvQAJ
+Weak revenue re-research,Little Moons,56.6,74.7,001bV00001VuzSyQAJ
+Weak revenue re-research,Legendary Foods,121.0,180.0,001bV00001VvTMVQA3
+Doubtful revenues,Congo Brands,1200.0,300.0,001bV00001VuzS8QAJ
+Doubtful revenues,Vitamin Well,560.0,1015.0,001bV00001VuzRbQAJ
+Doubtful revenues,Goodles,43.0,190.0,001bV00001VvTMJQA3
+Doubtful revenues,Open Farm,30.0,290.0,001bV00001VvTMYQA3
+Doubtful revenues,Royal Golden Eagle (RGE),3162.0,23400.0,001bV00001VuzRYQAZ
+Doubtful revenues,Madison Industries,3340.0,5000.0,001bV00001VoZMiQAN
+Doubtful revenues,SRM Concrete,5400.0,3500.0,001bV00001VpwzXQAR
+Under-$100M scan (Medium/Low),Media-Saturn,75.0,27690.0,001bV000018yOpoQAE
+Under-$100M scan (Medium/Low),Michelin North America,10.8,10780.0,001bV000015aODLQA2
+Under-$100M scan (Medium/Low),"Nalco Water, An Ecolab Company",23.0,7982.4,001bV000015a9YtQAI
+Under-$100M scan (Medium/Low),CHEP,4.1,7042.9,001bV000015aOEOQA2
+Under-$100M scan (Medium/Low),Bass Pro Shops,7.3,7560.0,001bV000015aOE8QAM
+Under-$100M scan (Medium/Low),Zorlu Holding,37.5,5710.0,001bV000018yOpVQAU
+Under-$100M scan (Medium/Low),Michaels Stores,11.6,5290.0,001bV000015a9ZDQAY
+Under-$100M scan (Medium/Low),Amsted Industries,3.1,4500.0,001bV000015aOEVQA2
+Under-$100M scan (Medium/Low),Niagara Bottling,5.7,4000.0,001bV000015aOEFQA2
+Under-$100M scan (Medium/Low),xAI,75.0,3200.0,001bV000015a9XqQAI
+Under-$100M scan (Medium/Low),Save A Lot,78.6,4060.0,001bV000018yOprQAE
+Under-$100M scan (Medium/Low),FleetPride,1.1,2450.0,001bV000018xoC6QAI
+Under-$100M scan (Medium/Low),CosmoProf,30.0,1592.8,001bV000018yOofQAE
+Under-$100M scan (Medium/Low),Tupperware,9.9,1310.0,001bV000015aODxQAM
+Under-$100M scan (Medium/Low),The Farmer's Dog,5.5,1200.0,001bV000018yOnjQAE
+Under-$100M scan (Medium/Low),Festival Foods,10.1,1500.0,001bV000017FzhyQAC
+Under-$100M scan (Medium/Low),Truper,19.8,1500.0,001bV000015a9YyQAI
+Under-$100M scan (Medium/Low),Tecma,3.6,540.0,001bV000018xoCLQAY
+Under-$100M scan (Medium/Low),INEOS Automotive,5.5,687.0,001bV000018yOnbQAE
+Under-$100M scan (Medium/Low),Morrison Express,1.5,800.0,001bV000018xoCAQAY
+Under-$100M scan (Medium/Low),Athletic Greens,30.0,600.0,001bV000018yOoYQAU
+Under-$100M scan (Medium/Low),Florida Crystals,7.5,5600.0,001bV000018yOnuQAE
+Under-$100M scan (Medium/Low),Grupo Monge.,13.7,500.0,001bV000018yHlhQAE
+Under-$100M scan (Medium/Low),"Bish's RV, Inc.",3.5,500.0,001bV000018xoCKQAY
+Under-$100M scan (Medium/Low),"Air Distribution Technologies, Inc.",8.1,750.0,001bV000017Fzi0QAC
+Under-$100M scan (Medium/Low),Grupo de Tiendas Asociadas S.A,30.0,500.0,001bV000018yOooQAE
+Under-$100M scan (Medium/Low),Florida's Natural,30.0,470.0,001bV000018yOokQAE
+Under-$100M scan (Medium/Low),Roadrunner Freight,1.8,405.8,001bV000018xoCBQAY
+Under-$100M scan (Medium/Low),Betafence Group,4.7,200.7,001bV000018yOnNQAU
+Under-$100M scan (Medium/Low),KITH,3.0,300.0,001bV000018xoCGQAY
+Under-$100M scan (Medium/Low),Faherty Brand,1.2,250.0,001bV000018xoC7QAI
+Under-$100M scan (Medium/Low),Blaklader,5.5,256.0,001bV000018yOnRQAU
+Under-$100M scan (Medium/Low),Gstarr Europe,18.6,840.0,001bV000018yOoKQAU
+Under-$100M scan (Medium/Low),LifeStyles,5.5,200.0,001bV000018yOneQAE
+Under-$100M scan (Medium/Low),ElasticRun,5.5,313.0,001bV000018yOnWQAU
+Under-$100M scan (Medium/Low),Dandy,5.5,100.0,001bV000018yOnVQAU
+Under-$100M scan (Medium/Low),AC Pro,7.2,350.0,001bV000018xoCeQAI
+Under-$100M scan (Medium/Low),Loadsmart,10.0,206.0,001bV000015aODPQA2
+Under-$100M scan (Medium/Low),City Winery,5.5,100.0,001bV000018yOnUQAU
+Under-$100M scan (Medium/Low),Rowan,1.3,100.0,001bV000018xoC8QAI
+Under-$100M scan (Medium/Low),CantuStore,1.6,686.0,001bV000018yOn9QAE
+Under-$100M scan (Medium/Low),Delhaize Group,3.0,6206.0,001bV000018yOnEQAU
+Under-$100M scan (Medium/Low),RevZilla,30.0,254.0,001bV000018yOp9QAE
+Shiseido fix,Shiseido,616.5,6403.0,001bV000018yIAAQA2
+Rename follow-ups,Somnigroup,519.2,7476.5,001bV000015aOEJQA2
+AISIN fix,AISIN GROUP,3022.8,33957.5,001bV000018yIzNQAU
+Enrichment of new accounts,NCR Atleos,,4317.0,001bV00001VfXyaQAF
+Enrichment of new accounts,Fuse Energy,,174.4,001bV00001VfqgEQAR
+Enrichment of new accounts,Suntory Beverage & Food Europe,,2431.0,001bV00001ViZMQQA3
+Enrichment of new accounts,Alkhorayef Group,,2200.0,001bV00001VoZLlQAN
+Enrichment of new accounts,Artera Services,,2600.0,001bV00001VoZLmQAN
+Enrichment of new accounts,Authentic Brands Group,,2060.0,001bV00001VoZLnQAN
+Enrichment of new accounts,The Brock Group,,1300.0,001bV00001VoZLoQAN
+Enrichment of new accounts,Christof Group,,316.0,001bV00001VoZLqQAN
+Enrichment of new accounts,Fayat,,6670.0,001bV00001VoZLtQAN
+Enrichment of new accounts,Grupo Kaltex,,1000.0,001bV00001VoZMQQA3
+Enrichment of new accounts,Harbor Foods,,1000.0,001bV00001VoZMRQA3
+Enrichment of new accounts,HOLT Group,,1500.0,001bV00001VoZMTQA3
+Enrichment of new accounts,Hunter Douglas,,4500.0,001bV00001VoZMUQA3
+Enrichment of new accounts,Ingram Industries,,2100.0,001bV00001VoZMZQA3
+Enrichment of new accounts,Madison Industries,,3340.0,001bV00001VoZMiQAN
+Enrichment of new accounts,Mavis Tire Express Services,,1600.0,001bV00001VoZMkQAN
+Enrichment of new accounts,MEIKO Group,,290.0,001bV00001VpwysQAB
+Enrichment of new accounts,Merz Group,,2825.0,001bV00001VpwyuQAB
+Enrichment of new accounts,Novamex,,76.4,001bV00001VpwyvQAB
+Enrichment of new accounts,Penske Corporation,,43000.0,001bV00001VpwyxQAB
+Enrichment of new accounts,Petroineos,,28300.0,001bV00001VpwyyQAB
+Enrichment of new accounts,Quorum Software,,316.0,001bV00001Vpwz2QAB
+Enrichment of new accounts,Exemplar Luxury Group (Saks Global),,7300.0,001bV00001VpwzCQAR
+Enrichment of new accounts,Seaboard Transport Group,,707.0,001bV00001VpwzIQAR
+Enrichment of new accounts,The Washington Companies,,2000.0,001bV00001VpwzJQAR
+Enrichment of new accounts,SRM Concrete,,5400.0,001bV00001VpwzXQAR
+Enrichment of new accounts,Yazaki Corporation,,17600.0,001bV00001Vpxa1QAB
+Enrichment of new accounts,Lotte Corporation,,11580.0,001bV00001VuzRWQAZ
+Enrichment of new accounts,AG Anadolu Grubu Holding,,15941.0,001bV00001VuzRXQAZ
+Enrichment of new accounts,Royal Golden Eagle (RGE),,3162.0,001bV00001VuzRYQAZ
+Enrichment of new accounts,Vitamin Well,,560.0,001bV00001VuzRbQAJ
+Enrichment of new accounts,Siete Foods,,400.0,001bV00001VuzRcQAJ
+Enrichment of new accounts,Grenade,,102.9,001bV00001VuzReQAJ
+Enrichment of new accounts,Bloom Nutrition,,200.0,001bV00001VuzRfQAJ
+Enrichment of new accounts,GHOST,,550.0,001bV00001VuzRgQAJ
+Enrichment of new accounts,Wild Refill,,19.0,001bV00001VuzRjQAJ
+Enrichment of new accounts,Kylie Cosmetics,,200.0,001bV00001VuzRkQAJ
+Enrichment of new accounts,Medik8,,86.0,001bV00001VuzRlQAJ
+Enrichment of new accounts,K18,,300.0,001bV00001VuzRmQAJ
+Enrichment of new accounts,Hero Cosmetics,,179.0,001bV00001VuzRnQAJ
+Enrichment of new accounts,Liquid I.V.,,1000.0,001bV00001VuzRoQAJ
+Enrichment of new accounts,Orgain,,300.0,001bV00001VuzRpQAJ
+Enrichment of new accounts,Fulfil Nutrition,,112.0,001bV00001VuzRrQAJ
+Enrichment of new accounts,LesserEvil,,165.0,001bV00001VuzRsQAJ
+Enrichment of new accounts,BuzzBallz,,200.0,001bV00001VuzRtQAJ
+Enrichment of new accounts,Boulder Canyon,,200.0,001bV00001VuzRuQAJ
+Enrichment of new accounts,Cutwater Spirits,,43.0,001bV00001VuzRvQAJ
+Enrichment of new accounts,BeatBox Beverages,,175.0,001bV00001VuzRwQAJ
+Enrichment of new accounts,Myprotein,,804.0,001bV00001VuzRxQAJ
+Enrichment of new accounts,Deliciously Ella,,2.2,001bV00001VuzRyQAJ
+Enrichment of new accounts,yfood,,170.0,001bV00001VuzRzQAJ
+Enrichment of new accounts,Kevin's Natural Foods,,140.0,001bV00001VuzS0QAJ
+Enrichment of new accounts,Lily's Sweets,,110.0,001bV00001VuzS2QAJ
+Enrichment of new accounts,Wonderbelly,,15.8,001bV00001VuzS3QAJ
+Enrichment of new accounts,Power Crunch,,122.0,001bV00001VuzS4QAJ
+Enrichment of new accounts,Mid-Day Squares,,32.0,001bV00001VuzS6QAJ
+Enrichment of new accounts,Magic Spoon,,42.0,001bV00001VuzS7QAJ
+Enrichment of new accounts,Congo Brands,,1200.0,001bV00001VuzS8QAJ
+Enrichment of new accounts,Glossier,,224.0,001bV00001VuzS9QAJ
+Enrichment of new accounts,Anua,,313.6,001bV00001VuzSAQAZ
+Enrichment of new accounts,Summer Fridays,,150.0,001bV00001VuzSBQAZ
+Enrichment of new accounts,Glow Recipe,,300.0,001bV00001VuzSCQAZ
+Enrichment of new accounts,Tower 28,,40.0,001bV00001VuzSDQAZ
+Enrichment of new accounts,Merit Beauty,,112.5,001bV00001VuzSEQAZ
+Enrichment of new accounts,Supergoop!,,250.0,001bV00001VuzSFQAZ
+Enrichment of new accounts,The Inkey List,,100.0,001bV00001VuzSGQAZ
+Enrichment of new accounts,Byoma,,320.0,001bV00001VuzSHQAZ
+Enrichment of new accounts,Phlur,,112.5,001bV00001VuzSIQAZ
+Enrichment of new accounts,Maelys Cosmetics,,175.0,001bV00001VuzSJQAZ
+Enrichment of new accounts,Starface,,90.0,001bV00001VuzSKQAZ
+Enrichment of new accounts,Lume Deodorant,,43.0,001bV00001VuzSLQAZ
+Enrichment of new accounts,Necessaire,,11.0,001bV00001VuzSMQAZ
+Enrichment of new accounts,Gisou,,43.0,001bV00001VuzSPQAZ
+Enrichment of new accounts,Prose,,165.0,001bV00001VuzSQQAZ
+Enrichment of new accounts,Function of Beauty,,137.5,001bV00001VuzSRQAZ
+Enrichment of new accounts,Bubble Skincare,,100.0,001bV00001VuzSSQAZ
+Enrichment of new accounts,Topicals,,25.0,001bV00001VuzSTQAZ
+Enrichment of new accounts,Ilia Beauty,,200.0,001bV00001VuzSUQAZ
+Enrichment of new accounts,111SKIN,,28.4,001bV00001VuzSWQAZ
+Enrichment of new accounts,LMNT,,206.0,001bV00001VuzSXQAZ
+Enrichment of new accounts,Ka'Chava,,22.8,001bV00001VuzSYQAZ
+Enrichment of new accounts,Thorne,,500.0,001bV00001VuzSZQAZ
+Enrichment of new accounts,Gruns,,300.0,001bV00001VuzSbQAJ
+Enrichment of new accounts,Cymbiotika,,150.0,001bV00001VuzScQAJ
+Enrichment of new accounts,OWYN,,145.0,001bV00001VuzSdQAJ
+Enrichment of new accounts,Melinda's,,30.0,001bV00001VuzSeQAJ
+Enrichment of new accounts,GuruNanda,,15.8,001bV00001VuzSgQAJ
+Enrichment of new accounts,Huy Fong Foods,,150.0,001bV00001VuzShQAJ
+Enrichment of new accounts,Kendamil,,69.0,001bV00001VuzSiQAJ
+Enrichment of new accounts,ByHeart,,43.0,001bV00001VuzSjQAJ
+Enrichment of new accounts,Spindrift,,400.0,001bV00001VuzSkQAJ
+Enrichment of new accounts,Health-Ade,,50.0,001bV00001VuzSlQAJ
+Enrichment of new accounts,GT's Living Foods,,355.0,001bV00001VuzSmQAJ
+Enrichment of new accounts,Recess,,30.0,001bV00001VuzSnQAJ
+Enrichment of new accounts,Waterloo Sparkling Water,,150.0,001bV00001VuzSoQAJ
+Enrichment of new accounts,Lucky Saint,,2.2,001bV00001VuzSqQAJ
+Enrichment of new accounts,Au Vodka,,106.0,001bV00001VuzSrQAJ
+Enrichment of new accounts,Jason's Sourdough,,117.3,001bV00001VuzSsQAJ
+Enrichment of new accounts,Moju,,2.2,001bV00001VuzSuQAJ
+Enrichment of new accounts,Tenzing,,2.2,001bV00001VuzSvQAJ
+Enrichment of new accounts,Jimmy's Iced Coffee,,17.4,001bV00001VuzSwQAJ
+Enrichment of new accounts,Little Moons,,56.6,001bV00001VuzSyQAJ
+Enrichment of new accounts,Dash Water,,22.0,001bV00001VuzSzQAJ
+Enrichment of new accounts,Heights,,39.0,001bV00001VuzT0QAJ
+Enrichment of new accounts,Tony's Chocolonely,,259.0,001bV00001VuzT1QAJ
+Enrichment of new accounts,Holy Energy,,192.0,001bV00001VuzT2QAJ
+Enrichment of new accounts,Oatside,,74.8,001bV00001VvTMHQA3
+Enrichment of new accounts,FAGE,,898.2,001bV00001VvTMIQA3
+Enrichment of new accounts,Goodles,,43.0,001bV00001VvTMJQA3
+Enrichment of new accounts,Fishwife,,6.0,001bV00001VvTMKQA3
+Enrichment of new accounts,Fly By Jing,,10.0,001bV00001VvTMLQA3
+Enrichment of new accounts,Truff,,40.0,001bV00001VvTMMQA3
+Enrichment of new accounts,Carbone Fine Food,,100.0,001bV00001VvTMNQA3
+Enrichment of new accounts,Partake Foods,,2.2,001bV00001VvTMOQA3
+Enrichment of new accounts,Catalina Crunch,,100.0,001bV00001VvTMPQA3
+Enrichment of new accounts,Three Wishes,,2.2,001bV00001VvTMQQA3
+Enrichment of new accounts,Clio Snacks,,85.0,001bV00001VvTMSQA3
+Enrichment of new accounts,Unreal Snacks,,7.1,001bV00001VvTMTQA3
+Enrichment of new accounts,SkinnyDipped,,100.0,001bV00001VvTMUQA3
+Enrichment of new accounts,Legendary Foods,,121.0,001bV00001VvTMVQA3
+Enrichment of new accounts,Ollie,,115.0,001bV00001VvTMXQA3
+Enrichment of new accounts,Open Farm,,30.0,001bV00001VvTMYQA3
+Enrichment of new accounts,Stella & Chewy's,,100.0,001bV00001VvTMZQA3
+Enrichment of new accounts,Smalls,,100.0,001bV00001VvTMaQAN
+Enrichment of new accounts,Blueland,,15.8,001bV00001VvTMcQAN
+Enrichment of new accounts,Smol,,55.4,001bV00001VvTMeQAN
+Enrichment of new accounts,Dropps,,15.8,001bV00001VvTMfQAN
+Enrichment of new accounts,Cerebelly,,2.2,001bV00001VvTMgQAN
+Enrichment of new accounts,Serenity Kids,,43.0,001bV00001VvTMhQAN
+Enrichment of new accounts,Country Archer,,300.0,001bV00001VvTMiQAN
+Enrichment of new accounts,Medicube,,985.9,001bV00001VvTSqQAN
+Enrichment of new accounts,COSRX,,432.4,001bV00001VvTSrQAN
+Enrichment of new accounts,Beauty of Joseon,,234.6,001bV00001VvTSsQAN
+Enrichment of new accounts,Barebells,,15.8,001bV00001VvTStQAN
