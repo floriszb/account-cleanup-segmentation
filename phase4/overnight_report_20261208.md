@@ -197,3 +197,9 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 
 ## 9 Dec: Strategy formula updated (approved "Yes, update the strategy formula")
 - Tooling PATCH on CustomField 00NbV000004X59tUAC returned 204. New rule: Whale/Orca Surround, Swordfish Replace, everything else No focus. Rollback: phase9/ROLLBACK_strategy_formula.md. Readback of counts not yet done (paused by Floris).
+- Strategy formula readback: No focus 5,520; no value outside Surround / Replace / No focus.
+
+## 9 Dec: growth strategist and page round 3
+- Patrick Searles removed as Growth Strategist on 235 accounts (230 + 5 found on readback). Rollback: phase3/direct/rollback_20261209_gs_patrick.csv. Readback: none left.
+- Owner reassignment of Gunther Martin (45) and Richie Estrella (40) accounts to Floris Bakker: NOT done yet. Checked first: the first 26 accounts alone carry 1,644 contacts owned by Richie, and an Account owner change via the API may also move contacts owned by the old owner (Contact is a never-write object). 4 accounts have open opportunities (Weetabix Food, Century Snacks, 3M, TreeHouse Foods). Waiting for Floris's decision.
+- Page republished: tiles = tiers then strategies (smaller); Strategy page from Sean's memo; Account Type label; owner Floris Bakker shown as "Not assigned"; revenue source = Reported / Estimate / Source not recorded / No revenue figure; ARR footer text removed; data refreshed 13:20 UTC.

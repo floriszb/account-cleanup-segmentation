@@ -1,8 +1,9 @@
 import json,glob,sys,collections
 D='/root/.claude/projects/-home-user-account-cleanup-segmentation/50fae0b0-a309-51df-bf9b-0e4839828d82/tool-results/'
-files=['mcp-Salesforce-soqlQuery-1796818607509-1tlv8p.txt','mcp-Salesforce-soqlQuery-1796818674521-xwnheu.txt','mcp-Salesforce-soqlQuery-1796818680200-n3a1mz.txt','mcp-Salesforce-soqlQuery-1796818686108-vxfy95.txt','mcp-Salesforce-soqlQuery-1796818691431-vqa2tb.txt','mcp-Salesforce-soqlQuery-1796818696627-3s9qmz.txt']
+import sys
+files=sys.argv[1:]
 recs=[]
-for f in files: recs+=json.load(open(D+f))['records']
+for f in files: recs+=json.load(open(f if f.startswith('/') else D+f))['records']
 ids=[r['Id'] for r in recs]; assert len(ids)==len(set(ids))
 def row(r):
   return {"id":r['Id'],"name":r['Name'],"web":r['Website'],"type":r['Type'],"country":r['BillingCountry'],"region":r['Account_Region__c'],

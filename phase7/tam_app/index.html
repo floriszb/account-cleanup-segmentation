@@ -139,6 +139,20 @@ button,input,select{font-family:var(--font)}
 .kpi-lbl{font-size:13px;color:var(--text-helper)}
 .kpi-val{font-size:28px;font-weight:600;color:var(--text-default);line-height:1.1;font-variant-numeric:tabular-nums}
 .kpi-meta{font-size:12px;color:var(--text-subtle)}
+.kpis{grid-column:span 12;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.kpis .w{grid-column:auto}
+.kpis .kpi{padding:10px 12px;gap:2px}
+.kpis .kpi-lbl{font-size:12px;font-weight:500}
+.kpis .kpi-val{font-size:20px}
+.kpis .kpi-meta{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpis .st{border-top:2px solid var(--primary)}
+.scard ul{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--text-helper)}
+.scard .big{font-size:24px;font-weight:600;color:var(--text-default)}
+.scard .rule{font-size:13px;color:var(--text-default);font-weight:500;margin-top:8px}
+.sx{border-collapse:collapse;font-size:13px;width:100%}
+.sx th,.sx td{border:1px solid var(--border-default);padding:6px 10px;text-align:right;color:var(--text-helper)}
+.sx th:first-child,.sx td:first-child{text-align:left}
+.sx th{background:var(--surface-elevated);font-weight:500}
 
 /* bars */
 .bars{display:flex;flex-direction:column;gap:2px}
@@ -217,6 +231,7 @@ table.t a:hover{text-decoration:underline}
 
 .fmore{display:none !important}
 @media (max-width:1100px){
+  .kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
   .w--2{grid-column:span 4}.w--3{grid-column:span 6}.w--4{grid-column:span 6}.w--8{grid-column:span 12}
 }
 @media (max-width:900px){
@@ -225,6 +240,7 @@ table.t a:hover{text-decoration:underline}
   .crumb-app,.crumb-sep{display:none}
 }
 @media (max-width:640px){
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
   .w--2,.w--3{grid-column:span 6}.w--4,.w--6{grid-column:span 12}
   .wf{display:none}
   .fbar .srch input{width:150px}
@@ -279,21 +295,21 @@ table.t a:hover{text-decoration:underline}
       <div class="sb-list" id="nav">
         <div class="nav-grp">Pages</div>
       </div>
-      <div class="sb-foot" id="sbfoot">Firmographic data only. No ARR, contract values or opportunity details.</div>
     </aside>
     <main class="main" id="main">
       <section class="page" id="pg-overview"><div class="loading">Loading accounts…</div></section>
+      <section class="page" id="pg-strategy" hidden></section>
       <section class="page" id="pg-accounts" hidden></section>
       <section class="page" id="pg-notes" hidden></section>
     </main>
   </div>
-  <footer class="ftr"><span id="fcount"></span><span class="r">Source: Salesforce Account · Type is Prospect, Customer or Former Customer</span></footer>
+  <footer class="ftr"><span id="fcount"></span><span class="r">Source: Salesforce Account · Account Type is Prospect, Customer or Former Customer</span></footer>
 </div>
 <div class="dd" id="dd" hidden></div>
 
 <script>
 "use strict";
-const SNAPSHOT_AT = "2026-12-09T12:19:00Z";
+const SNAPSHOT_AT = "2026-12-09T13:20:00Z";
 const LEFT = new Set(["Gunther Martin","Richie Estrella","Patrick Searles"]);
 const FIELDS = "Id, Name, Website, Type, BillingCountry, Account_Region__c, Lyric_Industry__c, Lyric_Sub_Industry__c, AnnualRevenue, Revenue_Data_Source__c, Account_Tier__c, Strategy__c, TAM_Bucket__c, ParentId, Parent.Name, Parent_Tier__c, Account_Ownership_Type__c, Target_List__c, Has_LlamaSoft__c, Has_Optilogic__c, Modeling_Use_Cases__c, Planning_Use_Cases__c, Owner.Name, Linkedn_URL__c, Account_Growth_Strategist__r.Name";
 const SCOPE = "Type IN ('Prospect','Customer','Former Customer')";
@@ -304,7 +320,7 @@ const BANDS = ["$25B+","$10B–25B","$5B–10B","$1B–5B","$500M–1B","$100M�
 
 const DIMS = [
   {k:"tier",  label:"Tier",          order:Object.values(TL)},
-  {k:"strat", label:"Strategy",      order:["Surround","Replace","No focus","None","Out of scope"]},
+  {k:"strat", label:"Strategy",      order:["Surround","Replace","No focus"]},
   {k:"region",label:"Region",        order:["NA","EMEA","APAC","LATAM","Unclassified"]},
   {k:"ind",   label:"Industry"},
   {k:"sub",   label:"Sub-industry"},
@@ -313,10 +329,10 @@ const DIMS = [
   {k:"tam",   label:"TAM bucket",    order:["Active client","Qualified pipeline","Contacted & shaping","Contacted - Nurturing","Contacted, no near-term intent","No active conversation yet"]},
   {k:"own",   label:"Ownership"},
   {k:"tl",    label:"Priority list"},
-  {k:"type",  label:"Type",          order:["Prospect","Customer","Former Customer"]},
+  {k:"type",  label:"Account Type",          order:["Prospect","Customer","Former Customer"]},
   {k:"owner", label:"Account owner"},
   {k:"gs",    label:"Growth strategist"},
-  {k:"revsrc",label:"Revenue source",order:["Reported","Estimate","Unknown","Not labelled"], more:true},
+  {k:"revsrc",label:"Revenue source",order:["Reported","Estimate","Source not recorded","No revenue figure"], more:true},
 ];
 const DIMK = Object.fromEntries(DIMS.map(d=>[d.k,d]));
 
@@ -353,6 +369,8 @@ function band(v){
   if (v>=5e8) return "$500M–1B"; if (v>=1e8) return "$100M–500M"; return "Under $100M";
 }
 function plLabel(v){ return !v ? "Not on a list" : (v==="High Potential CPG sub 1B" ? "High-potential CPG (<$1B)" : v); }
+function srcLabel(r){ if(!(r.rev>0)) return "No revenue figure"; return (r.revsrc==="Reported"||r.revsrc==="Estimate") ? r.revsrc : "Source not recorded"; }
+function ownerName(o){ return o==="Floris Bakker" ? "Not assigned" : ownerLabel(o); }
 function ownerLabel(o){ if(!o) return BLANK; return LEFT.has(o) ? o+" (left)" : o; }
 
 /* one Salesforce record -> one compact row (same shape as data/accounts.json) */
@@ -369,7 +387,7 @@ function prep(rows){
     r._v = {
       tier:tl(r.tier), strat:r.strat||BLANK, region:r.region||BLANK, ind:r.ind||BLANK, sub:r.sub||BLANK,
       country:r.country||BLANK, band:band(r.rev), tam:r.tam||BLANK, own:r.own||BLANK, tl:plLabel(r.tl), gs:r.gs?(LEFT.has(r.gs)?r.gs+" (left)":r.gs):"None assigned",
-      type:r.type||BLANK, owner:ownerLabel(r.owner), revsrc:r.revsrc||"Not labelled"
+      type:r.type||BLANK, owner:ownerName(r.owner), revsrc:srcLabel(r)
     };
     r._s = ((r.name||"")+" "+(r.pname||"")+" "+(r.web||"")).toLowerCase();
   }
@@ -472,6 +490,10 @@ function widget(cls, title, sub, body, flush){
     title?h("div",{class:"w-hdr"},h("div",null,h("span",{class:"w-title"},title),sub?h("span",{class:"w-sub"},sub):null)):null,
     h("div",{class:"w-body"+(flush?" w-body--flush":"")},body));
 }
+function tile(label, val, meta, onclick, cls){
+  return h("div",{class:"w kt"+(cls?" "+cls:"")},h("div",{class:"kpi"+(onclick?" click":""),onclick,title:onclick?"Click to filter":null},
+    h("div",{class:"kpi-lbl"},label),h("div",{class:"kpi-val"},val),h("div",{class:"kpi-meta"},meta)));
+}
 function kpi(label, val, meta, onclick){
   return h("div",{class:"w w--2"},h("div",{class:"kpi"+(onclick?" click":""),onclick,title:onclick?"Click to filter":null},
     h("div",{class:"kpi-lbl"},label),h("div",{class:"kpi-val"},val),h("div",{class:"kpi-meta"},meta)));
@@ -530,27 +552,30 @@ function renderOverview(){
   const focus=(sc.get("Surround")||0)+(sc.get("Replace")||0);
   const hidden = TOP ? ALL.filter(r=>r._child && passes(Object.assign({},r,{_child:false}))).length : 0;
   const g=h("div",{class:"grid"});
-  g.append(
-    kpi("Accounts", fmtN(n), TOP? fmtN(hidden)+" subsidiaries folded into their group" : "Groups and subsidiaries both counted"),
-    kpi("Whale ($10B+)", fmtN(tc.get(TL.Whale)||0), pct(tc.get(TL.Whale)||0,n)+" of accounts", ()=>toggle("tier",TL.Whale,true)),
-    kpi("Orca ($5–10B)", fmtN(tc.get(TL.Orca)||0), pct(tc.get(TL.Orca)||0,n)+" of accounts", ()=>toggle("tier",TL.Orca,true)),
-    kpi("Swordfish ($1–5B)", fmtN(tc.get(TL.Swordfish)||0), pct(tc.get(TL.Swordfish)||0,n)+" of accounts", ()=>toggle("tier",TL.Swordfish,true)),
-    kpi("Surround or Replace", fmtN(focus), pct(focus,n)+" are in a focus strategy", ()=>{F.strat.clear();F.strat.add("Surround");F.strat.add("Replace");pageNo=0;render();}),
-    kpi("In conversation", fmtN(engaged), pct(engaged,n)+" have a TAM bucket beyond “no conversation”")
-  );
+  const stile=(name,meta)=>tile(name, fmtN(sc.get(name)||0), meta, ()=>toggle("strat",name,true), "st");
+  g.append(h("div",{class:"kpis"},
+    tile("Accounts", fmtN(n), TOP? fmtN(hidden)+" units folded into groups" : "groups and units"),
+    tile("Whale", fmtN(tc.get(TL.Whale)||0), "$10B+ · "+pct(tc.get(TL.Whale)||0,n), ()=>toggle("tier",TL.Whale,true)),
+    tile("Orca", fmtN(tc.get(TL.Orca)||0), "$5–10B · "+pct(tc.get(TL.Orca)||0,n), ()=>toggle("tier",TL.Orca,true)),
+    tile("Swordfish", fmtN(tc.get(TL.Swordfish)||0), "$1–5B · "+pct(tc.get(TL.Swordfish)||0,n), ()=>toggle("tier",TL.Swordfish,true)),
+    tile("Plankton", fmtN(tc.get(TL.Plankton)||0), "<$1B · "+pct(tc.get(TL.Plankton)||0,n), ()=>toggle("tier",TL.Plankton,true)),
+    stile("Surround","Whale + Orca"),
+    stile("Replace","Swordfish"),
+    stile("No focus","Plankton, small retail, out of ICP")
+  ));
   g.append(
     widget("w--8","Tier by industry","accounts", matrix(R)),
     widget("w--4","Strategy","Surround and Replace are the focus", bars("strat",R)),
     widget("w--4","Region","", bars("region",R)),
     widget("w--4","TAM bucket","where we are with each account", bars("tam",R)),
-    widget("w--4","Company revenue","annual revenue, not ARR", h("div",null,bars("band",R),h("div",{class:"kpi-meta",style:"padding:8px 4px 0"},"Combined annual revenue in view: "+fmtRev(revSum)))),
+    widget("w--4","Company revenue","annual company revenue", h("div",null,bars("band",R),h("div",{class:"kpi-meta",style:"padding:8px 4px 0"},"Combined annual revenue in view: "+fmtRev(revSum)))),
     widget("w--4","Revenue source","how the revenue figure was obtained", bars("revsrc",R)),
     widget("w--4","Ownership","", bars("own",R)),
     widget("w--4","Priority list","named account lists", bars("tl",R)),
     widget("w--4","Growth strategist","“(left)” marks people who have left Lyric", bars("gs",R)),
     widget("w--6","Sub-industry","top 15", bars("sub",R,{limit:15})),
     widget("w--6","Country","top 15", bars("country",R,{limit:15})),
-    widget("w--6","Account owner","“(left)” marks owners who have left Lyric", bars("owner",R,{limit:15})),
+    widget("w--6","Account owner","“Not assigned” = no owner yet", bars("owner",R,{limit:15})),
     widget("w--6","Largest accounts in view","by annual revenue", topList(R))
   );
   pg.append(g);
@@ -570,7 +595,7 @@ const COLS = [
   {k:"name",l:"Account"},{k:"tier",l:"Tier"},{k:"strat",l:"Strategy"},{k:"ind",l:"Industry"},{k:"sub",l:"Sub-industry"},
   {k:"region",l:"Region"},{k:"country",l:"Country"},{k:"rev",l:"Revenue",num:true},{k:"revsrc",l:"Rev. source"},
   {k:"own",l:"Ownership"},{k:"pname",l:"Parent"},{k:"ptier",l:"Parent tier"},{k:"tam",l:"TAM bucket"},{k:"tl",l:"Priority list"},
-  {k:"owner",l:"Owner"},{k:"gs",l:"Growth strategist"},{k:"type",l:"Type"},{k:"web",l:"Website"},{k:"li",l:"LinkedIn"}
+  {k:"owner",l:"Owner"},{k:"gs",l:"Growth strategist"},{k:"type",l:"Account Type"},{k:"web",l:"Website"},{k:"li",l:"LinkedIn"}
 ];
 function sortRows(R){
   const k=sortK, d=sortDir;
@@ -609,8 +634,8 @@ function renderAccounts(){
       else if (c.k==="gs") row.append(h("td",null,r.gs?ownerLabel(r.gs):"—"));
       else if (c.k==="tl") row.append(h("td",null,r.tl?plLabel(r.tl):"—"));
       else if (c.k==="tier") row.append(h("td",null,r.tier?tl(r.tier):"—"));
-      else if (c.k==="owner") row.append(h("td",null,r.owner?ownerLabel(r.owner):"—"));
-      else if (c.k==="revsrc") row.append(h("td",null,v?h("span",{class:"pill"+(v==="Reported"?" pill--ok":v==="Estimate"?" pill--warn":"")},v):"—"));
+      else if (c.k==="owner") row.append(h("td",null,r.owner?ownerName(r.owner):"—"));
+      else if (c.k==="revsrc"){ const L=r._v.revsrc; row.append(h("td",null,(L==="Reported"||L==="Estimate")?h("span",{class:"pill"+(L==="Reported"?" pill--ok":" pill--warn")},L):(L==="Source not recorded"?L:"—"))); }
       else if (c.k==="web"){ const u=safeWeb(v); row.append(h("td",null,u?h("a",{href:u,target:"_blank",rel:"noopener noreferrer"},v):(v||"—"))); }
       else if (c.k==="li"){ const ok=v&&/^https:\/\//i.test(v); row.append(h("td",null,ok?h("a",{href:v,target:"_blank",rel:"noopener noreferrer"},"LinkedIn"):"—")); }
       else if (c.k==="ptier") row.append(h("td",null,r.pid&&v?tl(v):"—"));
@@ -633,6 +658,44 @@ function renderAccounts(){
   pg.append(h("div",{class:"acc-page"},w));
 }
 
+/* ---------- strategy page (Sean's board memo, Aug 2026; retail note 3 Dec 2026) ---------- */
+function renderStrategy(){
+  const pg=document.getElementById("pg-strategy"); pg.textContent="";
+  const R=VIEW, sc=counts(R,"strat");
+  const rev=new Map(); for(const r of R){ const k=r._v.strat; rev.set(k,(rev.get(k)||0)+(r.rev>0?r.rev:0)); }
+  const card=(name,rule,items)=>widget("w--4 scard",name,"",h("div",null,
+    h("div",{class:"big"},fmtN(sc.get(name)||0)+" accounts"),
+    h("div",{class:"kpi-meta"},"combined annual revenue "+fmtRev(rev.get(name)||0)),
+    h("div",{class:"rule"},rule),
+    h("ul",null,items.map(t=>h("li",null,t))),
+    h("button",{class:"fbtn",style:"margin-top:10px",onclick:()=>{F.strat.clear();F.strat.add(name);pageNo=0;go("accounts");}},"Show these accounts")));
+  const g=h("div",{class:"grid"});
+  g.append(widget("","Account strategy","from Sean's board memo (August 2026)",h("div",{class:"notes"},
+    h("p",null,"Tier comes from the account's own revenue, and tier picks the strategy. Every proposal and every list should fit this. Counts follow the filters at the top."))));
+  g.append(
+    card("Surround","Whale ($10B+) and Orca ($5–10B)",[
+      "Network modeling outbound runs at Whale and Orca only.",
+      "Coverage of Whales and Orcas should be close to 100%, and for each account we want to know what it runs today.",
+      "When a surround use case lands, it is taken to the rest of that industry (an industry wave)."]),
+    card("Replace","Swordfish ($1–5B)",[
+      "Replace play for mid-size companies.",
+      "Network modeling: no outbound here; smaller modeling accounts are taken when they come inbound."]),
+    card("No focus","Plankton (<$1B), retail under $5B, Out of ICP",[
+      "Plankton: no outbound strategy.",
+      "Retail under $5B is not a focus, but not a hard no: no outbound and no enrichment spend, inbound interest is welcome. Many of these retailers want merchandise, assortment and demand planning plus supply chain planning in one deal, and Lyric is not strong there yet.",
+      "Retail means Grocery & Food Retail; Fashion, Apparel & Footwear; Hardlines & Home Improvement; E-commerce & Marketplace; Restaurants/QSR. Distributors and Food Distribution are not retail.",
+      "Out of ICP accounts and accounts without a revenue figure also show as No focus."])
+  );
+  const tiers=Object.values(TL), strats=["Surround","Replace","No focus"];
+  const m=new Map(); for(const r of R){ const k=r._v.tier+"|"+r._v.strat; m.set(k,(m.get(k)||0)+1); }
+  const t=h("table",{class:"sx"},h("tr",null,h("th",null,"Tier"),strats.map(x=>h("th",null,x)),h("th",null,"Total")));
+  for(const ti of tiers){ const tot=strats.reduce((a,x)=>a+(m.get(ti+"|"+x)||0),0); if(!tot) continue;
+    t.append(h("tr",null,h("td",null,ti),strats.map(x=>h("td",null,fmtN(m.get(ti+"|"+x)||0))),h("td",null,fmtN(tot)))); }
+  g.append(widget("w--6","Tier by strategy","accounts in view",h("div",{class:"mxwrap"},t)),
+           widget("w--6","Surround and Replace by region","accounts in view",bars("region",R.filter(r=>r._v.strat!=="No focus"))));
+  pg.append(g);
+}
+
 /* ---------- notes ---------- */
 function renderNotes(){
   const pg=document.getElementById("pg-notes"); pg.textContent="";
@@ -643,19 +706,19 @@ function renderNotes(){
   const src=counts(ALL,"revsrc");
   const n=h("div",{class:"notes"},
     h("h3",null,"What is in this page"),
-    h("p",null,"Every Salesforce account whose Type is Prospect, Customer or Former Customer ("+fmtN(ALL.length)+" accounts in the data loaded now). The page carries firmographic fields only: name, website, country, region, Lyric industry and sub-industry, annual company revenue and its source, tier, strategy, TAM bucket, parent, ownership type, target list, owner, growth strategist and LinkedIn page. It holds no ARR, contract values or opportunity details."),
+    h("p",null,"Every Salesforce account whose Account Type is Prospect, Customer or Former Customer ("+fmtN(ALL.length)+" accounts in the data loaded now). The page carries firmographic fields only: name, website, country, region, Lyric industry and sub-industry, annual company revenue and its source, tier, strategy, TAM bucket, parent, ownership type, target list, owner, growth strategist and LinkedIn page."),
     h("h3",null,"Live data"),
     h("p",null,"The page opens on a snapshot taken from Salesforce on "+new Date(SNAPSHOT_AT).toUTCString().replace(":00 GMT"," UTC")+". “Refresh from Salesforce” reloads every account with your own Salesforce connector in Claude, so you see what your Salesforce access allows. The header shows which data is on screen and when it was read. A small live check also compares the number of accounts in Salesforce with the number on screen."),
     h("h3",null,"Count groups once"),
     h("p",null,"Some accounts are business units of a group that is also in the list (for example a regional unit under its global parent). With “Count groups once” on, those units are hidden, so a group and its revenue are counted once. Turn it off to see and download every unit."),
     h("h3",null,"Tiers and strategy"),
-    h("p",null,"Tier, Strategy, Region, TAM bucket and Parent tier are formula fields in Salesforce; this page shows them as Salesforce calculates them. Tier comes from annual revenue: Whale $10B and above, Orca $5B to $10B, Swordfish $1B to $5B, Plankton under $1B, Unclassified when no revenue is recorded. Strategy follows tier: Whale and Orca are Surround, Swordfish is Replace, Plankton is None; retail under $5B is No focus; Out of ICP is Out of scope; strategy stays blank while revenue is missing. Region comes from the billing country; a missing or unmapped country gives Unclassified. Revenue ranges per tier in the loaded data:"),
+    h("p",null,"Tier, Strategy, Region, TAM bucket and Parent tier are formula fields in Salesforce; this page shows them as Salesforce calculates them. Tier comes from annual revenue: Whale $10B and above, Orca $5B to $10B, Swordfish $1B to $5B, Plankton under $1B, Unclassified when no revenue is recorded. Strategy follows tier: Whale and Orca are Surround, Swordfish is Replace, and everything else is No focus (Plankton, retail under $5B, Out of ICP, and accounts with no revenue yet). See the Strategy page. Region comes from the billing country; a missing or unmapped country gives Unclassified. Revenue ranges per tier in the loaded data:"),
     rt,
-    h("p",null,"Retail companies under $5B revenue carry the strategy “No focus”. The Coca-Cola bottler universe is parked and keeps its current values."),
+    h("p",null,"The Coca-Cola bottler universe is parked and keeps its current values."),
     h("h3",null,"Revenue source"),
-    h("p",null,"Reported: taken from a filing or the company's own published figure ("+fmtN(src.get("Reported")||0)+"). Estimate: a researched estimate ("+fmtN(src.get("Estimate")||0)+"). Unknown: a figure exists but its origin could not be traced ("+fmtN(src.get("Unknown")||0)+"). Not labelled: the source has not been recorded yet ("+fmtN(src.get("Not labelled")||0)+"); treat these figures as indicative."),
+    h("p",null,"Reported: taken from a filing or the company's own published figure ("+fmtN(src.get("Reported")||0)+"). Estimate: a researched estimate ("+fmtN(src.get("Estimate")||0)+"). Source not recorded: the account has a revenue figure, mostly from older bulk imports, but where it came from was never written down ("+fmtN(src.get("Source not recorded")||0)+"); treat these figures as indicative. No revenue figure: no revenue in Salesforce yet ("+fmtN(src.get("No revenue figure")||0)+")."),
     h("h3",null,"Owners"),
-    h("p",null,"Owners and growth strategists marked “(left)” have left Lyric; their accounts need reassigning."),
+    h("p",null,"“Not assigned” means the account sits with Floris Bakker as holding owner and has no account owner yet. “None assigned” under growth strategist means no strategist."),
     h("h3",null,"Priority list"),
     h("p",null,"Named account lists from the Salesforce Target List field. Today there is one list, High-potential CPG under $1B revenue; new lists will appear here as they are added."),
     h("h3",null,"Download"),
@@ -669,12 +732,14 @@ function render(){
   VIEW = ALL.filter(r=>passes(r));
   buildFilterButtons();
   if (PAGE==="overview") renderOverview();
+  if (PAGE==="strategy") renderStrategy();
   if (PAGE==="accounts") renderAccounts();
   if (PAGE==="notes") renderNotes();
   document.getElementById("fcount").textContent = fmtN(VIEW.length)+" of "+fmtN(ALL.length)+" accounts match"+(TOP?" · groups counted once":"");
   if (!dd.hidden && ddKey){ const k=ddKey; const more=k==="_more"||(DIMK[k]&&DIMK[k].more); const b=document.querySelector(more?'#morebtn':'.fbtn[data-k="'+k+'"]'); ddKey=null; if(b){ if(k==="_more") openMore(b); else openDD(k,b);} }
 }
 const PAGES=[["overview","Overview",'<rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/>'],
+             ["strategy","Strategy",'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'],
              ["accounts","Account list",'<path d="M3 6h18M3 12h18M3 18h18"/>'],
              ["notes","About the data",'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>']];
 function go(p){ PAGE=p; for(const [k] of PAGES){ document.getElementById("pg-"+k).hidden = k!==p; } drawNav(); render(); document.getElementById("main").scrollTop=0; }
@@ -685,7 +750,7 @@ function drawNav(){
     const b=h("button",{class:"nav"+(PAGE===k?" on":""),onclick:()=>go(k)}); const s=document.createElementNS("http://www.w3.org/2000/svg","svg");
     s.setAttribute("viewBox","0 0 24 24"); s.setAttribute("fill","none"); s.setAttribute("stroke","currentColor"); s.setAttribute("stroke-width","1.6"); s.innerHTML=ic;
     b.append(s, l); nav.append(b);
-    tabs.append(h("button",{class:"fbtn"+(PAGE===k?" on":""),onclick:()=>go(k)},{overview:"Overview",accounts:"Accounts",notes:"About"}[k]));
+    tabs.append(h("button",{class:"fbtn"+(PAGE===k?" on":""),onclick:()=>go(k)},{overview:"Overview",strategy:"Strategy",accounts:"Accounts",notes:"About"}[k]));
   }
 }
 
@@ -708,9 +773,9 @@ function csvCell(v){
 }
 async function downloadCsv(){
   const rows=sortRows(VIEW);
-  const head=["Salesforce Id","Account","Type","Tier","Strategy","Lyric Industry","Lyric Sub-Industry","Region","Country","Annual revenue (USD)","Revenue source","Ownership","Parent","Parent tier","TAM bucket","Priority list","Owner","Growth strategist","Website","LinkedIn"];
+  const head=["Salesforce Id","Account","Account Type","Tier","Strategy","Lyric Industry","Lyric Sub-Industry","Region","Country","Annual revenue (USD)","Revenue source","Ownership","Parent","Parent tier","TAM bucket","Priority list","Owner","Growth strategist","Website","LinkedIn"];
   const lines=[head.join(",")];
-  for (const r of rows) lines.push([r.id,r.name,r.type,r.tier,r.strat,r.ind,r.sub,r.region,r.country,r.rev>0?Math.round(r.rev):"",r.revsrc,r.own,r.pname,r.pid?r.ptier:"",r.tam,r.tl,r.owner?ownerLabel(r.owner):"",r.gs?ownerLabel(r.gs):"",r.web,r.li].map(csvCell).join(","));
+  for (const r of rows) lines.push([r.id,r.name,r.type,r.tier,r.strat,r.ind,r.sub,r.region,r.country,r.rev>0?Math.round(r.rev):"",srcLabel(r),r.own,r.pname,r.pid?r.ptier:"",r.tam,r.tl,r.owner?ownerName(r.owner):"",r.gs?ownerLabel(r.gs):"",r.web,r.li].map(csvCell).join(","));
   const data="﻿"+lines.join("\r\n");
   const d=new Date(); const fn="lyric_tam_accounts_"+d.toISOString().slice(0,10)+".csv";
   let downloads=null; try{ downloads=await claude.use("downloads"); }catch(e){}
