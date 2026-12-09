@@ -298,10 +298,12 @@ const LEFT = new Set(["Gunther Martin","Richie Estrella","Patrick Searles"]);
 const FIELDS = "Id, Name, Website, Type, BillingCountry, Account_Region__c, Lyric_Industry__c, Lyric_Sub_Industry__c, AnnualRevenue, Revenue_Data_Source__c, Account_Tier__c, Strategy__c, TAM_Bucket__c, ParentId, Parent.Name, Parent_Tier__c, Account_Ownership_Type__c, Target_List__c, Has_LlamaSoft__c, Has_Optilogic__c, Modeling_Use_Cases__c, Planning_Use_Cases__c, Owner.Name, Linkedn_URL__c";
 const SCOPE = "Type IN ('Prospect','Customer','Former Customer')";
 const BLANK = "(blank)";
+const TL = {Whale:"Whale ($10B+)",Orca:"Orca ($5–10B)",Swordfish:"Swordfish ($1–5B)",Plankton:"Plankton (<$1B)",Unclassified:"Unclassified (no revenue)"};
+const tl = t => t ? (TL[t]||t) : BLANK;
 const BANDS = ["$25B+","$5B–25B","$1B–5B","$500M–1B","$100M–500M","Under $100M","No revenue figure"];
 
 const DIMS = [
-  {k:"tier",  label:"Tier",          order:["Whale","Orca","Swordfish","Plankton","Unclassified"]},
+  {k:"tier",  label:"Tier",          order:Object.values(TL)},
   {k:"strat", label:"Strategy",      order:["Surround","Replace","No focus","None","Out of scope"]},
   {k:"region",label:"Region",        order:["NA","EMEA","APAC","LATAM","Unclassified"]},
   {k:"ind",   label:"Industry"},
@@ -363,7 +365,7 @@ function fromSf(r){
 function prep(rows){
   for (const r of rows){
     r._v = {
-      tier:r.tier||BLANK, strat:r.strat||BLANK, region:r.region||BLANK, ind:r.ind||BLANK, sub:r.sub||BLANK,
+      tier:tl(r.tier), strat:r.strat||BLANK, region:r.region||BLANK, ind:r.ind||BLANK, sub:r.sub||BLANK,
       country:r.country||BLANK, band:band(r.rev), tam:r.tam||BLANK, own:r.own||BLANK, tl:r.tl||"Not on a list",
       type:r.type||BLANK, owner:ownerLabel(r.owner), revsrc:r.revsrc||"Not labelled"
     };
@@ -475,13 +477,13 @@ function bars(k, rows, opts={}){
   return wrap;
 }
 function matrix(rows){
-  const tiers=["Whale","Orca","Swordfish","Plankton","Unclassified"];
+  const tiers=Object.values(TL);
   const im=counts(rows,"ind"); const inds=ordered("ind",im);
   const cell=new Map(); let max=1;
   for (const r of rows){ const key=r._v.ind+"|"+r._v.tier; const c=(cell.get(key)||0)+1; cell.set(key,c); if(c>max)max=c; }
   const tcount=counts(rows,"tier");
   const t=h("table",{class:"mx"});
-  t.append(h("thead",null,h("tr",null,h("th",{class:"rl"},"Industry"),tiers.map(x=>h("th",null,x)),h("th",{class:"tot"},"Total"))));
+  t.append(h("thead",null,h("tr",null,h("th",{class:"rl"},"Industry"),tiers.map(x=>{const i=x.indexOf(" (");return h("th",null,x.slice(0,i),h("br"),h("span",{style:"font-weight:400;color:var(--text-subtle);font-size:11px"},x.slice(i+1)));}),h("th",{class:"tot"},"Total"))));
   const tb=h("tbody");
   for (const ind of inds){
     const tr=h("tr",null,h("th",{class:"rl",title:ind},ind));
@@ -510,9 +512,9 @@ function renderOverview(){
   const g=h("div",{class:"grid"});
   g.append(
     kpi("Accounts", fmtN(n), TOP? fmtN(hidden)+" subsidiaries folded into their group" : "Groups and subsidiaries both counted"),
-    kpi("Whale", fmtN(tc.get("Whale")||0), pct(tc.get("Whale")||0,n)+" of accounts", ()=>toggle("tier","Whale",true)),
-    kpi("Orca", fmtN(tc.get("Orca")||0), pct(tc.get("Orca")||0,n)+" of accounts", ()=>toggle("tier","Orca",true)),
-    kpi("Swordfish", fmtN(tc.get("Swordfish")||0), pct(tc.get("Swordfish")||0,n)+" of accounts", ()=>toggle("tier","Swordfish",true)),
+    kpi("Whale ($10B+)", fmtN(tc.get(TL.Whale)||0), pct(tc.get(TL.Whale)||0,n)+" of accounts", ()=>toggle("tier",TL.Whale,true)),
+    kpi("Orca ($5–10B)", fmtN(tc.get(TL.Orca)||0), pct(tc.get(TL.Orca)||0,n)+" of accounts", ()=>toggle("tier",TL.Orca,true)),
+    kpi("Swordfish ($1–5B)", fmtN(tc.get(TL.Swordfish)||0), pct(tc.get(TL.Swordfish)||0,n)+" of accounts", ()=>toggle("tier",TL.Swordfish,true)),
     kpi("Surround or Replace", fmtN(focus), pct(focus,n)+" are in a focus strategy", ()=>{F.strat.clear();F.strat.add("Surround");F.strat.add("Replace");pageNo=0;render();}),
     kpi("In conversation", fmtN(engaged), pct(engaged,n)+" have a TAM bucket beyond “no conversation”")
   );
@@ -536,7 +538,7 @@ function topList(R){
   const top=[...R].filter(r=>r.rev>0).sort((a,b)=>b.rev-a.rev).slice(0,12);
   const t=h("table",{class:"t"});
   t.append(h("thead",null,h("tr",null,h("th",null,"Account"),h("th",null,"Tier"),h("th",null,"Industry"),h("th",{class:"num"},"Revenue"))));
-  const tb=h("tbody"); for (const r of top) tb.append(h("tr",null,h("td",{class:"nm",title:r.name},r.name),h("td",null,r.tier||"—"),h("td",null,r.ind||"—"),h("td",{class:"num"},fmtRev(r.rev))));
+  const tb=h("tbody"); for (const r of top) tb.append(h("tr",null,h("td",{class:"nm",title:r.name},r.name),h("td",null,tl(r.tier)),h("td",null,r.ind||"—"),h("td",{class:"num"},fmtRev(r.rev))));
   t.append(tb);
   const w=h("div",null,t,h("div",{class:"pg"},h("span",null,"Showing "+top.length+" of "+fmtN(R.length)),h("button",{class:"fbtn",onclick:()=>go("accounts")},"Open the account list")));
   return w;
@@ -583,11 +585,12 @@ function renderAccounts(){
       let v=r[c.k];
       if (c.k==="rev") row.append(h("td",{class:"num"},fmtRev(v)));
       else if (c.k==="name") row.append(h("td",{class:"nm",title:v||""},v||"—"));
+      else if (c.k==="tier") row.append(h("td",null,r.tier?tl(r.tier):"—"));
       else if (c.k==="owner") row.append(h("td",null,r.owner?ownerLabel(r.owner):"—"));
       else if (c.k==="revsrc") row.append(h("td",null,v?h("span",{class:"pill"+(v==="Reported"?" pill--ok":v==="Estimate"?" pill--warn":"")},v):"—"));
       else if (c.k==="web"){ const u=safeWeb(v); row.append(h("td",null,u?h("a",{href:u,target:"_blank",rel:"noopener noreferrer"},v):(v||"—"))); }
       else if (c.k==="li"){ const ok=v&&/^https:\/\//i.test(v); row.append(h("td",null,ok?h("a",{href:v,target:"_blank",rel:"noopener noreferrer"},"LinkedIn"):"—")); }
-      else if (c.k==="ptier") row.append(h("td",null,r.pid?(v||"—"):"—"));
+      else if (c.k==="ptier") row.append(h("td",null,r.pid&&v?tl(v):"—"));
       else row.append(h("td",{title:v||""},v||"—"));
     }
     tb.append(row);
@@ -613,7 +616,7 @@ function renderNotes(){
   const rng=new Map();
   for (const r of ALL){ if(!(r.rev>0)) continue; const t=r.tier||BLANK; const x=rng.get(t)||[Infinity,0,0]; x[0]=Math.min(x[0],r.rev);x[1]=Math.max(x[1],r.rev);x[2]++; rng.set(t,x); }
   const rt=h("table",null,h("tr",null,h("th",null,"Tier"),h("th",null,"Accounts with revenue"),h("th",null,"Lowest"),h("th",null,"Highest")));
-  for (const t of ["Whale","Orca","Swordfish","Plankton","Unclassified"]){ const x=rng.get(t); if(!x) continue; rt.append(h("tr",null,h("td",null,t),h("td",{class:"num"},fmtN(x[2])),h("td",{class:"num"},fmtRev(x[0])),h("td",{class:"num"},fmtRev(x[1])))); }
+  for (const t of ["Whale","Orca","Swordfish","Plankton","Unclassified"]){ const x=rng.get(t); if(!x) continue; rt.append(h("tr",null,h("td",null,tl(t)),h("td",{class:"num"},fmtN(x[2])),h("td",{class:"num"},fmtRev(x[0])),h("td",{class:"num"},fmtRev(x[1])))); }
   const src=counts(ALL,"revsrc");
   const n=h("div",{class:"notes"},
     h("h3",null,"What is in this page"),
@@ -623,7 +626,7 @@ function renderNotes(){
     h("h3",null,"Count groups once"),
     h("p",null,"Some accounts are business units of a group that is also in the list (for example a regional unit under its global parent). With “Count groups once” on, those units are hidden, so a group and its revenue are counted once. Turn it off to see and download every unit."),
     h("h3",null,"Tiers and strategy"),
-    h("p",null,"Tier, Strategy, Region, TAM bucket and Parent tier are formula fields in Salesforce; this page shows them as Salesforce calculates them. Revenue ranges per tier in the loaded data:"),
+    h("p",null,"Tier, Strategy, Region, TAM bucket and Parent tier are formula fields in Salesforce; this page shows them as Salesforce calculates them. Tier comes from annual revenue: Whale $10B and above, Orca $5B to $10B, Swordfish $1B to $5B, Plankton under $1B, Unclassified when no revenue is recorded. Strategy follows tier: Whale and Orca are Surround, Swordfish is Replace, Plankton is None; retail under $5B is No focus; Out of ICP is Out of scope; strategy stays blank while revenue is missing. Region comes from the billing country; a missing or unmapped country gives Unclassified. Revenue ranges per tier in the loaded data:"),
     rt,
     h("p",null,"Retail companies under $5B revenue carry the strategy “No focus”. The Coca-Cola bottler universe is parked and keeps its current values."),
     h("h3",null,"Revenue source"),

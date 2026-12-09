@@ -1,0 +1,121 @@
+id,name,web,country,ind,rev
+001bV000015aNuPQAU,Rogers Communications,rogers.com,Canada,Telecommunications,23810800000
+001bV000018yJ7hQAE,Assam Company India,assamco.com,India,Process Manufacturing,23760270000
+001bV000015aNucQAE,Lear,lear.com,United States,Discrete Manufacturing,23259100000
+001bV000018yJ7eQAE,ADEO,adeo.com,France,Retail & Distribution,23222221000
+001bV000015aNuXQAU,Fast Retailing,fastretailing.com,Japan,Retail & Distribution,23127411000
+001bV000018yJ7dQAE,Cox Enterprises,coxenterprises.com,United States,Telecommunications,23000000000
+001bV000018yJ7cQAE,Lactalis,us.lactalis.com,France,Consumer Products,22937120000
+001bV000018yJ7bQAE,Lithia,lithia.com,United States,Retail & Distribution,22900000000
+001bV000015aNuZQAU,Richemont,richemont.com,Switzerland,Retail & Distribution,22873217445
+001bV000018yJ7aQAE,Octopus Energy,octopus.energy,United Kingdom,Energy & Utilities,22755944000
+001bV000018yJ7ZQAU,Empire,empireco.ca,Canada,Retail & Distribution,22737401000
+001bV000018yJ7YQAU,Safran Federal Systems,safranfederalsystems.com,United States,Discrete Manufacturing,22540385000
+001bV000018yJ7XQAU,Selex - Gruppo Commerciale,selexgc.it,Italy,Retail & Distribution,22519970000
+001bV000018yJ7WQAU,Toshiba Japan,global.toshiba,Japan,High-tech & Electronics,22466494000
+001bV000018y8ygQAA,Food Lion,foodlion.com,United States,Retail & Distribution,22270000000
+001bV000015aNulQAE,Fresenius Medical Care,freseniusmedicalcare.com,Germany,Pharma & Life Sciences,22064076242
+001bV000015aNv4QAE,Umicore,umicore.com,Belgium,Process Manufacturing,21970566960
+001bV000015aBwuQAE,Galp,galp.com,Portugal,Energy & Utilities,21928058654
+001bV000015aNusQAE,Rexel,rexel.com,France,Retail & Distribution,21824190677
+001bV000018y903QAA,Sumitomo Chemical Company Limited,sumitomo-chem.co.jp,Japan,Process Manufacturing,21800000000
+001bV000015aNupQAE,HeidelbergCement,heidelbergcement.com,Germany,Process Manufacturing,21662710000
+001bV000018y902QAA,Conad,conad.it,Italy,Retail & Distribution,21645000000
+001bV000018y901QAA,POSTE ITALIANE,posteitaliane.it,Italy,Logistics & 3PL,21575410000
+001bV000018y900QAA,Isuzu,isuzu.co.jp,Japan,Discrete Manufacturing,21438797000
+001bV000018y8zyQAA,Shahi,shahi.co.in,India,Discrete Manufacturing,21111110000
+001bV000015aNuyQAE,Leonardo,leonardo.com,Italy,Discrete Manufacturing,20905364000
+001bV000018y8zwQAA,JSW Steel India,jswsteel.in,India,Process Manufacturing,20627703000
+001bV000018y8zvQAA,FUJIFILM Holdings,holdings.fujifilm.com,Japan,Consumer Products,20581920000
+001bV000015aKBQQA2,ADP,adp.com,United States,Out of ICP,20560900000
+001bV000015aNv3QAE,BJ's Wholesale Club,bjs.com,United States,Retail & Distribution,20501804000
+001bV000018y8zuQAA,Carvana,carvana.com,United States,Retail & Distribution,20322000000
+001bV000015aO5RQAU,Philips,philips.com,Netherlands,Consumer Products,20047418774
+001bV000018y8ztQAA,Alfresa Holdings,alfresa.com,Japan,Pharma & Life Sciences,20023793000
+001bV000015a9YiQAI,C&S Wholesale Grocers,cswg.com,United States,Retail & Distribution,20000000000
+001bV000018y8zrQAA,GFG Alliance,gfgalliance.com,United Kingdom,Process Manufacturing,20000000000
+001bV000018y8zqQAA,Kubota Corporation (Japan),kubota.co.jp,Japan,Discrete Manufacturing,19910000000
+001bV000015aNvFQAU,Parker Hannifin,parker.com,United States,Discrete Manufacturing,19850000000
+001bV000015aNvLQAU,Pilot Company,pilotcompany.com,United States,Retail & Distribution,19600000000
+001bV000018y8zpQAA,Tohoku Electric Power,tohoku-epco.co.jp,Japan,Energy & Utilities,19593241000
+001bV000015aNv0QAE,Faurecia,faurecia.com,France,Discrete Manufacturing,19524519000
+001bV000015aNvOQAU,CareFusion,carefusion.com,United States,Pharma & Life Sciences,19460000000
+001bV000018y8zoQAA,JSW Group,jsw.in,India,Process Manufacturing,19406654000
+001bV000018y8znQAA,Murphy USA,murphyusa.com,United States,Retail & Distribution,19384000000
+001bV000015aNvPQAU,Pioneer,pxd.com,United States,Energy & Utilities,19362000000
+001bV000018y8zmQAA,ZTE,zte.com.cn,China,High-tech & Electronics,19344220000
+001bV000018y8zlQAA,Mitsubishi Motors,mitsubishi-motors.com,Japan,Discrete Manufacturing,19242167000
+001bV000018y8zkQAA,Devon Midstream Partners,dvn.com,United States,Energy & Utilities,19169000000
+001bV000018y8zhQAA,East Japan Railway,jreast.co.jp,Japan,Logistics & 3PL,18832081000
+001bV000015aNunQAE,Kering,kering.com,France,Retail & Distribution,18658084246
+001bV000018y8zgQAA,Wakefern Food Corp.,wakefern.com,United States,Retail & Distribution,18600000000
+001bV000015aKBWQA2,Mercedes-Benz Group,mercedes-benz.com,Germany,Discrete Manufacturing,18569211099
+001bV000015aBwJQAU,Pilgrim's,pilgrims.com,United States,Consumer Products,18497553000
+001bV000018y8zdQAA,Duferco,duferco.com,Luxembourg,Process Manufacturing,18400000000
+001bV000018y8zcQAA,TIM,gruppotim.it,Italy,Telecommunications,18318192000
+001bV000018y8zbQAA,ALDI Nord Group,aldi-nord.de,Germany,Retail & Distribution,18287505000
+001bV000015aBwCQAU,The Goodyear Tire & Rubber Company,goodyear.com,United States,Discrete Manufacturing,18280000000
+001bV000018y8zaQAA,Vedanta Resources,vedantaresources.com,United Kingdom,Process Manufacturing,18220000000
+001bV000018y8zZQAQ,Airtel,airtel.com,India,Telecommunications,18075376000
+001bV000015a1hxQAA,Emerson,emerson.com,United States,Discrete Manufacturing,18016000000
+001bV000018y8zWQAQ,El Corte Inglés,elcorteingles.es,Spain,Retail & Distribution,17929960000
+001bV000018y8zUQAQ,KOBELCO,kobelco.co.jp,Japan,Process Manufacturing,17669115000
+001bV000018y8zVQAQ,Kobe Steel,kobelco.com,Japan,Process Manufacturing,17669115000
+001bV000018y8zTQAQ,Toray,toray.co.jp,Japan,Process Manufacturing,17488769000
+001bV000018y8zRQAQ,International Distributions Services,internationaldistributionservices.com,United Kingdom,Logistics & 3PL,17403061000
+001bV000015aBwaQAE,Corteva Agriscience,corteva.com,United States,Pharma & Life Sciences,17401000000
+001bV000018y8zPQAQ,Asahi Kasei Corporation,asahi-kasei.com,Japan,Process Manufacturing,17301765000
+001bV000015aBwWQAU,Teva Pharmaceuticals,tevapharm.com,Israel,Pharma & Life Sciences,17258000000
+001bV000018y8zOQAQ,Sojitz,sojitz.com,Japan,Retail & Distribution,17159788000
+001bV000018y8zNQAQ,Vedanta,vedantalimited.com,India,Process Manufacturing,17125023000
+001bV000018y8zMQAQ,Hanwa,hanwa.co.jp,Japan,Retail & Distribution,16896790000
+001bV000018y8zLQAQ,Shin-Etsu Chemical,shinetsu.co.jp,Japan,Process Manufacturing,16828595000
+001bV000015a9YzQAI,Tenneco,tenneco.com,United States,Discrete Manufacturing,16777000000
+001bV000015a9Z6QAI,TDK Corporation,us.tdk.com,Japan,Consumer Products,16747000000
+001bV000015aBwdQAE,Sears Holdings,transformco.com,United States,Retail & Distribution,16700000000
+001bV000018y8zKQAQ,Leidos,leidos.com,United States,Out of ICP,16662000000
+001bV000018y8zJQAQ,Suzuken,suzuken.co.jp,Japan,Retail & Distribution,16594122000
+001bV000018y8zIQAQ,Daiwa,daiwa-dp.co.jp,Japan,Retail & Distribution,16537318000
+001bV000018y8zGQAQ,NYK Line,nyk.com,Japan,Logistics & 3PL,16466943000
+001bV000015aBwhQAE,Otto Group,ottogroup.com,Germany,Retail & Distribution,16446975000
+001bV000015aBx8QAE,IQVIA,iqvia.com,United States,Pharma & Life Sciences,16310000000
+001bV000018y8zEQAQ,Sharp,global.sharp,Japan,Consumer Products,16145130000
+001bV000015aBgdQAE,Cemex Sab De Cv,cemex.com,Mexico,Process Manufacturing,16100000000
+001bV000015aBx3QAE,United Rentals,unitedrentals.com,United States,Discrete Manufacturing,16099000000
+001bV000018y8zDQAQ,Maruti Suzuki India,marutisuzuki.com,India,Discrete Manufacturing,16089616000
+001bV000015aBfyQAE,Knauf,knauf.com,Germany,Process Manufacturing,16002928278
+001bV000015aBwxQAE,PPG,ppg.com,United States,Process Manufacturing,15875000000
+001bV000018y8zAQAQ,INPEX,inpex.co.jp,Japan,Energy & Utilities,15852222000
+001bV000018y8z9QAA,Grasim Industries,grasim.com,India,Process Manufacturing,15816974000
+001bV000015aBxcQAE,Yara International,yara.com,Norway,Process Manufacturing,15715000000
+001bV000018y8z8QAA,Kirin,kirinholdings.com,Japan,Consumer Products,15714460000
+001bV000018y8z7QAA,Ternium,ternium.com,Luxembourg,Process Manufacturing,15609094000
+001bV000018y8z6QAA,Rolex,rolex.com,Switzerland,Retail & Distribution,15500000000
+001bV000015aFn3QAE,ASSA ABLOY Group,assaabloy.com,Sweden,Discrete Manufacturing,15449085712
+001bV000018y8z3QAA,Evraz,evraz.com,United Kingdom,Process Manufacturing,15405000000
+001bV000015a1hgQAA,Gap Inc.,athleta.gap.com,United States,Retail & Distribution,15366000000
+001bV000018yJ4dQAE,Fonterra,fonterra.com,New Zealand,Process Manufacturing,15300000000
+001bV000015aBxBQAU,Iveco Group,ivecogroup.com,Italy,Discrete Manufacturing,15289000000
+001bV000018y8z1QAA,Metro Inc.,metro.ca,Canada,Retail & Distribution,15264000000
+001bV000015aBxEQAU,Avolta,avoltaworld.com,Switzerland,Retail & Distribution,15208110000
+001bV000018y8z0QAA,Continental Tire,continentaltire.com,United States,Discrete Manufacturing,15091020000
+001bV000018y8yzQAA,Otsuka Holdings,otsuka.com,Japan,Pharma & Life Sciences,15037044000
+001bV000015aBxVQAU,Amentum,amentum.com,United States,Discrete Manufacturing,15026000000
+001bV000015aNvlQAE,Amcor,amcor.com,Switzerland,Process Manufacturing,15009000000
+001bV000018y8yyQAA,EchoStar,echostar.com,United States,Telecommunications,15004989000
+001bV000018y8yxQAA,Rakuten,global.rakuten.com,Japan,Retail & Distribution,14933654000
+001bV000018y8ywQAA,BAUHAUS,bauhaus.info,Germany,Retail & Distribution,14813136000
+001bV000018y8yvQAA,Co-operative Group,co-operative.coop,United Kingdom,Retail & Distribution,14771756000
+001bV000018y8yuQAA,Kyushu Electric Power,kyuden.co.jp,Japan,Energy & Utilities,14757685000
+001bV000015aBxQQAU,Sasol,sasol.com,South Africa,Process Manufacturing,14700000000
+001bV000018y8ytQAA,Vodafone Germany,vodafone.de,Germany,Telecommunications,14551355000
+001bV000018y8yrQAA,Mitsubishi Shokuhin,mitsubishi-shokuhin.com,Japan,Retail & Distribution,14476944000
+001bV000018y8yqQAA,Osaka Gas,osakagas.co.jp,Japan,Energy & Utilities,14473865000
+001bV000015aNvcQAE,Regeneron,regeneron.com,United States,Pharma & Life Sciences,14342900000
+001bV000015a9Z7QAI,BorgWarner,borgwarner.com,United States,Consumer Products,14316000000
+001bV000015aBxYQAU,Virgin Media O2,virginmediao2.co.uk,United Kingdom,Telecommunications,14293455000
+001bV000015aBxaQAE,Bunzl,bunzl.com,United Kingdom,Retail & Distribution,14272130000
+001bV000018y8yoQAA,ICA Gruppen,icagruppen.se,Sweden,Retail & Distribution,13976611000
+001bV000018y8ynQAA,Swisscom,swisscom.ch,Switzerland,Telecommunications,13948200000
+001bV000015aNvZQAU,LKQ Corporation,lkqcorp.com,United States,Discrete Manufacturing,13916000000
+001bV000018y8ymQAA,Kyocera,global.kyocera.com,Japan,High-tech & Electronics,13824816000
