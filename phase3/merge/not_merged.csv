@@ -38,12 +38,4 @@ Id,Name,Why not merged,Note
 001bV000017FisLQAS,Eni Energies et Services,excluded: unverified or sample data,
 001bV000018yJ4sQAE,Terremark Worldwide,excluded: unverified or sample data,
 001bV000018yJ8hQAE,SoftLayer Technologies,id not found,
-001bV000015aKBiQAM,Comcast,chains with D15 set: run after D15,
-001bV000015aOBaQAM,Comcast,chains with D15 set: run after D15,
-001bV00001DykEuQAJ,Caseyâs,chains with D15 set: run after D15,
-001bV000018xo1YQAQ,Florida Crystals,chains with D15 set: run after D15,
-001bV000018yExXQAU,Edible Arrangements,chains with D15 set: run after D15,
-001bV000015aNzJQAU,Apache Corporation,chains with D15 set: run after D15,
-001bV000018yIgxQAE,TDS Telecommunications,chains with D15 set: run after D15,
-001bV000015aNu4QAE,Collins Aerospace,chains with D15 set: run after D15,
-001bV000018xv8vQAA,KIOXIA Holdings,kept_as_parent,"Kept by design: KIOXIA Holdings is the listed parent of KIOXIA (link set in round 3). Salesforce refuses to merge a parent into its own child; merge failed in batch 05 and was dropped."
+001bV000018xv8vQAA,KIOXIA Holdings,kept_as_parent,Kept by design: KIOXIA Holdings is the listed parent of KIOXIA (link set in round 3). Salesforce refuses to merge a parent into its own child; merge failed in batch 05 and was dropped.

@@ -119,3 +119,13 @@ Every write had a rollback file made from the pre-write state and was checked by
   - Duplicate accounts: Comcast ×3, Tempur Sealy/Somnigroup, GE Appliances ×2, U.S. Steel ×2, Lippert ×2, ALDI SÜD and Casey's (encoding).
   - Wrong country: Royal Canin Japon (shows Canada), Goldwind, Blue Water Shipping.
   - Identity: Hitachi Construction Machinery is no longer Hitachi.
+
+## Round 4 (2026-12-09): duplicate and defunct-unit merges
+- **202 accounts merged** with native Salesforce merge (Apex run by Floris in Developer Console): 168 D15 duplicates + 34 defunct units / duplicates (set 2).
+- Verified by read-back: all 202 are deleted with `MasterRecordId` = the planned surviving account (`phase3/direct/readback/merge_verified_20261209.json`). 0 mismatches.
+- No contact was deleted since 2026-12-08 (queryAll on Contact: 0). The 115 tasks deleted in that window are all unlinked "[Meticulate]" email-sync tasks (no account), not merge-related.
+- Empty fields on the surviving account (Website, Country, Revenue + source, Lyric Industry/Sub-Industry, Parent) were filled from the merged account before each merge. Redundant indirect contact relations were removed so the merge could run.
+- The 8 "chained" set-2 rows turned out to be the same records as D15 losers and are already merged.
+- **Not merged (40)**: see `phase3/merge/not_merged.csv`: 18 not defunct, 9 no successor in Salesforce, 6 junk records with no target (hold real contacts), 3 unverified (Terremark, Eni, BiFab), 3 ids not found, 1 kept by design (KIOXIA Holdings is the parent of KIOXIA).
+- Renames you need to do by hand (Name is outside the fields I may write): Tempur Sealy → Somnigroup, Keurig Dr Pepper Emerging Brands → Keurig Dr Pepper, Kirkland Lake Gold → Agnico Eagle.
+- Undo: merges can't be reversed by API. Deleted accounts sit in the Recycle Bin for 15 days; full pre-merge snapshots of every merged account and its children are in `phase0/merge_backup/`.
