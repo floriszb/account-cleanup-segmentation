@@ -1,0 +1,231 @@
+Id,Name,linkedin_url,linkedin_source,ownership_type,ownership_basis,revenue_usd,revenue_source_type,revenue_year,revenue_source,confidence,note
+001bV00001VfXyaQAF,NCR Atleos,https://www.linkedin.com/company/ncratleos,clay,Public,Listed on NYSE (NATL),4317000000,Reported,2024,https://www.businesswire.com/news/home/20250303943341/en/NCR-Atleos-Announces-Fourth-Quarter-and-Full-Year-2024-Results/,High,
+001bV00001VfqgEQAR,Fuse Energy,,,VC,"Venture-funded (Lowercarbon, Balderton, 20VC)",174420000,Estimate,2025,https://www.cbinsights.com/company/tesseract-1/financials,Low,"CB Insights estimate; company cites ~$400M ARR (Dec 2025) run-rate, statutory revenue lower; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted"
+001bV00001VhHeMQAV,TMC Group,,,,,,,,,,No domain/country; name matches several unrelated companies - left blank
+001bV00001ViZMIQA3,Biomel,,,,,,,,,,
+001bV00001ViZMJQA3,CRC Evans,,,,,,,,,,
+001bV00001ViZMKQA3,DCS Group,,,,,,,,,,
+001bV00001ViZMLQA3,Epson Europe B.V.,,,,,,,,,,
+001bV00001ViZMMQA3,Nelsons,,,,,,,,,,
+001bV00001ViZMNQA3,PerfectTed,,,,,,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001ViZMOQA3,Pharmacierge,,,,,,,,,,
+001bV00001ViZMPQA3,SFI Health,,,,,,,,,,
+001bV00001ViZMQQA3,Suntory Beverage & Food Europe,https://www.linkedin.com/company/suntory-beverage-&-food-europe-limited,clay,,,2431000000,Reported,2024,https://www.suntory.com/softdrink/ir/library_ebook/upload/section3_e.pdf,Medium,SBF Europe segment revenue JPY 368.1bn converted at ~151 JPY/USD
+001bV00001ViZMRQA3,Tootilab,,,,,,,,,,
+001bV00001ViZMSQA3,Vibrant Foods,,,,,,,,,,
+001bV00001VoZLPQA3,Decathlon,https://www.linkedin.com/company/decathlon-group,web,Privately held,Unlisted; Mulliez family-controlled,,,,,High,
+001bV00001VoZLQQA3,EDF,https://www.linkedin.com/company/edf,clay,Government,100% owned by French state since 2023 renationalisation,,,,,High,
+001bV00001VoZLRQA3,ESB Group,https://www.linkedin.com/company/esb,clay,Government,Majority owned by Irish state,,,,,High,
+001bV00001VoZLSQA3,Delta Electronics,https://www.linkedin.com/company/delta-electronics,clay,Public,Listed on TWSE,,,,,High,
+001bV00001VoZLTQA3,Austal,https://www.linkedin.com/company/austal,clay,Public,Listed on ASX,,,,,High,
+001bV00001VoZLUQA3,Chesapeake Utilities,https://www.linkedin.com/company/chesapeake-utilities,clay,Public,Listed on NYSE (CPK),,,,,High,
+001bV00001VoZLVQA3,Fortive,https://www.linkedin.com/company/fortive,clay,Public,Listed on NYSE (FTV),,,,,High,
+001bV00001VoZLWQA3,Beijer Alma,https://www.linkedin.com/company/beijer-alma-ab-beiab-,clay,Public,Listed on Nasdaq Stockholm,,,,,High,
+001bV00001VoZLXQA3,Berkshire Hathaway,https://www.linkedin.com/company/berkshire-hathaway,clay,Public,Listed on NYSE (BRK),,,,,High,
+001bV00001VoZLYQA3,Bertelsmann,https://www.linkedin.com/company/bertelsmann,web,Privately held,Unlisted; Bertelsmann Stiftung/Mohn family,,,,,High,
+001bV00001VoZLZQA3,BlueScope,https://www.linkedin.com/company/bluescope-steel,clay,Public,Listed on ASX,,,,,High,
+001bV00001VoZLaQAN,Bouygues,https://www.linkedin.com/company/bouygues,clay,Public,Listed on Euronext Paris,,,,,High,
+001bV00001VoZLbQAN,Cheng Shin Rubber (Maxxis),https://www.linkedin.com/company/cheng-shin-rubber-industry-co-ltd-2105-,web,Public,Listed on TWSE (2105),,,,,Medium,
+001bV00001VoZLcQAN,CJ CheilJedang,https://www.linkedin.com/company/cj-cheil-jedang,clay,Public,Listed on KRX (CJ Corp holds <50%),,,,,High,
+001bV00001VoZLdQAN,Cognizant,https://www.linkedin.com/company/cognizant,web,Public,Listed on Nasdaq (CTSH),,,,,High,
+001bV00001VoZLeQAN,Daiichi Sankyo,https://www.linkedin.com/company/daiichi-sankyo,clay,Public,Listed on TSE,,,,,High,
+001bV00001VoZLfQAN,Daikin Industries,https://www.linkedin.com/company/daikin-industries-ltd.,clay,Public,Listed on TSE,,,,,High,
+001bV00001VoZLgQAN,Drax Group,https://www.linkedin.com/company/drax-group,clay,Public,Listed on LSE,,,,,High,
+001bV00001VoZLhQAN,Eni,https://www.linkedin.com/company/eni,clay,Public,"Listed on Borsa Italiana/NYSE (Italian state ~30%, <50%)",,,,,High,
+001bV00001VoZLiQAN,FEMSA,https://www.linkedin.com/company/femsa,clay,Public,Listed on BMV/NYSE,,,,,High,
+001bV00001VoZLjQAN,Flix,https://www.linkedin.com/company/flixbus,web,PE-backed,"Majority held by financial investors (General Atlantic, Permira, EQT, TCV) - verify",,,,,High,
+001bV00001VoZLkQAN,GEA Group,https://www.linkedin.com/company/geagroup,clay,Public,Listed on Frankfurt (MDAX),,,,,High,
+001bV00001VoZLlQAN,Alkhorayef Group,https://www.linkedin.com/company/alkhorayefgroup,clay,Privately held,Family-owned group,2200000000,Estimate,2025,https://rocketreach.co/answers/what-is-the-annual-revenue-of-alkhorayef-group_b5c5d80cf42e0e47,Low,RocketReach/ZoomInfo estimate; listed sub Alkhorayef Water & Power SAR1.95bn 2024
+001bV00001VoZLmQAN,Artera Services,https://www.linkedin.com/company/artera-services,clay,PE-backed,Owned by EQT Infrastructure,2600000000,Reported,2025,https://artera.com/?p=1568,Medium,Company website states >$2.6B annual revenue (undated); aggregators ~$2.4B
+001bV00001VoZLnQAN,Authentic Brands Group,https://www.linkedin.com/company/weareauthentic,clay,PE-backed,"Majority held by PE/institutional investors (Blackstone, General Atlantic, CVC, HPS) - verify",2060000000,Estimate,2025,https://www.theindustry.fashion/authentic-brands-group-targets-2027-ipo/,Low,Press reports ~GBP1.62bn company revenue (converted); excludes ~$32B system-wide retail sales
+001bV00001VoZLoQAN,The Brock Group,https://www.linkedin.com/company/brockgroup,clay,PE-backed,PE-owned (American Industrial Partners; majority change 2026),1300000000,Estimate,2025,https://www.cbinsights.com/company/the-brock-group,Medium,CB Insights ~$1.3B; ZoomInfo ~$1.7B; AIP-owned
+001bV00001VoZLpQAN,CFAO Group,https://www.linkedin.com/company/cfao,clay,Subsidiary,100% owned by Toyota Tsusho,,,,,High,
+001bV00001VoZLqQAN,Christof Group,https://www.linkedin.com/company/christof-group,clay,Privately held,Family-owned (unlisted),316000000,Estimate,,Clay bracket 200M-500M,Low,No published figure found
+001bV00001VoZLrQAN,CKA Birla Group,,,Privately held,Family-owned conglomerate (some units listed),,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VoZLsQAN,COFCO Corporation,https://www.linkedin.com/company/cofco-corporation,clay,Government,Chinese state-owned enterprise (SASAC),,,,,High,
+001bV00001VoZLtQAN,Fayat,https://www.linkedin.com/company/fayat,clay,Privately held,Family-owned,6670000000,Reported,2025,https://www.linkedin.com/company/fayat,Medium,Company states EUR5.9bn 2025 revenue (LinkedIn company profile); converted ~1.13 USD/EUR
+001bV00001VoZLuQAN,Fontana Gruppo,https://www.linkedin.com/company/fontana-gruppo,clay,Privately held,Family-owned,,,,,High,
+001bV00001VoZLvQAN,Greenyard,https://www.linkedin.com/company/greenyard,clay,Public,Listed on Euronext Brussels (verify: family-led delisting discussed),,,,,High,
+001bV00001VoZLwQAN,GRUMA,https://www.linkedin.com/company/gruma,clay,Public,Listed on BMV,,,,,High,
+001bV00001VoZLxQAN,Haier Smart Home,https://www.linkedin.com/company/haier,clay,Public,Listed on SSE/HKEX (Haier Smart Home),,,,,High,
+001bV00001VoZLyQAN,Hilton Food Group,https://www.linkedin.com/company/hiltonfoods,clay,Public,Listed on LSE,,,,,High,
+001bV00001VoZLzQAN,Hitachi Construction Machinery,https://www.linkedin.com/company/hitachi-construction-machinery,clay,Public,Listed on TSE (6305),,,,,High,
+001bV00001VoZM0QAN,Iberdrola,https://www.linkedin.com/company/iberdrola,clay,Public,Listed on BME,,,,,High,
+001bV00001VoZM1QAN,IBM,https://www.linkedin.com/company/ibm,clay,Public,Listed on NYSE,,,,,High,
+001bV00001VoZM2QAN,IMI plc,https://www.linkedin.com/company/imi,clay,Public,Listed on LSE,,,,,High,
+001bV00001VoZM3QAN,Japan Tobacco (JT Group),https://www.linkedin.com/company/japan-tobacco-inc-jt,clay,Public,Listed on TSE (Japanese govt ~33%),,,,,High,
+001bV00001VoZM4QAN,JBS N.V.,https://www.linkedin.com/company/jbs,clay,Public,Listed on NYSE/B3 (J&F ~48%),,,,,High,
+001bV00001VoZM5QAN,Lagardère,https://www.linkedin.com/company/lagardere,clay,Subsidiary,Majority owned by Louis Hachette Group (Bollore); still Euronext-listed,,,,,High,
+001bV00001VoZM6QAN,LCI Industries,https://www.linkedin.com/company/lci-industries,web,Public,Listed on NYSE (LCII),,,,,High,
+001bV00001VoZM7QAN,Liberty Latin America,https://www.linkedin.com/company/libertylatinamerica,clay,Public,Listed on Nasdaq (LILA),,,,,High,
+001bV00001VoZM8QAN,Linamar Corporation,https://www.linkedin.com/company/linamar,clay,Public,Listed on TSX,,,,,High,
+001bV00001VoZM9QAN,LyondellBasell Industries,https://www.linkedin.com/company/lyondell-basell,clay,Public,Listed on NYSE,,,,,High,
+001bV00001VoZMAQA3,MiTAC Holdings,https://www.linkedin.com/company/mitac,clay,Public,Listed on TWSE,,,,,High,
+001bV00001VoZMBQA3,Murata Manufacturing,https://www.linkedin.com/company/murata-electronics,clay,Public,Listed on TSE,,,,,High,
+001bV00001VoZMCQA3,Nichiha Corporation,https://www.linkedin.com/company/nichiha-corporation,clay,Public,Listed on TSE,,,,,Medium,
+001bV00001VoZMDQA3,Nidec Corporation,https://www.linkedin.com/company/nidec-corporation-global,clay,Public,Listed on TSE,,,,,High,
+001bV00001VoZMEQA3,Nikon Corporation,https://www.linkedin.com/company/nikon,clay,Public,Listed on TSE,,,,,High,
+001bV00001VoZMFQA3,Ningbo Joyson Electronic,https://www.linkedin.com/company/joyson,web,Public,Listed on SSE (600699),,,,,Medium,
+001bV00001VoZMGQA3,Nintendo,https://www.linkedin.com/company/nintendo,web,Public,Listed on TSE,,,,,High,
+001bV00001VoZMHQA3,Nippon Paper Industries,https://www.linkedin.com/company/%E6%97%A5%E6%9C%AC%E8%A3%BD%E7%B4%99%EF%BC%88%E6%A0%AA%EF%BC%89,web,Public,Listed on TSE,,,,,Medium,
+001bV00001VoZMIQA3,Nippon Sanso Holdings,https://www.linkedin.com/company/nippon-sanso-holdings-corporation,web,Subsidiary,~51% owned by Mitsubishi Chemical Group (TSE-listed),,,,,High,
+001bV00001VoZMJQA3,Nippon Steel Corporation,https://www.linkedin.com/company/%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%89%84,web,Public,Listed on TSE,,,,,Low,LinkedIn page is not recognised as official by Nippon Steel
+001bV00001VoZMKQA3,Nitto Denko Corporation,https://www.linkedin.com/company/nittodenko-corporation,clay,Public,Listed on TSE,,,,,High,
+001bV00001VoZMLQA3,Noritz Corporation,https://www.linkedin.com/company/noritz-corp-5943-,web,Public,Listed on TSE (5943),,,,,Low,LinkedIn is small stock-ticker page
+001bV00001VoZMMQA3,"NTT, Inc.",https://www.linkedin.com/company/ntt,web,Public,Listed on TSE (Japanese govt ~1/3),,,,,Medium,
+001bV00001VoZMNQA3,Orient Overseas (OOIL),https://www.linkedin.com/company/oocl,web,Subsidiary,~71% owned by COSCO Shipping (HKEX-listed),,,,,Medium,LinkedIn is OOCL (OOIL main operating brand)
+001bV00001VoZMOQA3,Orbia Advance Corporation,https://www.linkedin.com/company/orbiaglobal,clay,Public,Listed on BMV,,,,,High,
+001bV00001VoZMPQA3,Groupe Castel,https://www.linkedin.com/company/groupe-castel,web,Privately held,Castel family-owned,,,,,High,
+001bV00001VoZMQQA3,Grupo Kaltex,https://www.linkedin.com/company/grupo-kaltex,clay,Privately held,Family-owned (bond issuer),1000000000,Estimate,,https://www.portafolio.co/economia/finanzas/tejio-venta-coltejer-359020,Low,"Press: group bills ~US$1bn/yr (undated, older article)"
+001bV00001VoZMRQA3,Harbor Foods,https://www.linkedin.com/company/harbor-foods-group,clay,Privately held,Family-owned,1000000000,Estimate,2019,https://prnewswire.com/news-releases/harbor-wholesale-foods-establishes-subsidiary-harbor-foodservice-to-service-the-restaurant-and-hospitality-industry-300926347.html,Medium,2019 release: combined annual sales approaching $1B; RocketReach $592M for Harbor Wholesale alone
+001bV00001VoZMSQA3,Hendrix Genetics,https://www.linkedin.com/company/hendrix-genetics,clay,Privately held,Unlisted (family/management with minority investors),,,,,High,
+001bV00001VoZMTQA3,HOLT Group,https://www.linkedin.com/company/holt-grp,clay,Privately held,Family-owned,1500000000,Estimate,2025,https://growjo.com/company/HOLT_Group,Low,Aggregator estimates $1.1-1.7B; private family-owned
+001bV00001VoZMUQA3,Hunter Douglas,https://www.linkedin.com/company/hunter-douglas,clay,PE-backed,3G Capital acquired 75% (2022); delisted,4500000000,Estimate,2023,https://interiordaily.com/article/9647280/another-mega-loss-at-blinds-manufacturer,Medium,Press: sales of nearly $4.5B (likely FY2023)
+001bV00001VoZMVQA3,Hutchison Ports,https://www.linkedin.com/company/hutchison-port-holdings,clay,Subsidiary,~80% owned by CK Hutchison,,,,,High,
+001bV00001VoZMWQA3,IBG Industrie-Beteiligungs-Gesellschaft (ABICOR),,,Privately held,Family-owned holding (Binzel family),,,,,,"No published revenue found (group ~2,200 employees); LinkedIn not found"
+001bV00001VoZMXQA3,Industrias Bachoco,https://www.linkedin.com/company/bachoco,web,Public,Listed on BMV,,,,,High,
+001bV00001VoZMYQA3,INEOS,https://www.linkedin.com/company/ineos,clay,Privately held,Owned by Jim Ratcliffe and partners,,,,,High,
+001bV00001VoZMZQA3,Ingram Industries,https://www.linkedin.com/company/ingram-industries,web,Privately held,Ingram family-owned,2100000000,Estimate,,https://www.zippia.com/ingram-industries-careers-27255/revenue,Low,Aggregators conflict ($2.1B Zippia / Wikipedia 2014 $2.12B; IBISWorld $9.4B)
+001bV00001VoZMaQAN,JCB,https://www.linkedin.com/company/jcb,clay,Privately held,Bamford family-owned,,,,,High,
+001bV00001VoZMbQAN,JERA,https://www.linkedin.com/company/jera-co-inc,clay,Other,50/50 JV of TEPCO Fuel & Power and Chubu Electric,,,,,High,
+001bV00001VoZMcQAN,John Lewis Partnership,https://www.linkedin.com/company/john-lewis-partnership,web,Other,Employee-owned via trust,,,,,High,
+001bV00001VoZMdQAN,Jumbo Groep Holding,https://www.linkedin.com/company/jumbo-supermarkten,clay,Privately held,Van Eerd family-owned,,,,,High,
+001bV00001VoZMeQAN,Liebherr Group,https://www.linkedin.com/company/liebherr,clay,Privately held,Liebherr family-owned,,,,,High,
+001bV00001VoZMfQAN,Loews Corporation,https://www.linkedin.com/company/loews-corporation,web,Public,Listed on NYSE,,,,,High,
+001bV00001VoZMgQAN,LS Cable & System,https://www.linkedin.com/company/lscns,web,Subsidiary,~90%+ owned by LS Corp,,,,,High,
+001bV00001VoZMhQAN,Mack Group,https://www.linkedin.com/company/mack-molding-company,clay,Privately held,Family-owned,,,,,High,
+001bV00001VoZMiQAN,Madison Industries,https://www.linkedin.com/company/madison-industries,web,Privately held,Founder-owned (Larry Gies),3340000000,Estimate,2025,https://www.macrotrends.net/stocks/charts/MAIR/madison-air-solutions/revenue,Low,Lower bound: subsidiary Madison Air Solutions (now listed) 2025 revenue; group total not published
+001bV00001VoZMjQAN,Massy Group,https://www.linkedin.com/company/massy-group-of-companies,web,Public,Listed on TTSE/JSE,,,,,High,
+001bV00001VoZMkQAN,Mavis Tire Express Services,https://www.linkedin.com/company/mavis-tire,clay,PE-backed,Owned by BayPine / Golden Gate Capital,1600000000,Estimate,2024,https://www.appsruntheworld.com/customers-database/customers/view/mavis-tire-united-states,Low,Aggregator estimates $1.3-1.8B
+001bV00001VoZMlQAN,MBDA,https://www.linkedin.com/company/mbda,clay,Other,"JV: Airbus 37.5%, BAE 37.5%, Leonardo 25%",,,,,High,
+001bV00001VoZMmQAN,Fortidia (MBE Worldwide),https://www.linkedin.com/company/mail-boxes-etc--worldwide,web,PE-backed,BC Partners strategic partnership/majority (verify),,,,,Medium,
+001bV00001Vptg1QAB,AD Ports Group,https://www.linkedin.com/company/adportsgroup,clay,Government,ADX-listed but ~75% owned by ADQ (Abu Dhabi sovereign),,,,,High,
+001bV00001Vptg2QAB,AGC,https://www.linkedin.com/company/agc-group,clay,Public,Listed on TSE,,,,,High,
+001bV00001Vptg3QAB,Agrolimen,https://www.linkedin.com/company/agrolimen,web,Privately held,Carulla family-owned,,,,,High,
+001bV00001Vptg4QAB,Air France-KLM,https://www.linkedin.com/company/air-france--klm,web,Public,Listed on Euronext Paris,,,,,High,
+001bV00001Vptg5QAB,Handtmann Group,https://www.linkedin.com/company/albert-handtmann-holding-gmbh-&-co-kg,web,Privately held,Family-owned,,,,,Medium,LinkedIn is Albert Handtmann Holding page
+001bV00001Vptg6QAB,Alps Alpine,https://www.linkedin.com/company/alpsalpine,web,Public,Listed on TSE,,,,,High,
+001bV00001Vptg7QAB,América Movil,https://www.linkedin.com/company/am-rica-m-vil,clay,Public,Listed on BMV/NYSE,,,,,High,
+001bV00001Vptg8QAB,ANDRITZ,https://www.linkedin.com/company/andritz,clay,Public,Listed on Vienna SE,,,,,High,
+001bV00001Vptg9QAB,Asahi Group Holdings,https://www.linkedin.com/company/asahigroup-holdings,clay,Public,Listed on TSE,,,,,High,
+001bV00001VptgAQAR,A.S. Watson Group,,,Subsidiary,~75% owned by CK Hutchison (Temasek 25%),,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VptgBQAR,Auchan Retail International,https://www.linkedin.com/company/auchan,clay,Subsidiary,Owned by ELO (Mulliez family holding),,,,,High,
+001bV00001VptgCQAR,APA Corporation,,,Public,Listed on Nasdaq (APA),,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VptgDQAR,Bending Spoons,https://www.linkedin.com/company/bendingspoons,web,VC,Venture/growth-equity funded private company,,,,,High,
+001bV00001VptgEQAR,Booking Holdings,https://www.linkedin.com/company/bookingholdings,clay,Public,Listed on Nasdaq (BKNG),,,,,High,
+001bV00001VptgFQAR,CACI International,https://www.linkedin.com/company/caci-international-inc,clay,Public,Listed on NYSE,,,,,High,
+001bV00001VptgGQAR,Canon,https://www.linkedin.com/company/canon-inc-,clay,Public,Listed on TSE,,,,,High,
+001bV00001VptgHQAR,Beast Industries,,,VC,Venture-funded creator company (founder-controlled),,,,,,No domain; LinkedIn not found within search budget
+001bV00001VptgIQAR,Geopost,https://www.linkedin.com/company/geopost,clay,Subsidiary,Wholly owned by La Poste Groupe,,,,,High,
+001bV00001VptgJQAR,Getlink,https://www.linkedin.com/company/getlink,clay,Public,Listed on Euronext Paris,,,,,High,
+001bV00001VptgKQAR,Colruyt Group,https://www.linkedin.com/company/colruytgroup,clay,Public,Listed on Euronext Brussels,,,,,High,
+001bV00001VpwyrQAB,Mean Well Enterprises,https://www.linkedin.com/company/mean-well-enterprises-co-ltd,clay,Privately held,"Unlisted, founder-owned",,,,,High,
+001bV00001VpwysQAB,MEIKO Group,https://www.linkedin.com/company/meiko-group,clay,Privately held,Family-owned,290000000,Estimate,,https://www.tageskarte.io/industrie/detail/meiko-glaenzt-mit-rekorden.html,Medium,Press: record consolidated group revenue EUR260m (year not stated); converted
+001bV00001VpwytQAB,Menarini Group,https://www.linkedin.com/company/menarini,clay,Privately held,Aleotti family-owned,,,,,High,
+001bV00001VpwyuQAB,Merz Group,https://www.linkedin.com/company/merz-pharma-group,clay,Privately held,Family-owned,2825000000,Reported,2025,https://www.merz.com/blog/news/merz-completes-inaugural-e450-million-schuldschein-loan-issuance/,Medium,Company: ~EUR2.5bn revenue last fiscal year; converted ~1.13
+001bV00001VpwyvQAB,Novamex,https://www.linkedin.com/company/novamex,clay,Privately held,Unlisted,76400000,Estimate,,https://www.zoominfo.com/c/novamex/28132359,Low,Aggregators range $8M-$318M; ZoomInfo used
+001bV00001VpwywQAB,ÖBB-Holding AG,https://www.linkedin.com/company/obb,clay,Government,100% owned by Republic of Austria,,,,,High,
+001bV00001VpwyxQAB,Penske Corporation,,,Privately held,Closely held (Roger Penske),43000000000,Reported,2025,https://www.penske.com/?p=37,Medium,Company site: businesses with consolidated revenues >$43B (undated); PAG alone $31.8B 2025; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwyyQAB,Petroineos,https://www.linkedin.com/company/petroineos-trading-limited,clay,Other,50/50 JV of INEOS and PetroChina,28300000000,Reported,2024,https://www.cityam.com/?p=2372997,Low,LinkedIn is Petroineos Trading Ltd page (no group page found); 2024 Companies House accounts (press reports $28.3bn; Craft $28.4B)
+001bV00001VpwyzQAB,Plansee Group,https://www.linkedin.com/company/plansee-group,clay,Privately held,Schwarzkopf family-owned,,,,,High,
+001bV00001Vpwz0QAB,Pon Holdings,https://www.linkedin.com/company/pon,clay,Privately held,Pon family-owned,,,,,High,
+001bV00001Vpwz1QAB,PSA International,https://www.linkedin.com/company/globalpsa,clay,Government,Wholly owned by Temasek (Singapore state investor),,,,,High,
+001bV00001Vpwz2QAB,Quorum Software,https://www.linkedin.com/company/quorum-software,clay,PE-backed,Francisco Partners acquired from Thoma Bravo (2025),316000000,Estimate,,https://www.similarweb.com/company/quorumsoftware.com,Low,No published figure; Similarweb bracket $200M-$500M geometric midpoint (Clay bracket 500M-1B)
+001bV00001Vpwz3QAB,RECARO Group,https://www.linkedin.com/company/recaro-holding-gmbh,clay,Privately held,Putsch family-owned,,,,,Medium,LinkedIn is RECARO Holding (group parent)
+001bV00001Vpwz4QAB,Resonac Holdings,https://www.linkedin.com/company/resonac,clay,Public,Listed on TSE,,,,,High,
+001bV00001Vpwz5QAB,Omni Retail Enterprises,,,Privately held,Owned by private investor group (ex-REV backers),,,,,,No domain; LinkedIn not found within search budget; No published revenue
+001bV00001Vpwz6QAB,Revvity,https://www.linkedin.com/company/revvity,clay,Public,Listed on NYSE,,,,,High,
+001bV00001Vpwz7QAB,Ricoh,https://www.linkedin.com/company/ricohgroup,web,Public,Listed on TSE,,,,,Medium,
+001bV00001Vpwz8QAB,RR Global,https://www.linkedin.com/company/rrglobal,clay,Privately held,Kabra family group (some units listed),,,,,High,
+001bV00001Vpwz9QAB,RXO,https://www.linkedin.com/company/rxoinc,clay,Public,Listed on NYSE,,,,,High,
+001bV00001VpwzAQAR,Safran,https://www.linkedin.com/company/safran,clay,Public,Listed on Euronext Paris,,,,,High,
+001bV00001VpwzBQAR,Sakata INX Corporation,https://www.linkedin.com/company/sakatainxcorporation,clay,Public,Listed on TSE,,,,,High,
+001bV00001VpwzCQAR,Exemplar Luxury Group (Saks Global),https://www.linkedin.com/company/exemplar-luxury-group,clay,Privately held,Unlisted (Saks Global successor; post-Ch.11 ownership - verify),7300000000,Estimate,2024,https://finance.yahoo.com/news/saks-global-hits-turning-point-193953022.html,Medium,Saks Global combined FY2024 (to Feb-2025) sales ~$7.3B incl. full-year Neiman Marcus (WWD); Exemplar is post-Ch.11 successor name
+001bV00001VpwzDQAR,Samvardhana Motherson International,https://www.linkedin.com/company/mothersongroup,clay,Public,Listed on NSE/BSE,,,,,High,
+001bV00001VpwzEQAR,San Miguel Corporation,https://www.linkedin.com/company/san-miguel-corporation,clay,Public,Listed on PSE,,,,,High,
+001bV00001VpwzFQAR,Sany Heavy Industry,https://www.linkedin.com/company/sany-heavy-industry,clay,Public,Listed on SSE,,,,,High,
+001bV00001VpwzGQAR,Savencia Fromage & Dairy,https://www.linkedin.com/company/savencia-groupe,clay,Public,Listed on Euronext Paris (family majority),,,,,High,
+001bV00001VpwzHQAR,Sea Limited,https://www.linkedin.com/company/seagrp,clay,Public,Listed on NYSE (SE),,,,,High,
+001bV00001VpwzIQAR,Seaboard Transport Group,https://www.linkedin.com/company/seaboardtransportgroup,clay,Privately held,"Unlisted, family-owned",707000000,Estimate,,Clay bracket 500M-1B,Low,No published figure found
+001bV00001VpwzJQAR,The Washington Companies,https://www.linkedin.com/company/washington-corporations,clay,Privately held,Owned by Dennis Washington family,2000000000,Estimate,,https://littlesis.org/org/49230-The_Washington_Companies,Low,LinkedIn is Washington Corporations (group services entity); Third-party: collective revenues approaching $2B; Clay bracket (10M-25M) reflects only the services entity
+001bV00001VpwzKQAR,Serco Group plc,https://www.linkedin.com/company/serco,clay,Public,Listed on LSE,,,,,High,
+001bV00001VpwzLQAR,SHEIN,,,VC,"Unlisted, venture/growth-funded (Sequoia, General Atlantic, etc.)",,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzMQAR,SHV Holdings,https://www.linkedin.com/company/shv,clay,Privately held,Fentener van Vlissingen family-owned,,,,,High,
+001bV00001VpwzNQAR,Sigdo Koppers,https://www.linkedin.com/company/sigdo-koppers-sa,clay,Public,Listed on Santiago SE,,,,,High,
+001bV00001VpwzOQAR,Simpson Manufacturing,,,Public,Listed on NYSE (SSD),,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzPQAR,SK Inc.,,,Public,Listed on KRX,,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzQQAR,SK hynix,https://www.linkedin.com/company/sk-hynix,clay,Public,Listed on KRX,,,,,High,
+001bV00001VpwzRQAR,SK Innovation,https://www.linkedin.com/company/sk-innovation,clay,Subsidiary,~56% owned by SK Inc (KRX-listed),,,,,High,
+001bV00001VpwzSQAR,SNCF Group,https://www.linkedin.com/company/groupe-sncf,clay,Government,100% French state-owned,,,,,High,
+001bV00001VpwzTQAR,Solar A/S,,,Public,Nasdaq Copenhagen (verify: possible Sonepar takeover 2025),,,,,,No domain; LinkedIn not found within search budget
+001bV00001VpwzUQAR,Sonepar,https://www.linkedin.com/company/sonepar,clay,Privately held,Family-owned,,,,,High,
+001bV00001VpwzVQAR,SOPREMA Group,,,Privately held,Family-owned,,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzWQAR,SPIE SA,https://www.linkedin.com/company/spie_2,clay,Public,Listed on Euronext Paris,,,,,High,
+001bV00001VpwzXQAR,SRM Concrete,https://www.linkedin.com/company/srmconcrete,clay,Privately held,Family-owned,5400000000,Estimate,2025,https://www.zoominfo.com/c/srm-concrete/347707707,Low,ZoomInfo/RocketReach estimate; private family-owned
+001bV00001VpwzYQAR,Sumitomo Rubber Industries,,,Public,Listed on TSE,,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzZQAR,Sun Pharmaceutical Industries Ltd,https://www.linkedin.com/company/sun-pharma,clay,Public,Listed on NSE/BSE,,,,,High,
+001bV00001VpwzaQAB,TCC Group (Taiwan Cement),https://www.linkedin.com/company/tcc-group-holdings,clay,Public,Listed on TWSE,,,,,High,
+001bV00001VpwzbQAB,Tata Steel Limited,https://www.linkedin.com/company/tatasteelltd,clay,Public,Listed on NSE/BSE (Tata Sons ~33%),,,,,High,
+001bV00001VpwzcQAB,Techtronic Industries,https://www.linkedin.com/company/techtronic-industries,clay,Public,Listed on HKEX,,,,,High,
+001bV00001VpwzdQAB,Tecnoglass,https://www.linkedin.com/company/tecnoglass,clay,Public,Listed on NYSE (TGLS),,,,,High,
+001bV00001VpwzeQAB,Telefónica S.A.,https://www.linkedin.com/company/telefonica,clay,Public,Listed on BME/NYSE,,,,,High,
+001bV00001VpwzfQAB,Telephone and Data Systems (TDS),https://www.linkedin.com/company/-tds-,clay,Public,Listed on NYSE (TDS),,,,,High,
+001bV00001VpwzgQAB,Tenaris,https://www.linkedin.com/company/tenaris,clay,Public,Listed on NYSE/Borsa Italiana,,,,,High,
+001bV00001VpwzhQAB,Terumo Corporation,https://www.linkedin.com/company/terumo-global,clay,Public,Listed on TSE,,,,,High,
+001bV00001VpwziQAB,Tokyo Electron Limited,https://www.linkedin.com/company/tokyoelectron,clay,Public,Listed on TSE,,,,,High,
+001bV00001VpwzjQAB,Toyota Tsusho Corporation,https://www.linkedin.com/company/toyota-tsusho-corporation,clay,Public,Listed on TSE (Toyota group ~22%),,,,,High,
+001bV00001VpwzkQAB,Transat A.T. Inc.,https://www.linkedin.com/company/transat,clay,Public,Listed on TSX,,,,,High,
+001bV00001VpwzlQAB,Transgourmet,,,Subsidiary,Wholly owned by Coop Group (Switzerland),,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VpwzmQAB,Transport UK Group,,,Privately held,Management buyout from Abellio (2023),,,,,,No domain; LinkedIn not found within search budget; No published revenue found
+001bV00001VpwznQAB,Ultrapar Participações,https://www.linkedin.com/company/-ultra,clay,Public,Listed on B3/NYSE (Ultrapar),,,,,Medium,
+001bV00001VpwzoQAB,UnitedHealth Group,https://www.linkedin.com/company/unitedhealth-group,clay,Public,Listed on NYSE,,,,,High,
+001bV00001VpwzpQAB,University of Tennessee System,https://www.linkedin.com/company/utsystem,clay,Government,Public state university system,,,,,High,
+001bV00001VpwzqQAB,VINCI,https://www.linkedin.com/company/vinci,clay,Public,Listed on Euronext Paris,,,,,High,
+001bV00001VpwzrQAB,Ziggo Group (VodafoneZiggo),https://www.linkedin.com/company/ziggo-nl,clay,Other,50/50 JV of Liberty Global and Vodafone,,,,,Medium,LinkedIn is Ziggo brand page
+001bV00001VpwzsQAB,Wesfarmers,https://www.linkedin.com/company/wesfarmers,clay,Public,Listed on ASX,,,,,High,
+001bV00001VpxZxQAJ,WT Microelectronics,https://www.linkedin.com/company/wt,clay,Public,Listed on TWSE,,,,,High,
+001bV00001VpxZyQAJ,Yageo Corporation,https://www.linkedin.com/company/yageogroup,clay,Public,Listed on TWSE,,,,,High,
+001bV00001VpxZzQAJ,Yamaha Motor,https://www.linkedin.com/company/yamaha-motor-company,clay,Public,Listed on TSE,,,,,High,
+001bV00001Vpxa0QAB,Yanmar Holdings,https://www.linkedin.com/company/yanmar,clay,Privately held,Yamaoka family-owned,,,,,High,
+001bV00001Vpxa1QAB,Yazaki Corporation,https://www.linkedin.com/company/yazaki-corporation,clay,Privately held,Yazaki family-owned,17600000000,Estimate,2017,https://www.marklines.com/en/top500/s500_474,Low,"Latest published consolidated figure found: FY2017 JPY1,926.6bn (~$17.6B) via MarkLines; Clay bracket 1B-10B understates"
+001bV00001Vpxa2QAB,ZEISS Group,https://www.linkedin.com/company/zeiss,clay,Privately held,Unlisted parent owned by Carl Zeiss Stiftung,,,,,High,
+001bV00001VuzRVQAZ,Misto Holdings (formerly FILA Holdings),https://www.linkedin.com/company/misto-holdings-corp,clay,Public,Listed on KRX,,,,,High,
+001bV00001VuzRWQAZ,Lotte Corporation,,,Public,Listed on KRX (004990),11580000000,Reported,2024,https://twelvedata.com/markets/546698/stock/krx/00499k/financials,Medium,"Lotte Corp (holding, KRX:004990) consolidated revenue ~KRW15.8tn; converted ~1,364 KRW/USD; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted"
+001bV00001VuzRXQAZ,AG Anadolu Grubu Holding,,,Public,Listed on Borsa Istanbul (AGHOL),15941000000,Reported,2024,https://stockanalysis.com/quote/ist/AGHOL/revenue/,High,"TRY563.8bn consolidated (KAP filings), USD per TraceNable conversion; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted"
+001bV00001VuzRYQAZ,Royal Golden Eagle (RGE),https://www.linkedin.com/company/rgegroup,clay,Privately held,Tanoto family-owned,3162000000,Estimate,,Clay bracket 1B-10B,Low,No credible published group revenue (privately held; assets >$35B per company); likely understated
+001bV00001VuzRZQAZ,APR Corporation,https://www.linkedin.com/company/aprcorp,clay,Public,Listed on KOSPI (IPO 2024),,,,,High,
+001bV00001VuzRaQAJ,Goodai Global,,,Privately held,Unlisted (ownership not verified),,,,,,LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VuzRbQAJ,Vitamin Well,,,PE-backed,Cinven majority owner,560000000,Estimate,2024,https://largestcompanies.com/company/Vitamin-Well-AB-473655,Medium,Turnover ~EUR517m (2024) per largestcompanies (unit x1000 EUR); converted; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VuzRcQAJ,Siete Foods,https://www.linkedin.com/company/siete-foods,clay,Subsidiary,HasParent=Y (parent: PepsiCo),400000000,Estimate,2023,https://www.nbcnews.com/business/business-news/pepsico-buy-tortilla-chip-maker-siete-foods-1point2-billion-rcna173465,Medium,~$400M annual retail sales 2023 (Austin Business Journal via press); acquired by PepsiCo Jan-2025 for $1.2B
+001bV00001VuzRdQAJ,Huel,https://www.linkedin.com/company/huel,clay,Subsidiary,HasParent=Y (parent: Danone),,,,,High,
+001bV00001VuzReQAJ,Grenade,https://www.linkedin.com/company/grenadeofficial,clay,Subsidiary,HasParent=Y (parent: Mondelēz International),102900000,Reported,2024,https://www.cityam.com/grenade-profit-at-protein-bars-brand-wiped-out/,High,Companies House accounts: turnover GBP80.5m 2024 (GBP93.2m 2023); converted ~1.278
+001bV00001VuzRfQAJ,Bloom Nutrition,https://www.linkedin.com/company/bloom-nutrition-llc,clay,Subsidiary,HasParent=Y (parent: Nutrabolt / C4 Energy),200000000,Estimate,2024,https://insider.fitt.co/?p=17976,Medium,"Press: ~$200M 2024, projecting $350-400M 2025"
+001bV00001VuzRgQAJ,GHOST,https://www.linkedin.com/company/ghost-lifestyle,clay,Subsidiary,HasParent=Y (parent: Keurig Dr Pepper),550000000,Estimate,2024,https://news.keurigdrpepper.com/2024-10-24-Keurig-Dr-Pepper-to-Acquire-Disruptive-Energy-Drink-Business-GHOST,Medium,Derived: KDP valued GHOST at ~3x projected 2024 net revenue (~$1.65B EV); brand now >$1B retail sales
+001bV00001VuzRhQAJ,Rhode,https://www.linkedin.com/company/rhodeskin,clay,Subsidiary,"HasParent=Y (parent: e.l.f. Cosmetics, Inc.)",,,,,High,
+001bV00001VuzRiQAJ,Touchland,https://www.linkedin.com/company/touchland,clay,Subsidiary,HasParent=Y (parent: Church & Dwight),,,,,High,
+001bV00001VuzRjQAJ,Wild Refill,https://www.linkedin.com/company/wildrefill,clay,Subsidiary,HasParent=Y (parent: Unilever Headquarter),19000000,Estimate,2024,https://startups.co.uk/news/wild-acquired-by-unilever/,Medium,Press: 2024 sales GBP14.9m; converted
+001bV00001VuzRkQAJ,Kylie Cosmetics,https://www.linkedin.com/company/kylie-cosmetics-llc,clay,Subsidiary,HasParent=Y (parent: Coty),200000000,Estimate,2025,https://ecdb.com/resources/sample-data/retailer/kyliecosmetics,Low,ECDB brand revenue estimate; Coty does not break out (c.$177M TTM at 2019 acquisition)
+001bV00001VuzRlQAJ,Medik8,https://www.linkedin.com/company/medik8,clay,Subsidiary,HasParent=Y (parent: L'Oréal),86000000,Estimate,2024,https://www.beautyindependent.com/loreal-science-medik8-acquisition/,Medium,Press: ~$86M 2024 (other report $70-80M); L'Oreal majority stake 2025
+001bV00001VuzRmQAJ,K18,https://www.linkedin.com/company/khairpep-inc-,clay,Subsidiary,HasParent=Y (parent: Unilever Headquarter),300000000,Estimate,2023,https://www.creatoriq.com/blog/unilever-k18-hair-acquisition,Medium,"BoF via CreatorIQ: >$300M sales 2023, $410M projected 2024"
+001bV00001VuzRnQAJ,Hero Cosmetics,https://www.linkedin.com/company/herocosmetics,clay,Subsidiary,HasParent=Y (parent: Church & Dwight),179000000,Reported,2022,https://www.sec.gov/Archives/edgar/data/313927/000095017023003066/chd-20221231.htm,Medium,Clay match on herocosmetics.com; Church & Dwight 10-K: Hero 2022 net sales ~$179M
+001bV00001VuzRoQAJ,Liquid I.V.,https://www.linkedin.com/company/liquid-i-v-,clay,Subsidiary,HasParent=Y (parent: Unilever Headquarter),1000000000,Estimate,2023,https://www.beverage-digest.com/articles/843-unilever-owned-liquid-iv-focused-on-1b-brand-status,Medium,Company said (Mar-2023) closing in on $1B net sales; >$1B retail sales reported Jan-2026
+001bV00001VuzRpQAJ,Orgain,https://www.linkedin.com/company/orgain,clay,Subsidiary,HasParent=Y (parent: Nestlé Health Science),300000000,Estimate,2019,https://www.ocbj.com/news/weekly-news/orgains-clean-proteins-drive-sales-pe-interest/,Low,"OCBJ: sales well over $300M (c.2019, pre-Nestle deal); no recent figure"
+001bV00001VuzRqQAJ,Built Brands,https://www.linkedin.com/company/built-brands,clay,Privately held,"Unlisted (Hershey acquisition announced Dec-2026, pending)",,,,,High,"Hershey agreed to acquire Built Brands (Dec-2026, pending)"
+001bV00001VuzRrQAJ,Fulfil Nutrition,,,Subsidiary,HasParent=Y (parent: The Hershey Company),112000000,Estimate,2019,https://www.just-food.com/news/ferrero-to-buy-irish-protein-bar-firm-fulfil-nutrition/,Low,Old estimate ~EUR100m sales 2019; NOTE press reports Ferrero agreed to acquire Fulfil (Hershey minority in NA business) - verify parent; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VuzRsQAJ,LesserEvil,https://www.linkedin.com/company/lesserevil-snack-foods,clay,Subsidiary,HasParent=Y (parent: The Hershey Company),165000000,Estimate,2024,https://www.fooddive.com/news/hershey-closes-lesserevil-acquisition-as-it-looks-to-lead-the-future-of-sn/805814/,Medium,Press: ~$165M revenue 2024; Hershey closed acquisition Nov-2025
+001bV00001VuzRtQAJ,BuzzBallz,,,Subsidiary,HasParent=Y (parent: Sazerac Company),200000000,Estimate,2023,https://www.goodbeerhunting.com/sightlines/2024/3/20/sazarac-buys-up-the-buzzballz,Low,~$200M 2023 retail sales (other press estimates ~$500M revenue); ~6.6-7m cases; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted
+001bV00001VuzRuQAJ,Boulder Canyon,,,Subsidiary,"HasParent=Y (parent: Utz Brands, Inc.)",200000000,Estimate,2025,https://www.foodbusinessnews.net/articles/28977-utzs-boulder-canyon-expected-to-be-200-million-brand,Low,"Retail sales (not net sales): >$100M 2024, ~$200M expected 2025 per Utz; LinkedIn: no reliable Clay match (only subsidiary/regional pages) and web search budget exhausted"
+001bV00001VuzRvQAJ,Cutwater Spirits,https://www.linkedin.com/company/cutwater,clay,Subsidiary,HasParent=Y (parent: AB InBev),43000000,Estimate,,Clay bracket 25M-75M,Low,No current published figure (est. ~$10M turnover at 2019 AB InBev deal; triple-digit growth since) - likely understated
+001bV00001VuzRwQAJ,BeatBox Beverages,https://www.linkedin.com/company/beatbox-beverages-llc,clay,Subsidiary,HasParent=Y (parent: AB InBev),175000000,Estimate,2024,https://www.thespiritsbusiness.com/2025/12/ab-inbev-buys-majority-stake-in-beatbox-for-490m/,Medium,Press estimate ~$175M 2024; $225M projected 2025; AB InBev buying 85% (close Q1-2026)
+001bV00001VuzRxQAJ,Myprotein,https://www.linkedin.com/company/myprotein,clay,Subsidiary,HasParent=Y (parent: THG),804000000,Reported,2025,https://www.investegate.co.uk/announcement/rns/thg--thg/preliminary-fy-2025-results/9492582,High,THG Nutrition (Myprotein) FY2025 revenue GBP609.1m; converted ~1.32
+001bV00001VuzRyQAJ,Deliciously Ella,https://www.linkedin.com/company/deliciously-ella-ltd-,clay,Subsidiary,HasParent=Y (parent: Hero Group),2236000,Estimate,,Clay bracket 1M-5M,Low,No published turnover found; likely understated
+001bV00001VuzRzQAJ,yfood,https://www.linkedin.com/company/yfoodlabs,clay,Subsidiary,HasParent=Y (parent: Nestlé Europe),170000000,Reported,2025,https://www.nestle.de/medien/pressemitteilungen/nestle-to-acquire-smart-food-pioneer-yfood-to-accelerate-the-brands-international-expansion,High,Nestle release: ~EUR150m sales FY2025; converted ~1.13
+001bV00001VuzS0QAJ,Kevin's Natural Foods,https://www.linkedin.com/company/kevinsnaturalfoods,clay,Subsidiary,HasParent=Y (parent: Mars),140000000,Estimate,2022,https://www.cnbc.com/2023/07/05/mars-to-buy-healthy-food-maker-kevins-natural-foods.html,Medium,"Axios via press: $140M 2022 revenue, $190M projected 2023"
+001bV00001VuzS1QAJ,Simple Mills,https://www.linkedin.com/company/simple-mills-llc,clay,Subsidiary,HasParent=Y (parent: Flowers Foods & Subsidiaries),,,,,High,
+001bV00001VuzS2QAJ,Lily's Sweets,https://www.linkedin.com/company/lilyssweets,clay,Subsidiary,HasParent=Y (parent: The Hershey Company),110000000,Estimate,2021,https://www.snackandbakery.com/articles/104842-2021-sweet-60-list-of-top-candy-companies-in-north-america-reflect-tumultuous-year,Low,Forbes estimate ~$110M annual sales (2021); Hershey does not break out
+001bV00001VuzS3QAJ,Wonderbelly,https://www.linkedin.com/company/wonderbelly,clay,Subsidiary,HasParent=Y (parent: Procter & Gamble),15800000,Estimate,,Clay bracket 10M-25M,Low,"No published figure (P&G deal Jan-2026, terms undisclosed)"
+001bV00001VuzS4QAJ,Power Crunch,https://www.linkedin.com/company/power-crunch,clay,Subsidiary,HasParent=Y (parent: Ferrero),122000000,Estimate,,Clay bracket 75M-200M,Low,"No published figure (Ferrero deal Jan-2025, terms undisclosed)"
+001bV00001VuzS5QAJ,Graza,https://www.linkedin.com/company/graza,clay,VC,Venture-funded startup,,,,,High,
+001bV00001VuzS6QAJ,Mid-Day Squares,https://www.linkedin.com/company/mid-day-squares,clay,VC,Venture-funded startup,32000000,Estimate,2024,https://proteinproductiontechnology.com/post/mid-day-squares-secures-ca-8-million-debt-financing-to-scale-production-ahead-of-us-retail-push,Medium,Press: US$32M revenue FY ending May-2024; ~$45M expected next
+001bV00001VuzS7QAJ,Magic Spoon,https://www.linkedin.com/company/magic-spoon-cereal,clay,VC,Venture-funded startup,42000000,Estimate,2025,https://eightx.co/blog/magic-spoon-estimate,Low,Aggregator estimates $35-50M total revenue
+001bV00001VuzS8QAJ,Congo Brands,https://www.linkedin.com/company/congo-brands,clay,Privately held,Founder-owned,1200000000,Estimate,2023,https://bnnbloomberg.ca/logan-paul-and-ksi-s-prime-drinks-are-set-to-surpass-1-2-billion-in-sales-1.1995723,Low,Bloomberg 2023: PRIME set to surpass $1.2B annual sales; PRIME declined sharply 2024 and Alani Nu ($595M 2024) sold to Celsius Apr-2025

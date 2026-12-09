@@ -1,0 +1,1117 @@
+Id,Name,Field,OldValue,NewValue
+001bV00001VfXyaQAF,NCR Atleos,Linkedn_URL__c,,https://www.linkedin.com/company/ncratleos
+001bV00001VfXyaQAF,NCR Atleos,Account_Ownership_Type__c,,Public
+001bV00001VfXyaQAF,NCR Atleos,AnnualRevenue,,4317000000
+001bV00001VfXyaQAF,NCR Atleos,Revenue_Data_Source__c,,Reported
+001bV00001VfqgEQAR,Fuse Energy,Account_Ownership_Type__c,,VC
+001bV00001VfqgEQAR,Fuse Energy,AnnualRevenue,,174420000
+001bV00001VfqgEQAR,Fuse Energy,Revenue_Data_Source__c,,Estimate
+001bV00001ViZMQQA3,Suntory Beverage & Food Europe,Linkedn_URL__c,,https://www.linkedin.com/company/suntory-beverage-&-food-europe-limited
+001bV00001ViZMQQA3,Suntory Beverage & Food Europe,AnnualRevenue,,2431000000
+001bV00001ViZMQQA3,Suntory Beverage & Food Europe,Revenue_Data_Source__c,,Reported
+001bV00001VoZLPQA3,Decathlon,Linkedn_URL__c,,https://www.linkedin.com/company/decathlon-group
+001bV00001VoZLPQA3,Decathlon,Account_Ownership_Type__c,,Privately held
+001bV00001VoZLQQA3,EDF,Linkedn_URL__c,,https://www.linkedin.com/company/edf
+001bV00001VoZLQQA3,EDF,Account_Ownership_Type__c,,Government
+001bV00001VoZLRQA3,ESB Group,Linkedn_URL__c,,https://www.linkedin.com/company/esb
+001bV00001VoZLRQA3,ESB Group,Account_Ownership_Type__c,,Government
+001bV00001VoZLSQA3,Delta Electronics,Linkedn_URL__c,,https://www.linkedin.com/company/delta-electronics
+001bV00001VoZLSQA3,Delta Electronics,Account_Ownership_Type__c,,Public
+001bV00001VoZLTQA3,Austal,Linkedn_URL__c,,https://www.linkedin.com/company/austal
+001bV00001VoZLTQA3,Austal,Account_Ownership_Type__c,,Public
+001bV00001VoZLUQA3,Chesapeake Utilities,Linkedn_URL__c,,https://www.linkedin.com/company/chesapeake-utilities
+001bV00001VoZLUQA3,Chesapeake Utilities,Account_Ownership_Type__c,,Public
+001bV00001VoZLVQA3,Fortive,Linkedn_URL__c,,https://www.linkedin.com/company/fortive
+001bV00001VoZLVQA3,Fortive,Account_Ownership_Type__c,,Public
+001bV00001VoZLWQA3,Beijer Alma,Linkedn_URL__c,,https://www.linkedin.com/company/beijer-alma-ab-beiab-
+001bV00001VoZLWQA3,Beijer Alma,Account_Ownership_Type__c,,Public
+001bV00001VoZLXQA3,Berkshire Hathaway,Linkedn_URL__c,,https://www.linkedin.com/company/berkshire-hathaway
+001bV00001VoZLXQA3,Berkshire Hathaway,Account_Ownership_Type__c,,Public
+001bV00001VoZLYQA3,Bertelsmann,Linkedn_URL__c,,https://www.linkedin.com/company/bertelsmann
+001bV00001VoZLYQA3,Bertelsmann,Account_Ownership_Type__c,,Privately held
+001bV00001VoZLZQA3,BlueScope,Linkedn_URL__c,,https://www.linkedin.com/company/bluescope-steel
+001bV00001VoZLZQA3,BlueScope,Account_Ownership_Type__c,,Public
+001bV00001VoZLaQAN,Bouygues,Linkedn_URL__c,,https://www.linkedin.com/company/bouygues
+001bV00001VoZLaQAN,Bouygues,Account_Ownership_Type__c,,Public
+001bV00001VoZLbQAN,Cheng Shin Rubber (Maxxis),Linkedn_URL__c,,https://www.linkedin.com/company/cheng-shin-rubber-industry-co-ltd-2105-
+001bV00001VoZLbQAN,Cheng Shin Rubber (Maxxis),Account_Ownership_Type__c,,Public
+001bV00001VoZLcQAN,CJ CheilJedang,Linkedn_URL__c,,https://www.linkedin.com/company/cj-cheil-jedang
+001bV00001VoZLcQAN,CJ CheilJedang,Account_Ownership_Type__c,,Public
+001bV00001VoZLdQAN,Cognizant,Linkedn_URL__c,,https://www.linkedin.com/company/cognizant
+001bV00001VoZLdQAN,Cognizant,Account_Ownership_Type__c,,Public
+001bV00001VoZLeQAN,Daiichi Sankyo,Linkedn_URL__c,,https://www.linkedin.com/company/daiichi-sankyo
+001bV00001VoZLeQAN,Daiichi Sankyo,Account_Ownership_Type__c,,Public
+001bV00001VoZLfQAN,Daikin Industries,Linkedn_URL__c,,https://www.linkedin.com/company/daikin-industries-ltd.
+001bV00001VoZLfQAN,Daikin Industries,Account_Ownership_Type__c,,Public
+001bV00001VoZLgQAN,Drax Group,Linkedn_URL__c,,https://www.linkedin.com/company/drax-group
+001bV00001VoZLgQAN,Drax Group,Account_Ownership_Type__c,,Public
+001bV00001VoZLhQAN,Eni,Linkedn_URL__c,,https://www.linkedin.com/company/eni
+001bV00001VoZLhQAN,Eni,Account_Ownership_Type__c,,Public
+001bV00001VoZLiQAN,FEMSA,Linkedn_URL__c,,https://www.linkedin.com/company/femsa
+001bV00001VoZLiQAN,FEMSA,Account_Ownership_Type__c,,Public
+001bV00001VoZLjQAN,Flix,Linkedn_URL__c,,https://www.linkedin.com/company/flixbus
+001bV00001VoZLjQAN,Flix,Account_Ownership_Type__c,,PE-backed
+001bV00001VoZLkQAN,GEA Group,Linkedn_URL__c,,https://www.linkedin.com/company/geagroup
+001bV00001VoZLkQAN,GEA Group,Account_Ownership_Type__c,,Public
+001bV00001VoZLlQAN,Alkhorayef Group,Linkedn_URL__c,,https://www.linkedin.com/company/alkhorayefgroup
+001bV00001VoZLlQAN,Alkhorayef Group,Account_Ownership_Type__c,,Privately held
+001bV00001VoZLlQAN,Alkhorayef Group,AnnualRevenue,,2200000000
+001bV00001VoZLlQAN,Alkhorayef Group,Revenue_Data_Source__c,,Estimate
+001bV00001VoZLmQAN,Artera Services,Linkedn_URL__c,,https://www.linkedin.com/company/artera-services
+001bV00001VoZLmQAN,Artera Services,Account_Ownership_Type__c,,PE-backed
+001bV00001VoZLmQAN,Artera Services,AnnualRevenue,,2600000000
+001bV00001VoZLmQAN,Artera Services,Revenue_Data_Source__c,,Reported
+001bV00001VoZLnQAN,Authentic Brands Group,Linkedn_URL__c,,https://www.linkedin.com/company/weareauthentic
+001bV00001VoZLnQAN,Authentic Brands Group,Account_Ownership_Type__c,,PE-backed
+001bV00001VoZLnQAN,Authentic Brands Group,AnnualRevenue,,2060000000
+001bV00001VoZLnQAN,Authentic Brands Group,Revenue_Data_Source__c,,Estimate
+001bV00001VoZLoQAN,The Brock Group,Linkedn_URL__c,,https://www.linkedin.com/company/brockgroup
+001bV00001VoZLoQAN,The Brock Group,Account_Ownership_Type__c,,PE-backed
+001bV00001VoZLoQAN,The Brock Group,AnnualRevenue,,1300000000
+001bV00001VoZLoQAN,The Brock Group,Revenue_Data_Source__c,,Estimate
+001bV00001VoZLpQAN,CFAO Group,Linkedn_URL__c,,https://www.linkedin.com/company/cfao
+001bV00001VoZLpQAN,CFAO Group,Account_Ownership_Type__c,,Subsidiary
+001bV00001VoZLqQAN,Christof Group,Linkedn_URL__c,,https://www.linkedin.com/company/christof-group
+001bV00001VoZLqQAN,Christof Group,Account_Ownership_Type__c,,Privately held
+001bV00001VoZLqQAN,Christof Group,AnnualRevenue,,316000000
+001bV00001VoZLqQAN,Christof Group,Revenue_Data_Source__c,,Estimate
+001bV00001VoZLrQAN,CKA Birla Group,Account_Ownership_Type__c,,Privately held
+001bV00001VoZLsQAN,COFCO Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/cofco-corporation
+001bV00001VoZLsQAN,COFCO Corporation,Account_Ownership_Type__c,,Government
+001bV00001VoZLtQAN,Fayat,Linkedn_URL__c,,https://www.linkedin.com/company/fayat
+001bV00001VoZLtQAN,Fayat,Account_Ownership_Type__c,,Privately held
+001bV00001VoZLtQAN,Fayat,AnnualRevenue,,6670000000
+001bV00001VoZLtQAN,Fayat,Revenue_Data_Source__c,,Reported
+001bV00001VoZLuQAN,Fontana Gruppo,Linkedn_URL__c,,https://www.linkedin.com/company/fontana-gruppo
+001bV00001VoZLuQAN,Fontana Gruppo,Account_Ownership_Type__c,,Privately held
+001bV00001VoZLvQAN,Greenyard,Linkedn_URL__c,,https://www.linkedin.com/company/greenyard
+001bV00001VoZLvQAN,Greenyard,Account_Ownership_Type__c,,Public
+001bV00001VoZLwQAN,GRUMA,Linkedn_URL__c,,https://www.linkedin.com/company/gruma
+001bV00001VoZLwQAN,GRUMA,Account_Ownership_Type__c,,Public
+001bV00001VoZLxQAN,Haier Smart Home,Linkedn_URL__c,,https://www.linkedin.com/company/haier
+001bV00001VoZLxQAN,Haier Smart Home,Account_Ownership_Type__c,,Public
+001bV00001VoZLyQAN,Hilton Food Group,Linkedn_URL__c,,https://www.linkedin.com/company/hiltonfoods
+001bV00001VoZLyQAN,Hilton Food Group,Account_Ownership_Type__c,,Public
+001bV00001VoZLzQAN,Hitachi Construction Machinery,Linkedn_URL__c,,https://www.linkedin.com/company/hitachi-construction-machinery
+001bV00001VoZLzQAN,Hitachi Construction Machinery,Account_Ownership_Type__c,,Public
+001bV00001VoZM0QAN,Iberdrola,Linkedn_URL__c,,https://www.linkedin.com/company/iberdrola
+001bV00001VoZM0QAN,Iberdrola,Account_Ownership_Type__c,,Public
+001bV00001VoZM1QAN,IBM,Linkedn_URL__c,,https://www.linkedin.com/company/ibm
+001bV00001VoZM1QAN,IBM,Account_Ownership_Type__c,,Public
+001bV00001VoZM2QAN,IMI plc,Linkedn_URL__c,,https://www.linkedin.com/company/imi
+001bV00001VoZM2QAN,IMI plc,Account_Ownership_Type__c,,Public
+001bV00001VoZM3QAN,Japan Tobacco (JT Group),Linkedn_URL__c,,https://www.linkedin.com/company/japan-tobacco-inc-jt
+001bV00001VoZM3QAN,Japan Tobacco (JT Group),Account_Ownership_Type__c,,Public
+001bV00001VoZM4QAN,JBS N.V.,Linkedn_URL__c,,https://www.linkedin.com/company/jbs
+001bV00001VoZM4QAN,JBS N.V.,Account_Ownership_Type__c,,Public
+001bV00001VoZM5QAN,Lagardère,Linkedn_URL__c,,https://www.linkedin.com/company/lagardere
+001bV00001VoZM5QAN,Lagardère,Account_Ownership_Type__c,,Subsidiary
+001bV00001VoZM6QAN,LCI Industries,Linkedn_URL__c,,https://www.linkedin.com/company/lci-industries
+001bV00001VoZM6QAN,LCI Industries,Account_Ownership_Type__c,,Public
+001bV00001VoZM7QAN,Liberty Latin America,Linkedn_URL__c,,https://www.linkedin.com/company/libertylatinamerica
+001bV00001VoZM7QAN,Liberty Latin America,Account_Ownership_Type__c,,Public
+001bV00001VoZM8QAN,Linamar Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/linamar
+001bV00001VoZM8QAN,Linamar Corporation,Account_Ownership_Type__c,,Public
+001bV00001VoZM9QAN,LyondellBasell Industries,Linkedn_URL__c,,https://www.linkedin.com/company/lyondell-basell
+001bV00001VoZM9QAN,LyondellBasell Industries,Account_Ownership_Type__c,,Public
+001bV00001VoZMAQA3,MiTAC Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/mitac
+001bV00001VoZMAQA3,MiTAC Holdings,Account_Ownership_Type__c,,Public
+001bV00001VoZMBQA3,Murata Manufacturing,Linkedn_URL__c,,https://www.linkedin.com/company/murata-electronics
+001bV00001VoZMBQA3,Murata Manufacturing,Account_Ownership_Type__c,,Public
+001bV00001VoZMCQA3,Nichiha Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/nichiha-corporation
+001bV00001VoZMCQA3,Nichiha Corporation,Account_Ownership_Type__c,,Public
+001bV00001VoZMDQA3,Nidec Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/nidec-corporation-global
+001bV00001VoZMDQA3,Nidec Corporation,Account_Ownership_Type__c,,Public
+001bV00001VoZMEQA3,Nikon Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/nikon
+001bV00001VoZMEQA3,Nikon Corporation,Account_Ownership_Type__c,,Public
+001bV00001VoZMFQA3,Ningbo Joyson Electronic,Linkedn_URL__c,,https://www.linkedin.com/company/joyson
+001bV00001VoZMFQA3,Ningbo Joyson Electronic,Account_Ownership_Type__c,,Public
+001bV00001VoZMGQA3,Nintendo,Linkedn_URL__c,,https://www.linkedin.com/company/nintendo
+001bV00001VoZMGQA3,Nintendo,Account_Ownership_Type__c,,Public
+001bV00001VoZMHQA3,Nippon Paper Industries,Linkedn_URL__c,,https://www.linkedin.com/company/%E6%97%A5%E6%9C%AC%E8%A3%BD%E7%B4%99%EF%BC%88%E6%A0%AA%EF%BC%89
+001bV00001VoZMHQA3,Nippon Paper Industries,Account_Ownership_Type__c,,Public
+001bV00001VoZMIQA3,Nippon Sanso Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/nippon-sanso-holdings-corporation
+001bV00001VoZMIQA3,Nippon Sanso Holdings,Account_Ownership_Type__c,,Subsidiary
+001bV00001VoZMJQA3,Nippon Steel Corporation,Account_Ownership_Type__c,,Public
+001bV00001VoZMKQA3,Nitto Denko Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/nittodenko-corporation
+001bV00001VoZMKQA3,Nitto Denko Corporation,Account_Ownership_Type__c,,Public
+001bV00001VoZMLQA3,Noritz Corporation,Account_Ownership_Type__c,,Public
+001bV00001VoZMMQA3,"NTT, Inc.",Linkedn_URL__c,,https://www.linkedin.com/company/ntt
+001bV00001VoZMMQA3,"NTT, Inc.",Account_Ownership_Type__c,,Public
+001bV00001VoZMNQA3,Orient Overseas (OOIL),Linkedn_URL__c,,https://www.linkedin.com/company/oocl
+001bV00001VoZMNQA3,Orient Overseas (OOIL),Account_Ownership_Type__c,,Subsidiary
+001bV00001VoZMOQA3,Orbia Advance Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/orbiaglobal
+001bV00001VoZMOQA3,Orbia Advance Corporation,Account_Ownership_Type__c,,Public
+001bV00001VoZMPQA3,Groupe Castel,Linkedn_URL__c,,https://www.linkedin.com/company/groupe-castel
+001bV00001VoZMPQA3,Groupe Castel,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMQQA3,Grupo Kaltex,Linkedn_URL__c,,https://www.linkedin.com/company/grupo-kaltex
+001bV00001VoZMQQA3,Grupo Kaltex,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMQQA3,Grupo Kaltex,AnnualRevenue,,1000000000
+001bV00001VoZMQQA3,Grupo Kaltex,Revenue_Data_Source__c,,Estimate
+001bV00001VoZMRQA3,Harbor Foods,Linkedn_URL__c,,https://www.linkedin.com/company/harbor-foods-group
+001bV00001VoZMRQA3,Harbor Foods,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMRQA3,Harbor Foods,AnnualRevenue,,1000000000
+001bV00001VoZMRQA3,Harbor Foods,Revenue_Data_Source__c,,Estimate
+001bV00001VoZMSQA3,Hendrix Genetics,Linkedn_URL__c,,https://www.linkedin.com/company/hendrix-genetics
+001bV00001VoZMSQA3,Hendrix Genetics,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMTQA3,HOLT Group,Linkedn_URL__c,,https://www.linkedin.com/company/holt-grp
+001bV00001VoZMTQA3,HOLT Group,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMTQA3,HOLT Group,AnnualRevenue,,1500000000
+001bV00001VoZMTQA3,HOLT Group,Revenue_Data_Source__c,,Estimate
+001bV00001VoZMUQA3,Hunter Douglas,Linkedn_URL__c,,https://www.linkedin.com/company/hunter-douglas
+001bV00001VoZMUQA3,Hunter Douglas,Account_Ownership_Type__c,,PE-backed
+001bV00001VoZMUQA3,Hunter Douglas,AnnualRevenue,,4500000000
+001bV00001VoZMUQA3,Hunter Douglas,Revenue_Data_Source__c,,Estimate
+001bV00001VoZMVQA3,Hutchison Ports,Linkedn_URL__c,,https://www.linkedin.com/company/hutchison-port-holdings
+001bV00001VoZMVQA3,Hutchison Ports,Account_Ownership_Type__c,,Subsidiary
+001bV00001VoZMWQA3,IBG Industrie-Beteiligungs-Gesellschaft (ABICOR),Account_Ownership_Type__c,,Privately held
+001bV00001VoZMXQA3,Industrias Bachoco,Linkedn_URL__c,,https://www.linkedin.com/company/bachoco
+001bV00001VoZMXQA3,Industrias Bachoco,Account_Ownership_Type__c,,Public
+001bV00001VoZMYQA3,INEOS,Linkedn_URL__c,,https://www.linkedin.com/company/ineos
+001bV00001VoZMYQA3,INEOS,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMZQA3,Ingram Industries,Linkedn_URL__c,,https://www.linkedin.com/company/ingram-industries
+001bV00001VoZMZQA3,Ingram Industries,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMZQA3,Ingram Industries,AnnualRevenue,,2100000000
+001bV00001VoZMZQA3,Ingram Industries,Revenue_Data_Source__c,,Estimate
+001bV00001VoZMaQAN,JCB,Linkedn_URL__c,,https://www.linkedin.com/company/jcb
+001bV00001VoZMaQAN,JCB,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMbQAN,JERA,Linkedn_URL__c,,https://www.linkedin.com/company/jera-co-inc
+001bV00001VoZMbQAN,JERA,Account_Ownership_Type__c,,Other
+001bV00001VoZMcQAN,John Lewis Partnership,Linkedn_URL__c,,https://www.linkedin.com/company/john-lewis-partnership
+001bV00001VoZMcQAN,John Lewis Partnership,Account_Ownership_Type__c,,Other
+001bV00001VoZMdQAN,Jumbo Groep Holding,Linkedn_URL__c,,https://www.linkedin.com/company/jumbo-supermarkten
+001bV00001VoZMdQAN,Jumbo Groep Holding,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMeQAN,Liebherr Group,Linkedn_URL__c,,https://www.linkedin.com/company/liebherr
+001bV00001VoZMeQAN,Liebherr Group,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMfQAN,Loews Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/loews-corporation
+001bV00001VoZMfQAN,Loews Corporation,Account_Ownership_Type__c,,Public
+001bV00001VoZMgQAN,LS Cable & System,Linkedn_URL__c,,https://www.linkedin.com/company/lscns
+001bV00001VoZMgQAN,LS Cable & System,Account_Ownership_Type__c,,Subsidiary
+001bV00001VoZMhQAN,Mack Group,Linkedn_URL__c,,https://www.linkedin.com/company/mack-molding-company
+001bV00001VoZMhQAN,Mack Group,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMiQAN,Madison Industries,Linkedn_URL__c,,https://www.linkedin.com/company/madison-industries
+001bV00001VoZMiQAN,Madison Industries,Account_Ownership_Type__c,,Privately held
+001bV00001VoZMiQAN,Madison Industries,AnnualRevenue,,3340000000
+001bV00001VoZMiQAN,Madison Industries,Revenue_Data_Source__c,,Estimate
+001bV00001VoZMjQAN,Massy Group,Linkedn_URL__c,,https://www.linkedin.com/company/massy-group-of-companies
+001bV00001VoZMjQAN,Massy Group,Account_Ownership_Type__c,,Public
+001bV00001VoZMkQAN,Mavis Tire Express Services,Linkedn_URL__c,,https://www.linkedin.com/company/mavis-tire
+001bV00001VoZMkQAN,Mavis Tire Express Services,Account_Ownership_Type__c,,PE-backed
+001bV00001VoZMkQAN,Mavis Tire Express Services,AnnualRevenue,,1600000000
+001bV00001VoZMkQAN,Mavis Tire Express Services,Revenue_Data_Source__c,,Estimate
+001bV00001VoZMlQAN,MBDA,Linkedn_URL__c,,https://www.linkedin.com/company/mbda
+001bV00001VoZMlQAN,MBDA,Account_Ownership_Type__c,,Other
+001bV00001VoZMmQAN,Fortidia (MBE Worldwide),Linkedn_URL__c,,https://www.linkedin.com/company/mail-boxes-etc--worldwide
+001bV00001VoZMmQAN,Fortidia (MBE Worldwide),Account_Ownership_Type__c,,PE-backed
+001bV00001Vptg1QAB,AD Ports Group,Linkedn_URL__c,,https://www.linkedin.com/company/adportsgroup
+001bV00001Vptg1QAB,AD Ports Group,Account_Ownership_Type__c,,Government
+001bV00001Vptg2QAB,AGC,Linkedn_URL__c,,https://www.linkedin.com/company/agc-group
+001bV00001Vptg2QAB,AGC,Account_Ownership_Type__c,,Public
+001bV00001Vptg3QAB,Agrolimen,Linkedn_URL__c,,https://www.linkedin.com/company/agrolimen
+001bV00001Vptg3QAB,Agrolimen,Account_Ownership_Type__c,,Privately held
+001bV00001Vptg4QAB,Air France-KLM,Linkedn_URL__c,,https://www.linkedin.com/company/air-france--klm
+001bV00001Vptg4QAB,Air France-KLM,Account_Ownership_Type__c,,Public
+001bV00001Vptg5QAB,Handtmann Group,Linkedn_URL__c,,https://www.linkedin.com/company/albert-handtmann-holding-gmbh-&-co-kg
+001bV00001Vptg5QAB,Handtmann Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vptg6QAB,Alps Alpine,Linkedn_URL__c,,https://www.linkedin.com/company/alpsalpine
+001bV00001Vptg6QAB,Alps Alpine,Account_Ownership_Type__c,,Public
+001bV00001Vptg7QAB,América Movil,Linkedn_URL__c,,https://www.linkedin.com/company/am-rica-m-vil
+001bV00001Vptg7QAB,América Movil,Account_Ownership_Type__c,,Public
+001bV00001Vptg8QAB,ANDRITZ,Linkedn_URL__c,,https://www.linkedin.com/company/andritz
+001bV00001Vptg8QAB,ANDRITZ,Account_Ownership_Type__c,,Public
+001bV00001Vptg9QAB,Asahi Group Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/asahigroup-holdings
+001bV00001Vptg9QAB,Asahi Group Holdings,Account_Ownership_Type__c,,Public
+001bV00001VptgAQAR,A.S. Watson Group,Account_Ownership_Type__c,,Subsidiary
+001bV00001VptgBQAR,Auchan Retail International,Linkedn_URL__c,,https://www.linkedin.com/company/auchan
+001bV00001VptgBQAR,Auchan Retail International,Account_Ownership_Type__c,,Subsidiary
+001bV00001VptgCQAR,APA Corporation,Account_Ownership_Type__c,,Public
+001bV00001VptgDQAR,Bending Spoons,Linkedn_URL__c,,https://www.linkedin.com/company/bendingspoons
+001bV00001VptgDQAR,Bending Spoons,Account_Ownership_Type__c,,VC
+001bV00001VptgEQAR,Booking Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/bookingholdings
+001bV00001VptgEQAR,Booking Holdings,Account_Ownership_Type__c,,Public
+001bV00001VptgFQAR,CACI International,Linkedn_URL__c,,https://www.linkedin.com/company/caci-international-inc
+001bV00001VptgFQAR,CACI International,Account_Ownership_Type__c,,Public
+001bV00001VptgGQAR,Canon,Linkedn_URL__c,,https://www.linkedin.com/company/canon-inc-
+001bV00001VptgGQAR,Canon,Account_Ownership_Type__c,,Public
+001bV00001VptgHQAR,Beast Industries,Account_Ownership_Type__c,,VC
+001bV00001VptgIQAR,Geopost,Linkedn_URL__c,,https://www.linkedin.com/company/geopost
+001bV00001VptgIQAR,Geopost,Account_Ownership_Type__c,,Subsidiary
+001bV00001VptgJQAR,Getlink,Linkedn_URL__c,,https://www.linkedin.com/company/getlink
+001bV00001VptgJQAR,Getlink,Account_Ownership_Type__c,,Public
+001bV00001VptgKQAR,Colruyt Group,Linkedn_URL__c,,https://www.linkedin.com/company/colruytgroup
+001bV00001VptgKQAR,Colruyt Group,Account_Ownership_Type__c,,Public
+001bV00001VpwyrQAB,Mean Well Enterprises,Linkedn_URL__c,,https://www.linkedin.com/company/mean-well-enterprises-co-ltd
+001bV00001VpwyrQAB,Mean Well Enterprises,Account_Ownership_Type__c,,Privately held
+001bV00001VpwysQAB,MEIKO Group,Linkedn_URL__c,,https://www.linkedin.com/company/meiko-group
+001bV00001VpwysQAB,MEIKO Group,Account_Ownership_Type__c,,Privately held
+001bV00001VpwysQAB,MEIKO Group,AnnualRevenue,,290000000
+001bV00001VpwysQAB,MEIKO Group,Revenue_Data_Source__c,,Estimate
+001bV00001VpwytQAB,Menarini Group,Linkedn_URL__c,,https://www.linkedin.com/company/menarini
+001bV00001VpwytQAB,Menarini Group,Account_Ownership_Type__c,,Privately held
+001bV00001VpwyuQAB,Merz Group,Linkedn_URL__c,,https://www.linkedin.com/company/merz-pharma-group
+001bV00001VpwyuQAB,Merz Group,Account_Ownership_Type__c,,Privately held
+001bV00001VpwyuQAB,Merz Group,AnnualRevenue,,2825000000
+001bV00001VpwyuQAB,Merz Group,Revenue_Data_Source__c,,Reported
+001bV00001VpwyvQAB,Novamex,Linkedn_URL__c,,https://www.linkedin.com/company/novamex
+001bV00001VpwyvQAB,Novamex,Account_Ownership_Type__c,,Privately held
+001bV00001VpwyvQAB,Novamex,AnnualRevenue,,76400000
+001bV00001VpwyvQAB,Novamex,Revenue_Data_Source__c,,Estimate
+001bV00001VpwywQAB,ÖBB-Holding AG,Linkedn_URL__c,,https://www.linkedin.com/company/obb
+001bV00001VpwywQAB,ÖBB-Holding AG,Account_Ownership_Type__c,,Government
+001bV00001VpwyxQAB,Penske Corporation,Account_Ownership_Type__c,,Privately held
+001bV00001VpwyxQAB,Penske Corporation,AnnualRevenue,,43000000000
+001bV00001VpwyxQAB,Penske Corporation,Revenue_Data_Source__c,,Reported
+001bV00001VpwyyQAB,Petroineos,Account_Ownership_Type__c,,Other
+001bV00001VpwyyQAB,Petroineos,AnnualRevenue,,28300000000
+001bV00001VpwyyQAB,Petroineos,Revenue_Data_Source__c,,Reported
+001bV00001VpwyzQAB,Plansee Group,Linkedn_URL__c,,https://www.linkedin.com/company/plansee-group
+001bV00001VpwyzQAB,Plansee Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vpwz0QAB,Pon Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/pon
+001bV00001Vpwz0QAB,Pon Holdings,Account_Ownership_Type__c,,Privately held
+001bV00001Vpwz1QAB,PSA International,Linkedn_URL__c,,https://www.linkedin.com/company/globalpsa
+001bV00001Vpwz1QAB,PSA International,Account_Ownership_Type__c,,Government
+001bV00001Vpwz2QAB,Quorum Software,Linkedn_URL__c,,https://www.linkedin.com/company/quorum-software
+001bV00001Vpwz2QAB,Quorum Software,Account_Ownership_Type__c,,PE-backed
+001bV00001Vpwz2QAB,Quorum Software,AnnualRevenue,,316000000
+001bV00001Vpwz2QAB,Quorum Software,Revenue_Data_Source__c,,Estimate
+001bV00001Vpwz3QAB,RECARO Group,Linkedn_URL__c,,https://www.linkedin.com/company/recaro-holding-gmbh
+001bV00001Vpwz3QAB,RECARO Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vpwz4QAB,Resonac Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/resonac
+001bV00001Vpwz4QAB,Resonac Holdings,Account_Ownership_Type__c,,Public
+001bV00001Vpwz5QAB,Omni Retail Enterprises,Account_Ownership_Type__c,,Privately held
+001bV00001Vpwz6QAB,Revvity,Linkedn_URL__c,,https://www.linkedin.com/company/revvity
+001bV00001Vpwz6QAB,Revvity,Account_Ownership_Type__c,,Public
+001bV00001Vpwz7QAB,Ricoh,Linkedn_URL__c,,https://www.linkedin.com/company/ricohgroup
+001bV00001Vpwz7QAB,Ricoh,Account_Ownership_Type__c,,Public
+001bV00001Vpwz8QAB,RR Global,Linkedn_URL__c,,https://www.linkedin.com/company/rrglobal
+001bV00001Vpwz8QAB,RR Global,Account_Ownership_Type__c,,Privately held
+001bV00001Vpwz9QAB,RXO,Linkedn_URL__c,,https://www.linkedin.com/company/rxoinc
+001bV00001Vpwz9QAB,RXO,Account_Ownership_Type__c,,Public
+001bV00001VpwzAQAR,Safran,Linkedn_URL__c,,https://www.linkedin.com/company/safran
+001bV00001VpwzAQAR,Safran,Account_Ownership_Type__c,,Public
+001bV00001VpwzBQAR,Sakata INX Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/sakatainxcorporation
+001bV00001VpwzBQAR,Sakata INX Corporation,Account_Ownership_Type__c,,Public
+001bV00001VpwzCQAR,Exemplar Luxury Group (Saks Global),Linkedn_URL__c,,https://www.linkedin.com/company/exemplar-luxury-group
+001bV00001VpwzCQAR,Exemplar Luxury Group (Saks Global),Account_Ownership_Type__c,,Privately held
+001bV00001VpwzCQAR,Exemplar Luxury Group (Saks Global),AnnualRevenue,,7300000000
+001bV00001VpwzCQAR,Exemplar Luxury Group (Saks Global),Revenue_Data_Source__c,,Estimate
+001bV00001VpwzDQAR,Samvardhana Motherson International,Linkedn_URL__c,,https://www.linkedin.com/company/mothersongroup
+001bV00001VpwzDQAR,Samvardhana Motherson International,Account_Ownership_Type__c,,Public
+001bV00001VpwzEQAR,San Miguel Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/san-miguel-corporation
+001bV00001VpwzEQAR,San Miguel Corporation,Account_Ownership_Type__c,,Public
+001bV00001VpwzFQAR,Sany Heavy Industry,Linkedn_URL__c,,https://www.linkedin.com/company/sany-heavy-industry
+001bV00001VpwzFQAR,Sany Heavy Industry,Account_Ownership_Type__c,,Public
+001bV00001VpwzGQAR,Savencia Fromage & Dairy,Linkedn_URL__c,,https://www.linkedin.com/company/savencia-groupe
+001bV00001VpwzGQAR,Savencia Fromage & Dairy,Account_Ownership_Type__c,,Public
+001bV00001VpwzHQAR,Sea Limited,Linkedn_URL__c,,https://www.linkedin.com/company/seagrp
+001bV00001VpwzHQAR,Sea Limited,Account_Ownership_Type__c,,Public
+001bV00001VpwzIQAR,Seaboard Transport Group,Linkedn_URL__c,,https://www.linkedin.com/company/seaboardtransportgroup
+001bV00001VpwzIQAR,Seaboard Transport Group,Account_Ownership_Type__c,,Privately held
+001bV00001VpwzIQAR,Seaboard Transport Group,AnnualRevenue,,707000000
+001bV00001VpwzIQAR,Seaboard Transport Group,Revenue_Data_Source__c,,Estimate
+001bV00001VpwzJQAR,The Washington Companies,Account_Ownership_Type__c,,Privately held
+001bV00001VpwzJQAR,The Washington Companies,AnnualRevenue,,2000000000
+001bV00001VpwzJQAR,The Washington Companies,Revenue_Data_Source__c,,Estimate
+001bV00001VpwzKQAR,Serco Group plc,Linkedn_URL__c,,https://www.linkedin.com/company/serco
+001bV00001VpwzKQAR,Serco Group plc,Account_Ownership_Type__c,,Public
+001bV00001VpwzLQAR,SHEIN,Account_Ownership_Type__c,,VC
+001bV00001VpwzMQAR,SHV Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/shv
+001bV00001VpwzMQAR,SHV Holdings,Account_Ownership_Type__c,,Privately held
+001bV00001VpwzNQAR,Sigdo Koppers,Linkedn_URL__c,,https://www.linkedin.com/company/sigdo-koppers-sa
+001bV00001VpwzNQAR,Sigdo Koppers,Account_Ownership_Type__c,,Public
+001bV00001VpwzOQAR,Simpson Manufacturing,Account_Ownership_Type__c,,Public
+001bV00001VpwzPQAR,SK Inc.,Account_Ownership_Type__c,,Public
+001bV00001VpwzQQAR,SK hynix,Linkedn_URL__c,,https://www.linkedin.com/company/sk-hynix
+001bV00001VpwzQQAR,SK hynix,Account_Ownership_Type__c,,Public
+001bV00001VpwzRQAR,SK Innovation,Linkedn_URL__c,,https://www.linkedin.com/company/sk-innovation
+001bV00001VpwzRQAR,SK Innovation,Account_Ownership_Type__c,,Subsidiary
+001bV00001VpwzSQAR,SNCF Group,Linkedn_URL__c,,https://www.linkedin.com/company/groupe-sncf
+001bV00001VpwzSQAR,SNCF Group,Account_Ownership_Type__c,,Government
+001bV00001VpwzTQAR,Solar A/S,Account_Ownership_Type__c,,Public
+001bV00001VpwzUQAR,Sonepar,Linkedn_URL__c,,https://www.linkedin.com/company/sonepar
+001bV00001VpwzUQAR,Sonepar,Account_Ownership_Type__c,,Privately held
+001bV00001VpwzVQAR,SOPREMA Group,Account_Ownership_Type__c,,Privately held
+001bV00001VpwzWQAR,SPIE SA,Linkedn_URL__c,,https://www.linkedin.com/company/spie_2
+001bV00001VpwzWQAR,SPIE SA,Account_Ownership_Type__c,,Public
+001bV00001VpwzXQAR,SRM Concrete,Linkedn_URL__c,,https://www.linkedin.com/company/srmconcrete
+001bV00001VpwzXQAR,SRM Concrete,Account_Ownership_Type__c,,Privately held
+001bV00001VpwzXQAR,SRM Concrete,AnnualRevenue,,5400000000
+001bV00001VpwzXQAR,SRM Concrete,Revenue_Data_Source__c,,Estimate
+001bV00001VpwzYQAR,Sumitomo Rubber Industries,Account_Ownership_Type__c,,Public
+001bV00001VpwzZQAR,Sun Pharmaceutical Industries Ltd,Linkedn_URL__c,,https://www.linkedin.com/company/sun-pharma
+001bV00001VpwzZQAR,Sun Pharmaceutical Industries Ltd,Account_Ownership_Type__c,,Public
+001bV00001VpwzaQAB,TCC Group (Taiwan Cement),Linkedn_URL__c,,https://www.linkedin.com/company/tcc-group-holdings
+001bV00001VpwzaQAB,TCC Group (Taiwan Cement),Account_Ownership_Type__c,,Public
+001bV00001VpwzbQAB,Tata Steel Limited,Linkedn_URL__c,,https://www.linkedin.com/company/tatasteelltd
+001bV00001VpwzbQAB,Tata Steel Limited,Account_Ownership_Type__c,,Public
+001bV00001VpwzcQAB,Techtronic Industries,Linkedn_URL__c,,https://www.linkedin.com/company/techtronic-industries
+001bV00001VpwzcQAB,Techtronic Industries,Account_Ownership_Type__c,,Public
+001bV00001VpwzdQAB,Tecnoglass,Linkedn_URL__c,,https://www.linkedin.com/company/tecnoglass
+001bV00001VpwzdQAB,Tecnoglass,Account_Ownership_Type__c,,Public
+001bV00001VpwzeQAB,Telefónica S.A.,Linkedn_URL__c,,https://www.linkedin.com/company/telefonica
+001bV00001VpwzeQAB,Telefónica S.A.,Account_Ownership_Type__c,,Public
+001bV00001VpwzfQAB,Telephone and Data Systems (TDS),Linkedn_URL__c,,https://www.linkedin.com/company/-tds-
+001bV00001VpwzfQAB,Telephone and Data Systems (TDS),Account_Ownership_Type__c,,Public
+001bV00001VpwzgQAB,Tenaris,Linkedn_URL__c,,https://www.linkedin.com/company/tenaris
+001bV00001VpwzgQAB,Tenaris,Account_Ownership_Type__c,,Public
+001bV00001VpwzhQAB,Terumo Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/terumo-global
+001bV00001VpwzhQAB,Terumo Corporation,Account_Ownership_Type__c,,Public
+001bV00001VpwziQAB,Tokyo Electron Limited,Linkedn_URL__c,,https://www.linkedin.com/company/tokyoelectron
+001bV00001VpwziQAB,Tokyo Electron Limited,Account_Ownership_Type__c,,Public
+001bV00001VpwzjQAB,Toyota Tsusho Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/toyota-tsusho-corporation
+001bV00001VpwzjQAB,Toyota Tsusho Corporation,Account_Ownership_Type__c,,Public
+001bV00001VpwzkQAB,Transat A.T. Inc.,Linkedn_URL__c,,https://www.linkedin.com/company/transat
+001bV00001VpwzkQAB,Transat A.T. Inc.,Account_Ownership_Type__c,,Public
+001bV00001VpwzlQAB,Transgourmet,Account_Ownership_Type__c,,Subsidiary
+001bV00001VpwzmQAB,Transport UK Group,Account_Ownership_Type__c,,Privately held
+001bV00001VpwznQAB,Ultrapar Participações,Linkedn_URL__c,,https://www.linkedin.com/company/-ultra
+001bV00001VpwznQAB,Ultrapar Participações,Account_Ownership_Type__c,,Public
+001bV00001VpwzoQAB,UnitedHealth Group,Linkedn_URL__c,,https://www.linkedin.com/company/unitedhealth-group
+001bV00001VpwzoQAB,UnitedHealth Group,Account_Ownership_Type__c,,Public
+001bV00001VpwzpQAB,University of Tennessee System,Linkedn_URL__c,,https://www.linkedin.com/company/utsystem
+001bV00001VpwzpQAB,University of Tennessee System,Account_Ownership_Type__c,,Government
+001bV00001VpwzqQAB,VINCI,Linkedn_URL__c,,https://www.linkedin.com/company/vinci
+001bV00001VpwzqQAB,VINCI,Account_Ownership_Type__c,,Public
+001bV00001VpwzrQAB,Ziggo Group (VodafoneZiggo),Linkedn_URL__c,,https://www.linkedin.com/company/ziggo-nl
+001bV00001VpwzrQAB,Ziggo Group (VodafoneZiggo),Account_Ownership_Type__c,,Other
+001bV00001VpwzsQAB,Wesfarmers,Linkedn_URL__c,,https://www.linkedin.com/company/wesfarmers
+001bV00001VpwzsQAB,Wesfarmers,Account_Ownership_Type__c,,Public
+001bV00001VpxZxQAJ,WT Microelectronics,Linkedn_URL__c,,https://www.linkedin.com/company/wt
+001bV00001VpxZxQAJ,WT Microelectronics,Account_Ownership_Type__c,,Public
+001bV00001VpxZyQAJ,Yageo Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/yageogroup
+001bV00001VpxZyQAJ,Yageo Corporation,Account_Ownership_Type__c,,Public
+001bV00001VpxZzQAJ,Yamaha Motor,Linkedn_URL__c,,https://www.linkedin.com/company/yamaha-motor-company
+001bV00001VpxZzQAJ,Yamaha Motor,Account_Ownership_Type__c,,Public
+001bV00001Vpxa0QAB,Yanmar Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/yanmar
+001bV00001Vpxa0QAB,Yanmar Holdings,Account_Ownership_Type__c,,Privately held
+001bV00001Vpxa1QAB,Yazaki Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/yazaki-corporation
+001bV00001Vpxa1QAB,Yazaki Corporation,Account_Ownership_Type__c,,Privately held
+001bV00001Vpxa1QAB,Yazaki Corporation,AnnualRevenue,,17600000000
+001bV00001Vpxa1QAB,Yazaki Corporation,Revenue_Data_Source__c,,Estimate
+001bV00001Vpxa2QAB,ZEISS Group,Linkedn_URL__c,,https://www.linkedin.com/company/zeiss
+001bV00001Vpxa2QAB,ZEISS Group,Account_Ownership_Type__c,,Privately held
+001bV00001VuzRVQAZ,Misto Holdings (formerly FILA Holdings),Linkedn_URL__c,,https://www.linkedin.com/company/misto-holdings-corp
+001bV00001VuzRVQAZ,Misto Holdings (formerly FILA Holdings),Account_Ownership_Type__c,,Public
+001bV00001VuzRWQAZ,Lotte Corporation,Account_Ownership_Type__c,,Public
+001bV00001VuzRWQAZ,Lotte Corporation,AnnualRevenue,,11580000000
+001bV00001VuzRWQAZ,Lotte Corporation,Revenue_Data_Source__c,,Reported
+001bV00001VuzRXQAZ,AG Anadolu Grubu Holding,Account_Ownership_Type__c,,Public
+001bV00001VuzRXQAZ,AG Anadolu Grubu Holding,AnnualRevenue,,15941000000
+001bV00001VuzRXQAZ,AG Anadolu Grubu Holding,Revenue_Data_Source__c,,Reported
+001bV00001VuzRYQAZ,Royal Golden Eagle (RGE),Linkedn_URL__c,,https://www.linkedin.com/company/rgegroup
+001bV00001VuzRYQAZ,Royal Golden Eagle (RGE),Account_Ownership_Type__c,,Privately held
+001bV00001VuzRYQAZ,Royal Golden Eagle (RGE),AnnualRevenue,,3162000000
+001bV00001VuzRYQAZ,Royal Golden Eagle (RGE),Revenue_Data_Source__c,,Estimate
+001bV00001VuzRZQAZ,APR Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/aprcorp
+001bV00001VuzRZQAZ,APR Corporation,Account_Ownership_Type__c,,Public
+001bV00001VuzRaQAJ,Goodai Global,Account_Ownership_Type__c,,Privately held
+001bV00001VuzRbQAJ,Vitamin Well,Account_Ownership_Type__c,,PE-backed
+001bV00001VuzRbQAJ,Vitamin Well,AnnualRevenue,,560000000
+001bV00001VuzRbQAJ,Vitamin Well,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRcQAJ,Siete Foods,Linkedn_URL__c,,https://www.linkedin.com/company/siete-foods
+001bV00001VuzRcQAJ,Siete Foods,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRcQAJ,Siete Foods,AnnualRevenue,,400000000
+001bV00001VuzRcQAJ,Siete Foods,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRdQAJ,Huel,Linkedn_URL__c,,https://www.linkedin.com/company/huel
+001bV00001VuzRdQAJ,Huel,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzReQAJ,Grenade,Linkedn_URL__c,,https://www.linkedin.com/company/grenadeofficial
+001bV00001VuzReQAJ,Grenade,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzReQAJ,Grenade,AnnualRevenue,,102900000
+001bV00001VuzReQAJ,Grenade,Revenue_Data_Source__c,,Reported
+001bV00001VuzRfQAJ,Bloom Nutrition,Linkedn_URL__c,,https://www.linkedin.com/company/bloom-nutrition-llc
+001bV00001VuzRfQAJ,Bloom Nutrition,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRfQAJ,Bloom Nutrition,AnnualRevenue,,200000000
+001bV00001VuzRfQAJ,Bloom Nutrition,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRgQAJ,GHOST,Linkedn_URL__c,,https://www.linkedin.com/company/ghost-lifestyle
+001bV00001VuzRgQAJ,GHOST,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRgQAJ,GHOST,AnnualRevenue,,550000000
+001bV00001VuzRgQAJ,GHOST,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRhQAJ,Rhode,Linkedn_URL__c,,https://www.linkedin.com/company/rhodeskin
+001bV00001VuzRhQAJ,Rhode,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRiQAJ,Touchland,Linkedn_URL__c,,https://www.linkedin.com/company/touchland
+001bV00001VuzRiQAJ,Touchland,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRjQAJ,Wild Refill,Linkedn_URL__c,,https://www.linkedin.com/company/wildrefill
+001bV00001VuzRjQAJ,Wild Refill,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRjQAJ,Wild Refill,AnnualRevenue,,19000000
+001bV00001VuzRjQAJ,Wild Refill,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRkQAJ,Kylie Cosmetics,Linkedn_URL__c,,https://www.linkedin.com/company/kylie-cosmetics-llc
+001bV00001VuzRkQAJ,Kylie Cosmetics,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRkQAJ,Kylie Cosmetics,AnnualRevenue,,200000000
+001bV00001VuzRkQAJ,Kylie Cosmetics,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRlQAJ,Medik8,Linkedn_URL__c,,https://www.linkedin.com/company/medik8
+001bV00001VuzRlQAJ,Medik8,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRlQAJ,Medik8,AnnualRevenue,,86000000
+001bV00001VuzRlQAJ,Medik8,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRmQAJ,K18,Linkedn_URL__c,,https://www.linkedin.com/company/khairpep-inc-
+001bV00001VuzRmQAJ,K18,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRmQAJ,K18,AnnualRevenue,,300000000
+001bV00001VuzRmQAJ,K18,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRnQAJ,Hero Cosmetics,Linkedn_URL__c,,https://www.linkedin.com/company/herocosmetics
+001bV00001VuzRnQAJ,Hero Cosmetics,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRnQAJ,Hero Cosmetics,AnnualRevenue,,179000000
+001bV00001VuzRnQAJ,Hero Cosmetics,Revenue_Data_Source__c,,Reported
+001bV00001VuzRoQAJ,Liquid I.V.,Linkedn_URL__c,,https://www.linkedin.com/company/liquid-i-v-
+001bV00001VuzRoQAJ,Liquid I.V.,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRoQAJ,Liquid I.V.,AnnualRevenue,,1000000000
+001bV00001VuzRoQAJ,Liquid I.V.,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRpQAJ,Orgain,Linkedn_URL__c,,https://www.linkedin.com/company/orgain
+001bV00001VuzRpQAJ,Orgain,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRpQAJ,Orgain,AnnualRevenue,,300000000
+001bV00001VuzRpQAJ,Orgain,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRqQAJ,Built Brands,Linkedn_URL__c,,https://www.linkedin.com/company/built-brands
+001bV00001VuzRqQAJ,Built Brands,Account_Ownership_Type__c,,Privately held
+001bV00001VuzRrQAJ,Fulfil Nutrition,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRrQAJ,Fulfil Nutrition,AnnualRevenue,,112000000
+001bV00001VuzRrQAJ,Fulfil Nutrition,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRsQAJ,LesserEvil,Linkedn_URL__c,,https://www.linkedin.com/company/lesserevil-snack-foods
+001bV00001VuzRsQAJ,LesserEvil,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRsQAJ,LesserEvil,AnnualRevenue,,165000000
+001bV00001VuzRsQAJ,LesserEvil,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRtQAJ,BuzzBallz,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRtQAJ,BuzzBallz,AnnualRevenue,,200000000
+001bV00001VuzRtQAJ,BuzzBallz,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRuQAJ,Boulder Canyon,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRuQAJ,Boulder Canyon,AnnualRevenue,,200000000
+001bV00001VuzRuQAJ,Boulder Canyon,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRvQAJ,Cutwater Spirits,Linkedn_URL__c,,https://www.linkedin.com/company/cutwater
+001bV00001VuzRvQAJ,Cutwater Spirits,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRvQAJ,Cutwater Spirits,AnnualRevenue,,43000000
+001bV00001VuzRvQAJ,Cutwater Spirits,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRwQAJ,BeatBox Beverages,Linkedn_URL__c,,https://www.linkedin.com/company/beatbox-beverages-llc
+001bV00001VuzRwQAJ,BeatBox Beverages,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRwQAJ,BeatBox Beverages,AnnualRevenue,,175000000
+001bV00001VuzRwQAJ,BeatBox Beverages,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRxQAJ,Myprotein,Linkedn_URL__c,,https://www.linkedin.com/company/myprotein
+001bV00001VuzRxQAJ,Myprotein,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRxQAJ,Myprotein,AnnualRevenue,,804000000
+001bV00001VuzRxQAJ,Myprotein,Revenue_Data_Source__c,,Reported
+001bV00001VuzRyQAJ,Deliciously Ella,Linkedn_URL__c,,https://www.linkedin.com/company/deliciously-ella-ltd-
+001bV00001VuzRyQAJ,Deliciously Ella,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRyQAJ,Deliciously Ella,AnnualRevenue,,2236000
+001bV00001VuzRyQAJ,Deliciously Ella,Revenue_Data_Source__c,,Estimate
+001bV00001VuzRzQAJ,yfood,Linkedn_URL__c,,https://www.linkedin.com/company/yfoodlabs
+001bV00001VuzRzQAJ,yfood,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzRzQAJ,yfood,AnnualRevenue,,170000000
+001bV00001VuzRzQAJ,yfood,Revenue_Data_Source__c,,Reported
+001bV00001VuzS0QAJ,Kevin's Natural Foods,Linkedn_URL__c,,https://www.linkedin.com/company/kevinsnaturalfoods
+001bV00001VuzS0QAJ,Kevin's Natural Foods,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzS0QAJ,Kevin's Natural Foods,AnnualRevenue,,140000000
+001bV00001VuzS0QAJ,Kevin's Natural Foods,Revenue_Data_Source__c,,Estimate
+001bV00001VuzS1QAJ,Simple Mills,Linkedn_URL__c,,https://www.linkedin.com/company/simple-mills-llc
+001bV00001VuzS1QAJ,Simple Mills,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzS2QAJ,Lily's Sweets,Linkedn_URL__c,,https://www.linkedin.com/company/lilyssweets
+001bV00001VuzS2QAJ,Lily's Sweets,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzS2QAJ,Lily's Sweets,AnnualRevenue,,110000000
+001bV00001VuzS2QAJ,Lily's Sweets,Revenue_Data_Source__c,,Estimate
+001bV00001VuzS3QAJ,Wonderbelly,Linkedn_URL__c,,https://www.linkedin.com/company/wonderbelly
+001bV00001VuzS3QAJ,Wonderbelly,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzS3QAJ,Wonderbelly,AnnualRevenue,,15800000
+001bV00001VuzS3QAJ,Wonderbelly,Revenue_Data_Source__c,,Estimate
+001bV00001VuzS4QAJ,Power Crunch,Linkedn_URL__c,,https://www.linkedin.com/company/power-crunch
+001bV00001VuzS4QAJ,Power Crunch,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzS4QAJ,Power Crunch,AnnualRevenue,,122000000
+001bV00001VuzS4QAJ,Power Crunch,Revenue_Data_Source__c,,Estimate
+001bV00001VuzS5QAJ,Graza,Linkedn_URL__c,,https://www.linkedin.com/company/graza
+001bV00001VuzS5QAJ,Graza,Account_Ownership_Type__c,,VC
+001bV00001VuzS6QAJ,Mid-Day Squares,Linkedn_URL__c,,https://www.linkedin.com/company/mid-day-squares
+001bV00001VuzS6QAJ,Mid-Day Squares,Account_Ownership_Type__c,,VC
+001bV00001VuzS6QAJ,Mid-Day Squares,AnnualRevenue,,32000000
+001bV00001VuzS6QAJ,Mid-Day Squares,Revenue_Data_Source__c,,Estimate
+001bV00001VuzS7QAJ,Magic Spoon,Linkedn_URL__c,,https://www.linkedin.com/company/magic-spoon-cereal
+001bV00001VuzS7QAJ,Magic Spoon,Account_Ownership_Type__c,,VC
+001bV00001VuzS7QAJ,Magic Spoon,AnnualRevenue,,42000000
+001bV00001VuzS7QAJ,Magic Spoon,Revenue_Data_Source__c,,Estimate
+001bV00001VuzS8QAJ,Congo Brands,Linkedn_URL__c,,https://www.linkedin.com/company/congo-brands
+001bV00001VuzS8QAJ,Congo Brands,Account_Ownership_Type__c,,Privately held
+001bV00001VuzS8QAJ,Congo Brands,AnnualRevenue,,1200000000
+001bV00001VuzS8QAJ,Congo Brands,Revenue_Data_Source__c,,Estimate
+001bV00001VuzS9QAJ,Glossier,Linkedn_URL__c,,https://www.linkedin.com/company/glossier
+001bV00001VuzS9QAJ,Glossier,Account_Ownership_Type__c,,VC
+001bV00001VuzS9QAJ,Glossier,AnnualRevenue,,224000000
+001bV00001VuzS9QAJ,Glossier,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSAQAZ,Anua,Linkedn_URL__c,,https://www.linkedin.com/company/the-founders-inc
+001bV00001VuzSAQAZ,Anua,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSAQAZ,Anua,AnnualRevenue,,313600000
+001bV00001VuzSAQAZ,Anua,Revenue_Data_Source__c,,Reported
+001bV00001VuzSBQAZ,Summer Fridays,Linkedn_URL__c,,https://www.linkedin.com/company/summer-fridays
+001bV00001VuzSBQAZ,Summer Fridays,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSBQAZ,Summer Fridays,AnnualRevenue,,150000000
+001bV00001VuzSBQAZ,Summer Fridays,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSCQAZ,Glow Recipe,Linkedn_URL__c,,https://www.linkedin.com/company/glow-recipe
+001bV00001VuzSCQAZ,Glow Recipe,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSCQAZ,Glow Recipe,AnnualRevenue,,300000000
+001bV00001VuzSCQAZ,Glow Recipe,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSDQAZ,Tower 28,Linkedn_URL__c,,https://www.linkedin.com/company/tower28beauty
+001bV00001VuzSDQAZ,Tower 28,Account_Ownership_Type__c,,VC
+001bV00001VuzSDQAZ,Tower 28,AnnualRevenue,,40000000
+001bV00001VuzSDQAZ,Tower 28,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSEQAZ,Merit Beauty,Linkedn_URL__c,,https://www.linkedin.com/company/meritbeauty
+001bV00001VuzSEQAZ,Merit Beauty,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSEQAZ,Merit Beauty,AnnualRevenue,,112500000
+001bV00001VuzSEQAZ,Merit Beauty,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSFQAZ,Supergoop!,Linkedn_URL__c,,https://www.linkedin.com/company/supergoop-
+001bV00001VuzSFQAZ,Supergoop!,Account_Ownership_Type__c,,PE-backed
+001bV00001VuzSFQAZ,Supergoop!,AnnualRevenue,,250000000
+001bV00001VuzSFQAZ,Supergoop!,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSGQAZ,The Inkey List,Linkedn_URL__c,,https://www.linkedin.com/company/be-for-beauty
+001bV00001VuzSGQAZ,The Inkey List,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSGQAZ,The Inkey List,AnnualRevenue,,100000000
+001bV00001VuzSGQAZ,The Inkey List,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSHQAZ,Byoma,Linkedn_URL__c,,https://www.linkedin.com/company/byoma
+001bV00001VuzSHQAZ,Byoma,Account_Ownership_Type__c,,PE-backed
+001bV00001VuzSHQAZ,Byoma,AnnualRevenue,,320000000
+001bV00001VuzSHQAZ,Byoma,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSIQAZ,Phlur,Linkedn_URL__c,,https://www.linkedin.com/company/phlur-fragrance
+001bV00001VuzSIQAZ,Phlur,Account_Ownership_Type__c,,PE-backed
+001bV00001VuzSIQAZ,Phlur,AnnualRevenue,,112500000
+001bV00001VuzSIQAZ,Phlur,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSJQAZ,Maelys Cosmetics,Linkedn_URL__c,,https://www.linkedin.com/company/maelyscosmetics
+001bV00001VuzSJQAZ,Maelys Cosmetics,Account_Ownership_Type__c,,VC
+001bV00001VuzSJQAZ,Maelys Cosmetics,AnnualRevenue,,175000000
+001bV00001VuzSJQAZ,Maelys Cosmetics,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSKQAZ,Starface,Linkedn_URL__c,,https://www.linkedin.com/company/starface-world-inc
+001bV00001VuzSKQAZ,Starface,Account_Ownership_Type__c,,VC
+001bV00001VuzSKQAZ,Starface,AnnualRevenue,,90000000
+001bV00001VuzSKQAZ,Starface,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSLQAZ,Lume Deodorant,Linkedn_URL__c,,https://www.linkedin.com/company/lume-deodorant
+001bV00001VuzSLQAZ,Lume Deodorant,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzSLQAZ,Lume Deodorant,AnnualRevenue,,43000000
+001bV00001VuzSLQAZ,Lume Deodorant,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSMQAZ,Necessaire,Linkedn_URL__c,,https://www.linkedin.com/company/necessaire-inc
+001bV00001VuzSMQAZ,Necessaire,Account_Ownership_Type__c,,VC
+001bV00001VuzSMQAZ,Necessaire,AnnualRevenue,,11000000
+001bV00001VuzSMQAZ,Necessaire,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSNQAZ,Oddity Tech (Il Makiage),Linkedn_URL__c,,https://www.linkedin.com/company/odditytech
+001bV00001VuzSNQAZ,Oddity Tech (Il Makiage),Account_Ownership_Type__c,,Public
+001bV00001VuzSOQAZ,The Honest Company,Linkedn_URL__c,,https://www.linkedin.com/company/the-honest-company
+001bV00001VuzSOQAZ,The Honest Company,Account_Ownership_Type__c,,Public
+001bV00001VuzSPQAZ,Gisou,Linkedn_URL__c,,https://www.linkedin.com/company/gisou-official
+001bV00001VuzSPQAZ,Gisou,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSPQAZ,Gisou,AnnualRevenue,,43000000
+001bV00001VuzSPQAZ,Gisou,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSQQAZ,Prose,Linkedn_URL__c,,https://www.linkedin.com/company/hairprose
+001bV00001VuzSQQAZ,Prose,Account_Ownership_Type__c,,VC
+001bV00001VuzSQQAZ,Prose,AnnualRevenue,,165000000
+001bV00001VuzSQQAZ,Prose,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSRQAZ,Function of Beauty,Linkedn_URL__c,,https://www.linkedin.com/company/functionofbeauty
+001bV00001VuzSRQAZ,Function of Beauty,Account_Ownership_Type__c,,VC
+001bV00001VuzSRQAZ,Function of Beauty,AnnualRevenue,,137500000
+001bV00001VuzSRQAZ,Function of Beauty,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSSQAZ,Bubble Skincare,Linkedn_URL__c,,https://www.linkedin.com/company/bubble-facecare
+001bV00001VuzSSQAZ,Bubble Skincare,Account_Ownership_Type__c,,VC
+001bV00001VuzSSQAZ,Bubble Skincare,AnnualRevenue,,100000000
+001bV00001VuzSSQAZ,Bubble Skincare,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSTQAZ,Topicals,Linkedn_URL__c,,https://www.linkedin.com/company/mytopicals
+001bV00001VuzSTQAZ,Topicals,Account_Ownership_Type__c,,VC
+001bV00001VuzSTQAZ,Topicals,AnnualRevenue,,25000000
+001bV00001VuzSTQAZ,Topicals,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSUQAZ,Ilia Beauty,Linkedn_URL__c,,https://www.linkedin.com/company/ilia-beauty
+001bV00001VuzSUQAZ,Ilia Beauty,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzSUQAZ,Ilia Beauty,AnnualRevenue,,200000000
+001bV00001VuzSUQAZ,Ilia Beauty,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSVQAZ,Salt & Stone,Linkedn_URL__c,,https://www.linkedin.com/company/saltandstone29
+001bV00001VuzSVQAZ,Salt & Stone,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSWQAZ,111SKIN,Linkedn_URL__c,,https://www.linkedin.com/company/111skin-ltd
+001bV00001VuzSWQAZ,111SKIN,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSWQAZ,111SKIN,AnnualRevenue,,28450000
+001bV00001VuzSWQAZ,111SKIN,Revenue_Data_Source__c,,Reported
+001bV00001VuzSXQAZ,LMNT,Linkedn_URL__c,,https://www.linkedin.com/company/drink-lmnt
+001bV00001VuzSXQAZ,LMNT,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSXQAZ,LMNT,AnnualRevenue,,206000000
+001bV00001VuzSXQAZ,LMNT,Revenue_Data_Source__c,,Reported
+001bV00001VuzSYQAZ,Ka'Chava,Linkedn_URL__c,,https://www.linkedin.com/company/kachava
+001bV00001VuzSYQAZ,Ka'Chava,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSYQAZ,Ka'Chava,AnnualRevenue,,22800000
+001bV00001VuzSYQAZ,Ka'Chava,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSZQAZ,Thorne,Linkedn_URL__c,,https://www.linkedin.com/company/thorne-health
+001bV00001VuzSZQAZ,Thorne,Account_Ownership_Type__c,,PE-backed
+001bV00001VuzSZQAZ,Thorne,AnnualRevenue,,500000000
+001bV00001VuzSZQAZ,Thorne,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSaQAJ,Momentous,Linkedn_URL__c,,https://www.linkedin.com/company/livemomentous
+001bV00001VuzSaQAJ,Momentous,Account_Ownership_Type__c,,VC
+001bV00001VuzSbQAJ,Gruns,Linkedn_URL__c,,https://www.linkedin.com/company/gruns
+001bV00001VuzSbQAJ,Gruns,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzSbQAJ,Gruns,AnnualRevenue,,300000000
+001bV00001VuzSbQAJ,Gruns,Revenue_Data_Source__c,,Estimate
+001bV00001VuzScQAJ,Cymbiotika,Linkedn_URL__c,,https://www.linkedin.com/company/cymbiotika
+001bV00001VuzScQAJ,Cymbiotika,Account_Ownership_Type__c,,VC
+001bV00001VuzScQAJ,Cymbiotika,AnnualRevenue,,150000000
+001bV00001VuzScQAJ,Cymbiotika,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSdQAJ,OWYN,Linkedn_URL__c,,https://www.linkedin.com/company/onlywhatyouneed
+001bV00001VuzSdQAJ,OWYN,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzSdQAJ,OWYN,AnnualRevenue,,145000000
+001bV00001VuzSdQAJ,OWYN,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSeQAJ,Melinda's,Linkedn_URL__c,,https://www.linkedin.com/company/melindasfoods
+001bV00001VuzSeQAJ,Melinda's,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSeQAJ,Melinda's,AnnualRevenue,,30000000
+001bV00001VuzSeQAJ,Melinda's,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSfQAJ,Samyang Foods,Linkedn_URL__c,,https://www.linkedin.com/company/samyangfoods
+001bV00001VuzSfQAJ,Samyang Foods,Account_Ownership_Type__c,,Public
+001bV00001VuzSgQAJ,GuruNanda,Linkedn_URL__c,,https://www.linkedin.com/company/gurunandallc
+001bV00001VuzSgQAJ,GuruNanda,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSgQAJ,GuruNanda,AnnualRevenue,,15800000
+001bV00001VuzSgQAJ,GuruNanda,Revenue_Data_Source__c,,Estimate
+001bV00001VuzShQAJ,Huy Fong Foods,Linkedn_URL__c,,https://www.linkedin.com/company/huy-fong-foods-inc
+001bV00001VuzShQAJ,Huy Fong Foods,Account_Ownership_Type__c,,Privately held
+001bV00001VuzShQAJ,Huy Fong Foods,AnnualRevenue,,150000000
+001bV00001VuzShQAJ,Huy Fong Foods,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSiQAJ,Kendamil,Linkedn_URL__c,,https://www.linkedin.com/company/kendalnutricare
+001bV00001VuzSiQAJ,Kendamil,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSiQAJ,Kendamil,AnnualRevenue,,69000000
+001bV00001VuzSiQAJ,Kendamil,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSjQAJ,ByHeart,Linkedn_URL__c,,https://www.linkedin.com/company/byheartnutrition
+001bV00001VuzSjQAJ,ByHeart,Account_Ownership_Type__c,,VC
+001bV00001VuzSjQAJ,ByHeart,AnnualRevenue,,43000000
+001bV00001VuzSjQAJ,ByHeart,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSkQAJ,Spindrift,Linkedn_URL__c,,https://www.linkedin.com/company/drinkspindrift
+001bV00001VuzSkQAJ,Spindrift,Account_Ownership_Type__c,,PE-backed
+001bV00001VuzSkQAJ,Spindrift,AnnualRevenue,,400000000
+001bV00001VuzSkQAJ,Spindrift,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSlQAJ,Health-Ade,Linkedn_URL__c,,https://www.linkedin.com/company/healthade
+001bV00001VuzSlQAJ,Health-Ade,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzSlQAJ,Health-Ade,AnnualRevenue,,50000000
+001bV00001VuzSlQAJ,Health-Ade,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSmQAJ,GT's Living Foods,Linkedn_URL__c,,https://www.linkedin.com/company/gts-kombucha
+001bV00001VuzSmQAJ,GT's Living Foods,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSmQAJ,GT's Living Foods,AnnualRevenue,,355000000
+001bV00001VuzSmQAJ,GT's Living Foods,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSnQAJ,Recess,Linkedn_URL__c,,https://www.linkedin.com/company/drinkrecess
+001bV00001VuzSnQAJ,Recess,Account_Ownership_Type__c,,VC
+001bV00001VuzSnQAJ,Recess,AnnualRevenue,,30000000
+001bV00001VuzSnQAJ,Recess,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSoQAJ,Waterloo Sparkling Water,Linkedn_URL__c,,https://www.linkedin.com/company/waterloo-sparkling-water
+001bV00001VuzSoQAJ,Waterloo Sparkling Water,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSoQAJ,Waterloo Sparkling Water,AnnualRevenue,,150000000
+001bV00001VuzSoQAJ,Waterloo Sparkling Water,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSpQAJ,Fevertree Drinks,Linkedn_URL__c,,https://www.linkedin.com/company/fever-tree
+001bV00001VuzSpQAJ,Fevertree Drinks,Account_Ownership_Type__c,,Public
+001bV00001VuzSqQAJ,Lucky Saint,Linkedn_URL__c,,https://www.linkedin.com/company/luckysaint
+001bV00001VuzSqQAJ,Lucky Saint,Account_Ownership_Type__c,,VC
+001bV00001VuzSqQAJ,Lucky Saint,AnnualRevenue,,2240000
+001bV00001VuzSqQAJ,Lucky Saint,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSrQAJ,Au Vodka,Linkedn_URL__c,,https://www.linkedin.com/company/au-vodka
+001bV00001VuzSrQAJ,Au Vodka,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzSrQAJ,Au Vodka,AnnualRevenue,,106000000
+001bV00001VuzSrQAJ,Au Vodka,Revenue_Data_Source__c,,Reported
+001bV00001VuzSsQAJ,Jason's Sourdough,Linkedn_URL__c,,https://www.linkedin.com/company/geary's-bakeries-limited
+001bV00001VuzSsQAJ,Jason's Sourdough,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSsQAJ,Jason's Sourdough,AnnualRevenue,,117300000
+001bV00001VuzSsQAJ,Jason's Sourdough,Revenue_Data_Source__c,,Reported
+001bV00001VuzStQAJ,Biotiful Gut Health,Linkedn_URL__c,,https://www.linkedin.com/company/bio-tiful-gut-health
+001bV00001VuzStQAJ,Biotiful Gut Health,Account_Ownership_Type__c,,Subsidiary
+001bV00001VuzSuQAJ,Moju,Linkedn_URL__c,,https://www.linkedin.com/company/mojudrinks
+001bV00001VuzSuQAJ,Moju,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSuQAJ,Moju,AnnualRevenue,,2240000
+001bV00001VuzSuQAJ,Moju,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSvQAJ,Tenzing,Linkedn_URL__c,,https://www.linkedin.com/company/tenzing-natural-energy
+001bV00001VuzSvQAJ,Tenzing,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSvQAJ,Tenzing,AnnualRevenue,,2240000
+001bV00001VuzSvQAJ,Tenzing,Revenue_Data_Source__c,,Estimate
+001bV00001VuzSwQAJ,Jimmy's Iced Coffee,Linkedn_URL__c,,https://www.linkedin.com/company/jimmys-iced-coffee
+001bV00001VuzSwQAJ,Jimmy's Iced Coffee,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSwQAJ,Jimmy's Iced Coffee,AnnualRevenue,,17400000
+001bV00001VuzSwQAJ,Jimmy's Iced Coffee,Revenue_Data_Source__c,,Reported
+001bV00001VuzSxQAJ,Pip & Nut,Linkedn_URL__c,,https://www.linkedin.com/company/pipandnut
+001bV00001VuzSxQAJ,Pip & Nut,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSyQAJ,Little Moons,Linkedn_URL__c,,https://www.linkedin.com/company/littlemoons
+001bV00001VuzSyQAJ,Little Moons,Account_Ownership_Type__c,,Privately held
+001bV00001VuzSyQAJ,Little Moons,AnnualRevenue,,56600000
+001bV00001VuzSyQAJ,Little Moons,Revenue_Data_Source__c,,Reported
+001bV00001VuzSzQAJ,Dash Water,Linkedn_URL__c,,https://www.linkedin.com/company/dash-water
+001bV00001VuzSzQAJ,Dash Water,Account_Ownership_Type__c,,VC
+001bV00001VuzSzQAJ,Dash Water,AnnualRevenue,,22000000
+001bV00001VuzSzQAJ,Dash Water,Revenue_Data_Source__c,,Reported
+001bV00001VuzT0QAJ,Heights,Linkedn_URL__c,,https://www.linkedin.com/company/heights
+001bV00001VuzT0QAJ,Heights,Account_Ownership_Type__c,,VC
+001bV00001VuzT0QAJ,Heights,AnnualRevenue,,39000000
+001bV00001VuzT0QAJ,Heights,Revenue_Data_Source__c,,Reported
+001bV00001VuzT1QAJ,Tony's Chocolonely,Linkedn_URL__c,,https://www.linkedin.com/company/tony's-chocolonely
+001bV00001VuzT1QAJ,Tony's Chocolonely,Account_Ownership_Type__c,,Privately held
+001bV00001VuzT1QAJ,Tony's Chocolonely,AnnualRevenue,,259000000
+001bV00001VuzT1QAJ,Tony's Chocolonely,Revenue_Data_Source__c,,Reported
+001bV00001VuzT2QAJ,Holy Energy,Linkedn_URL__c,,https://www.linkedin.com/company/holysoftdrinks
+001bV00001VuzT2QAJ,Holy Energy,Account_Ownership_Type__c,,VC
+001bV00001VuzT2QAJ,Holy Energy,AnnualRevenue,,192000000
+001bV00001VuzT2QAJ,Holy Energy,Revenue_Data_Source__c,,Estimate
+001bV00001Vv5QSQAZ,Pemex,Linkedn_URL__c,,https://www.linkedin.com/company/pemex
+001bV00001Vv5QSQAZ,Pemex,Account_Ownership_Type__c,,Government
+001bV00001Vv5QTQAZ,EP Group,Linkedn_URL__c,,https://www.linkedin.com/company/ep-group-a-s
+001bV00001Vv5QTQAZ,EP Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5QUQAZ,Orlen,Linkedn_URL__c,,https://www.linkedin.com/company/orlen-s.a.
+001bV00001Vv5QUQAZ,Orlen,Account_Ownership_Type__c,,Public
+001bV00001Vv5QVQAZ,Coop Group,Linkedn_URL__c,,https://www.linkedin.com/company/coop_2
+001bV00001Vv5QVQAZ,Coop Group,Account_Ownership_Type__c,,Cooperative
+001bV00001Vv5QWQAZ,Jerónimo Martins,Linkedn_URL__c,,https://www.linkedin.com/company/jeronimo-martins
+001bV00001Vv5QWQAZ,Jerónimo Martins,Account_Ownership_Type__c,,Public
+001bV00001Vv5QXQAZ,CFE,Linkedn_URL__c,,https://www.linkedin.com/company/comisi-n-federal-de-electricidad
+001bV00001Vv5QXQAZ,CFE,Account_Ownership_Type__c,,Government
+001bV00001Vv5QYQAZ,AutoNation,Linkedn_URL__c,,https://www.linkedin.com/company/autonation
+001bV00001Vv5QYQAZ,AutoNation,Account_Ownership_Type__c,,Public
+001bV00001Vv5QZQAZ,Group 1 Automotive,Linkedn_URL__c,,https://www.linkedin.com/company/group1automotive
+001bV00001Vv5QZQAZ,Group 1 Automotive,Account_Ownership_Type__c,,Public
+001bV00001Vv5QaQAJ,Sonic Automotive,Linkedn_URL__c,,https://www.linkedin.com/company/sonic-automotive
+001bV00001Vv5QaQAJ,Sonic Automotive,Account_Ownership_Type__c,,Public
+001bV00001Vv5QbQAJ,Reliance,Linkedn_URL__c,,https://www.linkedin.com/company/reliance-rs
+001bV00001Vv5QbQAJ,Reliance,Account_Ownership_Type__c,,Public
+001bV00001Vv5QcQAJ,Public Service Enterprise Group,Linkedn_URL__c,,https://www.linkedin.com/company/pseg
+001bV00001Vv5QcQAJ,Public Service Enterprise Group,Account_Ownership_Type__c,,Public
+001bV00001Vv5QdQAJ,Motorola Solutions,Linkedn_URL__c,,https://www.linkedin.com/company/motorolasolutions
+001bV00001Vv5QdQAJ,Motorola Solutions,Account_Ownership_Type__c,,Public
+001bV00001Vv5QeQAJ,Arista Networks,Linkedn_URL__c,,https://www.linkedin.com/company/arista-networks-inc
+001bV00001Vv5QeQAJ,Arista Networks,Account_Ownership_Type__c,,Public
+001bV00001Vv5QfQAJ,TransDigm Group,Linkedn_URL__c,,https://www.linkedin.com/company/transdigmgrp
+001bV00001Vv5QfQAJ,TransDigm Group,Account_Ownership_Type__c,,Public
+001bV00001Vv5QgQAJ,Amer Sports,Linkedn_URL__c,,https://www.linkedin.com/company/amersports
+001bV00001Vv5QgQAJ,Amer Sports,Account_Ownership_Type__c,,Public
+001bV00001Vv5QhQAJ,California Dairies,Linkedn_URL__c,,https://www.linkedin.com/company/californiadairiesinc
+001bV00001Vv5QhQAJ,California Dairies,Account_Ownership_Type__c,,Cooperative
+001bV00001Vv5QiQAJ,Grassland Dairy Products,Linkedn_URL__c,,https://www.linkedin.com/company/grassland-dairy-products-inc-
+001bV00001Vv5QiQAJ,Grassland Dairy Products,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5QjQAJ,Leroy Seafood,Linkedn_URL__c,,https://www.linkedin.com/company/leroyseafoodgroupasa
+001bV00001Vv5QjQAJ,Leroy Seafood,Account_Ownership_Type__c,,Subsidiary
+001bV00001Vv5QkQAJ,Becle (Jose Cuervo),Linkedn_URL__c,,https://www.linkedin.com/company/jose-cuervo
+001bV00001Vv5QkQAJ,Becle (Jose Cuervo),Account_Ownership_Type__c,,Public
+001bV00001Vv5QlQAJ,Canada Packers,Linkedn_URL__c,,https://www.linkedin.com/company/canada-packers-inc
+001bV00001Vv5QlQAJ,Canada Packers,Account_Ownership_Type__c,,Public
+001bV00001Vv5QmQAJ,Organic Valley (CROPP),Linkedn_URL__c,,https://www.linkedin.com/company/organic-valley
+001bV00001Vv5QmQAJ,Organic Valley (CROPP),Account_Ownership_Type__c,,Cooperative
+001bV00001Vv5QnQAJ,Agri-Mark,Linkedn_URL__c,,https://www.linkedin.com/company/agri-mark-inc.
+001bV00001Vv5QnQAJ,Agri-Mark,Account_Ownership_Type__c,,Cooperative
+001bV00001Vv5QoQAJ,Grupo Herdez,Linkedn_URL__c,,https://www.linkedin.com/company/grupo-herdez
+001bV00001Vv5QoQAJ,Grupo Herdez,Account_Ownership_Type__c,,Public
+001bV00001Vv5QpQAJ,Kerry Dairy Ireland,Linkedn_URL__c,,https://www.linkedin.com/company/kinislagroup
+001bV00001Vv5QpQAJ,Kerry Dairy Ireland,Account_Ownership_Type__c,,Subsidiary
+001bV00001Vv5QqQAJ,Dawn Meats,Linkedn_URL__c,,https://www.linkedin.com/company/dawnmeats
+001bV00001Vv5QqQAJ,Dawn Meats,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5QrQAJ,Tirlán,Linkedn_URL__c,,https://www.linkedin.com/company/tirlán
+001bV00001Vv5QrQAJ,Tirlán,Account_Ownership_Type__c,,Cooperative
+001bV00001Vv5QsQAJ,Cremonini,Linkedn_URL__c,,https://www.linkedin.com/company/cremonini-spa
+001bV00001Vv5QsQAJ,Cremonini,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5QtQAJ,PHW-Gruppe (Wiesenhof),Linkedn_URL__c,,https://www.linkedin.com/company/phw-gruppe-lohmann-&-co.-ag
+001bV00001Vv5QtQAJ,PHW-Gruppe (Wiesenhof),Account_Ownership_Type__c,,Privately held
+001bV00001Vv5QuQAJ,Atria,Linkedn_URL__c,,https://www.linkedin.com/company/atria-plc
+001bV00001Vv5QuQAJ,Atria,Account_Ownership_Type__c,,Public
+001bV00001Vv5QvQAJ,Fazer,Linkedn_URL__c,,https://www.linkedin.com/company/fazer
+001bV00001Vv5QvQAJ,Fazer,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5QwQAJ,Maspex,Linkedn_URL__c,,https://www.linkedin.com/company/maspex
+001bV00001Vv5QwQAJ,Maspex,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5QxQAJ,Mlekovita,Linkedn_URL__c,,https://www.linkedin.com/company/sm-mlekovita
+001bV00001Vv5QxQAJ,Mlekovita,Account_Ownership_Type__c,,Cooperative
+001bV00001Vv5QyQAJ,Diamond Pet Foods,Linkedn_URL__c,,https://www.linkedin.com/company/schell-&-kampeter-inc.
+001bV00001Vv5QyQAJ,Diamond Pet Foods,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5QzQAJ,SuKarne,Linkedn_URL__c,,https://www.linkedin.com/company/sukarne
+001bV00001Vv5QzQAJ,SuKarne,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5R0QAJ,Trafigura Group,Linkedn_URL__c,,https://www.linkedin.com/company/trafigura
+001bV00001Vv5R0QAJ,Trafigura Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5R1QAJ,Alibaba Group,Linkedn_URL__c,,https://www.linkedin.com/company/chinese-alibaba-group
+001bV00001Vv5R1QAJ,Alibaba Group,Account_Ownership_Type__c,,Public
+001bV00001Vv5R2QAJ,Hengli Group,Linkedn_URL__c,,https://www.linkedin.com/company/hengligroup
+001bV00001Vv5R2QAJ,Hengli Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5R3QAJ,Taiwan Semiconductor Manufacturing,Linkedn_URL__c,,https://www.linkedin.com/company/tsmc
+001bV00001Vv5R3QAJ,Taiwan Semiconductor Manufacturing,Account_Ownership_Type__c,,Public
+001bV00001Vv5R4QAJ,BYD,Linkedn_URL__c,,https://www.linkedin.com/company/byd
+001bV00001Vv5R4QAJ,BYD,Account_Ownership_Type__c,,Public
+001bV00001Vv5R5QAJ,Zhejiang Rongsheng Holding Group,Linkedn_URL__c,,https://www.linkedin.com/company/zhejiang-rongsheng-holding-group-co-ltd-
+001bV00001Vv5R5QAJ,Zhejiang Rongsheng Holding Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5R6QAJ,Indian Oil,Linkedn_URL__c,,https://www.linkedin.com/company/indian-oil-corp-limited
+001bV00001Vv5R6QAJ,Indian Oil,Account_Ownership_Type__c,,Public
+001bV00001Vv5R7QAJ,Shandong Weiqiao Pioneering Group,Linkedn_URL__c,,https://www.linkedin.com/company/shandong-weiqiao-pineering-group-co.-ltd.
+001bV00001Vv5R7QAJ,Shandong Weiqiao Pioneering Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5R8QAJ,Shenghong Holding Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5R9QAJ,PTT,Linkedn_URL__c,,https://www.linkedin.com/company/ptt-company-limited
+001bV00001Vv5R9QAJ,PTT,Account_Ownership_Type__c,,Public
+001bV00001Vv5RAQAZ,Kia,Linkedn_URL__c,,https://www.linkedin.com/company/kiaworldwide
+001bV00001Vv5RAQAZ,Kia,Account_Ownership_Type__c,,Public
+001bV00001Vv5RBQAZ,Pertamina,Linkedn_URL__c,,https://www.linkedin.com/company/pertamina
+001bV00001Vv5RBQAZ,Pertamina,Account_Ownership_Type__c,,Government
+001bV00001Vv5RCQAZ,Wilmar International,Linkedn_URL__c,,https://www.linkedin.com/company/wilmar-international
+001bV00001Vv5RCQAZ,Wilmar International,Account_Ownership_Type__c,,Public
+001bV00001Vv5RDQAZ,Wistron,Linkedn_URL__c,,https://www.linkedin.com/company/wistron
+001bV00001Vv5RDQAZ,Wistron,Account_Ownership_Type__c,,Public
+001bV00001Vv5REQAZ,Zhejiang Hengyi Group,Linkedn_URL__c,,https://www.linkedin.com/company/hengyi
+001bV00001Vv5REQAZ,Zhejiang Hengyi Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5RFQAZ,Koç Holding,Linkedn_URL__c,,https://www.linkedin.com/company/koc-holding
+001bV00001Vv5RFQAZ,Koç Holding,Account_Ownership_Type__c,,Public
+001bV00001Vv5RGQAZ,Oil & Natural Gas,Linkedn_URL__c,,https://www.linkedin.com/company/ongcltd
+001bV00001Vv5RGQAZ,Oil & Natural Gas,Account_Ownership_Type__c,,Public
+001bV00001Vv5RHQAZ,Quanta Computer,Linkedn_URL__c,,https://www.linkedin.com/company/quanta-computer-inc-
+001bV00001Vv5RHQAZ,Quanta Computer,Account_Ownership_Type__c,,Public
+001bV00001Vv5RIQAZ,Korea Electric Power,Linkedn_URL__c,,https://www.linkedin.com/company/korea-electric-power-corporation-kepco-
+001bV00001Vv5RIQAZ,Korea Electric Power,Account_Ownership_Type__c,,Public
+001bV00001Vv5RJQAZ,Xiaomi,Linkedn_URL__c,,https://www.linkedin.com/company/xiaomi-technology
+001bV00001Vv5RJQAZ,Xiaomi,Account_Ownership_Type__c,,Public
+001bV00001Vv5RKQAZ,Petronas,Linkedn_URL__c,,https://www.linkedin.com/company/petronas
+001bV00001Vv5RKQAZ,Petronas,Account_Ownership_Type__c,,Government
+001bV00001Vv5RLQAZ,Tsingshan Holding Group,Linkedn_URL__c,,https://www.linkedin.com/company/tsingshan-holding-group
+001bV00001Vv5RLQAZ,Tsingshan Holding Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5RMQAZ,Contemporary Amperex Technology (CATL),Linkedn_URL__c,,https://www.linkedin.com/company/contemporary-amperex-technology-gmbh
+001bV00001Vv5RMQAZ,Contemporary Amperex Technology (CATL),Account_Ownership_Type__c,,Public
+001bV00001Vv5RNQAZ,Bharat Petroleum,Linkedn_URL__c,,https://www.linkedin.com/company/bpcl
+001bV00001Vv5RNQAZ,Bharat Petroleum,Account_Ownership_Type__c,,Public
+001bV00001Vv5ROQAZ,Jingye Group,Linkedn_URL__c,,https://www.linkedin.com/company/jingye-group
+001bV00001Vv5ROQAZ,Jingye Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5RPQAZ,BHP Group,Linkedn_URL__c,,https://www.linkedin.com/company/bhp
+001bV00001Vv5RPQAZ,BHP Group,Account_Ownership_Type__c,,Public
+001bV00001Vv5RQQAZ,HD Hyundai,Linkedn_URL__c,,https://www.linkedin.com/company/hd-hyundai
+001bV00001Vv5RQQAZ,HD Hyundai,Account_Ownership_Type__c,,Public
+001bV00001Vv5RRQAZ,POSCO Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/posco
+001bV00001Vv5RRQAZ,POSCO Holdings,Account_Ownership_Type__c,,Public
+001bV00001Vv5RSQAZ,Luxshare Precision Industry,Linkedn_URL__c,,https://www.linkedin.com/company/luxshare
+001bV00001Vv5RSQAZ,Luxshare Precision Industry,Account_Ownership_Type__c,,Public
+001bV00001Vv5RTQAZ,S.F. Holding,Linkedn_URL__c,,https://www.linkedin.com/company/-sf
+001bV00001Vv5RTQAZ,S.F. Holding,Account_Ownership_Type__c,,Public
+001bV00001Vv5RUQAZ,KDDI,Linkedn_URL__c,,https://www.linkedin.com/company/kddi-corporation
+001bV00001Vv5RUQAZ,KDDI,Account_Ownership_Type__c,,Public
+001bV00001Vv5RVQAZ,Hailiang Group,Linkedn_URL__c,,https://www.linkedin.com/company/hai-liang
+001bV00001Vv5RVQAZ,Hailiang Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5RWQAZ,Jiangsu Shagang Group,Linkedn_URL__c,,https://www.linkedin.com/company/jiangsu-shagang-group-co.-ltd.
+001bV00001Vv5RWQAZ,Jiangsu Shagang Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5RXQAZ,Pegatron,Linkedn_URL__c,,https://www.linkedin.com/company/pegatron
+001bV00001Vv5RXQAZ,Pegatron,Account_Ownership_Type__c,,Public
+001bV00001Vv5RYQAZ,Perusahaan Listrik Negara,Linkedn_URL__c,,https://www.linkedin.com/company/pt-pln-persero-
+001bV00001Vv5RYQAZ,Perusahaan Listrik Negara,Account_Ownership_Type__c,,Government
+001bV00001Vv5RZQAZ,Delong Steel Industry Group,Linkedn_URL__c,,https://www.linkedin.com/company/delong-holdings-limited
+001bV00001Vv5RZQAZ,Delong Steel Industry Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5RaQAJ,New Hope Holding Group,Linkedn_URL__c,,https://www.linkedin.com/company/新希望集团-new-hope-group
+001bV00001Vv5RaQAJ,New Hope Holding Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5RbQAJ,Jardine Matheson,Linkedn_URL__c,,https://www.linkedin.com/company/jardine-matheson
+001bV00001Vv5RbQAJ,Jardine Matheson,Account_Ownership_Type__c,,Public
+001bV00001Vv5RcQAJ,Beijing Jianlong Heavy Industry Group,Account_Ownership_Type__c,,Privately held
+001bV00001Vv5RdQAJ,Vibra Energia,Linkedn_URL__c,,https://www.linkedin.com/company/vibra-energia
+001bV00001Vv5RdQAJ,Vibra Energia,Account_Ownership_Type__c,,Public
+001bV00001Vv5ReQAJ,Gree Electric,Linkedn_URL__c,,https://www.linkedin.com/company/gree-electric-appliances-inc-of-zhuhai
+001bV00001Vv5ReQAJ,Gree Electric,Account_Ownership_Type__c,,Public
+001bV00001Vv5RfQAJ,Uni-President Enterprises,Linkedn_URL__c,,https://www.linkedin.com/company/統一企業
+001bV00001Vv5RfQAJ,Uni-President Enterprises,Account_Ownership_Type__c,,Public
+001bV00001Vv5RgQAJ,Charoen Pokphand Foods,Linkedn_URL__c,,https://www.linkedin.com/company/cpf-group
+001bV00001Vv5RgQAJ,Charoen Pokphand Foods,Account_Ownership_Type__c,,Public
+001bV00001Vv5RhQAJ,Yili Group,Linkedn_URL__c,,https://www.linkedin.com/company/inner-mongolia-yili-industrial-group-co-ltd-
+001bV00001Vv5RhQAJ,Yili Group,Account_Ownership_Type__c,,Public
+001bV00001Vv5RiQAJ,China Mengniu Dairy,Linkedn_URL__c,,https://www.linkedin.com/company/蒙牛集团
+001bV00001Vv5RiQAJ,China Mengniu Dairy,Account_Ownership_Type__c,,Public
+001bV00001Vv5RjQAJ,Anta Sports,Linkedn_URL__c,,https://www.linkedin.com/company/anta
+001bV00001Vv5RjQAJ,Anta Sports,Account_Ownership_Type__c,,Public
+001bV00001Vv5RkQAJ,Tingyi (Master Kong),Linkedn_URL__c,,https://www.linkedin.com/company/康师傅控股有限公司
+001bV00001Vv5RkQAJ,Tingyi (Master Kong),Account_Ownership_Type__c,,Public
+001bV00001Vv5RlQAJ,Minerva Foods,Linkedn_URL__c,,https://www.linkedin.com/company/minerva-sa
+001bV00001Vv5RlQAJ,Minerva Foods,Account_Ownership_Type__c,,Public
+001bV00001Vv5RmQAJ,Thai Beverage,Linkedn_URL__c,,https://www.linkedin.com/company/thai-beverage-plc
+001bV00001Vv5RmQAJ,Thai Beverage,Account_Ownership_Type__c,,Public
+001bV00001Vv5RnQAJ,ITC Limited,Linkedn_URL__c,,https://www.linkedin.com/company/itc-limited
+001bV00001Vv5RnQAJ,ITC Limited,Account_Ownership_Type__c,,Public
+001bV00001Vv5RoQAJ,Bandai Namco,Linkedn_URL__c,,https://www.linkedin.com/company/namco-bandai-holdings-inc.
+001bV00001Vv5RoQAJ,Bandai Namco,Account_Ownership_Type__c,,Public
+001bV00001Vv5RpQAJ,Nongfu Spring,Linkedn_URL__c,,https://www.linkedin.com/company/nongfu-spring-co.-ltd
+001bV00001Vv5RpQAJ,Nongfu Spring,Account_Ownership_Type__c,,Public
+001bV00001Vv5RqQAJ,Savola Group,Linkedn_URL__c,,https://www.linkedin.com/company/savola-group
+001bV00001Vv5RqQAJ,Savola Group,Account_Ownership_Type__c,,Public
+001bV00001Vv5RrQAJ,Shanxi Xinghuacun Fen Wine,Linkedn_URL__c,,https://www.linkedin.com/company/shanxi-xinghuacun-fen-wine-factory-co-ltd-
+001bV00001Vv5RrQAJ,Shanxi Xinghuacun Fen Wine,Account_Ownership_Type__c,,Public
+001bV00001Vv5RsQAJ,Foshan Haitian Flavouring and Food,Linkedn_URL__c,,https://www.linkedin.com/company/海天味业
+001bV00001Vv5RsQAJ,Foshan Haitian Flavouring and Food,Account_Ownership_Type__c,,Public
+001bV00001Vv5RtQAJ,Thai Union Group,Linkedn_URL__c,,https://www.linkedin.com/company/thai-union-group-pcl.
+001bV00001Vv5RtQAJ,Thai Union Group,Account_Ownership_Type__c,,Public
+001bV00001Vv5RuQAJ,Want Want China,Linkedn_URL__c,,https://www.linkedin.com/company/want-want-china
+001bV00001Vv5RuQAJ,Want Want China,Account_Ownership_Type__c,,Public
+001bV00001Vv5RvQAJ,Toyo Suisan,Linkedn_URL__c,,https://www.linkedin.com/company/東洋水産（株）
+001bV00001Vv5RvQAJ,Toyo Suisan,Account_Ownership_Type__c,,Public
+001bV00001Vv5RwQAJ,CCU (Compañía Cervecerías Unidas),Linkedn_URL__c,,https://www.linkedin.com/company/companiacerveceriasunidas
+001bV00001Vv5RwQAJ,CCU (Compañía Cervecerías Unidas),Account_Ownership_Type__c,,Public
+001bV00001Vv5RxQAJ,Amorepacific,Linkedn_URL__c,,https://www.linkedin.com/company/amorepacific
+001bV00001Vv5RxQAJ,Amorepacific,Account_Ownership_Type__c,,Public
+001bV00001Vv5RyQAJ,Shimano,Linkedn_URL__c,,https://www.linkedin.com/company/shimano
+001bV00001Vv5RyQAJ,Shimano,Account_Ownership_Type__c,,Public
+001bV00001Vv5RzQAJ,Lion Corporation,Linkedn_URL__c,,https://www.linkedin.com/company/lion-corporation-jp
+001bV00001Vv5RzQAJ,Lion Corporation,Account_Ownership_Type__c,,Public
+001bV00001Vv5S0QAJ,Vinamilk,Linkedn_URL__c,,https://www.linkedin.com/company/vinamilk
+001bV00001Vv5S0QAJ,Vinamilk,Account_Ownership_Type__c,,Public
+001bV00001VvT1JQAV,Bega Cheese,Linkedn_URL__c,,https://www.linkedin.com/company/bega-group
+001bV00001VvT1JQAV,Bega Cheese,Account_Ownership_Type__c,,Public
+001bV00001VvT1KQAV,Ottogi,Linkedn_URL__c,,https://www.linkedin.com/company/ottogi-corporation
+001bV00001VvT1KQAV,Ottogi,Account_Ownership_Type__c,,Public
+001bV00001VvT1LQAV,Nongshim,Linkedn_URL__c,,https://www.linkedin.com/company/nongshim
+001bV00001VvT1LQAV,Nongshim,Account_Ownership_Type__c,,Public
+001bV00001VvT1MQAV,Orion Corp,Linkedn_URL__c,,https://www.linkedin.com/company/orioncorporation
+001bV00001VvT1MQAV,Orion Corp,Account_Ownership_Type__c,,Public
+001bV00001VvT1NQAV,Eastroc Beverage,Linkedn_URL__c,,https://www.linkedin.com/company/eastrocbeverage
+001bV00001VvT1NQAV,Eastroc Beverage,Account_Ownership_Type__c,,Public
+001bV00001VvT1OQAV,Inghams Group,Linkedn_URL__c,,https://www.linkedin.com/company/inghams-group-limited
+001bV00001VvT1OQAV,Inghams Group,Account_Ownership_Type__c,,Public
+001bV00001VvT1PQAV,Tiger Brands,Linkedn_URL__c,,https://www.linkedin.com/company/tiger-brands
+001bV00001VvT1PQAV,Tiger Brands,Account_Ownership_Type__c,,Public
+001bV00001VvT1QQAV,Tomy Company,Linkedn_URL__c,,https://www.linkedin.com/company/takaratomy
+001bV00001VvT1QQAV,Tomy Company,Account_Ownership_Type__c,,Public
+001bV00001VvT1RQAV,HiteJinro,Account_Ownership_Type__c,,Public
+001bV00001VvT1SQAV,Amul (GCMMF),Linkedn_URL__c,,https://www.linkedin.com/company/gcmmf
+001bV00001VvT1SQAV,Amul (GCMMF),Account_Ownership_Type__c,,Cooperative
+001bV00001VvT1TQAV,Arcor,Linkedn_URL__c,,https://www.linkedin.com/company/grupo-arcor
+001bV00001VvT1TQAV,Arcor,Account_Ownership_Type__c,,Privately held
+001bV00001VvT1UQAV,M. Dias Branco,Account_Ownership_Type__c,,Public
+001bV00001VvT1VQAV,Camil Alimentos,Linkedn_URL__c,,https://www.linkedin.com/company/camil-alimentos
+001bV00001VvT1VQAV,Camil Alimentos,Account_Ownership_Type__c,,Public
+001bV00001VvT1WQAV,Aurora Coop,Linkedn_URL__c,,https://www.linkedin.com/company/auroracoopoficial
+001bV00001VvT1WQAV,Aurora Coop,Account_Ownership_Type__c,,Cooperative
+001bV00001VvT1XQAV,Daesang,Linkedn_URL__c,,https://www.linkedin.com/company/daesang
+001bV00001VvT1XQAV,Daesang,Account_Ownership_Type__c,,Public
+001bV00001VvT1YQAV,Ülker Bisküvi,Linkedn_URL__c,,https://www.linkedin.com/company/ulker
+001bV00001VvT1YQAV,Ülker Bisküvi,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvT1ZQAV,MHP,Linkedn_URL__c,,https://www.linkedin.com/company/mhp-se
+001bV00001VvT1ZQAV,MHP,Account_Ownership_Type__c,,Public
+001bV00001VvT1aQAF,Pola Orbis,Linkedn_URL__c,,https://www.linkedin.com/company/pola-orbis-holdings-inc
+001bV00001VvT1aQAF,Pola Orbis,Account_Ownership_Type__c,,Public
+001bV00001VvT1bQAF,Grupo Boticário,Linkedn_URL__c,,https://www.linkedin.com/company/grupo-boticario
+001bV00001VvT1bQAF,Grupo Boticário,Account_Ownership_Type__c,,Privately held
+001bV00001VvT1cQAF,Hengan International,Linkedn_URL__c,,https://www.linkedin.com/company/heng-an-international-group
+001bV00001VvT1cQAF,Hengan International,Account_Ownership_Type__c,,Public
+001bV00001VvT1dQAF,Proya Cosmetics,Linkedn_URL__c,,https://www.linkedin.com/company/proyacosmetics
+001bV00001VvT1dQAF,Proya Cosmetics,Account_Ownership_Type__c,,Public
+001bV00001VvT1eQAF,Hypera Pharma,Account_Ownership_Type__c,,Public
+001bV00001VvT1fQAF,Dali Foods Group,Account_Ownership_Type__c,,Public
+001bV00001VvT1gQAF,Feihe International,Linkedn_URL__c,,https://www.linkedin.com/company/feihe
+001bV00001VvT1gQAF,Feihe International,Account_Ownership_Type__c,,Public
+001bV00001VvT1hQAF,Angel Yeast,Linkedn_URL__c,,https://www.linkedin.com/company/angel-yeast
+001bV00001VvT1hQAF,Angel Yeast,Account_Ownership_Type__c,,Public
+001bV00001VvT1iQAF,Agrosuper,Account_Ownership_Type__c,,Privately held
+001bV00001VvT1jQAF,Empresas Carozzi,Linkedn_URL__c,,https://www.linkedin.com/company/empresas-carozzi-s-a-
+001bV00001VvT1jQAF,Empresas Carozzi,Account_Ownership_Type__c,,Public
+001bV00001VvT1kQAF,Grupo 3corações,Linkedn_URL__c,,https://www.linkedin.com/company/3coracoes
+001bV00001VvT1kQAF,Grupo 3corações,Account_Ownership_Type__c,,Privately held
+001bV00001VvT1lQAF,First Pacific Company,Linkedn_URL__c,,https://www.linkedin.com/company/first-pacific-company-limited
+001bV00001VvT1lQAF,First Pacific Company,Account_Ownership_Type__c,,Public
+001bV00001VvT1mQAF,JG Summit Holdings,Linkedn_URL__c,,https://www.linkedin.com/company/officialjgsummit
+001bV00001VvT1mQAF,JG Summit Holdings,Account_Ownership_Type__c,,Public
+001bV00001VvTMHQA3,Oatside,Linkedn_URL__c,,https://www.linkedin.com/company/oatside
+001bV00001VvTMHQA3,Oatside,Account_Ownership_Type__c,,VC
+001bV00001VvTMHQA3,Oatside,AnnualRevenue,,74800000
+001bV00001VvTMHQA3,Oatside,Revenue_Data_Source__c,,Reported
+001bV00001VvTMIQA3,FAGE,Linkedn_URL__c,,https://www.linkedin.com/company/fage
+001bV00001VvTMIQA3,FAGE,Account_Ownership_Type__c,,Privately held
+001bV00001VvTMIQA3,FAGE,AnnualRevenue,,898200000
+001bV00001VvTMIQA3,FAGE,Revenue_Data_Source__c,,Reported
+001bV00001VvTMJQA3,Goodles,Linkedn_URL__c,,https://www.linkedin.com/company/goodles
+001bV00001VvTMJQA3,Goodles,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTMJQA3,Goodles,AnnualRevenue,,43000000
+001bV00001VvTMJQA3,Goodles,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMKQA3,Fishwife,Linkedn_URL__c,,https://www.linkedin.com/company/fishwife
+001bV00001VvTMKQA3,Fishwife,Account_Ownership_Type__c,,VC
+001bV00001VvTMKQA3,Fishwife,AnnualRevenue,,6000000
+001bV00001VvTMKQA3,Fishwife,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMLQA3,Fly By Jing,Linkedn_URL__c,,https://www.linkedin.com/company/flybyjing
+001bV00001VvTMLQA3,Fly By Jing,Account_Ownership_Type__c,,VC
+001bV00001VvTMLQA3,Fly By Jing,AnnualRevenue,,10000000
+001bV00001VvTMLQA3,Fly By Jing,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMMQA3,Truff,Linkedn_URL__c,,https://www.linkedin.com/company/truff-hot-sauce
+001bV00001VvTMMQA3,Truff,Account_Ownership_Type__c,,Privately held
+001bV00001VvTMMQA3,Truff,AnnualRevenue,,40000000
+001bV00001VvTMMQA3,Truff,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMNQA3,Carbone Fine Food,Linkedn_URL__c,,https://www.linkedin.com/company/carbone-fine-food
+001bV00001VvTMNQA3,Carbone Fine Food,Account_Ownership_Type__c,,Privately held
+001bV00001VvTMNQA3,Carbone Fine Food,AnnualRevenue,,100000000
+001bV00001VvTMNQA3,Carbone Fine Food,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMOQA3,Partake Foods,Linkedn_URL__c,,https://www.linkedin.com/company/partakefoods
+001bV00001VvTMOQA3,Partake Foods,Account_Ownership_Type__c,,VC
+001bV00001VvTMOQA3,Partake Foods,AnnualRevenue,,2240000
+001bV00001VvTMOQA3,Partake Foods,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMPQA3,Catalina Crunch,Linkedn_URL__c,,https://www.linkedin.com/company/catalina-crunch
+001bV00001VvTMPQA3,Catalina Crunch,Account_Ownership_Type__c,,VC
+001bV00001VvTMPQA3,Catalina Crunch,AnnualRevenue,,100000000
+001bV00001VvTMPQA3,Catalina Crunch,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMQQA3,Three Wishes,Linkedn_URL__c,,https://www.linkedin.com/company/three-wishes-cereal
+001bV00001VvTMQQA3,Three Wishes,Account_Ownership_Type__c,,VC
+001bV00001VvTMQQA3,Three Wishes,AnnualRevenue,,2240000
+001bV00001VvTMQQA3,Three Wishes,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMRQA3,Purely Elizabeth,Linkedn_URL__c,,https://www.linkedin.com/company/purely-elizabeth
+001bV00001VvTMRQA3,Purely Elizabeth,Account_Ownership_Type__c,,Privately held
+001bV00001VvTMSQA3,Clio Snacks,Linkedn_URL__c,,https://www.linkedin.com/company/clio-snacks
+001bV00001VvTMSQA3,Clio Snacks,Account_Ownership_Type__c,,PE-backed
+001bV00001VvTMSQA3,Clio Snacks,AnnualRevenue,,85000000
+001bV00001VvTMSQA3,Clio Snacks,Revenue_Data_Source__c,,Reported
+001bV00001VvTMTQA3,Unreal Snacks,Linkedn_URL__c,,https://www.linkedin.com/company/unreal-brands
+001bV00001VvTMTQA3,Unreal Snacks,Account_Ownership_Type__c,,VC
+001bV00001VvTMTQA3,Unreal Snacks,AnnualRevenue,,7070000
+001bV00001VvTMTQA3,Unreal Snacks,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMUQA3,SkinnyDipped,Linkedn_URL__c,,https://www.linkedin.com/company/skinny-dipped
+001bV00001VvTMUQA3,SkinnyDipped,Account_Ownership_Type__c,,VC
+001bV00001VvTMUQA3,SkinnyDipped,AnnualRevenue,,100000000
+001bV00001VvTMUQA3,SkinnyDipped,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMVQA3,Legendary Foods,Linkedn_URL__c,,https://www.linkedin.com/company/legendary-foods-us
+001bV00001VvTMVQA3,Legendary Foods,Account_Ownership_Type__c,,Bootstrapped
+001bV00001VvTMVQA3,Legendary Foods,AnnualRevenue,,121000000
+001bV00001VvTMVQA3,Legendary Foods,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMWQA3,BRC Inc. (Black Rifle Coffee),Linkedn_URL__c,,https://www.linkedin.com/company/black-rifle-coffee-company
+001bV00001VvTMWQA3,BRC Inc. (Black Rifle Coffee),Account_Ownership_Type__c,,Public
+001bV00001VvTMXQA3,Ollie,Linkedn_URL__c,,https://www.linkedin.com/company/ollie-pets
+001bV00001VvTMXQA3,Ollie,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTMXQA3,Ollie,AnnualRevenue,,115040000
+001bV00001VvTMXQA3,Ollie,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMYQA3,Open Farm,Linkedn_URL__c,,https://www.linkedin.com/company/open-farm-inc-
+001bV00001VvTMYQA3,Open Farm,Account_Ownership_Type__c,,VC
+001bV00001VvTMYQA3,Open Farm,AnnualRevenue,,30000000
+001bV00001VvTMYQA3,Open Farm,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMZQA3,Stella & Chewy's,Linkedn_URL__c,,https://www.linkedin.com/company/stella-&-chewy's
+001bV00001VvTMZQA3,Stella & Chewy's,Account_Ownership_Type__c,,Privately held
+001bV00001VvTMZQA3,Stella & Chewy's,AnnualRevenue,,100000000
+001bV00001VvTMZQA3,Stella & Chewy's,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMaQAN,Smalls,Linkedn_URL__c,,https://www.linkedin.com/company/smallsforcats
+001bV00001VvTMaQAN,Smalls,Account_Ownership_Type__c,,VC
+001bV00001VvTMaQAN,Smalls,AnnualRevenue,,100000000
+001bV00001VvTMaQAN,Smalls,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMbQAN,BARK,Linkedn_URL__c,,https://www.linkedin.com/company/bark-thedogcompany
+001bV00001VvTMbQAN,BARK,Account_Ownership_Type__c,,Public
+001bV00001VvTMcQAN,Blueland,Linkedn_URL__c,,https://www.linkedin.com/company/liveblueland
+001bV00001VvTMcQAN,Blueland,Account_Ownership_Type__c,,VC
+001bV00001VvTMcQAN,Blueland,AnnualRevenue,,15800000
+001bV00001VvTMcQAN,Blueland,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMdQAN,Grove Collaborative,Linkedn_URL__c,,https://www.linkedin.com/company/grove-collaborative
+001bV00001VvTMdQAN,Grove Collaborative,Account_Ownership_Type__c,,Public
+001bV00001VvTMeQAN,Smol,Linkedn_URL__c,,https://www.linkedin.com/company/smolproducts
+001bV00001VvTMeQAN,Smol,Account_Ownership_Type__c,,VC
+001bV00001VvTMeQAN,Smol,AnnualRevenue,,55400000
+001bV00001VvTMeQAN,Smol,Revenue_Data_Source__c,,Reported
+001bV00001VvTMfQAN,Dropps,Linkedn_URL__c,,https://www.linkedin.com/company/dropps
+001bV00001VvTMfQAN,Dropps,Account_Ownership_Type__c,,Privately held
+001bV00001VvTMfQAN,Dropps,AnnualRevenue,,15800000
+001bV00001VvTMfQAN,Dropps,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMgQAN,Cerebelly,Linkedn_URL__c,,https://www.linkedin.com/company/cerebelly
+001bV00001VvTMgQAN,Cerebelly,Account_Ownership_Type__c,,VC
+001bV00001VvTMgQAN,Cerebelly,AnnualRevenue,,2240000
+001bV00001VvTMgQAN,Cerebelly,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMhQAN,Serenity Kids,Linkedn_URL__c,,https://www.linkedin.com/company/myserenitykids
+001bV00001VvTMhQAN,Serenity Kids,Account_Ownership_Type__c,,VC
+001bV00001VvTMhQAN,Serenity Kids,AnnualRevenue,,43000000
+001bV00001VvTMhQAN,Serenity Kids,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMiQAN,Country Archer,Linkedn_URL__c,,https://www.linkedin.com/company/country-archer
+001bV00001VvTMiQAN,Country Archer,Account_Ownership_Type__c,,Privately held
+001bV00001VvTMiQAN,Country Archer,AnnualRevenue,,300000000
+001bV00001VvTMiQAN,Country Archer,Revenue_Data_Source__c,,Estimate
+001bV00001VvTMjQAN,Kinisla (formerly Kerry Dairy Ireland),Linkedn_URL__c,,https://www.linkedin.com/company/kinislagroup
+001bV00001VvTMjQAN,Kinisla (formerly Kerry Dairy Ireland),Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTMkQAN,PDD Holdings,Account_Ownership_Type__c,,Public
+001bV00001VvTMlQAN,Orkla,Linkedn_URL__c,,https://www.linkedin.com/company/orkla-group
+001bV00001VvTMlQAN,Orkla,Account_Ownership_Type__c,,Public
+001bV00001VvTSjQAN,Acushnet,Linkedn_URL__c,,https://www.linkedin.com/company/acushnet-holdings-corp
+001bV00001VvTSjQAN,Acushnet,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSkQAN,Indofood,Linkedn_URL__c,,https://www.linkedin.com/company/pt-indofood-sukses-makmur-tbk
+001bV00001VvTSkQAN,Indofood,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSlQAN,Anadolu Efes,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSmQAN,Universal Robina,Linkedn_URL__c,,https://www.linkedin.com/company/universal-robina-corporation
+001bV00001VvTSmQAN,Universal Robina,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSnQAN,Lotte Wellfood,Linkedn_URL__c,,https://www.linkedin.com/company/lotte-confectionery
+001bV00001VvTSnQAN,Lotte Wellfood,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSoQAN,Lotte Chilsung Beverage,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSpQAN,Vinda International,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSqQAN,Medicube,Linkedn_URL__c,,https://www.linkedin.com/company/aprcorp
+001bV00001VvTSqQAN,Medicube,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSqQAN,Medicube,AnnualRevenue,,985900000
+001bV00001VvTSqQAN,Medicube,Revenue_Data_Source__c,,Reported
+001bV00001VvTSrQAN,COSRX,Linkedn_URL__c,,https://www.linkedin.com/company/cosrx
+001bV00001VvTSrQAN,COSRX,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSrQAN,COSRX,AnnualRevenue,,432400000
+001bV00001VvTSrQAN,COSRX,Revenue_Data_Source__c,,Reported
+001bV00001VvTSsQAN,Beauty of Joseon,Linkedn_URL__c,,https://www.linkedin.com/company/beauty-of-joseon
+001bV00001VvTSsQAN,Beauty of Joseon,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTSsQAN,Beauty of Joseon,AnnualRevenue,,234600000
+001bV00001VvTSsQAN,Beauty of Joseon,Revenue_Data_Source__c,,Estimate
+001bV00001VvTStQAN,Barebells,Account_Ownership_Type__c,,Subsidiary
+001bV00001VvTStQAN,Barebells,AnnualRevenue,,15800000
+001bV00001VvTStQAN,Barebells,Revenue_Data_Source__c,,Estimate
