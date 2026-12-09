@@ -36,3 +36,6 @@ Batch 1 merged 10 of 25 pairs. The other 15 failed with "Can't merge accounts. T
 - **The fix:** each script now first deletes only that redundant indirect link, then merges. Contacts are never deleted.
 - **Backup:** every indirect link on these accounts (920 rows, with roles) is in `phase0/merge_backup/acr_indirect_before.json`.
 - **New files:** they cover only the 159 D15 pairs not yet merged (`merge_d15_01` to `_08`) and the 34 set-2 pairs (`merge_set2_01`, `_02`), 20 per file.
+
+## Update 2026-12-09: KIOXIA pair dropped
+`merge_d15_05` line KIOXIA Holdings (001bV000018xv8vQAA) → KIOXIA failed with "Records being merged into the principal are ancestors of the master". KIOXIA Holdings is the parent of KIOXIA (set in round 3), so both records are kept; nothing changed in Salesforce. No other pending pair has this conflict (checked all 184 survivors' parents).
