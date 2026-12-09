@@ -29,3 +29,10 @@ Run set 2 any time; it doesn't depend on the D15 files.
 - 6 junk records with no target.
 - 18 units that turned out to be still operating.
 - The sample record "salesforce.com (Sample)", and 3 mappings that are still unverified.
+
+
+## Update, 9 Dec: "same related contact" fix
+Batch 1 merged 10 of 25 pairs. The other 15 failed with "Can't merge accounts. These accounts have the same related contact". The cause: a contact was linked to both accounts, once as its own account and once as an extra "related account" link.
+- **The fix:** each script now first deletes only that redundant indirect link, then merges. Contacts are never deleted.
+- **Backup:** every indirect link on these accounts (920 rows, with roles) is in `phase0/merge_backup/acr_indirect_before.json`.
+- **New files:** they cover only the 159 D15 pairs not yet merged (`merge_d15_01` to `_08`) and the 34 set-2 pairs (`merge_set2_01`, `_02`), 20 per file.
