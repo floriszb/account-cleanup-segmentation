@@ -1,0 +1,6 @@
+Id,Name,Field,OldValue,NewValue
+001bV000018yIAAQA2,Shiseido,AnnualRevenue,616513000,6403000000
+001bV000018yIAAQA2,Shiseido,Revenue_Data_Source__c,,Reported
+001bV000018yIAAQA2,Shiseido,Website,sac.shiseido.com,shiseido.com
+001bV000018yIAAQA2,Shiseido,Other_Email_Domains__c,,;sac.shiseido.com;
+001bV000018yJ3uQAE,Shiseido Japan,ParentId,,001bV000018yIAAQA2

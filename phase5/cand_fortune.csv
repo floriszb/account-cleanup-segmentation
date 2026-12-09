@@ -1,0 +1,549 @@
+name,domain,country,revenue_usd_m,revenue_year,acquirer,source_url,notes
+Amazon,amazon.com,United States,716924,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | F500#1 G500#1
+Walmart,stock.walmart.com,United States,713163,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: General Merchandisers | F500#2 G500#2
+Apple,apple.com,United States,416161,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | F500#4 G500#6"
+CVS Health,cvshealth.com,United States,402067,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Health Care: Pharmacy and Other Services | F500#6 G500#9
+McKesson,mckesson.com,United States,359051,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Health Care | F500#8 G500#7
+Exxon Mobil Holdings,corporate.exxonmobil.com,United States,332238,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | F500#9 G500#15
+Cencora,cencora.com,United States,321332.8,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Health Care | F500#10 G500#16
+Costco Wholesale,costco.com,United States,275235,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: General Merchandisers | F500#13 G500#20
+Cardinal Health,cardinalhealth.com,United States,222578,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Health Care | F500#15 G500#27
+Nvidia,nvidia.com,United States,215938,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#16 G500#28
+Chevron,chevron.com,United States,189031,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | F500#21 G500#36
+Ford Motor,ford.com,United States,187267,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#22 G500#38
+General Motors,gm.com,United States,185019,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#23 G500#39
+Home Depot,homedepot.com,United States,164683,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#25 G500#46
+Kroger,thekrogerco.com,United States,147642,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Food and Drug Stores | F500#27 G500#52
+Verizon Communications,verizon.com,United States,138191,FY2025,,https://fortune.com/ranking/fortune500/2026/,Telecommunications | Fortune industry: Telecommunications | F500#28 G500#60
+Phillips 66,phillips66.com,United States,136560,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | F500#29 G500#61
+Marathon Petroleum,marathonpetroleum.com,United States,135222,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | F500#30 G500#63
+AT&T,att.com,United States,125648,FY2025,,https://fortune.com/ranking/fortune500/2026/,Telecommunications | Fortune industry: Telecommunications | F500#35 G500#75
+Comcast,corporate.comcast.com,United States,123707,FY2025,,https://fortune.com/ranking/fortune500/2026/,Telecommunications | Fortune industry: Telecommunications | F500#37 G500#79
+Valero Energy,valero.com,United States,115939,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | F500#40 G500#88
+Dell Technologies,dell.com,United States,113538,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | F500#41 G500#90"
+Target,corporate.target.com,United States,104780,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: General Merchandisers | F500#42 G500#96
+Tesla,tesla.com,United States,94827,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#43 G500#116
+Johnson & Johnson,jnj.com,United States,94193,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#45 G500#120
+PepsiCo,pepsico.com,United States,93925,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#46 G500#121
+Boeing,boeing.com,United States,89463,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#47 G500#128
+UPS,ups.com,United States,88661,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Logistics & 3PL | Fortune industry: Mail, Package, and Freight Delivery | F500#48 G500#133"
+RTX,rtx.com,United States,88603,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#49 G500#135
+FedEx,fedex.com,United States,87926,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Logistics & 3PL | Fortune industry: Mail, Package, and Freight Delivery | F500#50 G500#137"
+Lowe's,ir.lowes.com,United States,86286,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#52 G500#145
+Energy Transfer,energytransfer.com,United States,85536,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Pipelines | F500#53 G500#147
+Procter & Gamble,pginvestor.com,United States,84284,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Household and Personal Products | F500#54 G500#151
+Sysco,sysco.com,United States,81370,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Food and Grocery | F500#55 G500#159
+Albertsons,albertsonscompanies.com,United States,80390.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Food and Drug Stores | F500#57 G500#152
+Archer Daniels Midland,adm.com,United States,80269,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Food Production | F500#58 G500#167
+Lockheed Martin,lockheedmartin.com,United States,75048,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#61 G500#181
+Caterpillar,caterpillar.com,United States,67589,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Construction and Farm Machinery | F500#65 G500#216
+Eli Lilly,lilly.com,United States,65179,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#67 G500#224
+MSD,merck.com,United States,65011,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#68 G500#225
+Broadcom,broadcom.com,United States,63887,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#70 G500#230
+Publix Super Markets,corporate.publix.com,United States,63209,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Food and Drug Stores | F500#72 G500#236
+Pfizer,pfizer.com,United States,62579,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#73 G500#240
+TD Synnex,uk.tdsynnex.com,United States,62508.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Electronics and Office Equipment | F500#74 G500#241
+ConocoPhillips,conocophillips.com,United States,61548,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#75 G500#243"
+AbbVie,abbvie.com,United States,61160,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#77 G500#246
+TJX,tjx.com,United States,60372,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Apparel | F500#79 G500#251
+Performance Food Group,pfgc.com,United States,59898.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Food and Grocery | F500#80 G500#256
+Cisco Systems,cisco.com,United States,56654,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Network and Other Communications Equipment | F500#83 G500#268
+HP,hp.com,United States,55295,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | F500#84 G500#276"
+Charter Communications,charter.com,United States,54774,FY2025,,https://fortune.com/ranking/fortune500/2026/,Telecommunications | Fortune industry: Telecommunications | F500#85 G500#278
+Tyson Foods,tysonfoods.com,United States,54441,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Food Production | F500#87 G500#283
+Intel,intel.com,United States,52853,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#88 G500#289
+Enterprise Products Partners,enterpriseproducts.com,United States,52596,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Pipelines | F500#89 G500#292
+Ingram Micro Holding,ingrammicro.com,United States,52556.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Electronics and Office Equipment | F500#90 G500#293
+General Dynamics,gd.com,United States,52550,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#91 G500#294
+Bristol-Myers Squibb,bms.com,United States,48194,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#97 G500#328
+Coca-Cola,coca-colacompany.com,United States,47941,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Beverages | F500#98 G500#329
+Nike,investors.nike.com,United States,46309,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Apparel | F500#99 G500#336
+GE Aerospace,geaerospace.com,United States,45855,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#101 G500#341
+Deere,deere.com,United States,45684,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Construction and Farm Machinery | F500#102 G500#342
+Plains GP Holdings,plains.com,United States,45579,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Pipelines | F500#103 G500#343
+Thermo Fisher Scientific,thermofisher.com,United States,44556,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#106 G500#356
+Abbott Laboratories,abbott.com,United States,44328,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#107 G500#358
+Qualcomm,qualcomm.com,United States,44284,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#108 G500#359
+Dollar General,dollargeneral.com,United States,42724.4,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#111 G500#374
+Northrop Grumman,northropgrumman.com,United States,41954,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#112 G500#381
+Best Buy,investors.bestbuy.com,United States,41691,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#113 G500#385
+Honeywell Technologies,honeywell.com,United States,40686,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#116 G500#395
+Philip Morris International,pmi.com,United States,40648,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Tobacco | F500#117 G500#396
+Dow,dow.com,United States,39968,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#120 G500#404
+US Foods Holding,usfoods.com,United States,39424,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Food and Grocery | F500#121 G500#412
+Mondelēz International,mondelezinternational.com,United States,38537,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#122 G500#422
+Lithia Motors,investors.lithiadriveway.com,United States,38133.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#123 G500#426"
+GE Vernova,gevernova.com,United States,38068,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Energy | F500#124 G500#427
+Micron Technology,micron.com,United States,37378,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#125 G500#438
+World Kinect,world-kinect.com,United States,36916.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Energy | F500#128 G500#452
+Amgen,amgen.com,United States,36751,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#129 G500#454
+CHS,chsinc.com,United States,35462.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Food Production | F500#130 G500#468
+Advanced Micro Devices,amd.com,United States,34639,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#131 G500#478
+Coupang,aboutcoupang.com,United States,34534,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | F500#132 G500#479
+Hewlett Packard Enterprise,hpe.com,United States,34296,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | F500#133 G500#481"
+Cummins,cummins.com,United States,33670,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#137 G500#494
+Oneok,oneok.com,United States,33629,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Pipelines | F500#138 G500#495
+Nucor,nucor.com,United States,32494,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Metals | F500#142
+Penske Automotive Group,penskeautomotive.com,United States,31808.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#144"
+Duke Energy,duke-energy.com,United States,31794,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#145
+United Natural Foods,unfi.com,United States,31784,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Food and Grocery | F500#146
+Ferguson Enterprises,corporate.ferguson.com,United States,31316,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#147
+Arrow Electronics,arrow.com,United States,30852.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Electronics and Office Equipment | F500#148
+NRG Energy,nrg.com,United States,30713,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Energy | F500#149
+Jabil,jabil.com,United States,29802,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#151
+Southern,southerncompany.com,United States,29553,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#152
+Gilead Sciences,gilead.com,United States,29443,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#153
+PBF Energy,pbfenergy.com,United States,29332.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | F500#154
+Paccar,paccar.com,United States,28444.8,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#158
+Medline,medline.com,United States,28432,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#159
+Applied Materials,appliedmaterials.com,United States,28368,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#160
+CarMax,carmax.com,United States,28207.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#162"
+Baker Hughes,bakerhughes.com,United States,27733,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Energy & Utilities | Fortune industry: Oil and Gas Equipment, Services | F500#164"
+AutoNation,autonation.com,United States,27631.4,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#166"
+NextEra Energy,nexteraenergy.com,United States,27412,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#167
+HF Sinclair,hfsinclair.com,United States,26869,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | F500#171
+Occidental Petroleum,oxy.com,United States,26446,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#173"
+International Paper,internationalpaper.com,United States,26104,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Packaging, Containers | F500#176"
+Freeport-McMoRan,fcx.com,United States,25915,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#177"
+Constellation Energy,constellationenergy.com,United States,25533,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Energy | F500#178
+Stryker,stryker.com,United States,25116,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#181
+Dollar Tree,dollartree.com,United States,25041.8,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#182
+3M,3m.com,United States,24948,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#183
+Kraft Heinz,kraftheinzcompany.com,United States,24942,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#184
+PG&E,pgecorp.com,United States,24935,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#185
+Danaher,danaher.com,United States,24568,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#186
+Union Pacific,up.com,United States,24510,FY2025,,https://fortune.com/ranking/fortune500/2026/,Logistics & 3PL | Fortune industry: Railroads | F500#187
+Genuine Parts,genpt.com,United States,24300.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#188
+Exelon,exeloncorp.com,United States,24258,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#189
+Sherwin-Williams,sherwin-williams.com,United States,23574.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#194
+WESCO International,wesco.com,United States,23510.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#195
+Lear,lear.com,United States,23259.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#196
+Amphenol,amphenol.com,United States,23094.7,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Network and Other Communications Equipment | F500#198
+Ross Stores,rossstores.com,United States,22750.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Apparel | F500#199
+Newmont,newmont.com,United States,22669,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#200"
+EOG Resources,eogresources.com,United States,22632,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#201"
+Macy's,macysinc.com,United States,22621,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: General Merchandisers | F500#203
+Group 1 Automotive,group1auto.com,United States,22571.4,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#204"
+Avnet,avnet.com,United States,22200.8,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Electronics and Office Equipment | F500#206
+Halliburton,halliburton.com,United States,22184,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Energy & Utilities | Fortune industry: Oil and Gas Equipment, Services | F500#207"
+Super Micro Computer,supermicro.com,United States,21972,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | F500#208"
+American Electric Power,aep.com,United States,21876,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#209
+L3Harris Technologies,l3harris.com,United States,21865,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#210
+Becton Dickinson,bd.com,United States,21840,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#211
+Carrier Global,carrier.com,United States,21747,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#212
+BJ's Wholesale Club,bjs.com,United States,21457.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: General Merchandisers | F500#213
+GE HealthCare,gehealthcare.com,United States,20625,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#217
+Colgate-Palmolive,colgatepalmolive.com,United States,20382,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Household and Personal Products | F500#219
+Carvana,carvana.com,United States,20322,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#220"
+Altria Group,altria.com,United States,20139,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Tobacco | F500#221
+Boston Scientific,bostonscientific.com,United States,20074,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#222
+Cheniere Energy,cheniere.com,United States,19976,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Pipelines | F500#223
+Parker-Hannifin,investors.parker.com,United States,19850,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#224
+Kimberly-Clark,kimberly-clark.com,United States,19701,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Household and Personal Products | F500#225
+General Mills,generalmills.com,United States,19486.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#227
+Edison International,edisoninvestor.com,United States,19317,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#228
+AutoZone,autozone.com,United States,18938.7,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#229
+Cleveland-Cliffs,clevelandcliffs.com,United States,18610,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Metals | F500#233
+Global Partners,globalp.com,United States,18561.4,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Energy | F500#234
+Lam Research,lamresearch.com,United States,18435.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#238
+Goodyear Tire & Rubber,goodyear.com,United States,18280,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#239
+Steel Dynamics,steeldynamics.com,United States,18176.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Metals | F500#244
+Emerson Electric,emerson.com,United States,18016,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#245
+Asbury Automotive Group,asburyauto.com,United States,17999,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#246"
+W.W. Grainger,grainger.com,United States,17942,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#248
+O'Reilly Automotive,oreillyauto.com,United States,17782,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#250
+Vistra,vistracorp.com,United States,17738,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Energy | F500#251
+Texas Instruments,ti.com,United States,17682,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#252
+Corteva,corteva.com,United States,17401,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Food Production | F500#254
+Dick's Sporting Goods,investors.dicks.com,United States,17215.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#258
+Devon Energy,devonenergy.com,United States,17188,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#259"
+Targa Resources,targaresources.com,United States,17028.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Pipelines | F500#262
+Murphy USA,murphyusa.com,United States,17017.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#263
+Kinder Morgan,kindermorgan.com,United States,16937,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Pipelines | F500#266
+Consolidated Edison,conedison.com,United States,16918,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#267
+Keurig Dr Pepper,keurigdrpepper.com,United States,16603,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Beverages | F500#268
+Dominion Energy,dominionenergy.com,United States,16506,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#272
+Land O'Lakes,landolakesinc.com,United States,16411.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#273
+C.H. Robinson Worldwide,chrobinson.com,United States,16232.8,FY2025,,https://fortune.com/ranking/fortune500/2026/,Logistics & 3PL | Fortune industry: Transportation and Logistics | F500#277
+United Rentals,unitedrentals.com,United States,16099,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#279
+Ecolab,ecolab.com,United States,16081.2,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#280
+Illinois Tool Works,itw.com,United States,16044,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#281
+Casey's General Stores,caseys.com,United States,15940.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#282
+PPG Industries,ppg.com,United States,15875,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#284
+DTE Energy,dteenergy.com,United States,15814,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#285
+Corning,corning.com,United States,15629,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | F500#286"
+Kohl's,corporate.kohls.com,United States,15527,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: General Merchandisers | F500#289
+Tractor Supply,tractorsupply.com,United States,15524.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#290
+Whirlpool,whirlpoolcorp.com,United States,15524,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | F500#291"
+Gap,gapinc.com,United States,15366,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Apparel | F500#293
+Builders FirstSource,bldr.com,United States,15190.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Building Materials, Glass | F500#296"
+Sonic Automotive,sonicautomotive.com,United States,15153.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#297"
+Stanley Black & Decker,stanleyblackanddecker.com,United States,15130.4,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#298
+Kenvue,kenvue.com,United States,15124,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Household and Personal Products | F500#299
+Diamondback Energy,diamondbackenergy.com,United States,15026,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#301"
+EchoStar,echostar.com,United States,15005,FY2025,,https://fortune.com/ranking/fortune500/2026/,Telecommunications | Fortune industry: Telecommunications | F500#302
+Textron,textron.com,United States,14799,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#303
+Xcel Energy,xcelenergy.com,United States,14669,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#306
+FirstEnergy,firstenergycorp.com,United States,14627,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#307
+Otis Worldwide,otis.com,United States,14431,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#312
+Regeneron Pharmaceuticals,regeneron.com,United States,14342.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#314
+Estée Lauder,elcompanies.com,United States,14326,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Household and Personal Products | F500#315
+BorgWarner,borgwarner.com,United States,14316,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#316
+Viatris,viatris.com,United States,14299.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#318
+Reliance,reliance.com,United States,14294.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Metals | F500#320
+CSX,csx.com,United States,14092,FY2025,,https://fortune.com/ranking/fortune500/2026/,Logistics & 3PL | Fortune industry: Railroads | F500#324
+LKQ,lkqcorp.com,United States,14046,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#325
+Venture Global,ventureglobal.com,United States,13769,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Pipelines | F500#328
+Sempra,sempra.com,United States,13702,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#330
+Eversource Energy,eversource.com,United States,13547.2,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#332
+Henry Schein,henryschein.com,United States,13184,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Health Care | F500#335
+GXO Logistics,gxo.com,United States,13178,FY2025,,https://fortune.com/ranking/fortune500/2026/,Logistics & 3PL | Fortune industry: Transportation and Logistics | F500#336
+Ball,ball.com,United States,13161,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Packaging, Containers | F500#337"
+Entergy,entergy.com,United States,12946.7,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#340
+Graybar Electric,graybar.com,United States,12875.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#342
+Alcoa,alcoa.com,United States,12831,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Metals | F500#344
+Ryder System,ryder.com,United States,12665,FY2025,,https://fortune.com/ranking/fortune500/2026/,Logistics & 3PL | Fortune industry: Transportation and Logistics | F500#346
+Chewy,chewy.com,United States,12601.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | F500#349
+Huntington Ingalls Industries,hii.com,United States,12484,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#352
+Wayfair,wayfair.com,United States,12457,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | F500#353
+Lumen Technologies,lumen.com,United States,12402,FY2025,,https://fortune.com/ranking/fortune500/2026/,Telecommunications | Fortune industry: Telecommunications | F500#354
+Ulta Beauty,ulta.com,United States,12392.8,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#355
+Crown Holdings,crowncork.com,United States,12365,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Packaging, Containers | F500#356"
+AES,aes.com,United States,12233,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#358
+Norfolk Southern,norfolksouthern.com,United States,12180,FY2025,,https://fortune.com/ranking/fortune500/2026/,Logistics & 3PL | Fortune industry: Railroads | F500#359
+Public Service Enterprise Group,pseg.com,United States,12168,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#360
+KLA,kla.com,United States,12156.2,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#361
+Expand Energy,expandenergy.com,United States,12124,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#362"
+Hormel Foods,hormelfoods.com,United States,12106.2,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#363
+Mosaic,mosaicco.com,United States,12052.4,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#366
+Air Products & Chemicals,airproducts.com,United States,12037.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#368
+Vertex Pharmaceuticals,vrtx.com,United States,12001.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#370
+J.B. Hunt Transport Services,jbhunt.com,United States,11999.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Logistics & 3PL | Fortune industry: Trucking, Truck Leasing | F500#371"
+Williams,williams.com,United States,11950,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Pipelines | F500#373
+Hershey,thehersheycompany.com,United States,11692.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#377
+Motorola Solutions,motorolasolutions.com,United States,11682,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Network and Other Communications Equipment | F500#378
+Avis Budget Group,avisbudgetgroup.com,United States,11652,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#380"
+Conagra Brands,conagrabrands.com,United States,11612.8,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#381
+Baxter International,baxter.com,United States,11596,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#382
+Burlington Stores,burlingtoninvestors.com,United States,11566.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Apparel | F500#383
+Owens Corning,owenscorning.com,United States,11279,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Building Materials, Glass | F500#385"
+Westlake,westlake.com,United States,11170,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#388
+Westinghouse Air Brake,wabteccorp.com,United States,11167,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#389
+Molson Coors Beverage,molsoncoors.com,United States,11140.8,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Beverages | F500#390
+Lululemon athletica,corporate.lululemon.com,United States,11102.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Apparel | F500#391
+Ebay,ebayinc.com,United States,11100,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | F500#393
+Expeditors Intl. of Washington,expeditors.com,United States,11069,FY2025,,https://fortune.com/ranking/fortune500/2026/,Logistics & 3PL | Fortune industry: Transportation and Logistics | F500#394
+Analog Devices,analog.com,United States,11019.7,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#396
+Andersons,andersonsinc.com,United States,11008.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Food Production | F500#397
+Gold.com,gold.com,United States,10978.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#398
+International Flavors & Fragrances,iff.com,United States,10890,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#400
+Autoliv,autoliv.com,United States,10815,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#403
+Mohawk Industries,mohawkind.com,United States,10785.4,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Consumer Products | Fortune industry: Home Equipment, Furnishings | F500#404"
+Delek US Holdings,delekus.com,United States,10722.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | F500#405
+Accendra Health,accendrahealth.com,United States,10671.7,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Health Care | F500#407
+Oshkosh,oshkoshcorp.com,United States,10422.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Construction and Farm Machinery | F500#411
+Campbell's,thecampbellscompany.com,United States,10253,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#413
+Vertiv Holdings,vertiv.com,United States,10229.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | F500#414"
+Constellation Brands,cbrands.com,United States,10208.7,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Beverages | F500#416
+AGCO,agcocorp.com,United States,10082,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Construction and Farm Machinery | F500#417
+Intuitive Surgical,intuitive.com,United States,10064.7,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#418
+Ace Hardware,acehardware.com,United States,10043.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#419
+Dana,dana.com,United States,9998,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#420
+Biogen,biogen.com,United States,9890.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#421
+WEC Energy Group,wecenergygroup.com,United States,9800.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#424
+VF,vfc.com,United States,9749.2,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Apparel | F500#425
+Seaboard,seaboardcorp.com,United States,9746,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Food Production | F500#426
+Thor Industries,thorindustries.com,United States,9579.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | F500#429
+Celanese,celanese.com,United States,9544,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#431
+Western Digital,westerndigital.com,United States,9520,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | F500#432"
+QVC Group,investors.qvcgrp.com,United States,9497,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | F500#433
+Zoetis,zoetis.com,United States,9467,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | F500#434
+CenterPoint Energy,centerpointenergy.com,United States,9357,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#435
+Palo Alto Networks,paloaltonetworks.com,United States,9221.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Network and Other Communications Equipment | F500#437
+APA,apacorp.com,United States,9220,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#438"
+PPL,pplweb.com,United States,9042,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#442
+Xylem,xylem.com,United States,9035,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#443
+Arista Networks,arista.com,United States,9005.7,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Network and Other Communications Equipment | F500#444
+Packaging Corp. of America,packagingcorp.com,United States,8989.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Packaging, Containers | F500#445"
+PVH,pvh.com,United States,8950.2,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Apparel | F500#446
+Ovintiv,ovintiv.com,United States,8908,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#447"
+Avery Dennison,averydennison.com,United States,8855.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Packaging, Containers | F500#448"
+TransDigm Group,transdigm.com,United States,8831,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#449
+Sprouts Farmers Market,sprouts.com,United States,8806.2,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Food and Drug Stores | F500#450
+Eastman Chemical,eastman.com,United States,8752,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#453
+NOV,nov.com,United States,8744,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Energy & Utilities | Fortune industry: Oil and Gas Equipment, Services | F500#455"
+J.M. Smucker,jmsmucker.com,United States,8726.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#456
+EQT,eqt.com,United States,8644.2,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Energy | F500#458
+Graphic Packaging Holding,graphicpkg.com,United States,8617,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Packaging, Containers | F500#460"
+Advance Auto Parts,advanceautoparts.com,United States,8601,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#461
+Optimum Communications,optimum.com,United States,8590.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,Telecommunications | Fortune industry: Telecommunications | F500#462
+CMS Energy,cmsenergy.com,United States,8539,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#464
+Hertz Global Holdings,hertz.com,United States,8504,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Retail & Distribution | Fortune industry: Automotive Retailing, Services | F500#465"
+Ameren,amereninvestors.com,United States,8470,FY2025,,https://fortune.com/ranking/fortune500/2026/,Energy & Utilities | Fortune industry: Utilities: Gas and Electric | F500#466
+Rockwell Automation,rockwellautomation.com,United States,8342,FY2025,,https://fortune.com/ranking/fortune500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | F500#467"
+Solventum,solventum.com,United States,8325,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#468
+Monster Beverage,monsterbevcorp.com,United States,8294.3,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Beverages | F500#469
+Howmet Aerospace,howmet.com,United States,8252,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | F500#471
+Zimmer Biomet Holdings,zimmerbiomet.eu,United States,8231.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | F500#473
+Fastenal,fastenal.com,United States,8200.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#475
+Marvell Technology,marvell.com,United States,8194.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#476
+Post Holdings,postholdings.com,United States,8158.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,Consumer Products | Fortune industry: Food Consumer Products | F500#479
+XPO,xpo.com,United States,8157,FY2025,,https://fortune.com/ranking/fortune500/2026/,Logistics & 3PL | Fortune industry: Transportation and Logistics | F500#480
+DuPont,dupont.com,United States,8146,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Chemicals | F500#481
+Sanmina,sanmina.com,United States,8128.4,FY2025,,https://fortune.com/ranking/fortune500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | F500#482
+Dover,dovercorporation.com,United States,8092.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#484
+Vulcan Materials,vulcanmaterials.com,United States,7941.1,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Building Materials, Glass | F500#485"
+Sonoco Products,sonoco.com,United States,7839.4,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Packaging, Containers | F500#489"
+Williams-Sonoma,williams-sonomainc.com,United States,7806.8,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers: Other | F500#490
+Commercial Metals,cmc.com,United States,7798.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,Process Manufacturing | Fortune industry: Metals | F500#491
+Continental Resources,clr.com,United States,7693.6,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#493"
+Ingersoll Rand,irco.com,United States,7650.9,FY2025,,https://fortune.com/ranking/fortune500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | F500#494
+Core & Main,coreandmain.com,United States,7647,FY2025,,https://fortune.com/ranking/fortune500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Diversified | F500#495
+Coterra Energy,coterra.com,United States,7645,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | F500#496"
+Masco,masco.com,United States,7562,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Consumer Products | Fortune industry: Home Equipment, Furnishings | F500#498"
+Somnigroup International,somnigroup.com,United States,7476.5,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Consumer Products | Fortune industry: Home Equipment, Furnishings | F500#499"
+Resideo Technologies,resideo.com,United States,7472,FY2025,,https://fortune.com/ranking/fortune500/2026/,"Process Manufacturing | Fortune industry: Building Materials, Glass | F500#500"
+State Grid,sgcc.com.cn,China,555371.4,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#3 | China (check SOE)
+Saudi Aramco,aramco.com,Saudi Arabia,445528.7,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#5"
+China National Petroleum,cnpc.com.cn,China,401927,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#10 | China (check SOE)
+Sinopec Group,sinopec.com,China,364032.5,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#12 | China (check SOE)
+Volkswagen,volkswagen-group.com,Germany,363090.5,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#13
+Toyota Motor,global.toyota,Japan,336305.4,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#14
+Shell,shell.com,United Kingdom,273731,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#22
+Hon Hai Precision Industry,honhai.com,Taiwan,260083.6,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#23"
+Glencore,glencore.com,Switzerland,247535,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#24"
+Trafigura Group,trafigura.com,Singapore,240268,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#25
+Samsung Electronics,samsung.com,South Korea,234675.1,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#26"
+BP,bp.com,United Kingdom,192549,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#33
+TotalEnergies,totalenergies.com,France,182344,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#40
+JD.com,jd.com,China,182129.1,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | G500#41 | China (check SOE)
+Stellantis,stellantis.com,Netherlands,173144,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#43
+BMW Group,bmwgroup.com,Germany,150523.6,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#50
+Mercedes-Benz Group,group.mercedes-benz.com,Germany,149126.2,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#51
+China Mobile Communications,10086.cn,China,146550.2,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#53 | China (check SOE)
+Honda Motor,global.honda,Japan,144625.1,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#55
+Alibaba Group,alibabagroup.com,China,144169.6,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | G500#56 | China (check SOE)
+Deutsche Telekom,telekom.com,Germany,134313.2,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#65
+Hyundai Motor,hyundai.com,South Korea,131020.7,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#72
+Electricité de France,edf.fr,France,127754.4,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#74
+Mitsubishi Corporation,mitsubishicorp.com,Japan,125511.7,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#76
+Hengli Group,hengli.com,China,125084.8,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Textiles | G500#78 | China (check SOE)
+Huawei Investment & Holding,huawei.com,China,122562.7,FY2025,,https://fortune.com/ranking/global500/2026/,High-tech & Electronics | Fortune industry: Network and Other Communications Equipment | G500#81 | China (check SOE)
+Taiwan Semiconductor Manufacturing,tsmc.com,Taiwan,122258.4,FY2025,,https://fortune.com/ranking/global500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | G500#82
+China National Offshore Oil,cnooc.com.cn,China,120914.5,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#83 | China (check SOE)"
+Reliance Industries,ril.com,India,119652.7,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#85
+China Southern Power Grid,csg.cn,China,118796.7,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#86 | China (check SOE)
+Shandong Energy Group,shandong-energy.com,China,116559.1,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#87 | China (check SOE)"
+Gazprom,gazprom.com,Russia,114868.3,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#89
+BYD,bydglobal.com,China,111853.3,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#91 | China (check SOE)
+Nestlé,nestle.com,Switzerland,107737.1,FY2025,,https://fortune.com/ranking/global500/2026/,Consumer Products | Fortune industry: Food Consumer Products | G500#93
+Equinor,equinor.com,Norway,106462,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#95
+Royal Ahold Delhaize,aholddelhaize.com,Netherlands,104165.2,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#98
+China Minmetals,minmetals.com,China,104139.2,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#99 | China (check SOE)
+China Baowu Steel Group,baowugroup.com,China,102980,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#100 | China (check SOE)
+REWE Group,rewe-group.com,Germany,102755.4,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#101
+Bosch Group,bosch.com,Germany,102605.3,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#102
+Tesco,tescoplc.com,United Kingdom,98501.6,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#105
+Carrefour,carrefour.com,France,98381.3,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#106
+ITOCHU,itochu.co.jp,Japan,98354.3,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#107
+China Energy Investment,ceic.com,China,98343.9,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#108 | China (check SOE)
+Rosneft Oil,rosneft.com,Russia,98222.6,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#109
+Xiamen C&D,chinacdc.com,China,97028.4,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#112 | China (check SOE)
+NTT,group.ntt,Japan,95607.6,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#114
+Zhejiang Rongsheng Holding Group,rong-sheng.com,China,94831.1,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Chemicals | G500#115 | China (check SOE)
+ENI,eni.com,Italy,94326.4,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#118
+China Post Group,chinapost.com.cn,China,94215.3,FY2025,,https://fortune.com/ranking/global500/2026/,"Logistics & 3PL | Fortune industry: Mail, Package, and Freight Delivery | G500#119 | China (check SOE)"
+DHL Group,group.dhl.com,Germany,93453.4,FY2025,,https://fortune.com/ranking/global500/2026/,"Logistics & 3PL | Fortune industry: Mail, Package, and Freight Delivery | G500#122"
+Mitsui,mitsui.com,Japan,92861.3,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#124
+SAIC Motor,saicmotor.com,China,91301.3,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#125 | China (check SOE)
+Christian Dior,dior-finance.com,France,91143.4,FY2025,,https://fortune.com/ranking/global500/2026/,Consumer Products | Fortune industry: Apparel | G500#126
+Enel,enel.com,Italy,90623.5,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#127
+Sinopharm,sinopharm.com,China,89352.1,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Health Care | G500#129 | China (check SOE)
+Indian Oil,iocl.com,India,89248.8,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#130
+Petrobras,petrobras.com.br,Brazil,89195,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#131
+E.ON,eon.com,Germany,88771.4,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#132
+China Telecommunications,chinatelecom.com.cn,China,88630.7,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#134 | China (check SOE)
+Rajesh Exports,rajeshindia.com,India,88163.6,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#136
+Zhejiang Geely Holding Group,zgh.com,China,87866.4,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#138 | China (check SOE)
+Sony,sony.com,Japan,87303.8,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#141"
+SK,sk.co.kr,South Korea,87238.2,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#142
+Siemens,siemens.com,Germany,87066.3,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#143
+JBS,jbs.com.br,Netherlands,86184.2,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Food Production | G500#146
+Lenovo Group,lenovo.com,China,83074.6,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | G500#153 | China (check SOE)"
+Wuchan Zhongda Group,wzgroup.cn,China,82984.1,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#154 | China (check SOE)
+Airbus,airbus.com,Netherlands,82811.5,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | G500#155
+Shandong Weiqiao Pioneering Group,weiqiaocy.com,China,82302.6,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Textiles | G500#156 | China (check SOE)
+COFCO,cofco.com,China,81954.7,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#157 | China (check SOE)
+Shenghong Holding Group,shenghonggroup.cn,China,81810.6,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Chemicals | G500#158 | China (check SOE)
+Engie,engie.com,France,81146.7,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#160
+PTT,pttplc.com,Thailand,81038.8,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#161
+U.S. Postal Service,usps.com,United States,80581,FY2025,,https://fortune.com/ranking/global500/2026/,"Logistics & 3PL | Fortune industry: Mail, Package, and Freight Delivery | G500#163"
+Jiangxi Copper,jxcc.com,China,80487.8,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#164 | China (check SOE)
+Kia,kia.com,South Korea,80292.4,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#166
+Nissan Motor,nissan-global.com,Japan,79674.9,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#168
+Pemex,pemex.com,Mexico,79570.1,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#169"
+Toyota Tsusho,toyota-tsusho.com,Japan,76715.9,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#175
+Roche Group,roche.com,Switzerland,76274.3,FY2025,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | G500#176
+EP Group,epgroup.eu,Czech Republic,75386.5,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#179
+China FAW Group,faw.com.cn,China,74397.8,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#183 | China (check SOE)
+Alimentation Couche-Tard,corpo.couche-tard.com,Canada,72856.8,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers | G500#185
+BASF,basf.com,Germany,71513.2,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Chemicals | G500#191
+AEON,aeon.info,Japan,71478.7,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#192
+Orlen,orlen.pl,Poland,71276.9,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#193
+Pertamina,pertamina.com,Indonesia,70894,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#194
+Wilmar International,wilmar-international.com,Singapore,70415.7,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Food Production | G500#195
+Bunge Global,bunge.com,Switzerland,70329,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Food Production | G500#196
+Hitachi,hitachi.com,Japan,70245.5,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#197"
+Wistron,wistron.com,Taiwan,70180.4,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | G500#198"
+Zhejiang Hengyi Group,hengyi.com,China,69781.4,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Chemicals | G500#201 | China (check SOE)
+Koç Holding,koc.com.tr,Turkey,69742.4,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#203
+Seven & I Holdings,7andi.com,Japan,69577,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#205
+Aluminum Corp. of China,chinalco.com.cn,China,68909.4,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#207 | China (check SOE)
+Oil & Natural Gas,ongcindia.com,India,68886.6,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#208"
+Uniper,uniper.energy,Germany,68752.1,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#209
+SK Hynix,skhynix.com,South Korea,68337.8,FY2025,,https://fortune.com/ranking/global500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | G500#210
+Quanta Computer,quantatw.com,Taiwan,68163.6,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Computers, Office Equipment | G500#211"
+Jinchuan Group,jnmc.com,China,68116.4,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#213 | China (check SOE)
+Korea Electric Power,kepco.co.kr,South Korea,67930.5,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#214
+Nippon Steel,nipponsteel.com,Japan,66771.6,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#219
+Unilever,unilever.com,United Kingdom,65637.9,FY2025,,https://fortune.com/ranking/global500/2026/,Consumer Products | Fortune industry: Household and Personal Products | G500#222
+Renault,renaultgroup.com,France,65331.1,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#223
+XMXYG,xiangyu-group.com,China,64537.4,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#227 | China (check SOE)
+ENEOS Holdings,hd.eneos.co.jp,Japan,64342.3,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#228
+Midea Group,midea.com.cn,China,63790.1,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#231 | China (check SOE)"
+Xiaomi,mi.com,China,63621,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#232 | China (check SOE)"
+Edeka Zentrale,verbund.edeka,Germany,63534.3,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Food and Grocery | G500#233
+COSCO Shipping,coscoshipping.com,China,63201.9,FY2025,,https://fortune.com/ranking/global500/2026/,Logistics & 3PL | Fortune industry: Shipping | G500#237 | China (check SOE)
+LG Electronics,lg.com,South Korea,62748.4,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#238"
+Lukoil,lukoil.com,Russia,62643.6,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#239
+Petronas,petronas.com,Malaysia,62172.8,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#242
+ArcelorMittal,arcelormittal.com,Luxembourg,61352,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#245
+Shaanxi Coal & Chemical Industry,shccig.com,China,60538.3,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#249 | China (check SOE)"
+Xiamen ITG Holding Group,itgholding.com.cn,China,60296.1,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#252 | China (check SOE)
+Tsingshan Holding Group,tssgroup.com.cn,China,60130.7,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#254 | China (check SOE)
+PDD Holdings,pddholdings.com,China,60081.4,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Internet Services and Retailing | G500#255 | China (check SOE)
+Anheuser-Busch InBev,ab-inbev.com,Belgium,59320,FY2025,,https://fortune.com/ranking/global500/2026/,Consumer Products | Fortune industry: Beverages | G500#258
+Contemporary Amperex Technology (CATL),catl.com,China,58948.4,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#260 | China (check SOE)
+AstraZeneca,astrazeneca.com,United Kingdom,58739,FY2025,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | G500#262
+Rio Tinto Group,riotinto.com,United Kingdom,57638,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#263"
+HBIS Group,hbisco.com,China,57303.6,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#266 | China (check SOE)
+Novartis,novartis.com,Switzerland,56674,FY2025,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | G500#267
+State Power Investment,spic.com.cn,China,56220.8,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#271 | China (check SOE)
+Daimler Truck Holding,daimlertruck.com,Germany,55704.3,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#274
+X5 Group,x5.ru,Russia,55361,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Food and Grocery | G500#275
+Marubeni,marubeni.com,Japan,54845.6,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#277
+Sanofi,sanofi.com,France,54649.7,FY2025,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | G500#279
+China United Network Communications,chinaunicom-a.com,China,54568.8,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#281 | China (check SOE)
+Repsol,repsol.com,Spain,54533.6,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#282
+Maersk Group,maersk.com,Denmark,53988,FY2025,,https://fortune.com/ranking/global500/2026/,Logistics & 3PL | Fortune industry: Shipping | G500#284
+China Huaneng Group,chng.com.cn,China,53840.4,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#285 | China (check SOE)
+Panasonic Holdings,holdings.panasonic,Japan,53405,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#286"
+Louis Dreyfus,ldc.com,Netherlands,53197,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Food Production | G500#287
+Saint-Gobain,saint-gobain.com,France,52428.9,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing | Fortune industry: Building Materials, Glass | G500#295"
+Bharat Petroleum,bharatpetroleum.in,India,51894.6,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#298
+Guangzhou Automobile Industry Group,gac.com.cn,China,51836.5,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#299 | China (check SOE)
+SoftBank Group,group.softbank,Japan,51745.7,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#300
+Olam Group,olamgroup.com,Singapore,51492.4,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Food Production | G500#302
+Bayer,bayer.com,Germany,51404.7,FY2025,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | G500#304
+Iberdrola,iberdrola.com,Spain,51373.1,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#305
+Jingye Group,hbjyjt.com,China,51354.3,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#306 | China (check SOE)
+BHP Group,bhp.com,Australia,51262,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#307"
+HD Hyundai,hd-hyundai.com,South Korea,50127.5,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#314
+Veolia Environnement,veolia.com,France,50074.9,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#315
+Denso,denso.com,Japan,50029.3,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#316
+L'Oréal,loreal.com,France,49686.9,FY2025,,https://fortune.com/ranking/global500/2026/,Consumer Products | Fortune industry: Household and Personal Products | G500#317
+Dongfeng Motor,dfmc.com.cn,China,49247.4,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#319 | China (check SOE)
+América Móvil,americamovil.com,Mexico,49123.1,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#320
+Volvo Group,volvogroup.com,Sweden,48827.5,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#322
+Heraeus Holding,heraeus.com,Germany,48719.1,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#323
+Sumitomo,sumitomocorp.com,Japan,48684.3,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#324
+Zijin Mining Group,zjky.cn,China,48566.3,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#325 | China (check SOE)
+POSCO Holdings,posco-inc.com,South Korea,48528.9,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#326
+SNCF Group,groupe-sncf.com,France,48490.2,FY2025,,https://fortune.com/ranking/global500/2026/,Logistics & 3PL | Fortune industry: Railroads | G500#327
+Idemitsu Kosan,idemitsu.com,Japan,47288.5,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#330
+Vodafone Group,vodafone.com,United Kingdom,46906.3,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#331
+George Weston,weston.ca,Canada,46822.5,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#332
+Novo Nordisk,novonordisk.com,Denmark,46710.8,FY2025,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | G500#333
+Enbridge,enbridge.com,Canada,46659.4,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Pipelines | G500#335
+Luxshare Precision Industry,luxshare-ict.com,China,46238.1,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#337 | China (check SOE)"
+Orange,orange.com,France,45563.3,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#344
+Ingka Holding (IKEA),ingka.com,Netherlands,45531,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers | G500#345
+Inditex,inditex.com,Spain,45447.6,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers | G500#346
+Schneider Electric,se.com,France,45288,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#348"
+J Sainsbury,corporate.sainsburys.co.uk,United Kingdom,45229.5,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#350
+Woolworths Group,woolworthsgroup.com.au,Australia,44692.9,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#354
+China General Technology,gt.cn,China,44032.9,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#361 | China (check SOE)
+Fomento Económico Mexicano,femsa.com,Mexico,43777.6,FY2025,,https://fortune.com/ranking/global500/2026/,Consumer Products | Fortune industry: Beverages | G500#363
+ZF Friedrichshafen,zf.com,Germany,43774.4,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#364
+China Huadian,chd.com.cn,China,43412.1,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#366 | China (check SOE)
+Russian Railways,erzd.ru,Russia,43385.7,FY2025,,https://fortune.com/ranking/global500/2026/,Logistics & 3PL | Fortune industry: Railroads | G500#367
+Siemens Energy,siemens-energy.com,Germany,43113.9,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#368
+Mercadona,mercadona.es,Spain,43062.1,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#369
+GSK,gsk.com,United Kingdom,43025.8,FY2025,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | G500#370
+Hyundai Mobis,mobis.com,South Korea,42993.6,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#371
+S.F. Holding,sf-express.com,China,42882.7,FY2025,,https://fortune.com/ranking/global500/2026/,Logistics & 3PL | Fortune industry: Transportation and Logistics | G500#372 | China (check SOE)
+Coop Group,coop.ch,Switzerland,42696.3,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#375
+Telefónica,telefonica.com,Spain,42540.4,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#376
+Sinomach,sinomach.com.cn,China,42444.1,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#377 | China (check SOE)
+Haier Smart Home,smart-home.haier.com,China,42064.6,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#378 | China (check SOE)"
+Magna International,magna.com,Canada,42010,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#379
+Tokyo Electric Power,tepco.co.jp,Japan,41991.4,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#380
+Magnit,magnit.com,Russia,41851.1,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#382
+Chery Automobile,chery-auto.com,China,41778,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#383 | China (check SOE)
+Suzuki Motor,globalsuzuki.com,Japan,41755.2,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#384
+Guangzhou Industrial Investment Holdings,giihg.com,China,41181,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#389 | China (check SOE)
+Jinneng Holding Group,jnkgjtnews.com,China,41130.5,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#390 | China (check SOE)"
+China National Building Material Group,cnbm.com.cn,China,40975.5,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing | Fortune industry: Building Materials, Glass | G500#392 | China (check SOE)"
+Shaanxi Yanchang Petroleum (Group),sxycpc.com,China,40812.3,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#393 | China (check SOE)"
+Jerónimo Martins,jeronimomartins.com,Portugal,40594.8,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#398
+Tata Motors Passenger Vehicles,cars.tatamotors.com,India,40561.8,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#399
+KDDI,kddi.com,Japan,40288.5,FY2025,,https://fortune.com/ranking/global500/2026/,Telecommunications | Fortune industry: Telecommunications | G500#401
+CRRC Group,crrcgc.cc,China,39502.4,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#410 | China (check SOE)
+Shanghai Pharmaceuticals Holding,sphchina.com,China,39453.6,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Health Care | G500#411 | China (check SOE)
+Beijing Automotive Group,baicgroup.com.cn,China,39392.6,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#413 | China (check SOE)
+Hangzhou Iron and Steel Group,hzsteel.com,China,39235.9,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#415 | China (check SOE)
+Mitsubishi Electric,mitsubishielectric.com,Japan,39112.9,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#416"
+Energie Baden-Württemberg,enbw.com,Germany,38789,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#417
+La Poste,lapostegroupe.com,France,38785.6,FY2025,,https://fortune.com/ranking/global500/2026/,"Logistics & 3PL | Fortune industry: Mail, Package, and Freight Delivery | G500#418"
+Vale,vale.com,Brazil,38403,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#424"
+Shandong Gold Group,sd-gold.com,China,37936.4,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#428 | China (check SOE)
+WT Microelectronics,wtmec.com,Taiwan,37808.4,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Wholesalers: Electronics and Office Equipment | G500#431
+Hailiang Group,hailiang.com,China,37472.6,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Trading | G500#433 | China (check SOE)
+CRH,crh.com,Ireland,37447,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing | Fortune industry: Building Materials, Glass | G500#435"
+TongLing Nonferrous Metals Group,tnmg.com.cn,China,37391.2,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#436 | China (check SOE)
+DSV,dsv.com,Denmark,37380.7,FY2025,,https://fortune.com/ranking/global500/2026/,"Logistics & 3PL | Fortune industry: Mail, Package, and Freight Delivery | G500#437"
+Deutsche Bahn,deutschebahn.com,Germany,37358.8,FY2025,,https://fortune.com/ranking/global500/2026/,Logistics & 3PL | Fortune industry: Railroads | G500#439
+BAE Systems,baesystems.com,United Kingdom,37321.5,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | G500#441
+Mitsubishi Heavy Industries,mhi.com,Japan,37274.8,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#443
+Migros Group,migros.ch,Switzerland,37015.1,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Food & Drug Stores | G500#448
+Jiangsu Shagang Group,shasteel.cn,China,36982.6,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#450 | China (check SOE)
+China Electronics,cec.com.cn,China,36980.6,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#451 | China (check SOE)"
+ASML Holding,asml.com,Netherlands,36845.9,FY2025,,https://fortune.com/ranking/global500/2026/,High-tech & Electronics | Fortune industry: Semiconductors and Other Electronic Components | G500#453
+ThyssenKrupp,thyssenkrupp.com,Germany,36229.3,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#455
+China Datang,china-cdt.com,China,36173.4,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#456 | China (check SOE)
+CK Hutchison Holdings,ckh.com.hk,China,35923,FY2025,,https://fortune.com/ranking/global500/2026/,Retail & Distribution | Fortune industry: Specialty Retailers | G500#457 | China (check SOE)
+OMV Group,omv.com,Austria,35913.9,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#458
+Pegatron,pegatroncorp.com,Taiwan,35857.3,FY2025,,https://fortune.com/ranking/global500/2026/,"High-tech & Electronics | Fortune industry: Electronics, Electrical Equip. | G500#459"
+SLB,slb.com,United States,35708,FY2025,,https://fortune.com/ranking/global500/2026/,"Energy & Utilities | Fortune industry: Oil and Gas Equipment, Services | G500#460"
+Safran,safran-group.com,France,35705.3,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Aerospace & Defense | G500#461
+Hunan Iron & Steel Group,chinavalin.com,China,35622.5,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#463 | China (check SOE)
+Tongwei Group,tongwei.com,China,35601.9,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Energy | G500#464 | China (check SOE)
+Cenovus Energy,cenovus.com,Canada,35567.4,FY2025,,https://fortune.com/ranking/global500/2026/,"Process Manufacturing (Mining) / Energy | Fortune industry: Mining, Crude-Oil Production | G500#465"
+ABB,abb.com,Switzerland,35551,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#466
+Guangzhou Pharmaceutical Holdings,gpc.com.cn,China,35509.4,FY2025,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Pharmaceuticals | G500#467 | China (check SOE)
+Perusahaan Listrik Negara,pln.co.id,Indonesia,35408,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#469
+CFE,cfe.mx,Mexico,35370.9,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Utilities | G500#470
+Suncor Energy,suncor.com,Canada,35291.2,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#472
+Delong Steel Industry Group,dlsteelgroup.com,China,34925.6,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#475 | China (check SOE)
+New Hope Holding Group,newhopegroup.com,China,34462,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Food Production | G500#480 | China (check SOE)
+Jardine Matheson,jardines.com,China,34217,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#483 | China (check SOE)
+Beijing Jianlong Heavy Industry Group,ejianlong.com,China,34202.4,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#484 | China (check SOE)
+Linde,linde.com,United Kingdom,33986,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Chemicals | G500#488
+Aisin,aisin.com,Japan,33957.5,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#489
+Sumitomo Electric Industries,sumitomoelectric.com,Japan,33907.1,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Motor Vehicles & Parts | G500#490
+Ansteel Group,ansteel.cn,China,33893.7,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Metals | G500#491 | China (check SOE)
+Vibra Energia,vibraenergia.com.br,Brazil,33855.8,FY2025,,https://fortune.com/ranking/global500/2026/,Energy & Utilities | Fortune industry: Petroleum Refining | G500#492
+British American Tobacco,bat.com,United Kingdom,33731,FY2025,,https://fortune.com/ranking/global500/2026/,Consumer Products | Fortune industry: Tobacco | G500#493
+Medtronic,medtronic.com,Ireland,33537,FY2025,,https://fortune.com/ranking/global500/2026/,Pharma & Life Sciences | Fortune industry: Medical Products and Equipment | G500#496
+Daikin Industries,daikin.com,Japan,33275.8,FY2025,,https://fortune.com/ranking/global500/2026/,Discrete Manufacturing | Fortune industry: Industrial Machinery | G500#498
+LG Chem,lgchem.com,South Korea,33190,FY2025,,https://fortune.com/ranking/global500/2026/,Process Manufacturing | Fortune industry: Chemicals | G500#499
