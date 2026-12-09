@@ -1,0 +1,48 @@
+Id,Name,Why not merged,Note
+001fn00000VWNNqAAP,Test,junk_no_target,"Test record. Has 1 contact (internal lyric.tech user). Re-home or delete the contact, then delete the account."
+001fn00000VGLrTAAX,Acme (Sample),junk_no_target,Salesforce sample data (child of salesforce.com (Sample)). 1 sample contact and 1 sample task. Delete.
+001fn00000VGLrUAAX,Global Media (Sample),junk_no_target,Salesforce sample data. No children. Delete.
+001bV000017FitUQAS,Young Oil and Gas Professionals (Calgary) LinkedIn Group,junk_no_target,"LinkedIn group, not a company. Has 10+ contacts (JLR, HP, Dow, Thermo Fisher, Hallmark, 5 x linkedin.com, 1 internal) and 5 tasks. Move the contacts to accounts by email domain before deleting."
+001bV000015aBgZQAU,Self,junk_no_target,"Placeholder. About 8 contacts (mostly umich.edu, plus one cisco.com and one gmail). Re-home the Cisco contact, then delete."
+001bV000015aBghQAE,Student,junk_no_target,"Placeholder. 3 student contacts (uic.edu, psu.edu). Delete."
+001bV000018yIPSQA2,Pier 1 Imports,not_defunct,"The stores were liquidated in 2020, but Pier 1 still trades as an online brand. Owned by REV from 2020, and by Omni Retail Enterprises since 2024. Already a child of Omni Retail Enterprises in SF. Keep it, or merge into Omni if you don't want brand-level accounts."
+001bV000018yHsAQAU,Central Grocers,no_successor_in_sf,Joliet cooperative went bankrupt in 2017 and was liquidated. Assets were sold piecemeal: the warehouse to Supervalu (now UNFI) and the Strack & Van Til stores to Jewel-Osco. No legal successor. Close/inactivate. Merge into UNFI (001bV000015YHwYQAW) only if you want to keep the history somewhere.
+001bV000018yCzMQAU,Wego International Floors,no_successor_in_sf,"Ceased operations in Sept 2023 so the parent, Wego Chemical Group, could focus on chemicals. Wego Chemical is not in SF. Close."
+001bV000018yHyIQAU,Burntisland Fabrications,no_successor_in_sf,"Went into administration in Dec 2020. InfraStrata/Harland & Wolff bought the Methil and Arnish yards in 2021, but not the Burntisland yard. Harland & Wolff is not in SF (its yards reportedly went to Navantia UK in 2025; Navantia S.A. 001bV000017Gdb1QAC is in SF, but I did not verify that deal). Clos"
+001bV000015aO7UQAU,Brake Parts,no_successor_in_sf,"Brake Parts Inc is being wound down by First Brands Group, which went into Chapter 11 in Sept 2025. Brands are being sold piecemeal; Centric brake brands went to Motorcar Parts of America (001bV000017GLVxQAO). Also a duplicate of the other 'Brake Parts' account 001bV000015aOEiQAM. Both are defunct, "
+001bV000015aG14QAE,Accell Group,no_successor_in_sf,"Not acquired. Lenders took control from KKR in Feb 2026 and the company started insolvency proceedings on 5 Aug 2026. Final outcome unknown. Brands (Raleigh, Batavus, Sparta, Lapierre) may be sold off separately. Keep it flagged; there is no merge target."
+001bV000018yInIQAU,Northvolt,no_successor_in_sf,"Bankrupt in Sweden on 12 Mar 2025 (US Chapter 11 in Nov 2024). Assets went to Lyten (2025), which is not in SF. Close."
+001bV000018yJ53QAE,NTT West Japan,not_defunct,"Still an operating regional carrier (NTT West), wholly owned by NTT, Inc. Already a child of NTT, Inc. Flagged only because of a revenue data issue."
+001bV000017Gd7zQAC,Plenitude,not_defunct,Eni Plenitude is an operating Eni subsidiary (formerly Eni gas e luce). Already a child of Eni. Flagged only because of a revenue data issue.
+001bV000018xv8gQAA,O2 (Telefónica UK),not_defunct,O2 (Telefonica UK Ltd) still operates as the mobile brand and entity inside the VMO2 joint venture (formed 2021). Already a child of Virgin Media O2. Merge into VMO2 only if you don't want brand-level accounts.
+001bV000017Gd8wQAC,Avangrid,not_defunct,Still operating. Iberdrola took it private (Dec 2024). Already a child of Iberdrola.
+001bV000015aNyRQAU,Suave Brands,no_successor_in_sf,"Suave Brands Co. merged with Elida Beauty in Jan 2026 to form Evermark LLC (Yellow Wood Partners). Evermark is not in SF, but Elida Beauty is (001bV000015aG0HQAU: 5 contacts, last activity 2026-12-08). Suggestion: rename this record to Evermark (it has the only opp, 1 closed-dead) and merge Elida Be"
+001bV000015aBxZQAU,DISH,not_defunct,"The 2023 merger moved the listed parent, DISH Network Corp, into EchoStar. DISH Network LLC still operates DISH TV as an EchoStar subsidiary. Already a child of EchoStar. Merge only if you want a single account."
+001bV000018xo1gQAA,Swift Transportation,not_defunct,"The listed company merged with Knight in 2017, but Swift still runs as a carrier brand inside Knight-Swift. Already a child of Knight-Swift. Merge only if you don't want brand-level accounts."
+001bV000015aBgVQAU,Dollar Shave Club,not_defunct,Still operating. Unilever sold a majority stake to Nexus Capital Management in Nov 2023 (Unilever kept 35%). Remove the Unilever link if one exists.
+001bV000018yJ7fQAE,MediaMarktSaturn Retail Group,not_defunct,Not merged out of existence. It is still CECONOMY's operating subsidiary; in Dec 2025 only the corporate websites and design were combined. JD.com took about 60% of CECONOMY in 2025. Already a child of CECONOMY.
+001bV000015ZwDzQAK,JCPenney,not_defunct,JCPenney still operates its stores (Penney OpCo LLC). Since Jan 2025 it is owned by Catalyst Brands (merged with SPARC). Already a child of Catalyst Brands. Merge only if you want Catalyst as the single account.
+001bV000018xo1HQAQ,MovinCool,not_defunct,An active product brand (portable/spot coolers) of DENSO Products and Services Americas. It was never a separate company. No DENSO Americas or DENSO group account in SF (only DENSO Europe 001bV000017FisUQAS). Rename to 'DENSO Products and Services Americas (MovinCool)' or keep it.
+001bV000017Gd7rQAC,Kirkland Lake Gold (KL),no_successor_in_sf,"Merged into Agnico Eagle Mines (Feb 2022). Agnico Eagle is not in SF, and this record's website is already agnicoeagle.com. Rename it to Agnico Eagle Mines instead of merging."
+001bV000015aOEiQAM,Brake Parts,no_successor_in_sf,"Website firstbrandsgroup.com. First Brands Group (Ch.11, Sept 2025) is winding down Brake Parts Inc. Duplicate of 001bV000015aO7UQAU (brakepartsinc.com, 2 contacts). If you want to keep one record, merge this one into 001bV000015aO7UQAU and close it. First Brands Group is not in SF."
+001bV000018xv9TQAQ,Fred Meyer,not_defunct,An operating Kroger banner (Pacific NW hypermarkets). Already a child of Kroger.
+001bV000015aKC1QAM,Sikorsky,not_defunct,An operating Lockheed Martin business (acquired 2015). Already a child of Lockheed Martin.
+001bV000015aNzJQAU,Apache Corporation,not_defunct,Apache Corp still exists as APA Corporation's main operating subsidiary (holding company formed 2021). But this record is a DUPLICATE of the other 'Apache Corporation' account 001bV000015aNxZQAU; see the task B row (merge into 001bV000015aNxZQAU).
+001bV000015aOE0QAM,HD Supply,not_defunct,"An operating MRO distributor, owned by Home Depot since Dec 2020. Already a child of The Home Depot."
+001bV000015aO0nQAE,Beckman Coulter Diagnostics,not_defunct,An operating Danaher subsidiary (diagnostics). Already a child of Danaher. Note: 'Beckman Coulter Life Sciences' 001bV000015aO0mQAE has no parent; set it to Danaher too.
+001bV000015aO92QAE,The Duracell Company,not_defunct,An operating Berkshire Hathaway subsidiary (since 2016). Already a child of Berkshire.
+001bV000017FisoQAC,Petroineos Ineos Lavéra,not_defunct,"The Lavéra refinery is still operated by Petroineos (INEOS/PetroChina JV). The Rhône Energies deal was for Esso's Fos-sur-Mer refinery, not Lavéra. Already a child of Petroineos."
+001fn00000VGLrVAAX,salesforce.com (Sample),excluded: unverified or sample data,
+001bV000018yGyYQAU,Iberdrola Renovables,id not found,
+001bV000018yJ4WQAU,Tata Steel Europe,id not found,
+001bV000017FisLQAS,Eni Energies et Services,excluded: unverified or sample data,
+001bV000018yJ4sQAE,Terremark Worldwide,excluded: unverified or sample data,
+001bV000018yJ8hQAE,SoftLayer Technologies,id not found,
+001bV000015aKBiQAM,Comcast,chains with D15 set: run after D15,
+001bV000015aOBaQAM,Comcast,chains with D15 set: run after D15,
+001bV00001DykEuQAJ,Caseyâs,chains with D15 set: run after D15,
+001bV000018xo1YQAQ,Florida Crystals,chains with D15 set: run after D15,
+001bV000018yExXQAU,Edible Arrangements,chains with D15 set: run after D15,
+001bV000015aNzJQAU,Apache Corporation,chains with D15 set: run after D15,
+001bV000018yIgxQAE,TDS Telecommunications,chains with D15 set: run after D15,
+001bV000015aNu4QAE,Collins Aerospace,chains with D15 set: run after D15,

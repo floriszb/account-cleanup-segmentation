@@ -17,3 +17,15 @@ Then tell me, and I'll verify every merge from Salesforce, including the losers 
 Each line of the debug output reads `MERGE|loser|survivor|true/false|error`.
 
 **Undo:** a merged loser stays in the recycle bin for 15 days, but undeleting it does not move its children back. The backups list exactly which children came from which loser.
+
+## Set 2: defunct units into their successor, plus the duplicates found in research
+`merge_set2_01.apex` and `merge_set2_02.apex` hold 34 merges (pairs in `merge_set2_pairs.csv`), e.g. HGST → Western Digital, Mylan → Viatris, Alcatel-Lucent → Nokia, The Source → Best Buy Canada, FCA/Peugeot → Stellantis. They move 159 contacts and 249 tasks. Backups are in `phase0/merge_backup/losers_set2_*`.
+Run set 2 any time; it doesn't depend on the D15 files.
+
+**After D15 has run:** 8 more pairs (Comcast ×2, Casey's, Florida Crystals, Edible Arrangements, Apache, TDS, Collins) chain with the D15 survivors. I'll generate them once the D15 merges are verified.
+
+**Not merged** (`not_merged.csv`):
+- 9 units with no successor in Salesforce.
+- 6 junk records with no target.
+- 18 units that turned out to be still operating.
+- The sample record "salesforce.com (Sample)", and 3 mappings that are still unverified.
