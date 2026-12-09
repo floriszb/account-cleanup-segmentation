@@ -1,0 +1,34 @@
+Id,Name,Domain,current_revenue,proposed_revenue_usd,revenue_year,source_type,source_url,error_kind,confidence,note
+001bV000018xoCGQAY,KITH,kith.com,3000000,300000000,FY2024,Estimate,https://www.latterly.org/kith-marketing-strategy/,other,Low,Unverified estimate; Clay 200-500M
+001bV000018xoC7QAI,Faherty Brand,fahertybrand.com,1238000,250000000,,Estimate,https://www.entrepreneur.com/building-a-business/twin-brothers-started-a-250-million-dollar-business-faherty,other,Medium,
+001bV000018yOnRQAU,Blaklader,blaklader.com,5500000,227000000,,Estimate,Clay company search (revenue bracket),other,Low,Company profile states SEK 2.4bn turnover (~10.57 SEK/USD); Clay 1B-10B
+001bV000018yOoKQAU,Gstarr Europe,g-star.com,18581104,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M lower bound; audited figure not found
+001bV000018yOneQAE,LifeStyles,lifestyles.com,5500000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,"Clay 200-500M; LifeStyles Healthcare (SKYN), world #2 condom maker"
+001bV000018yOnWQAU,ElasticRun,elastic.run,5500000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M
+001bV000018yOnVQAU,Dandy,meetdandy.com,5500000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M
+001bV000018yOnhQAE,Samora Group,samoragroup.co.id,5500000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M; 3 sugar refineries
+001bV000018xoCeQAI,AC Pro,acpro.com,7156000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M
+001bV000018yOnKQAU,Miniso Mexico,miniso.com.mx,3492000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M; Miniso Mexico subsidiary's own revenue (not Miniso group)
+001bV000018yHlxQAE,M&M Food Market,mmfoodmarket.com,20000000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M
+001bV000018yHlyQAE,Ya YA Foods Corp.,yayafoods.com,20000000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M
+001bV000018yHloQAE,Erie Meats,eriemeats.com,15349000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M
+001bV00001EnC4gQAF,Wonder Meats,wondermeats.com,20000000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M; 6 plants
+001bV000018xoCoQAI,Lamour,lamour.com,9392000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M
+001bV000015a9Z8QAI,Butera Market,buteramarket.com,13569000,200000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 200-500M
+001bV000015aODPQA2,Loadsmart,loadsmart.com,10000000,108000000,FY2025,Estimate,https://getlatka.com/companies/loadsmart/revenue,other,Low,Latka; Clay 200-500M
+001bV000018yOnUQAU,City Winery,citywinery.com,5500000,75000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 75-200M
+001bV000018xoC8QAI,Rowan,heyrowan.com,1300000,75000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 75-200M
+001bV000018yOn9QAE,CantuStore,cantustore.com.br,1634000,75000000,,Estimate,Clay company search (revenue bracket),other,Low,Clay 75-200M
+001bV000015aODvQAM,Holland America Group,hollandamericagroup.com,10000000,,,Estimate,https://www.carnivalcorp.com/node/60236/html,unit_not_group,Low,Carnival Corp brand group (HAL/Princess/Seabourn); no unit revenue disclosed; Carnival ~$25bn - do not use
+001bV000017G5qxQAC,JCB Maquinaria,jcb.com,32500000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,JCB Maquinaria = Spanish sales unit of JCB (group ~GBP 5bn); unit revenue unknown
+001bV000017G5rlQAC,Babcock France,babcockinternational.com,59000000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,Babcock France unit of Babcock International (group ~GBP 4.8bn); unit revenue unknown
+001bV000018xV87QAE,NYK Group companies,nykeurope.com,30600000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,NYK Group Europe unit of NYK Line (group >$15bn); unit revenue unknown
+001bV000017FitYQAS,Nidec Mobility America Corporation,nidec.com,26700000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,Nidec Mobility America unit of Nidec Corp (group 10B-100B); unit revenue unknown
+001bV000018yOnEQAU,Delhaize Group,delhaizegroup.com,3000000,,,Estimate,,unit_not_group,Low,Delhaize Group merged into Ahold Delhaize (2016); record likely Delhaize Belgium - clarify entity
+001bV000018yOnaQAE,Homesense,homesense.com,5500000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,TJX banner (Homesense UK/CA); Clay 1B-10B for banner
+001bV000018yOp9QAE,RevZilla,revzilla.com,30000000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,Part of Comoto (RevZilla/Cycle Gear/J&P); Clay 500M-1B
+001bV000018yOoOQAU,Amphenol RF,amphenolrf.com,21616000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,Amphenol division; Clay 500M-1B
+001bV000018xVpKQAU,OPW Engineered Systems,opwglobal.com,50000000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,Dover Corp operating company; Clay 500M-1B
+001bV000018yOpYQAU,Dexter Group,dextergroup.com,44000000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,Owned by DexKo Global; Clay 500M-1B
+001bV000018yOpfQAE,DAT,dat.com,49647821,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,Roper Technologies business unit; Clay 500M-1B
+001bV000015a9YOQAY,Yamato Transport U.S.A.,yamatoamerica.com,50000000,,,Estimate,Clay company search (revenue bracket),unit_not_group,Low,US subsidiary of Yamato Holdings; Clay 1B-10B (doubtful)
