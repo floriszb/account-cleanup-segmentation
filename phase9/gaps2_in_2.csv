@@ -1,0 +1,30 @@
+id,name,web,type,country,region,ind,sub,rev,pname,owner,need
+001bV00001HrH5KQAV,FMN Plc,fmnplc.com,Prospect,Nigeria,EMEA,Process Manufacturing,Food & Ingredients,,,Jonathan Treihaft,revenue
+001bV00001IAMIxQAP,amfori,amfori.org,Prospect,Belgium,EMEA,Out of ICP,Out of ICP,,,Floris Bakker,revenue
+001bV00001J6JEfQAN,Fibox,https://www.fibox.com,Prospect,Finland,EMEA,,,113000000,,Senthil Kalairaja,industry
+001bV00001JDNxtQAH,Cyncly,cyncly.com,Prospect,,Unclassified,Out of ICP,Out of ICP,,,Floris Bakker,region+revenue
+001bV00001JSpfMQAT,Griffin Greenhouse Supplies,griffins.com,Prospect,United States,NA,Retail & Distribution,Distributors,,,Floris Bakker,revenue
+001bV00001KcWAzQAN,Fender Musical Instruments Corporation,fender.com,Prospect,United States,NA,Consumer Products,Consumer Electronics,,,Floris Bakker,revenue
+001bV00001NhOsXQAV,Daxium Specialty Chemicals,daxiumchemicals.co.in,Prospect,India,APAC,Process Manufacturing,Chemicals & Materials,,,Floris Bakker,revenue
+001bV00001Nt5StQAJ,Freeport LNG,freeportlng.com,Prospect,United States,NA,Energy & Utilities,Oil & Gas,,,Floris Bakker,revenue
+001bV00001Nt5SyQAJ,US Marine Corps - LOGCOM,usmc.mil,Prospect,United States,NA,Out of ICP,Out of ICP,,,Floris Bakker,revenue
+001bV00001PSjcpQAD,Mitteldeutsche Erfrischungsgetränke (MEG),meg-gruppe.com,Prospect,Germany,EMEA,Consumer Products,Food & Beverages,,,Floris Bakker,revenue
+001bV00001SSiLeQAL,Carlyle,carlyle.com,Prospect,United States,NA,Out of ICP,Out of ICP,,,Floris Bakker,revenue
+001bV00001SUUMiQAP,Sindra Group,sindra-gruppe.com,Prospect,Germany,EMEA,Logistics & 3PL,Freight Forwarding & 3PL,,,Floris Bakker,revenue
+001bV00001SUUMjQAP,Cando Brands,candobrands.com,Prospect,United States,NA,Consumer Products,Home & Furnishings,,,Floris Bakker,revenue
+001bV00001SUUMkQAP,Tribu,,Prospect,,Unclassified,,,,,Floris Bakker,industry+region+revenue
+001bV00001SUUMlQAP,Enviveo,enviveo.com,Prospect,,Unclassified,Out of ICP,Out of ICP,,,Floris Bakker,region+revenue
+001bV00001SUUMmQAP,Stomp Nutrition,stomp-nutrition.com,Prospect,,Unclassified,Consumer Products,Food & Beverages,,,Floris Bakker,region+revenue
+001bV00001SUp1GQAT,Sparrow XPL,sparrowxpl.com.au,Prospect,Australia,APAC,Logistics & 3PL,Freight Forwarding & 3PL,,,Floris Bakker,revenue
+001bV00001SY0WyQAL,Bionow,bionow.com,Prospect,United Kingdom,EMEA,Out of ICP,Out of ICP,,,Floris Bakker,revenue
+001bV00001ScwDeQAJ,Daily Harvest,dailyharvest.com,Prospect,United States,NA,Consumer Products,Food & Beverages,,,Floris Bakker,revenue
+001bV00001SdYMBQA3,Falabella,,Prospect,Chile,LATAM,Retail & Distribution,Hardlines & Home Improvement,,,Floris Bakker,revenue
+001bV00001SnW0oQAF,AGU,agu.nl,Prospect,Netherlands,EMEA,Retail & Distribution,"Fashion, Apparel & Footwear",,,Floris Bakker,revenue
+001bV00001SoeKzQAJ,Pearlman Group,,Prospect,,Unclassified,,,,,Floris Bakker,industry+region+revenue
+001bV00001THYH1QAP,Apollo Mission Critical Engineering,apollomce.com,Prospect,,Unclassified,High-tech & Electronics,Data Center & AI Infrastructure,,,Floris Bakker,region+revenue
+001bV00001TYou2QAD,Hexalog,hexalog.in,Prospect,India,APAC,Logistics & 3PL,Freight Forwarding & 3PL,,,Floris Bakker,revenue
+001bV00001UuCuMQAV,JD.com,jd.com,Prospect,China,APAC,,,182133000000,,Floris Bakker,industry
+001bV00001VoZMWQA3,IBG Industrie-Beteiligungs-Gesellschaft (ABICOR),abicor-group.com,Prospect,Germany,EMEA,Discrete Manufacturing,Professional & Industrial Tools,,,Floris Bakker,revenue
+001bV00001Vpwz5QAB,Omni Retail Enterprises,,Prospect,United States,NA,Retail & Distribution,E-commerce & Marketplace,,,Floris Bakker,revenue
+001bV00001VpwzmQAB,Transport UK Group,,Prospect,United Kingdom,EMEA,Out of ICP,Out of ICP,,,Floris Bakker,revenue
+001bV00001Vw970QAB,DexKo Global,dexko.com,Prospect,United States,NA,Discrete Manufacturing,Auto & Auto Suppliers,,,Floris Bakker,revenue
