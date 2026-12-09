@@ -251,3 +251,5 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Revenue: Toyota Motor Corporation $335.7B (JPY 50.684T, FY to Mar 2026, Toyota release); Leidos $17.174B (2025); Leidos UK and Europe $550M Estimate (Leidos Europe Ltd GBP 266M + Leidos Innovations UK GBP 168M, Companies House via Endole, at ~1.27).
 - Netscape delete approved but held: it has one contact (John Pete); deleting the account would delete the contact, and contacts are not written by Claude.
 - Kevin Kusiolek: Floris removes him.
+- SGT merged into KBR by Floris (merge_sgt.apex); verified deleted with MasterRecordId = KBR, contact Barbara Wade now on KBR.
+- Momentive revenue $6.5B -> $2.2B Estimate (silicones >45% of KCC ~$4.6B; Seoul Economic Daily 13 Sep 2026). Approved by Floris.
