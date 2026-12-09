@@ -1,0 +1,41 @@
+Id,Name,linkedin_url,confidence,evidence
+001bV00001VfqgEQAR,Fuse Energy,https://www.linkedin.com/company/fuseenergyhq,High,"Search: page 'Fuse Energy' London, 501-1000 staff, ~215k followers; Dealroom lists it with fuseenergy.com"
+001bV00001ViZMNQA3,PerfectTed,https://www.linkedin.com/company/perfectted,High,Company press release cites linkedin.com/company/perfectted; London HQ; Crustdata same
+001bV00001VptgAQAR,A.S. Watson Group,https://www.linkedin.com/company/aswatson,High,"Official press release lists /company/aswatson; page 'AS Watson' 10,001+ staff ~52k followers, group CEO posts"
+001bV00001VptgCQAR,APA Corporation,https://www.linkedin.com/company/apache-corporation,High,"Page (former Apache name) lists website apacorp.com, Houston, ~240k followers; no separate APA page"
+001bV00001VptgHQAR,Beast Industries,https://www.linkedin.com/company/mrbeastyoutube,Medium,PitchBook/VCBacked/intelligence360 cite mrbeastyoutube as Beast Industries LinkedIn; not opened directly
+001bV00001VoZLrQAN,CKA Birla Group,https://www.linkedin.com/company/ck-birla-group,High,"Page 'CK Birla Group' New Delhi, website ckbirlagroup.com, ~25k followers"
+001bV00001VoZMJQA3,Nippon Steel Corporation,,Low,"Only page found is prior candidate (日本製鉄), which carries notice that Nippon Steel does not recognise it as official; no official page found"
+001bV00001VoZMLQA3,Noritz Corporation,,Low,"Only noritz-corp-5943- (ticker page, 2-10 staff, 19 followers); other page is subsidiary Noritz America"
+001bV00001VoZMWQA3,IBG Industrie-Beteiligungs-Gesellschaft (ABICOR),https://www.linkedin.com/company/abicor-binzel,High,"ABICOR BINZEL main page, HQ Buseck (Kiesacker 7-9), 1001-5000 staff, ~15k followers; regional pages separate"
+001bV00001VpwyxQAB,Penske Corporation,https://www.linkedin.com/company/penske-corporation,Medium,"Page titled 'Penske Corporation' (~900 followers); /company/penske is a transport page, other Penske pages are subsidiaries"
+001bV00001VpwyyQAB,Petroineos,https://www.linkedin.com/company/petroineos-trading-limited,Medium,Linked from petroineos.com per search; no group-level page exists (other is Petroineos Manufacturing Scotland)
+001bV00001Vpwz5QAB,Omni Retail Enterprises,,Low,"No LinkedIn company page found (site omniretailenterprises.com, Naperville IL)"
+001bV00001VpwzJQAR,The Washington Companies,https://www.linkedin.com/company/washington-corporations,Medium,Missoula page providing central/admin services to the Washington Companies; no separate group page found
+001bV00001VpwzLQAR,SHEIN,https://www.linkedin.com/company/shein,High,"Page self-describes as SHEIN official, ~840k followers; Glassdoor links same"
+001bV00001VpwzOQAR,Simpson Manufacturing,https://www.linkedin.com/company/simpson-manufacturing-company-inc,Medium,"Page 'Simpson Manufacturing Company, Inc.' Pleasanton, links simpsonmfg.com (small, ~70 followers); main brand page is simpson-strong-tie"
+001bV00001VpwzPQAR,SK Inc.,https://www.linkedin.com/company/sk-group-media,Medium,SK Group holding page (~28k followers); no page under 'SK Inc.' name
+001bV00001VpwzTQAR,Solar A/S,https://www.linkedin.com/company/solar-as,High,"'Solar Group' page, HQ Industrivej Vest 43 Vejen; linked from solar.eu"
+001bV00001VpwzVQAR,SOPREMA Group,https://www.linkedin.com/company/soprema-group,High,"'Soprema Group' page, HQ Strasbourg, 5001-10000 staff; others are country pages"
+001bV00001VpwzYQAR,Sumitomo Rubber Industries,,Low,Only subsidiary pages found (Sumitomo Rubber USA/Brasil/South Africa etc.); no parent page
+001bV00001VpwzlQAB,Transgourmet,,Low,No group/holding page found; /company/transgourmet is Transgourmet France; others are country subsidiaries
+001bV00001VpwzmQAB,Transport UK Group,https://www.linkedin.com/company/transport-uk-group,High,Page links transport-uk.com; Abellio UK post redirects followers to it after 2023 rename
+001bV00001Vv5R8QAJ,Shenghong Holding Group,,Low,Prior candidate shenghong-group-co-ltd- is Jinhua-based (mismatch); jiangsu-shenghong-group-co-ltd- is tiny textile page; no group page
+001bV00001Vv5RcQAJ,Beijing Jianlong Heavy Industry Group,,Low,Only a Heilongjiang affiliate page found
+001bV00001VvT1RQAV,HiteJinro,,Low,Only small 'JINRO' page (45 followers) and HiteJinro America profiles found
+001bV00001VvT1UQAV,M. Dias Branco,https://www.linkedin.com/company/mdiasbranco,High,"Page 'M. Dias Branco', Fortaleza history, ~490k followers"
+001bV00001VvT1eQAF,Hypera Pharma,https://www.linkedin.com/company/hypera,High,"Page 'Hypera', website hyperapharma.com.br, public co, ~555k followers (hypera-pharma is legacy 284-follower page)"
+001bV00001VvT1fQAF,Dali Foods Group,,Low,"Only unrelated/tiny pages (Fujian Dali Group 16 followers, The Dali Group); Crunchbase hints at Chinese-slug page, unverified"
+001bV00001VvT1iQAF,Agrosuper,https://www.linkedin.com/company/agrosuper,High,"Page HQ Rancagua, 10,001+ staff, website agrosuper.com, ~140k followers"
+001bV00001VuzRWQAZ,Lotte Corporation,,Low,"Page titled 'Lotte Corporation' is slug lotte-academy (HR, 11-50 staff); no verified holding page"
+001bV00001VuzRXQAZ,AG Anadolu Grubu Holding,https://www.linkedin.com/company/anadolu-group,High,"'Anadolu Grubu' page, website anadolugrubu.com.tr, Holding Companies, Istanbul, ~113k followers"
+001bV00001VuzRaQAJ,Goodai Global,,Low,No company page found (only employee profiles; /company/goodai is unrelated Prague AI firm)
+001bV00001VuzRbQAJ,Vitamin Well,https://www.linkedin.com/company/vitamin-well,High,"'Vitamin Well Group' page, HQ Sturegatan 11 Stockholm, ~23k followers"
+001bV00001VuzRrQAJ,Fulfil Nutrition,https://www.linkedin.com/company/fulfil-nutrition,High,"'FULFIL' page, HQ Dublin, ~12.5k followers"
+001bV00001VuzRtQAJ,BuzzBallz,https://www.linkedin.com/company/buzzballz,High,"'Buzzballz, LLC / Southern Champion' page, Carrollton TX; Crunchbase/Inc link same"
+001bV00001VuzRuQAJ,Boulder Canyon,,Low,No brand page found; brand content posted by parent Utz Brands (utzbrands)
+001bV00001VvTMkQAN,PDD Holdings,,Low,No company page found (pddinnovation is unrelated design consultancy)
+001bV00001VvTSlQAN,Anadolu Efes,https://www.linkedin.com/company/anadoluefes,Medium,Search result page titled 'Anadolu Efes' at this slug; listed as affiliate of Anadolu Grubu page
+001bV00001VvTSoQAN,Lotte Chilsung Beverage,https://www.linkedin.com/company/lotte-chilsung,Medium,Crunchbase sameAs lists this URL with company.lottechilsung.co.kr; not opened directly
+001bV00001VvTSpQAN,Vinda International,,Low,"Only ticker page (31V, 204 followers) and small trading-unit pages found"
+001bV00001VvTStQAN,Barebells,https://www.linkedin.com/company/barebells-functional-foods,Medium,Crunchbase sameAs lists it; legal entity Barebells Functional Foods AB; prior /company/barebells small/unverified

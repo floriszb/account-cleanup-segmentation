@@ -1,0 +1,235 @@
+{
+ "moves": {
+  "003bV00001382DTQAY": [
+   "001bV000015a9XxQAI",
+   "Hannah S @cisco -> Cisco"
+  ],
+  "003bV00001387zqQAA": [
+   "001bV000015aKCrQAM",
+   "Rob Lewis @jaguarlandrover -> JLR"
+  ],
+  "003bV0000137zvNQAQ": [
+   "001bV000015b3gNQAQ",
+   "Marcio Gama @hp -> HP"
+  ],
+  "003bV0000137uNvQAI": [
+   "001bV000015a9YdQAI",
+   "Dave Winstone @dow -> Dow"
+  ],
+  "003bV0000138IljQAE": [
+   "001bV000015YHvzQAG",
+   "Sarka Kylarova @thermofisher -> Thermo Fisher Scientific"
+  ],
+  "003bV0000137x6qQAA": [
+   "001bV000015aO0UQAU",
+   "Kevin Kusiolek @hallmark.com -> Hallmark Cards (title suggests healthcare; domain is Hallmark Cards)"
+  ],
+  "003bV0000138PNcQAM": [
+   "001bV000015aKBKQA2",
+   "Jarrod Voth @amazon -> Amazon"
+  ],
+  "003bV0000138uChQAI": [
+   "001bV000015YHv8QAG",
+   "Roshni S. @dell -> Dell Technologies"
+  ],
+  "003bV0000137s7DQAQ": [
+   "001bV000015aO1YQAU",
+   "Jeevan Chowdam @fanatics -> Fanatics"
+  ],
+  "003bV0000137vGvQAI": [
+   "001bV00001J1Xo7QAF",
+   "Ricardo C. (no email, Salesforce AE) -> Salesforce"
+  ],
+  "003bV0000161OmTQAU": [
+   "001bV00001J1Xo7QAF",
+   "Dan Heinrich @salesforce -> Salesforce"
+  ],
+  "003bV0000161OmXQAU": [
+   "001bV00001J1Xo7QAF",
+   "Jennifer Payne @salesforce -> Salesforce"
+  ],
+  "003bV0000161PNQQA2": [
+   "001bV00001J1Xo7QAF",
+   "Danielle G @salesforce -> Salesforce"
+  ],
+  "003bV000019BY0pQAG": [
+   "001bV00001J1Xo7QAF",
+   "Maximillian Rutz @salesforce -> Salesforce"
+  ],
+  "003bV000019BY0qQAG": [
+   "001bV00001J1Xo7QAF",
+   "Erin Ross @salesforce -> Salesforce"
+  ],
+  "003bV00001AUXLIQA5": [
+   "001bV00001J1Xo7QAF",
+   "Luke Hodges @salesforce -> Salesforce"
+  ]
+ },
+ "old_acct": {
+  "003bV00001382DTQAY": "001bV000015aBgZQAU",
+  "003bV00001387zqQAA": "001bV000017FitUQAS",
+  "003bV0000137zvNQAQ": "001bV000017FitUQAS",
+  "003bV0000137uNvQAI": "001bV000017FitUQAS",
+  "003bV0000138IljQAE": "001bV000017FitUQAS",
+  "003bV0000137x6qQAA": "001bV000017FitUQAS",
+  "003bV0000138PNcQAM": "001fn00000VGLrVAAX",
+  "003bV0000138uChQAI": "001fn00000VGLrVAAX",
+  "003bV0000137s7DQAQ": "001fn00000VGLrVAAX",
+  "003bV0000137vGvQAI": "001fn00000VGLrVAAX",
+  "003bV0000161OmTQAU": "001fn00000VGLrVAAX",
+  "003bV0000161OmXQAU": "001fn00000VGLrVAAX",
+  "003bV0000161PNQQA2": "001fn00000VGLrVAAX",
+  "003bV000019BY0pQAG": "001fn00000VGLrVAAX",
+  "003bV000019BY0qQAG": "001fn00000VGLrVAAX",
+  "003bV00001AUXLIQA5": "001fn00000VGLrVAAX"
+ },
+ "task_moves": {
+  "00TbV000012c9bpUAA": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012citJUAQ": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012c9bkUAA": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012c9bmUAA": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012citIUAQ": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012c9bqUAA": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012c9blUAA": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012citHUAQ": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012c9boUAA": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012c9bnUAA": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV000012citGUAQ": [
+   "001bV000017FitUQAS",
+   "001bV000015a9YdQAI"
+  ],
+  "00TbV00001K8jFFUAZ": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV0000180GmHUAU": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV0000180Gm8UAE": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV00001GF8GXUA1": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV00001GAL9aUAH": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV000017zUjCUAU": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV00001KjcJkUAJ": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV0000180Tl1UAE": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV0000180Qv8UAE": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV0000180O8jUAE": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV00001GFFRhUAP": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV00001KiI70UAF": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV00001K7xddUAB": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV0000180AYbUAM": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ],
+  "00TbV0000180NEBUA2": [
+   "001fn00000VGLrVAAX",
+   "001bV00001J1Xo7QAF"
+  ]
+ },
+ "del_contacts": {
+  "003bV0000138XGqQAM": "Julie Aho (gmail, vet tech) on Self",
+  "003bV00001BT1t9QAD": "Tim Tan (internal lyric.demo.tech) on LinkedIn group"
+ },
+ "del_cases": [
+  "500fn00000EKX1WAAX",
+  "500fn00000EKX1TAAX",
+  "500fn00000EKX1XAAX",
+  "500fn00000EKX1VAAX",
+  "500fn00000EKX1UAAX",
+  "500fn00000EKX1YAAX"
+ ],
+ "del_accounts": {
+  "001fn00000VGLrTAAX": "Acme (Sample) - cascades sample contact Howard Jones + sample task",
+  "001fn00000VGLrUAAX": "Global Media (Sample)",
+  "001fn00000VGLrVAAX": "salesforce.com (Sample) - cascades sample contact Marc Benioff + 2 sample tasks",
+  "001bV000015aBghQAE": "Student - cascades 3 student contacts (uic.edu x2, psu.edu)",
+  "001fn00000VWNNqAAP": "Test - cascades internal contact Anugya Srivastava (lyric.tech) + 3 internal calendar tasks"
+ },
+ "renames": {
+  "001bV000017FitUQAS": {
+   "Name": "LinkedIn",
+   "Website": "linkedin.com",
+   "Lyric_Industry__c": "Out of ICP",
+   "Lyric_Sub_Industry__c": "Out of ICP"
+  },
+  "001bV000015aBgZQAU": {
+   "Name": "University of Michigan",
+   "Website": "umich.edu",
+   "Lyric_Industry__c": "Out of ICP",
+   "Lyric_Sub_Industry__c": "Out of ICP"
+  }
+ },
+ "renames_old": {
+  "001bV000017FitUQAS": {
+   "Name": "Young Oil and Gas Professionals (Calgary) LinkedIn Group",
+   "Website": "linkedin.com"
+  },
+  "001bV000015aBgZQAU": {
+   "Name": "Self",
+   "Website": "umich.edu"
+  }
+ }
+}
