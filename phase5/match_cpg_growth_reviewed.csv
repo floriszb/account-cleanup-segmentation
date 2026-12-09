@@ -1,0 +1,170 @@
+name,domain,country,revenue_usd_m,revenue_year,acquirer,source_url,notes,match,sf_id,sf_name,sf_type,sf_tier,review_note,status
+Olipop,drinkolipop.com,US,400,2024,,https://foodinstitute.com/focus/the-5-fastest-growing-fb-brands-of-2025/,prebiotic soda; Numerator fastest-growing 2024/25; ~$500M 2025 reported,domain,001bV000018yOozQAE,Olipop,Prospect,Plankton,,in_sf
+Poppi,drinkpoppi.com,US,500,2024,PepsiCo,https://www.fooddive.com/news/food-beverage-ma-deals-2025/808539/,acq PepsiCo 2025 ~$1.95B; rev reported,domain,001bV000018yEyQQAU,poppi,Prospect,Plankton,,in_sf
+Liquid Death,liquiddeath.com,US,333,2024,,https://foodinstitute.com/focus/the-5-fastest-growing-fb-brands-of-2025/,canned water; rev reported (press),domain,001bV000019wERXQA2,Liquid Death,,Plankton,,in_sf
+Celsius Holdings,celsiusholdingsinc.com,US,1356,2024,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K; acquired Alani Nu 2025,domain,001bV000015ZxAlQAK,Celsius Holdings,Prospect,Swordfish,,in_sf
+Alani Nu,alaninu.com,US,595,2024,Celsius Holdings,https://www.beveragedaily.com/Article/2025/12/16/ma-the-beverage-deals-that-shook-up-the-industry-in-2025,acq Celsius 2025 ~$1.8B,domain,001bV000019wERdQAM,Alani Nu,,Plankton,,in_sf
+Athletic Brewing,athleticbrewing.com,US,,,,https://www.bevnet.com/magazine/issue/2026/bevnet-best-of-2025,#1 US NA beer,domain,001bV000018yHlmQAE,Athletic Brewing,Prospect,Plankton,,in_sf
+Siete Foods,sietefoods.com,US,,,PepsiCo,https://www.fooddive.com/news/food-beverage-ma-deals-2025/808539/,acq PepsiCo 2025 $1.2B,acquirer,001bV000015YHvBQAW,PepsiCo,Customer,Whale,,via_acquirer
+Chomps,chomps.com,US,,,,https://cpgradar.com/chomps-350m-stake-deal-tops-the-week-weekly-deal-roundup/,meat sticks; >$1B retail sales; Sixth Street $350M stake 2026,domain,001bV000018R6ItQAK,Chomps,Prospect,Plankton,,in_sf
+Vital Farms,vitalfarms.com,US,606,2024,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K,domain,001bV000015a1hTQAQ,Vital Farms,Prospect,Plankton,,in_sf
+Oatly,oatly.com,Sweden,824,2024,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,annual report,domain,001bV000015aO9EQAU,Oatly,Prospect,Plankton,,in_sf
+Huel,huel.com,UK,,,Danone,https://www.danone.com/newsroom/press-releases/acquisition-huel.html,Danone agreed to acquire Mar-2026 (~EUR1bn reported); FY Jul-24 rev GBP214M,acquirer,001bV000015aKCfQAM,Danone,Prospect,Whale,,via_acquirer
+Grenade,grenade.com,UK,,,Mondelez International,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,protein bars; acq Mondelez 2021,acquirer,001bV000015a9YfQAI,Mondelēz International,Customer,Whale,,via_acquirer
+Graza,graza.co,US,200,2026,,https://www.inc.com/david-lidsky/inc-cpg-investors-of-the-year-14-firms-won-2026/91422047,squeeze olive oil; Inc reports $200M; exploring sale (Lazard),none,,,,,,missing
+Mid-Day Squares,middaysquares.com,Canada,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,chocolate,none,,,,,,missing
+Magic Spoon,magicspoon.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,protein cereal,none,,,,,,missing
+Bloom Nutrition,bloomnu.com,US,,,Nutrabolt,https://www.preparedfoods.com/articles/131617-circana-highlights-2025-cpg-pacesetters,Bloom Sparkling Energy #2 Circana pacesetter 2025; Nutrabolt took full control 2025,acquirer,001bV000018yOq9QAE,Nutrabolt / C4 Energy,Prospect,Swordfish,,via_acquirer
+GHOST,ghostlifestyle.com,US,,,Keurig Dr Pepper,https://www.beveragedaily.com/Article/2025/12/16/ma-the-beverage-deals-that-shook-up-the-industry-in-2025,"energy; KDP acquired 60% 2024, rest 2028",acquirer,001bV000015aBx9QAE,Keurig Dr Pepper,Prospect,Whale,,via_acquirer
+Prime Hydration,drinkprime.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,Congo Brands / Logan Paul & KSI,domain,001bV000018yIakQAE,Prime,Prospect,Plankton,,in_sf
+Congo Brands,congobrands.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,"owner of Prime, 3D Energy, Alani Nu (sold)",none,,,,,,missing
+Feastables,feastables.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,MrBeast chocolate,domain,001bV000015aRCOQA2,Feastables,Prospect,Plankton,,in_sf
+Once Upon a Farm,onceuponafarmorganics.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,kids organic food; IPO,domain,001bV000018yHsJQAU,Once Upon A Farm,Prospect,Plankton,,in_sf
+Rhode,rhodeskin.com,US,212,2025,e.l.f. Beauty,https://www.beautyindependent.com/rhode-maelys-phlur-consumer-edge-fastest-growing-dtc,acq e.l.f. 2025 $1B; TTM net sales at deal,acquirer,001bV000015aO7oQAE,"e.l.f. Cosmetics, Inc.",Customer,Swordfish,,via_acquirer
+Glossier,glossier.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,DTC beauty,none,,,,,,missing
+Drunk Elephant,drunkelephant.com,US,,,Shiseido,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,acq Shiseido 2019,domain,001bV000019wERcQAM,Drunk Elephant,,Plankton,,in_sf
+e.l.f. Beauty,elfbeauty.com,US,1314,2025,,https://www.preparedfoods.com/articles/131617-circana-highlights-2025-cpg-pacesetters,FY Mar-2025; Circana nonfood pacesetter,domain,001bV000015aO7oQAE,"e.l.f. Cosmetics, Inc.",Customer,Swordfish,,in_sf
+Touchland,touchland.com,US,115,2024,Church & Dwight,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,acq C&D 2025 $700M+earnout; 10-K,acquirer,001bV000015ZwFGQA0,Church & Dwight,Prospect,Orca,,via_acquirer
+Dr. Squatch,drsquatch.com,US,,,Unilever,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,acq Unilever 2025 ~$1.5B,domain,001bV000019wERtQAM,Dr. Squatch,,Plankton,,in_sf
+Wild Refill,wearewild.com,UK,,,Unilever,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,refillable deodorant; acq Unilever 2025,acquirer,001bV000015YHvPQAW,Unilever Headquarter,Prospect,Whale,,via_acquirer
+Sol de Janeiro,soldejaneiro.com,US,,,L'Occitane,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,acq L'Occitane 2021,domain,001bV000015a9YmQAI,Sol de Janeiro,Prospect,Plankton,,in_sf
+Medicube (APR Corp),apr-in.com,South Korea,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,K-beauty; Spate #1 growth 2025; KRW reporting,none,,,,,,missing
+COSRX,cosrx.com,South Korea,,,Amorepacific,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,acq Amorepacific 2024,none,,,,,acquirer Amorepacific also not in SF,missing
+Beauty of Joseon,beautyofjoseon.com,South Korea,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,K-beauty,none,,,,,,missing
+Anua,anua.us,South Korea,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,K-beauty,none,,,,,,missing
+Rare Beauty,rarebeauty.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,Selena Gomez,domain,001bV00001EnBMvQAN,Rare Beauty,Prospect,Plankton,,in_sf
+Fenty Beauty,fentybeauty.com,US,,,Kendo (LVMH),https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,domain,001bV000018xlh5QAA,Fenty Beauty,Prospect,Plankton,,in_sf
+Huda Beauty,hudabeauty.com,UAE,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,Cosmetify top brand 2025,domain,001bV000018yHt7QAE,Huda Beauty,Prospect,Plankton,,in_sf
+Kylie Cosmetics,kyliecosmetics.com,US,,,Coty,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,acquirer,001bV000015aNz3QAE,Coty,Prospect,Orca,,via_acquirer
+Summer Fridays,summerfridays.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Glow Recipe,glowrecipe.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Tower 28,tower28beauty.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Kosas,kosas.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,domain,001bV000018yOorQAE,Kosas,Prospect,Plankton,,in_sf
+Merit Beauty,meritbeauty.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Supergoop,supergoop.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Charlotte Tilbury,charlottetilbury.com,UK,,,Puig,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,acq Puig 2020,domain,001bV000018yINYQA2,Charlotte Tilbury,Prospect,Plankton,,in_sf
+Medik8,medik8.com,UK,,,L'Oreal,https://cosmeticsbusiness.com/beauty-industry-biggest-deals-m&a-2026-olaplex-henkel-saltstone-elc-forest-essentials,acq L'Oreal 2025,acquirer,001bV000015YHw6QAG,L'Oréal,Prospect,Whale,,via_acquirer
+The Inkey List,theinkeylist.com,UK,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Byoma,byoma.com,UK,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Phlur,phlur.com,US,,,,https://www.beautyindependent.com/rhode-maelys-phlur-consumer-edge-fastest-growing-dtc,Consumer Edge fastest DTC beauty 2025,none,,,,,,missing
+Maelys Cosmetics,maelys.com,US,,,,https://www.beautyindependent.com/rhode-maelys-phlur-consumer-edge-fastest-growing-dtc,Consumer Edge fastest DTC beauty 2025,none,,,,,,missing
+Olaplex,olaplex.com,US,423,2024,Henkel,https://cosmeticsbusiness.com/beauty-industry-biggest-deals-m&a-2026-olaplex-henkel-saltstone-elc-forest-essentials,Henkel takeover 2026 $1.4B,domain,001bV000019wERYQA2,Olaplex,,Plankton,,in_sf
+K18,k18hair.com,US,,,Unilever,https://cosmeticsbusiness.com/beauty-industry-biggest-deals-m&a-2026-olaplex-henkel-saltstone-elc-forest-essentials,acq Unilever 2024,acquirer,001bV000015YHvPQAW,Unilever Headquarter,Prospect,Whale,,via_acquirer
+Nutrafol,nutrafol.com,US,,,Unilever,https://cosmeticsbusiness.com/beauty-industry-biggest-deals-m&a-2026-olaplex-henkel-saltstone-elc-forest-essentials,acq Unilever 2022,domain,001bV000015aOBXQA2,Nutrafol,Prospect,Plankton,,in_sf
+Starface,starface.world,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,pimple patches,none,,,,,,missing
+Hero Cosmetics,herocosmetics.us,US,,,Church & Dwight,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,acq C&D 2022,acquirer,001bV000015ZwFGQA0,Church & Dwight,Prospect,Orca,,via_acquirer
+Native,nativecos.com,US,,,Procter & Gamble,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,name_manual,001bV000019wES5QAM,Native (P&G),,Plankton,found by manual grep; SF domain wrong (cloudnative-pg.io),in_sf
+Lume Deodorant,lumedeodorant.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Necessaire,necessaire.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Oddity Tech (Il Makiage),oddity.com,Israel,647,2024,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,10-K,none,,,,,,missing
+The Honest Company,honest.com,US,378,2024,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,10-K,none,,,,,,missing
+Gisou,gisou.com,Netherlands,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Prose,prose.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Function of Beauty,functionofbeauty.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Bubble Skincare,hellobubble.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Topicals,mytopicals.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Ilia Beauty,iliabeauty.com,US,,,,https://www.spate.nyc/blog/top-beauty-brands-2025-in-todays-market,,none,,,,,,missing
+Salt & Stone,saltandstone.com,US,,,,https://cosmeticsbusiness.com/beauty-industry-biggest-deals-m&a-2026-olaplex-henkel-saltstone-elc-forest-essentials,2026 deal per Cosmetics Business,none,,,,,,missing
+111SKIN,111skin.com,UK,,,Estee Lauder (minority),https://cosmeticsbusiness.com/beauty-industry-biggest-deals-m&a-2026-olaplex-henkel-saltstone-elc-forest-essentials,,none,,,,,Estee Lauder minority stake only; brand missing,missing
+AG1 (Athletic Greens),drinkag1.com,US,600,2023,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,rev reported,domain,001bV000015aRCSQA2,AG1,Prospect,Plankton,,in_sf
+Liquid I.V.,liquid-iv.com,US,,,Unilever,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,acq Unilever 2020,acquirer,001bV000015YHvYQAW,Unilever USA,Prospect,Whale,,via_acquirer
+LMNT,drinklmnt.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,electrolytes,none,,,,,,missing
+Ka'Chava,kachava.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Ritual,ritual.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,vitamins,domain,001bV000019wES1QAM,Ritual,,Plankton,,in_sf
+Seed Health,seed.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,probiotics,domain,001bV000015aOBLQA2,Seed Health,Prospect,Plankton,,in_sf
+Thorne,thorne.com,US,,,L Catterton,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,take-private 2023,none,,,,,PE-owned; owner not an SF account,missing
+Momentous,livemomentous.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Grüns,gruns.co,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,gummy greens,none,,,,,,missing
+Cymbiotika,cymbiotika.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Vital Proteins,vitalproteins.com,US,,,Nestle Health Science,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,domain,001bV000019wESBQA2,Vital Proteins (Nestlé),,Plankton,,in_sf
+Orgain,orgain.com,US,,,Nestle Health Science,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,acquirer,001bV000015ZwE1QAK,Nestlé Health Science,Prospect,Orca,,via_acquirer
+Kate Farms,katefarms.com,US,,,Danone,https://www.fooddive.com/news/food-beverage-ma-deals-2025/808539/,acq Danone 2025,domain,001bV000018yHsEQAU,Kate Farms,Prospect,Plankton,,in_sf
+OWYN,owyn.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,plant protein,none,,,,,,missing
+BellRing Brands (Premier Protein),bellring.com,US,1996,2024,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K FY Sep-24,domain,001bV000018xiQMQAY,BellRing Brands (Premier Protein),Prospect,Swordfish,,in_sf
+Simply Good Foods (Quest),thesimplygoodfoodscompany.com,US,1331,2024,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K FY Aug-24,domain,001bV000018yIjLQAU,Simply Good,Prospect,Swordfish,,in_sf
+Barebells,barebells.com,Sweden,,,,https://www.numerator.com/?p=40277,Numerator 2026 fastest growing,none,,,,,,missing
+Built Brands,built.com,US,,,The Hershey Company,https://www.foodnavigator.com/Article/2026/12/03/takeaways-from-hersheys-acquisition-of-protein-bar-maker-built-for-28b/,acq Hershey Dec 2026 $2.8B; Numerator #1 2026,acquirer,001bV000015aNxiQAE,The Hershey Company,Prospect,Orca,,via_acquirer
+Fulfil,fulfilnutrition.com,Ireland,,,The Hershey Company,https://www.foodnavigator.com/Article/2026/12/03/takeaways-from-hersheys-acquisition-of-protein-bar-maker-built-for-28b/,owned by Hershey per FoodNavigator,acquirer,001bV000015aNxiQAE,The Hershey Company,Prospect,Orca,,via_acquirer
+LesserEvil,lesserevil.com,US,,,The Hershey Company,https://www.fooddive.com/news/food-beverage-ma-deals-2025/808539/,acq Hershey 2025,acquirer,001bV000015aNxiQAE,The Hershey Company,Prospect,Orca,,via_acquirer
+BuzzBallz,buzzballz.com,US,,,Sazerac,https://www.numerator.com/?p=40277,acq Sazerac 2024,acquirer,001bV000017GN7jQAG,Sazerac Company,Prospect,Swordfish,,via_acquirer
+Boulder Canyon,bouldercanyonfoods.com,US,,,Utz Brands,https://www.numerator.com/?p=40277,Utz brand,acquirer,001bV000015aO7HQAU,"Utz Brands, Inc.",Prospect,Swordfish,,via_acquirer
+Melinda's,melindas.com,US,,,,https://www.numerator.com/resources/blog/brands-to-watch-2025,#1 Numerator 2025,none,,,,,,missing
+Samyang (Buldak),samyangfoods.com,South Korea,,,,https://www.numerator.com/resources/blog/brands-to-watch-2025,fastest Gen Alpha brand,none,,,,,,missing
+GuruNanda,gurunanda.com,US,,,,https://www.numerator.com/resources/blog/brands-to-watch-2025,Numerator top 10,none,,,,,,missing
+Huy Fong Foods,huyfong.com,US,,,,https://www.numerator.com/resources/blog/brands-to-watch-2025,Numerator top 10,none,,,,,,missing
+Kendamil,kendamil.com,UK,,,,https://www.preparedfoods.com/articles/131617-circana-highlights-2025-cpg-pacesetters,#1 Circana pacesetter 2025; $303M US launch-yr retail sales,none,,,,,,missing
+Bobbie,hibobbie.com,US,,,,https://www.preparedfoods.com/articles/131617-circana-highlights-2025-cpg-pacesetters,infant formula,name,001bV000015aRBMQA2,Bobbie,Prospect,Whale,,in_sf
+ByHeart,byheart.com,US,,,,https://www.preparedfoods.com/articles/131617-circana-highlights-2025-cpg-pacesetters,infant formula,none,,,,,,missing
+fairlife,fairlife.com,US,,,The Coca-Cola Company,https://www.numerator.com/?p=40277,big-brand growth leader,domain,001bV000015aG0UQAU,"fairlife, LLC",Customer,Swordfish,,in_sf
+Chobani,chobani.com,US,,,,https://www.numerator.com/?p=40277,big-brand growth leader,domain,001bV000015aRBYQA2,Chobani,Prospect,Swordfish,,in_sf
+Spindrift,drinkspindrift.com,US,,,Gryphon Investors,https://www.foodnavigator-usa.com/Article/2025/07/11/top-food-drink-ma-deals-2025-health-growth-lead/,Gryphon ~$650M 2025,none,,,,,PE-owned; owner not an SF account,missing
+Zevia,zevia.com,US,155,2024,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K,domain,001bV000018yHsrQAE,Zevia,Prospect,Plankton,,in_sf
+Vita Coco,thevitacococompany.com,US,516,2024,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,10-K; Challenger 50 UK,name,001bV000018yHxSQAU,Vita Coco,Prospect,Plankton,,in_sf
+Health-Ade,health-ade.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,kombucha,none,,,,,,missing
+GT's Living Foods,gtslivingfoods.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,kombucha,none,,,,,,missing
+Recess,takearecess.com,US,,,,https://www.bevnet.com/magazine/issue/2026/bevnet-best-of-2025,,none,,,,,,missing
+Waterloo Sparkling Water,drinkwaterloo.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Cutwater Spirits,cutwaterspirits.com,US,,,AB InBev,https://www.beveragedaily.com/Article/2025/12/16/ma-the-beverage-deals-that-shook-up-the-industry-in-2025,,acquirer,001bV000015YHvjQAG,AB InBev,Prospect,Whale,,via_acquirer
+High Noon,highnoonsunsips.com,US,,,E. & J. Gallo,https://www.beveragedaily.com/Article/2025/12/16/ma-the-beverage-deals-that-shook-up-the-industry-in-2025,#1 US spirits RTD,acquirer,001bV000015aO0GQAU,GALLO,Prospect,Orca,,via_acquirer
+Sun Cruiser,suncruiser.com,US,,,,https://www.beveragedaily.com/Article/2025/12/16/ma-the-beverage-deals-that-shook-up-the-industry-in-2025,RTD iced tea vodka,none,,,,,,missing
+BeatBox Beverages,beatboxbeverages.com,US,,,AB InBev,https://www.fooddive.com/news/food-beverage-ma-deals-2025/808539/,AB InBev majority 2025,acquirer,001bV000015YHvjQAG,AB InBev,Prospect,Whale,,via_acquirer
+Fever-Tree,fever-tree.com,UK,,,,https://www.beveragedaily.com/Article/2025/12/16/ma-the-beverage-deals-that-shook-up-the-industry-in-2025,Molson Coors 8.5% stake 2025; FY24 GBP368M,none,,,,,Molson Coors minority stake only,missing
+Lucky Saint,luckysaint.co.uk,UK,,,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,UK NA beer,none,,,,,,missing
+Au Vodka,auvodka.co.uk,UK,,,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,#1 Challenger 50 2025,none,,,,,,missing
+Jason's Sourdough,jasonssourdough.co.uk,UK,,,,https://www.thegrocer.co.uk/rankings/britains-biggest-brands-2026-the-challengers-threatening-the-top-100/716578.article,Grocer challenger,none,,,,,,missing
+Biotiful Gut Health,biotifulguthealth.com,UK,,,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,kefir; reported acquired 2025 (acquirer not verified),none,,,,,,missing
+Moju,mojudrinks.com,UK,,,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,shots,none,,,,,,missing
+Tenzing,tenzingnatural.com,UK,,,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,energy,none,,,,,,missing
+Jimmy's Iced Coffee,jimmysicedcoffee.com,UK,,,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,,none,,,,,,missing
+Pip & Nut,pipandnut.com,UK,,,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,,none,,,,,,missing
+Myprotein,myprotein.com,UK,,,THG,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,THG brand,acquirer,001bV000018yIurQAE,THG,Prospect,Swordfish,,via_acquirer
+Deliciously Ella,deliciouslyella.com,UK,,,Hero Group,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,,acquirer,001bV000015aO83QAE,Hero Group,Prospect,Swordfish,,via_acquirer
+Little Moons,littlemoons.com,UK,,,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,mochi,none,,,,,,missing
+Dash Water,dashwater.com,UK,,,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,TM100 list,none,,,,,,missing
+Heights,yourheights.com,UK,,,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,supplements,none,,,,,,missing
+Tony's Chocolonely,tonyschocolonely.com,Netherlands,,,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,,none,,,,,,missing
+yfood,yfood.eu,Germany,,,Nestle,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,Nestle majority 2023,acquirer,001bV000015YHv9QAG,Nestlé Europe,Prospect,Whale,,via_acquirer
+Holy Energy,weareholy.com,Germany,,,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,,none,,,,,,missing
+Oatside,oatside.com,Singapore,,,,https://www.foodmanufacture.co.uk/Article/2025/10/28/food-and-drink-brands-named-as-trouble-makers-in-new-research/,,none,,,,,,missing
+Fage,fage.eu,Greece,,,,https://www.thegrocer.co.uk/rankings/britains-biggest-brands-2026-the-challengers-threatening-the-top-100/716578.article,fastest riser UK BBB 2026,none,,,,,,missing
+Rao's Homemade,raos.com,US,,,The Campbell's Company,https://www.fooddive.com/news/food-beverage-ma-deals-2025/808539/,Sovos acq 2024 $2.7B,name_manual,001bV000019wERmQAM,Sovos / Rao's,,Plankton,found by manual grep,in_sf
+Kevin's Natural Foods,kevinsnaturalfoods.com,US,,,Mars,https://www.foodnavigator-usa.com/Article/2025/07/11/top-food-drink-ma-deals-2025-health-growth-lead/,acq Mars 2024,acquirer,001bV000015YHvxQAG,Mars,Prospect,Whale,,via_acquirer
+Simple Mills,simplemills.com,US,240,2024,Flowers Foods,https://www.fooddive.com/news/food-beverage-ma-deals-2025/808539/,acq Flowers 2025 $795M,acquirer,001bV000015aNzuQAE,Flowers Foods & Subsidiaries,Prospect,Orca,,via_acquirer
+Hu Kitchen,hukitchen.com,US,,,Mondelez International,https://www.fooddive.com/news/food-beverage-ma-deals-2025/808539/,,domain,001bV000018yHlwQAE,Hu,Prospect,Plankton,,in_sf
+Lily's Sweets,lilys.com,US,,,The Hershey Company,https://www.fooddive.com/news/food-beverage-ma-deals-2025/808539/,,acquirer,001bV000015aNxiQAE,The Hershey Company,Prospect,Orca,,via_acquirer
+Kodiak Cakes,kodiakcakes.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,domain,001bV000019wERqQAM,Kodiak Cakes,,Plankton,,in_sf
+Banza,eatbanza.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,chickpea pasta,domain,001bV000018yOoaQAE,Banza,Prospect,Plankton,,in_sf
+Goodles,goodles.com,US,,,,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,exit reported 2026,none,,,,,,missing
+Fishwife,eatfishwife.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,tinned fish,none,,,,,,missing
+Fly By Jing,flybyjing.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,,none,,,,,,missing
+Truff,truff.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,,none,,,,,,missing
+Carbone Fine Food,carbonefinefood.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,pasta sauce,none,,,,,,missing
+Partake Foods,partakefoods.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,,none,,,,,,missing
+Catalina Crunch,catalinacrunch.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,,none,,,,,,missing
+Three Wishes,threewishescereal.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,,none,,,,,,missing
+Oats Overnight,oatsovernight.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,,domain,001bV000018yOp0QAE,Oats Overnight,Prospect,Plankton,,in_sf
+Purely Elizabeth,purelyelizabeth.com,US,,,,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,exit 2026 reported,none,,,,,,missing
+Clio Snacks,cliosnacks.com,US,,,,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,exit 2026 reported,none,,,,,,missing
+Wonderbelly,wonderbelly.com,US,,,Procter & Gamble,https://taylorsicard.com/blog/consumer-brand-acquisitions-2026,acq P&G 2026,acquirer,001bV000015a9XkQAI,Procter & Gamble,Prospect,Whale,,via_acquirer
+Unreal Snacks,getunreal.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,,none,,,,,,missing
+Skinny Dipped,skinnydipped.com,US,,,,https://www.modernretail.co/operations/brands-briefing-the-brands-that-are-ripe-for-acquisition-in-2026/,,none,,,,,,missing
+Legendary Foods,eatlegendary.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Power Crunch,powercrunch.com,US,,,Ferrero,https://www.foodnavigator-usa.com/Article/2025/07/11/top-food-drink-ma-deals-2025-health-growth-lead/,acq Ferrero 2025,acquirer,001bV000015aNvEQAU,Ferrero,Prospect,Whale,,via_acquirer
+Black Rifle Coffee (BRC),blackriflecoffee.com,US,396,2024,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K,none,,,,,,missing
+Freshpet,freshpet.com,US,975,2024,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K,domain,001bV000017GdfjQAC,Freshpet,Prospect,Swordfish,,in_sf
+The Farmer's Dog,thefarmersdog.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,fresh dog food DTC,domain,001bV000018yOnjQAE,The Farmer's Dog,Prospect,Plankton,,in_sf
+Ollie,myollie.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Open Farm,openfarmpet.com,Canada,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Stella & Chewy's,stellaandchewys.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Smalls,smalls.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,fresh cat food,none,,,,,,missing
+BARK,bark.co,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Blueland,blueland.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,household,none,,,,,,missing
+Grove Collaborative,grove.com,US,203,2024,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,10-K,none,,,,,,missing
+Who Gives A Crap,whogivesacrap.org,Australia,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,domain,001bV000018yHsWQAU,Who Gives A Crap,Prospect,Plankton,,in_sf
+Smol,smolproducts.com,UK,,,,https://retailtimes.co.uk/challenger-50-fmcg-2025-the-hottest-brands-driving-uk-grocery-sales-this-year/,household,none,,,,,,missing
+Dropps,dropps.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Cerebelly,cerebelly.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Little Spoon,littlespoon.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,domain,001bV000018xLOPQA2,Little Spoon,Prospect,Plankton,,in_sf
+Serenity Kids,myserenitykids.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
+Jack Link's,jacklinks.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,domain,001bV000015aO8zQAE,JACK LINK'S,Prospect,Plankton,,in_sf
+Country Archer,countryarcher.com,US,,,,https://www.bain.com/insights/insurgent-brands-2025-snap-chart/,,none,,,,,,missing
