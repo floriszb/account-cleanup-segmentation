@@ -1,0 +1,71 @@
+Id,Name,Field,OldValue,NewValue
+001bV000015aOArQAM,CVS Health,AnnualRevenue,394084000,402067000000
+001bV000015aOArQAM,CVS Health,Revenue_Data_Source__c,,Reported
+001bV000018yJ0aQAE,Rewe,AnnualRevenue,3341995000,102755000000
+001bV000018yJ0aQAE,Rewe,Revenue_Data_Source__c,,Reported
+001bV00001Dwt2LQAR,Carrefour Group,AnnualRevenue,,98381000000
+001bV00001Dwt2LQAR,Carrefour Group,Revenue_Data_Source__c,,Reported
+001bV000015a9XxQAI,Cisco,AnnualRevenue,57696003,56654000000
+001bV000015a9XxQAI,Cisco,Revenue_Data_Source__c,,Reported
+001bV000015a9YcQAI,Dollar General,AnnualRevenue,42117665,42724000000
+001bV000015a9YcQAI,Dollar General,Revenue_Data_Source__c,,Reported
+001bV000015a9Z2QAI,Grainger,AnnualRevenue,17750000,17942000000
+001bV000015a9Z2QAI,Grainger,Revenue_Data_Source__c,,Reported
+001bV000015a9Z5QAI,Whirlpool Corporation,AnnualRevenue,15738000,15524000000
+001bV000015a9Z5QAI,Whirlpool Corporation,Revenue_Data_Source__c,,Reported
+001bV000015a1hgQAA,Gap Inc.,AnnualRevenue,595334000,15366000000
+001bV000015a1hgQAA,Gap Inc.,Revenue_Data_Source__c,,Reported
+001bV000015aNxsQAE,Carlsberg Group,AnnualRevenue,8785716000,13997000000
+001bV000015aNxsQAE,Carlsberg Group,Revenue_Data_Source__c,,Reported
+001bV000015aNxiQAE,The Hershey Company,AnnualRevenue,8970000000,11692000000
+001bV000015aNxiQAE,The Hershey Company,Revenue_Data_Source__c,,Reported
+001bV000015aODKQA2,Molson Coors Beverage Company,AnnualRevenue,11214001,11140000000
+001bV000015aODKQA2,Molson Coors Beverage Company,Revenue_Data_Source__c,,Reported
+001bV000015aNxgQAE,Constellation Brands,AnnualRevenue,9000000000,10956000000
+001bV000015aNxgQAE,Constellation Brands,Revenue_Data_Source__c,,Reported
+001bV000017Gd7yQAC,Delek US,AnnualRevenue,750000000,10723000000
+001bV000017Gd7yQAC,Delek US,Revenue_Data_Source__c,Estimate,Reported
+001bV000015ZxBIQA0,Owens & Minor,AnnualRevenue,2762032000,10672000000
+001bV000015ZxBIQA0,Owens & Minor,Revenue_Data_Source__c,,Reported
+001bV000018yOoSQAU,The Magnum Ice Cream Company,AnnualRevenue,26441117,9269000000
+001bV000018yOoSQAU,The Magnum Ice Cream Company,Revenue_Data_Source__c,,Reported
+001bV000015aO53QAE,Monster Energy,AnnualRevenue,2109316000,8294000000
+001bV000015aO53QAE,Monster Energy,Revenue_Data_Source__c,,Reported
+001bV000018yGz8QAE,Sodiaal,AnnualRevenue,4056215000,7274000000
+001bV000018yGz8QAE,Sodiaal,Revenue_Data_Source__c,,Reported
+001bV000018yJ0rQAE,ITOHAM FOODS,AnnualRevenue,3440921000,6835000000
+001bV000018yJ0rQAE,ITOHAM FOODS,Revenue_Data_Source__c,,Reported
+001bV000018yJ2GQAU,Emmi Group,AnnualRevenue,4640061000,5990000000
+001bV000018yJ2GQAU,Emmi Group,Revenue_Data_Source__c,,Reported
+001bV000015ZxAMQA0,Puig,AnnualRevenue,3142119000,5920000000
+001bV000015ZxAMQA0,Puig,Revenue_Data_Source__c,,Reported
+001bV000015aO0WQAU,Rich Products Corporation,AnnualRevenue,3800000000,5800000000
+001bV000015aO0WQAU,Rich Products Corporation,Revenue_Data_Source__c,,Reported
+001bV000015aFnZQAU,ASICS,AnnualRevenue,4345275000,5792000000
+001bV000015aFnZQAU,ASICS,Revenue_Data_Source__c,,Reported
+001bV000015aO0pQAE,Almarai,AnnualRevenue,3653544000,5673000000
+001bV000015aO0pQAE,Almarai,Revenue_Data_Source__c,,Reported
+001bV000015aO8fQAE,"Mattel, Inc.",AnnualRevenue,884596000,5348000000
+001bV000015aO8fQAE,"Mattel, Inc.",Revenue_Data_Source__c,,Reported
+001bV000018y6p2QAA,Herbalife International,AnnualRevenue,1065955000,5270000000
+001bV000018y6p2QAA,Herbalife International,Revenue_Data_Source__c,,Reported
+001bV000015aFnTQAU,Galderma,AnnualRevenue,4082000000,5240000000
+001bV000015aFnTQAU,Galderma,Revenue_Data_Source__c,,Reported
+001bV000018yIzfQAE,Grupo Nutresa S.A.,AnnualRevenue,3100000000,5079000000
+001bV000018yIzfQAE,Grupo Nutresa S.A.,Revenue_Data_Source__c,,Reported
+001bV000018yIfeQAE,Nissin,AnnualRevenue,1179357000,5028000000
+001bV000018yIfeQAE,Nissin,Revenue_Data_Source__c,,Reported
+001bV000015aHYTQA2,Darigold,AnnualRevenue,932695676,2100000000
+001bV000015aHYTQA2,Darigold,Revenue_Data_Source__c,,Estimate
+001bV000017Gdn0QAC,Butterball,AnnualRevenue,618294082,2088000000
+001bV000017Gdn0QAC,Butterball,Revenue_Data_Source__c,,Estimate
+001bV000017Gdq2QAC,"Triumph Foods, L.L.C.",AnnualRevenue,475773944,1900000000
+001bV000017Gdq2QAC,"Triumph Foods, L.L.C.",Revenue_Data_Source__c,,Estimate
+001bV000017GdqLQAS,Foremost Farms USA,AnnualRevenue,464745909,1700000000
+001bV000017GdqLQAS,Foremost Farms USA,Revenue_Data_Source__c,,Estimate
+001bV000017GdjeQAC,Monogram Foods,AnnualRevenue,819374000,1417000000
+001bV000017GdjeQAC,Monogram Foods,Revenue_Data_Source__c,,Estimate
+001bV000017G9pcQAC,"Case Farms, Inc.",AnnualRevenue,304625985,1266000000
+001bV000017G9pcQAC,"Case Farms, Inc.",Revenue_Data_Source__c,,Estimate
+001bV000018xWh7QAE,SugarCreek,AnnualRevenue,842411000,1087000000
+001bV000018xWh7QAE,SugarCreek,Revenue_Data_Source__c,,Estimate
