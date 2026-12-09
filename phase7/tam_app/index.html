@@ -295,12 +295,12 @@ table.t a:hover{text-decoration:underline}
 "use strict";
 const SNAPSHOT_AT = "2026-12-09T12:19:00Z";
 const LEFT = new Set(["Gunther Martin","Richie Estrella","Patrick Searles"]);
-const FIELDS = "Id, Name, Website, Type, BillingCountry, Account_Region__c, Lyric_Industry__c, Lyric_Sub_Industry__c, AnnualRevenue, Revenue_Data_Source__c, Account_Tier__c, Strategy__c, TAM_Bucket__c, ParentId, Parent.Name, Parent_Tier__c, Account_Ownership_Type__c, Target_List__c, Has_LlamaSoft__c, Has_Optilogic__c, Modeling_Use_Cases__c, Planning_Use_Cases__c, Owner.Name, Linkedn_URL__c";
+const FIELDS = "Id, Name, Website, Type, BillingCountry, Account_Region__c, Lyric_Industry__c, Lyric_Sub_Industry__c, AnnualRevenue, Revenue_Data_Source__c, Account_Tier__c, Strategy__c, TAM_Bucket__c, ParentId, Parent.Name, Parent_Tier__c, Account_Ownership_Type__c, Target_List__c, Has_LlamaSoft__c, Has_Optilogic__c, Modeling_Use_Cases__c, Planning_Use_Cases__c, Owner.Name, Linkedn_URL__c, Account_Growth_Strategist__r.Name";
 const SCOPE = "Type IN ('Prospect','Customer','Former Customer')";
 const BLANK = "(blank)";
 const TL = {Whale:"Whale ($10B+)",Orca:"Orca ($5–10B)",Swordfish:"Swordfish ($1–5B)",Plankton:"Plankton (<$1B)",Unclassified:"Unclassified (no revenue)"};
 const tl = t => t ? (TL[t]||t) : BLANK;
-const BANDS = ["$25B+","$5B–25B","$1B–5B","$500M–1B","$100M–500M","Under $100M","No revenue figure"];
+const BANDS = ["$25B+","$10B–25B","$5B–10B","$1B–5B","$500M–1B","$100M–500M","Under $100M","No revenue figure"];
 
 const DIMS = [
   {k:"tier",  label:"Tier",          order:Object.values(TL)},
@@ -308,14 +308,15 @@ const DIMS = [
   {k:"region",label:"Region",        order:["NA","EMEA","APAC","LATAM","Unclassified"]},
   {k:"ind",   label:"Industry"},
   {k:"sub",   label:"Sub-industry"},
-  {k:"country",label:"Country"},
+  {k:"country",label:"Country", more:true},
   {k:"band",  label:"Revenue",       order:BANDS},
   {k:"tam",   label:"TAM bucket",    order:["Active client","Qualified pipeline","Contacted & shaping","Contacted - Nurturing","Contacted, no near-term intent","No active conversation yet"]},
   {k:"own",   label:"Ownership"},
-  {k:"tl",    label:"Target list"},
+  {k:"tl",    label:"Priority list"},
   {k:"type",  label:"Type",          order:["Prospect","Customer","Former Customer"]},
   {k:"owner", label:"Account owner"},
-  {k:"revsrc",label:"Revenue source",order:["Reported","Estimate","Unknown","Not labelled"]},
+  {k:"gs",    label:"Growth strategist"},
+  {k:"revsrc",label:"Revenue source",order:["Reported","Estimate","Unknown","Not labelled"], more:true},
 ];
 const DIMK = Object.fromEntries(DIMS.map(d=>[d.k,d]));
 
@@ -348,9 +349,10 @@ function fmtRev(v){
 const pct = (a,b) => b ? Math.round(a*100/b)+"%" : "–";
 function band(v){
   if (v==null || !(v>0)) return "No revenue figure";
-  if (v>=25e9) return "$25B+"; if (v>=5e9) return "$5B–25B"; if (v>=1e9) return "$1B–5B";
+  if (v>=25e9) return "$25B+"; if (v>=1e10) return "$10B–25B"; if (v>=5e9) return "$5B–10B"; if (v>=1e9) return "$1B–5B";
   if (v>=5e8) return "$500M–1B"; if (v>=1e8) return "$100M–500M"; return "Under $100M";
 }
+function plLabel(v){ return !v ? "Not on a list" : (v==="High Potential CPG sub 1B" ? "High-potential CPG (<$1B)" : v); }
 function ownerLabel(o){ if(!o) return BLANK; return LEFT.has(o) ? o+" (left)" : o; }
 
 /* one Salesforce record -> one compact row (same shape as data/accounts.json) */
@@ -359,14 +361,14 @@ function fromSf(r){
     ind:r.Lyric_Industry__c,sub:r.Lyric_Sub_Industry__c,rev:r.AnnualRevenue,revsrc:r.Revenue_Data_Source__c,
     tier:r.Account_Tier__c,strat:r.Strategy__c,tam:r.TAM_Bucket__c,pid:r.ParentId,pname:r.Parent?r.Parent.Name:null,
     ptier:r.Parent_Tier__c,own:r.Account_Ownership_Type__c,tl:r.Target_List__c,llama:r.Has_LlamaSoft__c,opti:r.Has_Optilogic__c,
-    mod:r.Modeling_Use_Cases__c,plan:r.Planning_Use_Cases__c,owner:r.Owner?r.Owner.Name:null,li:r.Linkedn_URL__c};
+    mod:r.Modeling_Use_Cases__c,plan:r.Planning_Use_Cases__c,owner:r.Owner?r.Owner.Name:null,li:r.Linkedn_URL__c,gs:r.Account_Growth_Strategist__r?r.Account_Growth_Strategist__r.Name:null};
 }
 /* derive the filterable values once per load */
 function prep(rows){
   for (const r of rows){
     r._v = {
       tier:tl(r.tier), strat:r.strat||BLANK, region:r.region||BLANK, ind:r.ind||BLANK, sub:r.sub||BLANK,
-      country:r.country||BLANK, band:band(r.rev), tam:r.tam||BLANK, own:r.own||BLANK, tl:r.tl||"Not on a list",
+      country:r.country||BLANK, band:band(r.rev), tam:r.tam||BLANK, own:r.own||BLANK, tl:plLabel(r.tl), gs:r.gs?(LEFT.has(r.gs)?r.gs+" (left)":r.gs):"None assigned",
       type:r.type||BLANK, owner:ownerLabel(r.owner), revsrc:r.revsrc||"Not labelled"
     };
     r._s = ((r.name||"")+" "+(r.pname||"")+" "+(r.web||"")).toLowerCase();
@@ -405,10 +407,14 @@ const dd = document.getElementById("dd"); let ddKey=null;
 function buildFilterButtons(){
   const box=document.getElementById("fbtns"); box.textContent="";
   for (const d of DIMS){
+    if (d.more) continue;
     const n=F[d.k].size;
     box.append(h("button",{class:"fbtn"+(n?" on":""),"data-k":d.k,onclick:e=>openDD(d.k,e.currentTarget),"aria-haspopup":"listbox"},
       d.label, n?h("span",{class:"n"},String(n)):null, h("span",{"aria-hidden":"true",style:"color:var(--text-subtle);font-size:10px"},"▾")));
   }
+  const nm=DIMS.filter(d=>d.more).reduce((a,d)=>a+F[d.k].size,0);
+  box.append(h("button",{class:"fbtn"+(nm?" on":""),id:"morebtn","data-k":"_more",onclick:e=>openMore(e.currentTarget),"aria-haspopup":"menu"},
+    "More filters", nm?h("span",{class:"n"},String(nm)):null, h("span",{"aria-hidden":"true",style:"color:var(--text-subtle);font-size:10px"},"▾")));
   const na=DIMS.reduce((a,d)=>a+F[d.k].size,0); const fm=document.getElementById("fmore"); fm.textContent=na?"Filters ("+na+")":"Filters";
   const chips=document.getElementById("chips"); chips.textContent="";
   for (const d of DIMS) for (const v of F[d.k])
@@ -441,6 +447,20 @@ function openDD(k, btn){
   const b=btn.getBoundingClientRect();
   dd.style.left=Math.max(4,Math.min(b.left, innerWidth-288))+"px"; dd.style.top=(b.bottom+4)+"px";
   dd.hidden=false; if (keys.length>10) inp.focus();
+}
+function openMore(btn){
+  if (ddKey==="_more" && !dd.hidden){ closeDD(); return; }
+  ddKey="_more"; dd.textContent="";
+  const list=h("div",{class:"dd-list",role:"menu"});
+  for (const d of DIMS.filter(x=>x.more)){
+    const n=F[d.k].size;
+    list.append(h("div",{class:"dd-it",role:"menuitem",tabindex:0,onclick:()=>{ ddKey=null; openDD(d.k,btn); }},
+      h("span",{class:"l"},d.label), h("span",{class:"c"},n?n+" selected":"Any"), h("span",{"aria-hidden":"true",style:"color:var(--text-subtle)"},"›")));
+  }
+  dd.append(h("div",{class:"dd-hd",style:"font-size:12px;font-weight:600;color:var(--text-helper)"},"More filters"), list);
+  const b=btn.getBoundingClientRect();
+  dd.style.left=Math.max(4,Math.min(b.left, innerWidth-288))+"px"; dd.style.top=(b.bottom+4)+"px";
+  dd.hidden=false;
 }
 function closeDD(){ dd.hidden=true; ddKey=null; }
 document.addEventListener("mousedown",e=>{ if(!dd.hidden && !dd.contains(e.target) && !e.target.closest(".fbtn[data-k]")) closeDD(); });
@@ -526,7 +546,8 @@ function renderOverview(){
     widget("w--4","Company revenue","annual revenue, not ARR", h("div",null,bars("band",R),h("div",{class:"kpi-meta",style:"padding:8px 4px 0"},"Combined annual revenue in view: "+fmtRev(revSum)))),
     widget("w--4","Revenue source","how the revenue figure was obtained", bars("revsrc",R)),
     widget("w--4","Ownership","", bars("own",R)),
-    widget("w--4","Target list","", bars("tl",R)),
+    widget("w--4","Priority list","named account lists", bars("tl",R)),
+    widget("w--4","Growth strategist","“(left)” marks people who have left Lyric", bars("gs",R)),
     widget("w--6","Sub-industry","top 15", bars("sub",R,{limit:15})),
     widget("w--6","Country","top 15", bars("country",R,{limit:15})),
     widget("w--6","Account owner","“(left)” marks owners who have left Lyric", bars("owner",R,{limit:15})),
@@ -548,8 +569,8 @@ function topList(R){
 const COLS = [
   {k:"name",l:"Account"},{k:"tier",l:"Tier"},{k:"strat",l:"Strategy"},{k:"ind",l:"Industry"},{k:"sub",l:"Sub-industry"},
   {k:"region",l:"Region"},{k:"country",l:"Country"},{k:"rev",l:"Revenue",num:true},{k:"revsrc",l:"Rev. source"},
-  {k:"own",l:"Ownership"},{k:"pname",l:"Parent"},{k:"ptier",l:"Parent tier"},{k:"tam",l:"TAM bucket"},{k:"tl",l:"Target list"},
-  {k:"owner",l:"Owner"},{k:"type",l:"Type"},{k:"web",l:"Website"},{k:"li",l:"LinkedIn"}
+  {k:"own",l:"Ownership"},{k:"pname",l:"Parent"},{k:"ptier",l:"Parent tier"},{k:"tam",l:"TAM bucket"},{k:"tl",l:"Priority list"},
+  {k:"owner",l:"Owner"},{k:"gs",l:"Growth strategist"},{k:"type",l:"Type"},{k:"web",l:"Website"},{k:"li",l:"LinkedIn"}
 ];
 function sortRows(R){
   const k=sortK, d=sortDir;
@@ -585,6 +606,8 @@ function renderAccounts(){
       let v=r[c.k];
       if (c.k==="rev") row.append(h("td",{class:"num"},fmtRev(v)));
       else if (c.k==="name") row.append(h("td",{class:"nm",title:v||""},v||"—"));
+      else if (c.k==="gs") row.append(h("td",null,r.gs?ownerLabel(r.gs):"—"));
+      else if (c.k==="tl") row.append(h("td",null,r.tl?plLabel(r.tl):"—"));
       else if (c.k==="tier") row.append(h("td",null,r.tier?tl(r.tier):"—"));
       else if (c.k==="owner") row.append(h("td",null,r.owner?ownerLabel(r.owner):"—"));
       else if (c.k==="revsrc") row.append(h("td",null,v?h("span",{class:"pill"+(v==="Reported"?" pill--ok":v==="Estimate"?" pill--warn":"")},v):"—"));
@@ -620,7 +643,7 @@ function renderNotes(){
   const src=counts(ALL,"revsrc");
   const n=h("div",{class:"notes"},
     h("h3",null,"What is in this page"),
-    h("p",null,"Every Salesforce account whose Type is Prospect, Customer or Former Customer ("+fmtN(ALL.length)+" accounts in the data loaded now). The page carries firmographic fields only: name, website, country, region, Lyric industry and sub-industry, annual company revenue and its source, tier, strategy, TAM bucket, parent, ownership type, target list, owner and LinkedIn page. It holds no ARR, contract values or opportunity details."),
+    h("p",null,"Every Salesforce account whose Type is Prospect, Customer or Former Customer ("+fmtN(ALL.length)+" accounts in the data loaded now). The page carries firmographic fields only: name, website, country, region, Lyric industry and sub-industry, annual company revenue and its source, tier, strategy, TAM bucket, parent, ownership type, target list, owner, growth strategist and LinkedIn page. It holds no ARR, contract values or opportunity details."),
     h("h3",null,"Live data"),
     h("p",null,"The page opens on a snapshot taken from Salesforce on "+new Date(SNAPSHOT_AT).toUTCString().replace(":00 GMT"," UTC")+". “Refresh from Salesforce” reloads every account with your own Salesforce connector in Claude, so you see what your Salesforce access allows. The header shows which data is on screen and when it was read. A small live check also compares the number of accounts in Salesforce with the number on screen."),
     h("h3",null,"Count groups once"),
@@ -632,7 +655,9 @@ function renderNotes(){
     h("h3",null,"Revenue source"),
     h("p",null,"Reported: taken from a filing or the company's own published figure ("+fmtN(src.get("Reported")||0)+"). Estimate: a researched estimate ("+fmtN(src.get("Estimate")||0)+"). Unknown: a figure exists but its origin could not be traced ("+fmtN(src.get("Unknown")||0)+"). Not labelled: the source has not been recorded yet ("+fmtN(src.get("Not labelled")||0)+"); treat these figures as indicative."),
     h("h3",null,"Owners"),
-    h("p",null,"Owners marked “(left)” have left Lyric; their accounts need reassigning."),
+    h("p",null,"Owners and growth strategists marked “(left)” have left Lyric; their accounts need reassigning."),
+    h("h3",null,"Priority list"),
+    h("p",null,"Named account lists from the Salesforce Target List field. Today there is one list, High-potential CPG under $1B revenue; new lists will appear here as they are added."),
     h("h3",null,"Download"),
     h("p",null,"“Download CSV” saves the rows that match the current filters, search and the groups toggle. Clear all filters and turn the toggle off to download the full dataset.")
   );
@@ -647,7 +672,7 @@ function render(){
   if (PAGE==="accounts") renderAccounts();
   if (PAGE==="notes") renderNotes();
   document.getElementById("fcount").textContent = fmtN(VIEW.length)+" of "+fmtN(ALL.length)+" accounts match"+(TOP?" · groups counted once":"");
-  if (!dd.hidden && ddKey){ const b=document.querySelector('.fbtn[data-k="'+ddKey+'"]'); const k=ddKey; ddKey=null; if(b) openDD(k,b); }
+  if (!dd.hidden && ddKey){ const k=ddKey; const more=k==="_more"||(DIMK[k]&&DIMK[k].more); const b=document.querySelector(more?'#morebtn':'.fbtn[data-k="'+k+'"]'); ddKey=null; if(b){ if(k==="_more") openMore(b); else openDD(k,b);} }
 }
 const PAGES=[["overview","Overview",'<rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/>'],
              ["accounts","Account list",'<path d="M3 6h18M3 12h18M3 18h18"/>'],
@@ -683,9 +708,9 @@ function csvCell(v){
 }
 async function downloadCsv(){
   const rows=sortRows(VIEW);
-  const head=["Salesforce Id","Account","Type","Tier","Strategy","Lyric Industry","Lyric Sub-Industry","Region","Country","Annual revenue (USD)","Revenue source","Ownership","Parent","Parent tier","TAM bucket","Target list","Owner","Website","LinkedIn"];
+  const head=["Salesforce Id","Account","Type","Tier","Strategy","Lyric Industry","Lyric Sub-Industry","Region","Country","Annual revenue (USD)","Revenue source","Ownership","Parent","Parent tier","TAM bucket","Priority list","Owner","Growth strategist","Website","LinkedIn"];
   const lines=[head.join(",")];
-  for (const r of rows) lines.push([r.id,r.name,r.type,r.tier,r.strat,r.ind,r.sub,r.region,r.country,r.rev>0?Math.round(r.rev):"",r.revsrc,r.own,r.pname,r.pid?r.ptier:"",r.tam,r.tl,r.owner?ownerLabel(r.owner):"",r.web,r.li].map(csvCell).join(","));
+  for (const r of rows) lines.push([r.id,r.name,r.type,r.tier,r.strat,r.ind,r.sub,r.region,r.country,r.rev>0?Math.round(r.rev):"",r.revsrc,r.own,r.pname,r.pid?r.ptier:"",r.tam,r.tl,r.owner?ownerLabel(r.owner):"",r.gs?ownerLabel(r.gs):"",r.web,r.li].map(csvCell).join(","));
   const data="﻿"+lines.join("\r\n");
   const d=new Date(); const fn="lyric_tam_accounts_"+d.toISOString().slice(0,10)+".csv";
   let downloads=null; try{ downloads=await claude.use("downloads"); }catch(e){}

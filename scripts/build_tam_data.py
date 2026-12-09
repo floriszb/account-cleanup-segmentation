@@ -9,7 +9,7 @@ def row(r):
    "ind":r['Lyric_Industry__c'],"sub":r['Lyric_Sub_Industry__c'],"rev":r['AnnualRevenue'],"revsrc":r['Revenue_Data_Source__c'],
    "tier":r['Account_Tier__c'],"strat":r['Strategy__c'],"tam":r['TAM_Bucket__c'],"pid":r['ParentId'],"pname":(r['Parent'] or {}).get('Name'),
    "ptier":r['Parent_Tier__c'],"own":r['Account_Ownership_Type__c'],"tl":r['Target_List__c'],"llama":r['Has_LlamaSoft__c'],"opti":r['Has_Optilogic__c'],
-   "mod":r['Modeling_Use_Cases__c'],"plan":r['Planning_Use_Cases__c'],"owner":(r['Owner'] or {}).get('Name'),"li":r['Linkedn_URL__c']}
+   "mod":r['Modeling_Use_Cases__c'],"plan":r['Planning_Use_Cases__c'],"owner":(r['Owner'] or {}).get('Name'),"li":r['Linkedn_URL__c'],"gs":(r.get('Account_Growth_Strategist__r') or {}).get('Name')}
 rows=[row(r) for r in recs]
 out='/home/user/account-cleanup-segmentation/phase7/tam_app/data/accounts.json'
 with open(out,'w') as f:

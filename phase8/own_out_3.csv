@@ -1,0 +1,121 @@
+id,name,proposed_value,detail,confidence,source_url,note
+001bV000018y8ylQAA,U Commercants Autrement,Cooperative,Système U (Coopérative U Enseigne) - cooperative of independent retailers,High,https://en.wikipedia.org/wiki/Système_U,
+001bV000018y8ykQAA,SSE,Public,LSE:SSE,High,https://en.wikipedia.org/wiki/SSE_plc,
+001bV000018y8yiQAA,Venture Global LNG,Public,NYSE:VG,High,https://en.wikipedia.org/wiki/Venture_Global,IPO Jan 2025; founders retain voting control via Class B shares
+001bV000018y8yhQAA,VirtuOx,Subsidiary,ResMed,High,https://www.massdevice.com/resmed-acquires-virtual-diagnostics-company-virtuox/,Acquired by ResMed May 2025; SF revenue figure (13.75B) looks wrong
+001bV000018y8yfQAA,InVivo Group,Cooperative,InVivo - union of French agricultural cooperatives,High,https://en.wikipedia.org/wiki/InVivo_(company),
+001bV000015aNviQAE,Toyota Boshoku,Public,TSE:3116,High,https://en.wikipedia.org/wiki/Toyota_Boshoku,"Toyota Motor is largest shareholder (~40%, <50%)"
+001bV000015a9Z4QAI,Indorama Ventures,Public,SET:IVL,High,https://en.wikipedia.org/wiki/Indorama_Ventures,Lohia family controls via Indorama Resources (stake not verified this session)
+001bV000015aNvkQAE,Kellogg,Subsidiary,"Mars, Inc. (Kellanova)",High,https://www.businesswire.com/news/home/20251210437167/en,"Kellogg Co renamed Kellanova 2023; acquired by Mars, closed 11 Dec 2025. Note N.America cereal (WK Kellogg Co) acquired by Ferrero 2025"
+001bV000018y8ycQAA,Coca-Cola CDF,Needs research,"Corporación del Fuerte (Coca-Cola bottler, Mexico)",Low,https://www.coca-cola.com/mx/es/about-us/presencia-en-mexico,Coca-Cola system bottler (Los Mochis/Tijuana/Cuauhtémoc); shareholders not found. Domain cef.com.mx unconfirmed; SF revenue implausible
+001bV000018y8yaQAA,Southern Copper,Subsidiary,Grupo México (88.9% via Americas Mining Corp),High,https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm,Also listed NYSE:SCCO / BVL:SCCO; classified Subsidiary because parent holds >50%
+001bV000015aNvnQAE,Freudenberg,Privately held,Freudenberg family,High,https://en.wikipedia.org/wiki/Freudenberg_Group,Owned by ~300+ descendants of founder
+001bV000018y8yZQAQ,Gestamp Automoción,Public,BME:GEST,Medium,https://en.wikipedia.org/wiki/Gestamp_Automoción,Riberas family (via Acek / Gestamp 2020 SL with Mitsui) holds majority; listed on Spanish exchanges
+001bV000018y8yYQAQ,Sumitomo Forestry,Public,TSE:1911,High,https://en.wikipedia.org/wiki/Sumitomo_Forestry,
+001bV000018y8yXQAQ,AkerBP,Public,OSE:AKRBP,High,https://en.wikipedia.org/wiki/Aker_BP,"Aker ASA ~21%, BP ~16%"
+001bV000018y8yWQAQ,Sharp Electronics Austria,Subsidiary,Sharp Corporation (itself majority-owned by Hon Hai/Foxconn),Medium,https://en.wikipedia.org/wiki/Sharp_Corporation,Austrian sales subsidiary; SF revenue reflects group
+001bV000018y8yVQAQ,Salling Group,Other,Salling Foundations (Salling Fondene) - foundation-owned,Medium,https://en.wikipedia.org/wiki/Salling_Group,100% foundation-owned; could also be treated as Privately held
+001bV000015aNw4QAE,Henry Schein,Public,NASDAQ:HSIC,High,https://en.wikipedia.org/wiki/Henry_Schein,KKR minority stake (2025)
+001bV000018y8yUQAQ,JTEKT,Public,TSE:6473,High,https://en.wikipedia.org/wiki/JTEKT,Toyota group affiliate (minority stake)
+001bV000018y6pKQAQ,Mabanaft,Subsidiary,"Marquard & Bahls AG (privately held, Germany)",High,https://en.wikipedia.org/wiki/Marquard_%26_Bahls,HQ Hamburg; country in SF says United States
+001bV000018yJ5vQAE,Allergan Plc,Subsidiary,AbbVie,High,https://en.wikipedia.org/wiki/Allergan_plc,Acquired by AbbVie May 2020
+001bV000018yJ5uQAE,National Grid US,Subsidiary,National Grid plc,High,https://en.wikipedia.org/wiki/National_Grid_USA,
+001bV000018yJ5rQAE,Kawasaki Heavy Industries,Public,TSE:7012,High,https://en.wikipedia.org/wiki/Kawasaki_Heavy_Industries,
+001bV000018yJ5oQAE,SPARC Group LLC,Privately held,"Catalyst Brands (Simon Property Group, Brookfield, Authentic Brands Group, Shein)",Medium,https://en.wikipedia.org/wiki/Catalyst_Brands,SPARC Group merged with JCPenney into Catalyst Brands Jan 2025; no single majority owner
+001bV000015aNw2QAE,Kion Group,Public,XETRA:KGX,High,https://en.wikipedia.org/wiki/Kion_Group,Weichai Power largest shareholder (<50%)
+001bV000015a9ZAQAY,"Ryder System, Inc.",Public,NYSE:R,High,https://en.wikipedia.org/wiki/Ryder,
+001bV000018yJ5mQAE,Tongwei Solar,Public,"SSE:600438 (Tongwei Co., Ltd.)",Medium,https://en.wikipedia.org/wiki/Tongwei,Controlled by founder Liu Hanyuan via Tongwei Group
+001bV000018yJ5nQAE,cox,Subsidiary,Charter Communications (combined co. to be renamed Cox Communications),High,https://www.lightreading.com/cable-technology/charter-cox-deal-is-a-wrap-with-spectrum-brand-to-take-over-within-a-year,Charter-Cox merger closed Aug 2026; Cox Enterprises owns ~26% of combined listed company (NASDAQ:CHTR)
+001bV000015aNw6QAE,Zalando,Public,XETRA:ZAL,High,https://en.wikipedia.org/wiki/Zalando,
+001bV000018yJ5kQAE,Varner,Privately held,Varner family,High,https://en.wikipedia.org/wiki/Varner_(company),
+001bV000015aNx8QAE,Gerdau,Public,B3:GGBR4; NYSE:GGB,High,https://en.wikipedia.org/wiki/Gerdau,
+001bV000018yJ5iQAE,Altice France,Subsidiary,Altice Group (Patrick Drahi),Medium,https://en.wikipedia.org/wiki/Altice_France,"Creditors took ~45% in 2025 restructuring; SFR being sold to Bouygues/Iliad/Orange (MoU Jun 2026, completion expected H2 2027)"
+001bV000018yJ5hQAE,Lumen Technologies,Public,NYSE:LUMN,High,https://en.wikipedia.org/wiki/Lumen_Technologies,
+001bV000018yJ5gQAE,Mitsui Chemicals,Public,TSE:4183,High,https://en.wikipedia.org/wiki/Mitsui_Chemicals,
+001bV000015aBxHQAU,Inchcape,Public,LSE:INCH,High,https://en.wikipedia.org/wiki/Inchcape_plc,
+001bV000015aNwGQAU,Woodside Energy,Public,ASX:WDS,High,https://en.wikipedia.org/wiki/Woodside_Energy,
+001bV000018yJ5fQAE,Yamato Holdings,Public,TSE:9064,High,https://en.wikipedia.org/wiki/Yamato_Holdings,
+001bV000015aNwMQAU,Tennessee Valley Authority,Government,United States federal government (federally owned corporation),High,https://en.wikipedia.org/wiki/Tennessee_Valley_Authority,
+001bV000015aNwNQAU,Chewy,Public,NYSE:CHWY,Medium,https://en.wikipedia.org/wiki/Chewy_(company),BC Partners historically controlling holder (~80% at IPO) and has since sold down; verify current % - if still >50% reclassify PE-backed
+001bV000018yJ5eQAE,Darden Restaurants,Public,NYSE:DRI,High,https://en.wikipedia.org/wiki/Darden_Restaurants,
+001bV000015aNwPQAU,Air Products,Public,NYSE:APD,High,https://en.wikipedia.org/wiki/Air_Products,
+001bV000015aNwRQAU,Vertex Pharmaceuticals,Public,NASDAQ:VRTX,High,https://en.wikipedia.org/wiki/Vertex_Pharmaceuticals,
+001bV000018yJ5dQAE,SAIL,Government,Government of India (~65%),Medium,https://en.wikipedia.org/wiki/Steel_Authority_of_India,Listed NSE:SAIL; web domain sail.ca does not match - verify account identity
+001bV000018yJ5cQAE,TOPPAN Holdings,Public,TSE:7911,High,https://en.wikipedia.org/wiki/Toppan,
+001bV000018yJ5bQAE,Kesko,Public,Nasdaq Helsinki:KESKOB,High,https://en.wikipedia.org/wiki/Kesko,
+001bV000018yJ5aQAE,Oji Holdings,Public,TSE:3861,High,https://en.wikipedia.org/wiki/Oji_Holdings,
+001bV000018yJ5ZQAU,Sheetz,Privately held,Sheetz family,High,https://en.wikipedia.org/wiki/Sheetz,
+001bV000018yJ5YQAU,Jubilant Bhartia,Privately held,Bhartia family (Jubilant Bhartia Group conglomerate),Medium,https://en.wikipedia.org/wiki/Jubilant_Bhartia_Group,"Group is family-owned; member companies (e.g. Jubilant Pharmova, Jubilant FoodWorks) are separately listed"
+001bV000015aNweQAE,Altra Running,Subsidiary,VF Corporation,High,https://en.wikipedia.org/wiki/Altra_Running,Acquired by VF 2018; SF revenue reflects parent
+001bV000015aNxTQAU,Burlington,Public,NYSE:BURL,High,https://en.wikipedia.org/wiki/Burlington_Stores,
+001bV000018yJ5XQAU,Co-op,Cooperative,Co-operative Group (member-owned),High,https://en.wikipedia.org/wiki/Co-operative_Group,
+001bV000018yJ5WQAU,Currys,Public,LSE:CURY,High,https://en.wikipedia.org/wiki/Currys_plc,
+001bV000018yJ5VQAU,Chugoku Electric Power,Public,TSE:9504,High,https://en.wikipedia.org/wiki/Chugoku_Electric_Power_Company,
+001bV000018yJ5UQAU,Mitsui OSK Lines,Public,TSE:9104,High,https://en.wikipedia.org/wiki/Mitsui_O.S.K._Lines,
+001bV000018yJ5TQAU,West Japan Railway Company,Public,TSE:9021,High,https://en.wikipedia.org/wiki/West_Japan_Railway_Company,
+001bV000018yJ5SQAU,DoorDash,Public,NASDAQ:DASH,High,https://en.wikipedia.org/wiki/DoorDash,
+001bV000018yJ5QQAU,ENEOS,Public,TSE:5020 (ENEOS Holdings),High,https://en.wikipedia.org/wiki/ENEOS_Holdings,
+001bV000018yJ5PQAU,El Puerto de Liverpool,Public,BMV:LIVEPOLC,High,https://en.wikipedia.org/wiki/El_Puerto_de_Liverpool,
+001bV000015aNwuQAE,Astellas Pharma,Public,TSE:4503,High,https://en.wikipedia.org/wiki/Astellas_Pharma,
+001bV000018yJ5OQAU,eBay,Public,NASDAQ:EBAY,High,https://en.wikipedia.org/wiki/EBay,
+001bV000018yJ5NQAU,Kintetsu Group Holdings,Public,TSE:9041,High,https://en.wikipedia.org/wiki/Kintetsu_Group_Holdings,
+001bV000015aNx4QAE,OCP,Government,Kingdom of Morocco (~95%),High,https://en.wikipedia.org/wiki/OCP_Group,
+001bV000015aNyqQAE,J.R. Simplot Company,Privately held,Simplot family,High,https://en.wikipedia.org/wiki/J._R._Simplot_Company,
+001bV000018yJ5MQAU,Morgan Auto Group,Privately held,Morgan family (Larry & Brett Morgan),Medium,https://www.autoremarketing.com/ar/florida-dealer-giant-morgan-automotive-builds-on-its-holdings,
+001bV000018yJ5KQAU,Yamada Denki,Public,TSE:9831 (Yamada Holdings),High,https://en.wikipedia.org/wiki/Yamada_Denki,
+001bV000018yJ5JQAU,Ashtead Group,Public,NYSE:SUNB (primary); LSE secondary,High,https://rermag.com/news-analysis/headline-news/news/55360160/sunbelt-rentals-to-begin-trading-on-new-york-stock-exchange-march-2,"Ashtead Group plc replaced by Sunbelt Rentals Holdings Inc. (redomiciled to US, Mar 2026); formerly LSE:AHT"
+001bV000015aO1mQAE,GROWMARK,Cooperative,GROWMARK (farmer-owned agricultural cooperative),High,https://en.wikipedia.org/wiki/Growmark,
+001bV000018yJ5IQAU,Nippon Paint,Public,TSE:4612,Medium,https://en.wikipedia.org/wiki/Nippon_Paint,"Wuthelam Group (Goh family, Singapore) holds ~55-59% majority; listed - could be treated as Subsidiary of Wuthelam"
+001bV000018yJ5HQAU,Ewe,Government,Municipalities of NW Germany via EWE-Verband (74%); Ardian 26%,High,https://ewe.com/en/investor-relations/facts-and-figures/shareholder,Municipally owned (cities and districts)
+001bV000015aNwjQAE,UPM,Public,Nasdaq Helsinki:UPM,High,https://en.wikipedia.org/wiki/UPM_(company),
+001bV000018yJ5GQAU,ROSSMANN,Privately held,Rossmann family (majority); A.S. Watson minority,Medium,https://en.wikipedia.org/wiki/Rossmann_(company),
+001bV000015aBfzQAE,Mohawk Industries,Public,NYSE:MHK,High,https://en.wikipedia.org/wiki/Mohawk_Industries,
+001bV000015aBfxQAE,CPKC,Public,TSX:CP; NYSE:CP,High,https://en.wikipedia.org/wiki/Canadian_Pacific_Kansas_City,
+001bV000018yJ5FQAU,Mitsubishi Materials,Public,TSE:5711,High,https://en.wikipedia.org/wiki/Mitsubishi_Materials,
+001bV000015aBgAQAU,Lixil,Public,TSE:5938,High,https://en.wikipedia.org/wiki/Lixil,
+001bV000015aBgBQAU,ALDI SÜD,Privately held,Albrecht family foundations (Siepmann/Markus/Oertl Stiftung),High,https://en.wikipedia.org/wiki/Aldi,
+001bV000015aBgDQAU,Trans Canada,Public,TSX:TRP; NYSE:TRP (TC Energy),High,https://en.wikipedia.org/wiki/TC_Energy,TransCanada renamed TC Energy 2019
+001bV000015aNxXQAU,Republic National Distributing Company,Privately held,Privately owned (Chaplin/Johnson families),Medium,https://en.wikipedia.org/wiki/Republic_National_Distributing_Company,
+001bV000015aNxDQAU,Stora Enso,Public,Nasdaq Helsinki:STERV; Nasdaq Stockholm:STE R,High,https://en.wikipedia.org/wiki/Stora_Enso,
+001bV000015aOE3QAM,Nine Dragons Paper (Holdings) Limited,Public,HKEX:2689,High,https://en.wikipedia.org/wiki/Nine_Dragons_Paper,
+001bV000018yJ5DQAU,Hino Motors,Subsidiary,ARCHION Corporation (TSE-listed; Toyota & Daimler Truck ~25% each),High,https://www.daimlertruck.com/en/newsroom/pressrelease/53420564,Hino delisted Apr 2026 after integration with Mitsubishi Fuso under ARCHION
+001bV000018yJ5CQAU,Ajinomoto Group,Public,TSE:2802,High,https://en.wikipedia.org/wiki/Ajinomoto,
+001bV000015aBgGQAU,Legrand Group,Public,Euronext Paris:LR,High,https://en.wikipedia.org/wiki/Legrand,
+001bV000015aNxhQAE,Kingspan,Public,Euronext Dublin:KRX; LSE:KGP,High,https://en.wikipedia.org/wiki/Kingspan_Group,
+001bV000018yJ5BQAU,Esselunga,Privately held,Caprotti family (Marina Caprotti),Medium,https://en.wikipedia.org/wiki/Esselunga,
+001bV000018yJ5AQAU,Payless,PE-backed,Investor group led by Alden Global Capital and Axar Capital Management,Low,https://en.wikipedia.org/wiki/Payless_ShoeSource,Owned since 2019 restructuring; owners are hedge/credit funds; no 2025-26 confirmation found
+001bV000018yJ59QAE,JFE Shoji,Subsidiary,JFE Holdings (wholly owned),Medium,https://maonline.jp/news/20111026e,Made wholly owned via share exchange (2012)
+001bV000015aBgKQAU,Cintas,Public,NASDAQ:CTAS,High,https://en.wikipedia.org/wiki/Cintas,
+001bV000018xv9WQAQ,Bausch Health,Public,NYSE:BHC; TSX:BHC,High,https://en.wikipedia.org/wiki/Bausch_Health,Formerly Valeant; duplicate of Bausch Health Companies Inc. account
+001bV000015aNxEQAU,Bausch Health Companies Inc.,Public,NYSE:BHC; TSX:BHC,High,https://en.wikipedia.org/wiki/Bausch_Health,
+001bV000018yJ57QAE,Iliad,Privately held,Xavier Niel via Maya / Iliad Holding (98.88%),High,https://en.wikipedia.org/wiki/Iliad_SA,Delisted 2021
+001bV000018yJ56QAE,Toho Holdings,Public,TSE:8129,High,https://en.wikipedia.org/wiki/Toho_Holdings,
+001bV000018xv99QAA,Goldwind,Public,SZSE:002202; HKEX:2208,Medium,https://en.wikipedia.org/wiki/Goldwind,Chinese; largest holders state-linked but <50%
+001bV000018yJ55QAE,Organización Soriana,Public,BMV:SORIANAB,High,https://en.wikipedia.org/wiki/Soriana,
+001bV000015aBgMQAU,Royal Mail,Subsidiary,International Distribution Services (owned by EP Group / Daniel Křetínský),High,https://en.wikipedia.org/wiki/Royal_Mail,IDS acquired by EP Group 2025; UK govt golden share
+001bV000018yJ54QAE,Muller UK & Ireland Group,Subsidiary,Unternehmensgruppe Theo Müller,High,https://en.wikipedia.org/wiki/Müller_(company),
+001bV000015aNxlQAE,Discount Tire,Privately held,Halle family,High,https://en.wikipedia.org/wiki/Discount_Tire,
+001bV000015aBgOQAU,J.D. Irving,Privately held,Irving family,High,https://en.wikipedia.org/wiki/J._D._Irving,
+001bV000018yJ52QAE,DNP,Public,TSE:7912,High,https://en.wikipedia.org/wiki/Dai_Nippon_Printing,
+001bV000018yJ51QAE,Sumitomo Metal Mining,Public,TSE:5713,High,https://en.wikipedia.org/wiki/Sumitomo_Metal_Mining,
+001bV000018yJ50QAE,QVC Group (Qurate Retail Group),Public,NASDAQ:QVCG,Medium,https://www.stocktitan.net/news/QVCG/qvc-group-announces-successful-completion-of-financial-restructuring-um9ny6shvpb5.html,"Emerged from Ch.11 Aug 2026; 100% of new equity went to former creditors (Silver Point, SVP etc.); old shares cancelled"
+001bV000018yJ4zQAE,Marcegaglia,Privately held,Marcegaglia family,High,https://en.wikipedia.org/wiki/Marcegaglia,
+001bV000018yJ4yQAE,Renesas Electronics,Public,TSE:6723,High,https://en.wikipedia.org/wiki/Renesas_Electronics,
+001bV000015aBgSQAU,Andersen Corporation,Privately held,Andersen family / employees,Medium,https://en.wikipedia.org/wiki/Andersen_Corporation,
+001bV000015aBgkQAE,CJ Logistics,Public,KRX:000120,High,https://en.wikipedia.org/wiki/CJ_Logistics,CJ CheilJedang ~40%; web domain is US subsidiary CJ Logistics America
+001bV000015aBglQAE,Phillips 66,Public,NYSE:PSX,High,https://en.wikipedia.org/wiki/Phillips_66,Web domain is DCP Midstream (P66 subsidiary)
+001bV000015aBgqQAE,CamelBak,PE-backed,Strategic Value Partners (via Revelyst),Medium,https://en.wikipedia.org/wiki/CamelBak,Revelyst acquired by SVP Jan 2025
+001bV000015aBgxQAE,Rawlings Sporting Goods,PE-backed,"Partners Group (agreed 2026; previously Seidler Equity Partners ~75%), MLB minority",Medium,https://www.sgieurope.com/mergers-and-acquisitions/partners-group-takes-majority-of-rawlings-with-mlb-staying-on/124332.article,Closing status of Partners Group deal not verified
+001bV000015aBh0QAE,Solar Coca-Cola,Privately held,Mello & Jereissati (Calila) families and Simões group; The Coca-Cola Company minority,Medium,https://braziljournal.com/ma-na-coca-cola-solar-e-simoes-se-unem-2-engarrafadora-do-pais-fica-ainda-maior,Shared family control post-2021 Simões merger; current cap table not verified
+001bV000015aBh3QAE,DSV - Global Transport and Logistics,Public,Nasdaq Copenhagen:DSV,High,https://en.wikipedia.org/wiki/DSV_(company),Web domain is legacy UTi Worldwide (acquired 2016)
+001bV000015aBhBQAU,Raízen,Public,B3:RAIZ4,Medium,https://en.wikipedia.org/wiki/Raízen,JV: Shell and Cosan ~44% each (neither >50%)
+001bV000018yJ4XQAU,Ahold Nederland,Subsidiary,Ahold Delhaize,High,https://en.wikipedia.org/wiki/Ahold_Delhaize,
+001bV000018yJ4ZQAU,BSN medical,Subsidiary,Essity,High,https://en.wikipedia.org/wiki/BSN_medical,Acquired by Essity 2017
+001bV000018yJ4aQAE,Coca-Cola India & Southwest Asia OU,Subsidiary,The Coca-Cola Company,High,https://en.wikipedia.org/wiki/The_Coca-Cola_Company,
+001bV000018yJ4eQAE,Gillette,Subsidiary,Procter & Gamble,High,https://en.wikipedia.org/wiki/Gillette,
+001bV000018yJ4fQAE,H. J. Heinz Company Australia Limited,Subsidiary,Kraft Heinz,High,https://en.wikipedia.org/wiki/Kraft_Heinz,
+001bV000018yJ4hQAE,Intermac Technologies,Subsidiary,Honeywell,High,https://en.wikipedia.org/wiki/Intermec,Intermec acquired by Honeywell 2013
+001bV000018yJ4iQAE,Marmot,Subsidiary,Newell Brands,Medium,https://en.wikipedia.org/wiki/Marmot_(company),No 2025-26 sale found
+001bV000018yJ4kQAE,Oldcastle,Subsidiary,CRH plc,High,https://en.wikipedia.org/wiki/CRH_plc,Oldcastle is CRH's Americas brand
+001bV000018yJ4lQAE,Orica,Public,ASX:ORI,High,https://en.wikipedia.org/wiki/Orica,
+001bV000018yJ4qQAE,RRD,PE-backed,Chatham Asset Management (sole owner),Medium,https://www.lowenstein.com/news-insights/firm-news/lowenstein-represents-chatham-asset-management-sole-owner-of-rr-donnelley-sons-in-closing-of-strategic-acquisition-of-digital-print-and-marketing-businesses-from-vericast,Taken private 2022; Chatham is an investment/credit firm
