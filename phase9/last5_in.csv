@@ -1,0 +1,6 @@
+id,name,web,country,parent,need
+001bV00001PSjcpQAD,Mitteldeutsche Erfrischungsgetränke (MEG),meg-gruppe.com,Germany,Schwarz Produktion,revenue
+001bV00001SUUMiQAP,Sindra Group,sindra-gruppe.com,Germany,Schwarz Produktion,revenue
+001bV00001VpwzmQAB,Transport UK Group,,United Kingdom,,revenue (latest, after West Midlands Trains left in Feb 2026)
+001bV00001Vpwz5QAB,Omni Retail Enterprises,,United States,(parent of Pier 1 Imports),revenue
+001bV00001JDNxtQAH,Cyncly,cyncly.com,,,HQ country
