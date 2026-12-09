@@ -208,3 +208,4 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Prepared phase9/move_leaver_contacts_floris_accounts.apex: 137 contacts owned by Gunther or Richie on Floris-owned accounts -> Floris (count confirmed by SOQL before run). Rollback lines are printed to the debug log (ROLLBACK,<contactId>,<oldOwnerId>).
 - Contact Apex run by Floris, verified: leaver-owned contacts on Floris accounts 137 -> 0; total leaver-owned contacts 229 -> 92 (85 on other reps' accounts + 7 with no account); 5 sampled contacts now owned by Floris Bakker.
 - Prepared phase9/move_leaver_contacts_to_account_owner.apex: 85 leaver-owned contacts -> owner of their account (active reps; count confirmed by SOQL). Rollback lines in the debug log.
+- Account-owner contact Apex run by Floris, verified: leaver-owned contacts 92 -> 7; all 7 remaining have no account.
