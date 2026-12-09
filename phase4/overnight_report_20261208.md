@@ -209,3 +209,8 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Contact Apex run by Floris, verified: leaver-owned contacts on Floris accounts 137 -> 0; total leaver-owned contacts 229 -> 92 (85 on other reps' accounts + 7 with no account); 5 sampled contacts now owned by Floris Bakker.
 - Prepared phase9/move_leaver_contacts_to_account_owner.apex: 85 leaver-owned contacts -> owner of their account (active reps; count confirmed by SOQL). Rollback lines in the debug log.
 - Account-owner contact Apex run by Floris, verified: leaver-owned contacts 92 -> 7; all 7 remaining have no account.
+
+## 9 Dec: research round 2 (industry / region / revenue gaps)
+- 59 accounts researched (TCCC parked and 6 open-opp accounts excluded). Wrote High/Medium only: 19 accounts (13 revenues, 3 countries, 3 industries). Rollback: phase3/direct/rollback_20261209_gaps2.csv. Readback: tier Unclassified 68 -> 55, region Unclassified 11 -> 8, blank industry 5 -> 2.
+- Not written: Low-confidence and not-found rows, absorbed/defunct companies, Transport UK revenue (stale since WMT returned to public ownership Feb 2026). List: phase9/open_items_gaps2.csv.
+- Page dataset patched (owners + research values; tier/strategy recomputed with the Salesforce formulas) and republished.

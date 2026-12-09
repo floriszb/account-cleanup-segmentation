@@ -1,0 +1,38 @@
+Id,Name,Field,OldValue,NewValue
+001bV00001AOfOlQAL,Neova Sigorta,AnnualRevenue,,779000000.0
+001bV00001AOfOlQAL,Neova Sigorta,Revenue_Data_Source__c,,Reported
+001bV00001APoMlQAL,Pharvaris,AnnualRevenue,0,0.0
+001bV00001APoMlQAL,Pharvaris,Revenue_Data_Source__c,,Reported
+001bV00001Dwt2MQAR,Toyota North America,AnnualRevenue,,139600000000.0
+001bV00001Dwt2MQAR,Toyota North America,Revenue_Data_Source__c,,Reported
+001bV00001DykEdQAJ,Wright Medical Group,BillingCountry,,United States
+001bV00001DykEfQAJ,Unfi Canada,AnnualRevenue,,318000000.0
+001bV00001DykEfQAJ,Unfi Canada,Revenue_Data_Source__c,,Estimate
+001bV00001EnWRhQAN,Pastificio Rana,AnnualRevenue,,1451000000.0
+001bV00001EnWRhQAN,Pastificio Rana,Revenue_Data_Source__c,Reported,Reported
+001bV00001EncwVQAR,Grupo Empresarial Costa,AnnualRevenue,,2163000000.0
+001bV00001EncwVQAR,Grupo Empresarial Costa,Revenue_Data_Source__c,Unknown,Reported
+001bV00001EnjrcQAB,Indigo Food Group Limited,AnnualRevenue,,148600000.0
+001bV00001EnjrcQAB,Indigo Food Group Limited,Revenue_Data_Source__c,Unknown,Reported
+001bV00001HJVfQQAX,Walraven,AnnualRevenue,,209800000.0
+001bV00001HJVfQQAX,Walraven,Lyric_Industry__c,,Process Manufacturing
+001bV00001HJVfQQAX,Walraven,Lyric_Sub_Industry__c,,Cement & Building Materials
+001bV00001HJVfQQAX,Walraven,Revenue_Data_Source__c,,Reported
+001bV00001HrH5KQAV,FMN Plc,AnnualRevenue,,1540000000.0
+001bV00001HrH5KQAV,FMN Plc,Revenue_Data_Source__c,,Reported
+001bV00001IAMIxQAP,amfori,AnnualRevenue,,25780000.0
+001bV00001IAMIxQAP,amfori,Revenue_Data_Source__c,,Reported
+001bV00001J6JEfQAN,Fibox,Lyric_Industry__c,,Discrete Manufacturing
+001bV00001J6JEfQAN,Fibox,Lyric_Sub_Industry__c,,Industrial & Heavy Equipment
+001bV00001SSiLeQAL,Carlyle,AnnualRevenue,,4779800000.0
+001bV00001SSiLeQAL,Carlyle,Revenue_Data_Source__c,,Reported
+001bV00001SUUMmQAP,Stomp Nutrition,BillingCountry,,United States
+001bV00001SdYMBQA3,Falabella,AnnualRevenue,,14679000000.0
+001bV00001SdYMBQA3,Falabella,Revenue_Data_Source__c,,Reported
+001bV00001THYH1QAP,Apollo Mission Critical Engineering,BillingCountry,,United States
+001bV00001TYou2QAD,Hexalog,AnnualRevenue,,3700000.0
+001bV00001TYou2QAD,Hexalog,Revenue_Data_Source__c,,Reported
+001bV00001UuCuMQAV,JD.com,Lyric_Industry__c,,Retail & Distribution
+001bV00001UuCuMQAV,JD.com,Lyric_Sub_Industry__c,,E-commerce & Marketplace
+001bV00001VoZMWQA3,IBG Industrie-Beteiligungs-Gesellschaft (ABICOR),AnnualRevenue,,401700000.0
+001bV00001VoZMWQA3,IBG Industrie-Beteiligungs-Gesellschaft (ABICOR),Revenue_Data_Source__c,,Reported

@@ -1,0 +1,77 @@
+{
+"001bV00001AOfOlQAL": {
+"AnnualRevenue": 779000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001APoMlQAL": {
+"AnnualRevenue": 0.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001Dwt2MQAR": {
+"AnnualRevenue": 139600000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001DykEdQAJ": {
+"BillingCountry": "United States"
+},
+"001bV00001DykEfQAJ": {
+"AnnualRevenue": 318000000.0,
+"Revenue_Data_Source__c": "Estimate"
+},
+"001bV00001EnWRhQAN": {
+"AnnualRevenue": 1451000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001EncwVQAR": {
+"AnnualRevenue": 2163000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001EnjrcQAB": {
+"AnnualRevenue": 148600000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001HJVfQQAX": {
+"AnnualRevenue": 209800000.0,
+"Lyric_Industry__c": "Process Manufacturing",
+"Lyric_Sub_Industry__c": "Cement & Building Materials",
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001HrH5KQAV": {
+"AnnualRevenue": 1540000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001IAMIxQAP": {
+"AnnualRevenue": 25780000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001J6JEfQAN": {
+"Lyric_Industry__c": "Discrete Manufacturing",
+"Lyric_Sub_Industry__c": "Industrial & Heavy Equipment"
+},
+"001bV00001SSiLeQAL": {
+"AnnualRevenue": 4779800000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001SUUMmQAP": {
+"BillingCountry": "United States"
+},
+"001bV00001SdYMBQA3": {
+"AnnualRevenue": 14679000000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001THYH1QAP": {
+"BillingCountry": "United States"
+},
+"001bV00001TYou2QAD": {
+"AnnualRevenue": 3700000.0,
+"Revenue_Data_Source__c": "Reported"
+},
+"001bV00001UuCuMQAV": {
+"Lyric_Industry__c": "Retail & Distribution",
+"Lyric_Sub_Industry__c": "E-commerce & Marketplace"
+},
+"001bV00001VoZMWQA3": {
+"AnnualRevenue": 401700000.0,
+"Revenue_Data_Source__c": "Reported"
+}
+}
