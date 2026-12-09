@@ -1,0 +1,8 @@
+Id,Name,Field,OldValue,NewValue
+001bV00001HRkb1QAD,U.S. Department of Defense,Lyric_Industry__c,Discrete Manufacturing,Out of ICP
+001bV00001HRkb1QAD,U.S. Department of Defense,Lyric_Sub_Industry__c,Aerospace & Defense,Out of ICP
+001bV00001APuTnQAL,Danish MoD (FMI),Lyric_Industry__c,Discrete Manufacturing,Out of ICP
+001bV00001APuTnQAL,Danish MoD (FMI),Lyric_Sub_Industry__c,Aerospace & Defense,Out of ICP
+001bV00001DykEgQAJ,Fluke Corporation,ParentId,,001bV00001VoZLVQA3
+001bV000015b3gPQAQ,Leidos UK and Europe,ParentId,,001bV000018y8zKQAQ
+001bV00001Dwt2MQAR,Toyota North America,ParentId,,001bV000015aODMQA2
