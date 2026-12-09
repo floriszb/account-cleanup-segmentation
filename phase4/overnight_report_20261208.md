@@ -244,3 +244,5 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - No-Type accounts (approved by Floris): ARMADA Supply Chain Solutions -> Prospect, Logistics & 3PL / Freight Forwarding & 3PL, United States, $6.0B Estimate (Axios / Pittsburgh Business Times), parent Armada Sunset Holdings. The Adecco Group -> Prospect, Out of ICP, Switzerland, EUR 23.082B FY2025 = $26.08B at 1.13 (Reported, adeccogroup.com). Miralel left: company not found; ask Jon Payne.
 - Lenovo revenue $10B -> $83.075B FY25/26 Reported (investor.lenovo.com). Motorola Mobility source set to Estimate (Lenovo does not disclose smartphone revenue).
 - Rollback: phase3/direct/rollback_20261209_evening.csv. All writes read back.
+- LinkedIn URL set on 8 accounts (page name, website and HQ checked): Nippon Steel, Sumitomo Rubber, Goodai Global, Omni Retail (+ website omniretail.africa), Beijing Jianlong, HiteJinro, Dali Foods, Lotte Corporation. Not set (only subsidiary/brand pages): Noritz, Transgourmet, Shenghong, Boulder Canyon, PDD Holdings, Vinda.
+- Open items tab rewritten (9 Dec evening).
