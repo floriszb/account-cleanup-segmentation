@@ -8,3 +8,7 @@ Id,Name,Field,OldValue,NewValue
 001bV000017Gd7rQAC,Kirkland Lake Gold (KL),Revenue_Data_Source__c,,Reported
 001bV000017Gd7rQAC,Kirkland Lake Gold (KL),Linkedn_URL__c,https://www.linkedin.com/company/kirkland-lake-gold,https://www.linkedin.com/company/agnico-eagle-mines
 001bV000015aBx9QAE,Keurig Dr Pepper Emerging Brands,Revenue_Data_Source__c,,Reported
+001bV000015aOEJQA2,Tempur Sealy,Linkedn_URL__c,http://www.linkedin.com/company/tempur-pedic,https://www.linkedin.com/company/somnigroup
+001bV000015aOEJQA2,Tempur Sealy,Name,Tempur Sealy,Somnigroup
+001bV000015aBx9QAE,Keurig Dr Pepper Emerging Brands,Name,Keurig Dr Pepper Emerging Brands,Keurig Dr Pepper
+001bV000017Gd7rQAC,Kirkland Lake Gold (KL),Name,Kirkland Lake Gold (KL),Agnico Eagle

@@ -137,3 +137,4 @@ Every write had a rollback file made from the pre-write state and was checked by
 - Keurig Dr Pepper Emerging Brands: Revenue Data Source Reported (has an open opp; user approved).
 - Somnigroup LinkedIn: Needs research (still the tempur-pedic page).
 - Rollback: phase3/direct/rollback_20261209_renames.csv. Names still to be changed by Floris.
+- Later on 2026-12-09 (approved): renamed Tempur Sealy → Somnigroup, Keurig Dr Pepper Emerging Brands → Keurig Dr Pepper, Kirkland Lake Gold (KL) → Agnico Eagle; Somnigroup LinkedIn → linkedin.com/company/somnigroup (Medium, from Dealroom and Yespress listings). Verified by read-back.
