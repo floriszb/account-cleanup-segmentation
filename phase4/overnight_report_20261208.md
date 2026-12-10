@@ -264,3 +264,7 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Group 4: Types left as Prospect (Frito-Lay, Gatorade, Quaker Oats, Imperial Oil, 3M). Closed companies: none deletable (all have contacts; Sears also a child account). Rite Aid, Payless, Sears Holdings, RelayHealth set to Out of ICP (Netscape already was); RelayHealth and Netscape revenue blanked (were McKesson's and Verizon's). Rollback: phase3/direct/rollback_20261210_jw_closed.csv. Group 3 (owners) parked by Floris.
 - KDP website https://keurigdrpepper.com -> keurigdrpepper.com (approved despite open opp). Owner script for 3M and KDP to Sean Zonneveld: phase9/reassign_3m_kdp_to_sean.apex (accounts only).
 - 3M and Keurig Dr Pepper now owned by Sean Zonneveld (verified after Floris ran reassign_3m_kdp_to_sean.apex).
+
+## 10 Dec: weekend account check
+- Rule script weekly_check/check.py and runbook weekly_check/RUNBOOK.md (proposals only). Test run on 10,575 accounts: 9,298 flags on 7,851 accounts, of which 5,364 are ownership-type enrichments.
+- Scheduled tasks: "Weekend account check - Saturday run" (Sat 05:47 Amsterdam, trig_01N7UcRBP7MFHA7UvUb9ApDz) and "Weekend account check - Sunday Slack summary" (Sun 18:37 Amsterdam to #revops_team, trig_01TajoeHbwiAxW1hWQM9CP1t). Created without connectors: Floris to add Salesforce, Google Sheets and Slack in the claude.ai routines settings.
