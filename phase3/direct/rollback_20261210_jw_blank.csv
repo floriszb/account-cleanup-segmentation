@@ -1,0 +1,17 @@
+Id,Name,Field,OldValue,NewValue
+001bV000015aBggQAE,Chicago Athletic Association,AnnualRevenue|Revenue_Data_Source__c,10000000000|Estimate,null|null
+001bV000015aBgoQAE,Quantiphi,AnnualRevenue|Revenue_Data_Source__c,10000000000|,null|null
+001bV000015aBgqQAE,CamelBak,AnnualRevenue|Revenue_Data_Source__c,10000000000|,null|null
+001bV000015aBhDQAU,Carnival Cruise Line,AnnualRevenue|Revenue_Data_Source__c,10000000000|Estimate,null|null
+001bV000015aBwdQAE,Sears Holdings,AnnualRevenue|Revenue_Data_Source__c,16700000000|,null|null
+001bV000015aKBdQAM,Honda Aircraft Company,AnnualRevenue|Revenue_Data_Source__c,129877980000|Estimate,null|null
+001bV000015aKBoQAM,ADUSA Distribution and Transportation,AnnualRevenue|Revenue_Data_Source__c,96500000000|Estimate,null|null
+001bV000015aKByQAM,Lidl,AnnualRevenue|Revenue_Data_Source__c,71988886000|,null|null
+001bV000017FitmQAC,"Impact Biomedicines, Inc.",AnnualRevenue|Revenue_Data_Source__c,15281000000|Estimate,null|null
+001bV000018y8ysQAA,Bobbi Brown,AnnualRevenue|Revenue_Data_Source__c,14542037000|Estimate,null|null
+001bV000018yJ4iQAE,Marmot,AnnualRevenue|Revenue_Data_Source__c,10000000000|,null|null
+001bV000018yJ5AQAU,Payless,AnnualRevenue|Revenue_Data_Source__c,10369196000|,null|null
+001bV000018yJ7YQAU,Safran Federal Systems,AnnualRevenue|Revenue_Data_Source__c,22540385000|,null|null
+001bV000018yJ8tQAE,Retail Business Services,AnnualRevenue|Revenue_Data_Source__c,92723000000|Estimate,null|null
+001bV000018yJ8wQAE,Hitachi Vantara,AnnualRevenue|Revenue_Data_Source__c,99418346500|Estimate,null|null
+001bV000015aKBuQAM,Mitsui & Co.,BillingCountry,United States,Japan
