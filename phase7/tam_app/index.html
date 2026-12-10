@@ -145,6 +145,9 @@ button,input,select{font-family:var(--font)}
 .kpis .kpi-lbl{font-size:12px;font-weight:500}
 .kpis .kpi-val{font-size:20px}
 .kpis .kpi-meta{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpis .kpi-meta.wrap{white-space:normal}
+.gauge{position:relative;height:6px;border-radius:3px;background:var(--surface-active);margin-top:4px;overflow:hidden}
+.gauge>i{position:absolute;left:0;top:0;bottom:0;background:var(--primary);border-radius:3px}
 .kpis .st{border-top:2px solid var(--primary)}
 .scard ul{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--text-helper)}
 .scard .big{font-size:24px;font-weight:600;color:var(--text-default)}
@@ -700,6 +703,7 @@ function renderStrategy(){
 
 /* ---------- coverage page (account level, from the TAM bucket; focus accounts only) ---------- */
 const NOCONV="No active conversation yet";
+const SUR_TARGET=1.0; /* Sean's board memo (Aug 2026), Bet 2: Whale and Orca coverage "should sit close to 100%" */
 const TAMS=["Active client","Qualified pipeline","Contacted & shaping","Contacted - Nurturing","Contacted, no near-term intent",NOCONV];
 function renderCoverage(){
   const pg=document.getElementById("pg-coverage"); pg.textContent="";
@@ -713,30 +717,37 @@ function renderCoverage(){
   const open=(strat,tier,tams)=>{ F.strat.clear(); if(strat) for(const x of [].concat(strat)) F.strat.add(x); F.tier.clear(); if(tier) F.tier.add(TL[tier]);
     F.tam.clear(); for(const x of (tams||[])) F.tam.add(x); pageNo=0; go("accounts"); };
   const g=h("div",{class:"grid"});
+  const gtile=(label,rows,strat,tier,cls)=>{ const c=ncov(rows), n=rows.length, need=Math.max(0,Math.ceil(n*SUR_TARGET)-c);
+    const tl=tile(label, pct(c,n), fmtN(c)+" of "+fmtN(n)+" · target 100%, "+fmtN(need)+" to go", ()=>open(strat,tier,COVS), cls);
+    tl.querySelector(".kpi-meta").classList.add("wrap");
+    tl.querySelector(".kpi").append(h("div",{class:"gauge",title:"Covered "+pct(c,n)+" against a target of 100%"},h("i",{style:"width:"+(n?Math.min(100,100*c/n):0)+"%"})));
+    return tl; };
   g.append(h("div",{class:"kpis"},
-    tile("Focus accounts", pct(ncov(FOC),FOC.length), fmtN(ncov(FOC))+" of "+fmtN(FOC.length), ()=>open(["Surround","Replace"],null,COVS)),
-    tile("Surround", pct(ncov(SUR),SUR.length), fmtN(ncov(SUR))+" of "+fmtN(SUR.length), ()=>open("Surround",null,COVS), "st"),
-    tile("Whale", pct(ncov(W),W.length), fmtN(ncov(W))+" of "+fmtN(W.length), ()=>open("Surround","Whale",COVS)),
-    tile("Orca", pct(ncov(O),O.length), fmtN(ncov(O))+" of "+fmtN(O.length), ()=>open("Surround","Orca",COVS)),
-    tile("Replace", pct(ncov(REP),REP.length), fmtN(ncov(REP))+" of "+fmtN(REP.length)+" · Swordfish", ()=>open("Replace",null,COVS), "st")
+    gtile("Surround", SUR, "Surround", null, "st"),
+    gtile("Whale", W, "Surround", "Whale"),
+    gtile("Orca", O, "Surround", "Orca"),
+    (t=>{t.querySelector(".kpi-meta").classList.add("wrap");return t;})(tile("Replace", pct(ncov(REP),REP.length), fmtN(ncov(REP))+" of "+fmtN(REP.length)+" · no target set", ()=>open("Replace",null,COVS), "st")),
+    tile("All focus accounts", pct(ncov(FOC),FOC.length), fmtN(ncov(FOC))+" of "+fmtN(FOC.length), ()=>open(["Surround","Replace"],null,COVS))
   ));
   const t=h("table",{class:"sx"});
-  t.append(h("tr",null,h("th",null,"Strategy · tier"),h("th",null,"Accounts"),TAMS.map(x=>h("th",null,x)),h("th",null,"Coverage")));
+  t.append(h("tr",null,h("th",null,"Strategy · tier"),h("th",null,"Accounts"),TAMS.map(x=>h("th",null,x)),h("th",null,"Coverage"),h("th",null,"Target"),h("th",null,"To go")));
   const link=(v,fn)=>h("td",null,v? h("a",{href:"#",onclick:e=>{e.preventDefault();fn();}},fmtN(v)) : "0");
-  const line=(label,rows,strat,tier,bold)=>{ if(!rows.length) return; const c=counts(rows,"tam");
+  const line=(label,rows,strat,tier,bold,tgt)=>{ if(!rows.length) return; const c=counts(rows,"tam");
+    const togo=tgt? Math.max(0,Math.ceil(rows.length*tgt)-ncov(rows)) : null;
     t.append(h("tr",{style:bold?"font-weight:600":null},h("td",null,label),link(rows.length,()=>open(strat,tier,null)),
-      TAMS.map(x=>link(c.get(x)||0,()=>open(strat,tier,[x]))),h("td",null,pct(ncov(rows),rows.length)))); };
-  line("Surround · Whale",W,"Surround","Whale"); line("Surround · Orca",O,"Surround","Orca"); line("Surround total",SUR,"Surround",null,true);
+      TAMS.map(x=>link(c.get(x)||0,()=>open(strat,tier,[x]))),h("td",null,pct(ncov(rows),rows.length)),
+      h("td",null,tgt?"100%":"—"), togo==null? h("td",null,"—") : link(togo,()=>open(strat,tier,[NOCONV])))); };
+  line("Surround · Whale",W,"Surround","Whale",false,SUR_TARGET); line("Surround · Orca",O,"Surround","Orca",false,SUR_TARGET); line("Surround total",SUR,"Surround",null,true,SUR_TARGET);
   line("Replace · Swordfish",REP,"Replace",null); line("Focus total",FOC,["Surround","Replace"],null,true);
-  g.append(widget("","Coverage of focus accounts","covered = the TAM bucket shows a conversation. "+fmtN(NOF)+" No focus accounts (Plankton, retail under $5B, Out of ICP, no revenue) are left out. Click a number to open those accounts.",h("div",{class:"mxwrap"},t)));
+  g.append(widget("","Coverage of focus accounts","covered = the TAM bucket shows a conversation. Target: Whale and Orca coverage close to 100% (Sean's board memo, Aug 2026); no target is set for Replace. "+fmtN(NOF)+" No focus accounts (Plankton, retail under $5B, Out of ICP, no revenue) are left out. Click a number to open those accounts.",h("div",{class:"mxwrap"},t)));
   const regs=["NA","EMEA","APAC","LATAM"];
-  const rt=h("table",{class:"sx"},h("tr",null,["Region","Surround","Covered","Coverage","Replace","Covered","Coverage"].map(x=>h("th",null,x))));
+  const rt=h("table",{class:"sx"},h("tr",null,["Region","Surround","Covered","Coverage","To 100%","Replace","Coverage"].map(x=>h("th",null,x))));
   for(const rg of regs){ const s=SUR.filter(r=>r._v.region===rg), p=REP.filter(r=>r._v.region===rg); if(!s.length&&!p.length) continue;
-    rt.append(h("tr",null,h("td",null,rg),h("td",null,fmtN(s.length)),h("td",null,fmtN(ncov(s))),h("td",null,pct(ncov(s),s.length)),h("td",null,fmtN(p.length)),h("td",null,fmtN(ncov(p))),h("td",null,pct(ncov(p),p.length)))); }
+    rt.append(h("tr",null,h("td",null,rg),h("td",null,fmtN(s.length)),h("td",null,fmtN(ncov(s))),h("td",null,pct(ncov(s),s.length)),h("td",null,fmtN(Math.max(0,s.length-ncov(s)))),h("td",null,fmtN(p.length)),h("td",null,pct(ncov(p),p.length)))); }
   const it=h("table",{class:"sx"},h("tr",null,["Industry","Surround","Covered","Coverage","Replace","Coverage"].map(x=>h("th",null,x))));
   const im=counts(FOC,"ind"); for(const ind of ordered("ind",im)){ const s=SUR.filter(r=>r._v.ind===ind), p=REP.filter(r=>r._v.ind===ind);
     it.append(h("tr",null,h("td",null,ind),h("td",null,fmtN(s.length)),h("td",null,fmtN(ncov(s))),h("td",null,pct(ncov(s),s.length)),h("td",null,fmtN(p.length)),h("td",null,pct(ncov(p),p.length)))); }
-  g.append(widget("w--6","Coverage by region","focus accounts only; Surround target is close to 100%",h("div",{class:"mxwrap"},rt)),
+  g.append(widget("w--6","Coverage by region","focus accounts only; Surround (Whale and Orca) target is 100%",h("div",{class:"mxwrap"},rt)),
            widget("w--6","Coverage by industry","focus accounts only",h("div",{class:"mxwrap"},it)));
   const gap=SUR.filter(r=>!covered(r)).sort((a,b)=>(b.rev||0)-(a.rev||0));
   const lt=h("table",{class:"t"},h("thead",null,h("tr",null,h("th",null,"Account"),h("th",null,"Tier"),h("th",null,"Region"),h("th",null,"Industry"),h("th",null,"Owner"),h("th",{class:"num"},"Revenue"))));
@@ -770,7 +781,7 @@ function renderNotes(){
     h("h3",null,"Revenue source"),
     h("p",null,"Reported: taken from a filing or the company's own published figure ("+fmtN(src.get("Reported")||0)+"). Estimate: a researched estimate ("+fmtN(src.get("Estimate")||0)+"). Source not recorded: the account has a revenue figure, mostly from older bulk imports, but where it came from was never written down ("+fmtN(src.get("Source not recorded")||0)+"); treat these figures as indicative. No revenue figure: no revenue in Salesforce yet ("+fmtN(src.get("No revenue figure")||0)+")."),
     h("h3",null,"Coverage"),
-    h("p",null,"Coverage is measured per account from the TAM bucket in Salesforce: an account counts as covered when its bucket shows a conversation (Active client, Qualified pipeline, Contacted & shaping, Contacted - Nurturing, or Contacted, no near-term intent) and as not covered when it is “No active conversation yet”. Only focus accounts count: Surround (Whale and Orca in the ICP) and Replace (Swordfish). No focus accounts (Plankton, retail under $5B, Out of ICP, no revenue) are left out. Contacts and activities are not counted separately."),
+    h("p",null,"Coverage is measured per account from the TAM bucket in Salesforce: an account counts as covered when its bucket shows a conversation (Active client, Qualified pipeline, Contacted & shaping, Contacted - Nurturing, or Contacted, no near-term intent) and as not covered when it is “No active conversation yet”. Only focus accounts count: Surround (Whale and Orca in the ICP) and Replace (Swordfish). No focus accounts (Plankton, retail under $5B, Out of ICP, no revenue) are left out. The target comes from Sean’s board memo (GTM Review and Plan Forward, August 2026, Bet 2): coverage of Whales and Orcas should sit close to 100%. The memo sets no coverage target for Replace. Contacts and activities are not counted separately."),
     h("h3",null,"Owners"),
     h("p",null,"“Not assigned” means the account sits with Floris Bakker as holding owner and has no account owner yet. “None assigned” under growth strategist means no strategist."),
     h("h3",null,"Priority list"),
