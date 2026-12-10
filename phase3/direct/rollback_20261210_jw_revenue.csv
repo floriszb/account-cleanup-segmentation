@@ -1,0 +1,53 @@
+Id,Name,Field,OldValue,NewValue
+001bV000015aBgjQAE,AlphaGraphics,AnnualRevenue,10000000000,330200000
+001bV000015aBgjQAE,AlphaGraphics,Revenue_Data_Source__c,,Estimate
+001bV000015aBgXQAU,Cooley,AnnualRevenue,10000000000,2370000000
+001bV000015aBgXQAU,Cooley,Revenue_Data_Source__c,,Reported
+001bV000015aBh6QAE,Infor,AnnualRevenue,10000000000,3200000000
+001bV000015aBh6QAE,Infor,Revenue_Data_Source__c,,Estimate
+001bV000015aBgaQAE,Slalom,AnnualRevenue,10000000000,1500000000
+001bV000015aBgaQAE,Slalom,Revenue_Data_Source__c,,Estimate
+001bV000015aBhFQAU,Ascension,AnnualRevenue,10000000000,25300000000
+001bV000015aBhFQAU,Ascension,Revenue_Data_Source__c,,Reported
+001bV000015aBgwQAE,City of Los Angeles,AnnualRevenue,10000000000,13950000000
+001bV000015aBgwQAE,City of Los Angeles,Revenue_Data_Source__c,,Reported
+001bV000015aBgRQAU,Georgia Institute of Technology,AnnualRevenue,10000000000,3000000000
+001bV000015aBgRQAU,Georgia Institute of Technology,Revenue_Data_Source__c,,Reported
+001bV000015aBh8QAE,Guardian,AnnualRevenue,10000000000,15860000000
+001bV000015aBh8QAE,Guardian,Revenue_Data_Source__c,,Reported
+001bV000015aBhAQAU,Indiana University,AnnualRevenue,10000000000,3100000000
+001bV000015aBhAQAU,Indiana University,Revenue_Data_Source__c,,Reported
+001bV000015aBgpQAE,USC,AnnualRevenue,10000000000,7520000000
+001bV000015aBgpQAE,USC,Revenue_Data_Source__c,,Reported
+001bV000015aBgZQAU,University of Michigan,AnnualRevenue,10000000000,12900000000
+001bV000015aBgZQAU,University of Michigan,Revenue_Data_Source__c,,Reported
+001bV000015aBgTQAU,"University of Tennessee, Knoxville",AnnualRevenue,10000000000,2200000000
+001bV000015aBgTQAU,"University of Tennessee, Knoxville",Revenue_Data_Source__c,,Reported
+001bV000015aBhHQAU,Sunbelt Rentals,AnnualRevenue,10000000000,9480000000
+001bV000015aBhHQAU,Sunbelt Rentals,Revenue_Data_Source__c,,Estimate
+001bV000017Gd8FQAS,WinCo Foods,AnnualRevenue,10000000000,10300000000
+001bV000017Gd8FQAS,WinCo Foods,Revenue_Data_Source__c,,Estimate
+001bV000015aNuzQAE,Mass General Brigham,AnnualRevenue,20900000000,22810000000
+001bV000015aNuzQAE,Mass General Brigham,Revenue_Data_Source__c,,Reported
+001bV000015YHv5QAG,Biogen,AnnualRevenue,99500430000,9891000000
+001bV000015YHv5QAG,Biogen,Revenue_Data_Source__c,,Reported
+001bV000015aKBTQA2,Diamond Green Diesel,AnnualRevenue,176383000000,4597000000
+001bV000015aKBTQA2,Diamond Green Diesel,Revenue_Data_Source__c,,Reported
+001bV000015aNweQAE,Altra Running,AnnualRevenue,11600000000,270000000
+001bV000015aNweQAE,Altra Running,Revenue_Data_Source__c,,Estimate
+001bV000015aBgxQAE,Rawlings Sporting Goods,AnnualRevenue,10000000000,750000000
+001bV000015aBgxQAE,Rawlings Sporting Goods,Revenue_Data_Source__c,,Estimate
+001bV000018yJ4eQAE,Gillette,AnnualRevenue,10000000000,6918000000
+001bV000018yJ4eQAE,Gillette,Revenue_Data_Source__c,,Estimate
+001bV000018yJ4pQAE,Quaker Oats,AnnualRevenue,10000000000,2680000000
+001bV000018yJ4pQAE,Quaker Oats,Revenue_Data_Source__c,,Reported
+001bV000018yJ58QAE,Gatorade,AnnualRevenue,10313592000,7500000000
+001bV000018yJ58QAE,Gatorade,Revenue_Data_Source__c,,Estimate
+001bV000015aBglQAE,Phillips 66,AnnualRevenue,10000000000,132376000000
+001bV000015aBglQAE,Phillips 66,Revenue_Data_Source__c,,Reported
+001bV000015aNy0QAE,Ace Hardware Corporation,AnnualRevenue,10000000000,10044000000
+001bV000015aNy0QAE,Ace Hardware Corporation,Revenue_Data_Source__c,Reported,Reported
+001bV000015aBgSQAU,Andersen Corporation,AnnualRevenue,10000000000,3000000000
+001bV000015aBgSQAU,Andersen Corporation,Revenue_Data_Source__c,,Estimate
+001bV000015aRBMQA2,Bobbie,AnnualRevenue,10000000000,100000000
+001bV000015aRBMQA2,Bobbie,Revenue_Data_Source__c,,Estimate

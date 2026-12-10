@@ -253,3 +253,8 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Kevin Kusiolek: Floris removes him.
 - SGT merged into KBR by Floris (merge_sgt.apex); verified deleted with MasterRecordId = KBR, contact Barbara Wade now on KBR.
 - Momentive revenue $6.5B -> $2.2B Estimate (silicones >45% of KCC ~$4.6B; Seoul Economic Daily 13 Sep 2026). Approved by Floris.
+
+## 10 Dec: John Underwood's NA Whale review (group 1 and 2)
+- Group 1 field fixes on 51 accounts (industry/sub-industry 32, websites 6, countries 7 incl. Lilly APAC->NA, names 2, parents 6). Rollback: phase3/direct/rollback_20261210_jw_group1.csv. All read back.
+- Revenue on 26 accounts (batch A and C research; sources in phase10/). Rollback: phase3/direct/rollback_20261210_jw_revenue.csv. All read back.
+- Merge script for 21 pairs: phase3/merge/merge_jw.apex; backup phase3/merge/ROLLBACK_merge_jw_20261210.md. Waiting for Floris to run it.
