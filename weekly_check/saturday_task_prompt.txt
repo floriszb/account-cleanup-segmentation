@@ -10,7 +10,7 @@ Non-negotiable:
 - Accounts with an open opportunity are listed separately, never mixed into the main proposals.
 - Do not post to Slack (the Sunday task posts).
 
-Research budget: aim for 500 researched accounts (Whales first, then Orcas, then Swordfish) using parallel research agents of about 25 accounts each; go further if time allows. Use today's date for the run folder and the sheet tab "Weekly <YYYY-MM-DD>".
+Research budget: research 150 accounts (Whales first, then Orcas, then Swordfish) using parallel research agents of about 25 accounts each. Do not queue more than 150; stop early if the web-search budget runs out and say so. Use today's date for the run folder and the sheet tab "Weekly <YYYY-MM-DD>".
 
 When done: the review sheet 1axELnJomNqXtqBGp2Yb8mAlycsGbwyyiD_5t5Rq1P0I has the tab "Weekly <date>" with the proposals, and a second tab "Weekly <date> summary" holding the Step 5 Slack message text (column A, one line per row) for the Sunday task. End with a short report of counts and anything that failed. If the Salesforce soqlQuery or Google Sheets tools are not available, stop and report exactly which one is missing.
 
@@ -40,7 +40,7 @@ Results are saved to files; keep the paths.
 `python3 ./weekly_check/check.py --accounts <page files...> --opps <opps file> --history <history file> --out weekly_check/runs/<YYYY-MM-DD>`
 Writes `flags.csv` (one row per account x rule, sorted by priority) and `summary.json`.
 
-## Step 3: research (Saturday and Sunday; target 500 accounts, more if time allows)
+## Step 3: research (target 150 accounts per run, Whales first; the web-search budget runs out around there)
 - Take rows with `research = Y` and no open opp, group by account, order by priority (Whales, then Orcas, then Swordfish).
 - Always include: every A1/A2/A3/A4/A7 row of any tier, then A6 rotation, then D4 ownership (Whale/Orca/Swordfish), then B1/C1/C3/C4/C5/D5/D6.
 - Spread the work over parallel research agents (about 25 accounts each). Each agent gets the account name, website, country, parent, current values and the rules flagged, and must return per account and field: current value, proposed value, source URL, confidence, note.
