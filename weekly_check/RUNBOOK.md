@@ -23,7 +23,7 @@ Results are saved to files; keep the paths.
 `python3 weekly_check/check.py --accounts <page files...> --opps <opps file> --history <history file> --out weekly_check/runs/<YYYY-MM-DD>`
 Writes `flags.csv` (one row per account x rule, sorted by priority) and `summary.json`.
 
-## Step 3: research (Saturday and Sunday; target 500 accounts, more if time allows)
+## Step 3: research (target 150 accounts per run, Whales first; the web-search budget runs out around there)
 - Take rows with `research = Y` and no open opp, group by account, order by priority (Whales, then Orcas, then Swordfish).
 - Always include: every A1/A2/A3/A4/A7 row of any tier, then A6 rotation, then D4 ownership (Whale/Orca/Swordfish), then B1/C1/C3/C4/C5/D5/D6.
 - Spread the work over parallel research agents (about 25 accounts each). Each agent gets the account name, website, country, parent, current values and the rules flagged, and must return per account and field: current value, proposed value, source URL, confidence, note.
