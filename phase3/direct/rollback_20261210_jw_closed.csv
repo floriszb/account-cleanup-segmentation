@@ -1,0 +1,7 @@
+Id,Name,Field,OldValue,NewValue
+001bV000015aNuIQAU,Rite Aid,Lyric_Industry__c|Lyric_Sub_Industry__c,Retail & Distribution|Hardlines & Home Improvement,Out of ICP|Out of ICP
+001bV000018yJ5AQAU,Payless,Lyric_Industry__c|Lyric_Sub_Industry__c,Retail & Distribution|Fashion, Apparel & Footwear,Out of ICP|Out of ICP
+001bV000015aBwdQAE,Sears Holdings,Lyric_Industry__c|Lyric_Sub_Industry__c,Retail & Distribution|Hardlines & Home Improvement,Out of ICP|Out of ICP
+001bV000015YHunQAG,RelayHealth,Lyric_Industry__c|Lyric_Sub_Industry__c,Pharma & Life Sciences|Pharmaceutical & Biotech,Out of ICP|Out of ICP
+001bV000015YHunQAG,RelayHealth,AnnualRevenue|Revenue_Data_Source__c,263970000000|Estimate,null|null
+001bV000015aKBaQAM,Netscape,AnnualRevenue|Revenue_Data_Source__c,136835000000|Estimate,null|null
