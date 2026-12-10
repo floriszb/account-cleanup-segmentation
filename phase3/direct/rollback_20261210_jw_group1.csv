@@ -1,0 +1,77 @@
+Id,Name,Field,OldValue,NewValue
+001bV000015aNw8QAE,DuPont,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+001bV000015aNw8QAE,DuPont,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Chemicals & Materials
+001bV000015aBwBQAU,Cleveland-Cliffs,Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+001bV000015aBwBQAU,Cleveland-Cliffs,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Metals & Mining
+001bV000015aBwGQAU,"Steel Dynamics, Inc",Lyric_Industry__c,Discrete Manufacturing,Process Manufacturing
+001bV000015aBwGQAU,"Steel Dynamics, Inc",Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Metals & Mining
+001bV000015aNvhQAE,Corning Incorporated,Lyric_Industry__c,Pharma & Life Sciences,Process Manufacturing
+001bV000015aNvhQAE,Corning Incorporated,Lyric_Sub_Industry__c,Pharmaceutical & Biotech,Chemicals & Materials
+001bV000015aODJQA2,The Mosaic Company,Lyric_Sub_Industry__c,Metals & Mining,Chemicals & Materials
+001bV000015aBwaQAE,Corteva Agriscience,Lyric_Industry__c,Pharma & Life Sciences,Process Manufacturing
+001bV000015aBwaQAE,Corteva Agriscience,Lyric_Sub_Industry__c,Pharmaceutical & Biotech,Chemicals & Materials
+001bV000017Fit4QAC,Amphenol,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+001bV000017Fit4QAC,Amphenol,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+001bV000015a9Z7QAI,BorgWarner,Lyric_Industry__c,Consumer Products,Discrete Manufacturing
+001bV000015a9Z7QAI,BorgWarner,Lyric_Sub_Industry__c,Consumer Electronics,Auto & Auto Suppliers
+001bV000015aNu7QAE,Flex,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+001bV000015aNu7QAE,Flex,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+001bV000017Gd7xQAC,Murata Power Solutions,Lyric_Industry__c,Consumer Products,High-tech & Electronics
+001bV000017Gd7xQAC,Murata Power Solutions,Lyric_Sub_Industry__c,Consumer Electronics,Electronics Manufacturing
+001bV000017Gd88QAC,Oshkosh Corporation,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Industrial & Heavy Equipment
+001bV000015aNvZQAU,LKQ Corporation,Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+001bV000015aNvZQAU,LKQ Corporation,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Distributors
+001bV000015aNxlQAE,Discount Tire,Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+001bV000015aNxlQAE,Discount Tire,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Hardlines & Home Improvement
+001bV000017FitSQAS,Asbury Automotive Group,Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+001bV000017FitSQAS,Asbury Automotive Group,Lyric_Sub_Industry__c,Auto & Auto Suppliers,Distributors
+001bV000017Fit7QAC,"JM Family Enterprises, Inc.",Lyric_Industry__c,Discrete Manufacturing,Retail & Distribution
+001bV000017Fit7QAC,"JM Family Enterprises, Inc.",Lyric_Sub_Industry__c,Auto & Auto Suppliers,Distributors
+001bV000018yJ7bQAE,Lithia,Lyric_Sub_Industry__c,E-commerce & Marketplace,Distributors
+001bV000015aNu0QAE,Carmax Auto Superstore Inc,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Distributors
+001bV000015aNwOQAU,Jacobs,Lyric_Industry__c,Discrete Manufacturing,Out of ICP
+001bV000015aNwOQAU,Jacobs,Lyric_Sub_Industry__c,Aerospace & Defense,Out of ICP
+001bV000015aBxVQAU,Amentum,Lyric_Industry__c,Discrete Manufacturing,Out of ICP
+001bV000015aBxVQAU,Amentum,Lyric_Sub_Industry__c,Aerospace & Defense,Out of ICP
+001bV00001VoZLXQA3,Berkshire Hathaway,Lyric_Industry__c,Discrete Manufacturing,Out of ICP
+001bV00001VoZLXQA3,Berkshire Hathaway,Lyric_Sub_Industry__c,Industrial & Heavy Equipment,Out of ICP
+001bV000015aBhHQAU,Sunbelt Rentals,Lyric_Industry__c,Retail & Distribution,Discrete Manufacturing
+001bV000015aBhHQAU,Sunbelt Rentals,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Industrial & Heavy Equipment
+001bV000015aO6EQAU,CertainTeed,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+001bV000015aO6EQAU,CertainTeed,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+001bV000017FisOQAS,Saint-Gobain North America,Lyric_Industry__c,Retail & Distribution,Process Manufacturing
+001bV000017FisOQAS,Saint-Gobain North America,Lyric_Sub_Industry__c,Distributors,Cement & Building Materials
+001bV000015aFmsQAE,Ciena,Lyric_Industry__c,Telecommunications,High-tech & Electronics
+001bV000015aFmsQAE,Ciena,Lyric_Sub_Industry__c,Wireless/Mobile Network,Technology & IT
+001bV000015YHvMQAW,Alimentation Couche-Tard,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Grocery & Food Retail
+001bV000015aKByQAM,Lidl,Lyric_Sub_Industry__c,Hardlines & Home Improvement,Grocery & Food Retail
+001bV000015aNxTQAU,Burlington,Lyric_Sub_Industry__c,Hardlines & Home Improvement,"Fashion, Apparel & Footwear"
+001bV000015aBx5QAE,Kohl's,Lyric_Sub_Industry__c,Hardlines & Home Improvement,"Fashion, Apparel & Footwear"
+001bV000015aNv1QAE,BNSF Railway,Lyric_Sub_Industry__c,Parcel & Post,Asset-Based Carriers
+001bV000015aNxIQAU,SpartanNash,Lyric_Industry__c,Logistics & 3PL,Retail & Distribution
+001bV000015aNxIQAU,SpartanNash,Lyric_Sub_Industry__c,Freight Forwarding & 3PL,Food Distribution
+001bV000017Gd83QAC,"The Andersons, Inc.",Lyric_Industry__c,Consumer Products,Process Manufacturing
+001bV000017Gd83QAC,"The Andersons, Inc.",Lyric_Sub_Industry__c,Food & Beverages,Food & Ingredients
+001bV000015aKBuQAM,Mitsui & Co.,Lyric_Industry__c,Energy & Utilities,Retail & Distribution
+001bV000015aKBuQAM,Mitsui & Co.,Lyric_Sub_Industry__c,Oil & Gas,Distributors
+001bV000015a1hgQAA,Gap Inc.,Website,athleta.gap.com,gapinc.com
+001bV000015aNw9QAE,Aon,Website,aonbenfield.com,aon.com
+001bV000015aNujQAE,Sobeys,Website,sobeyscareers.com,sobeys.com
+001bV000015aRBMQA2,Bobbie,Website,georgetown.edu,hibobbie.com
+001bV000015a9YsQAI,Exelon Corporation,Website,constellation.exeloncorp.com,exeloncorp.com
+001bV000015aNuzQAE,Mass General Brigham,Website,massgeneralbrigham.or,massgeneralbrigham.org
+001bV000018yJ4kQAE,Oldcastle,BillingCountry,Canada,United States
+001bV000015aBgaQAE,Slalom,BillingCountry,US,United States
+001bV000015aBh6QAE,Infor,BillingCountry,US,United States
+001bV000015aO74QAE,Lilly,BillingCountry,Japan,United States
+001bV000018yJ8NQAU,Eli Lilly Holdings,BillingCountry,United States,United Kingdom
+001bV000018yJ8NQAU,Eli Lilly Holdings,ParentId,,001bV000015aO74QAE
+001bV000015YHwBQAW,LyondellBasell EMEA,BillingCountry,United States,Netherlands
+001bV000017FitUQAS,LinkedIn,BillingCountry,Canada,United States
+001bV000017FitUQAS,LinkedIn,ParentId,,001bV000015aKBPQA2
+001bV000015aNtyQAE,HollyFrontier,Name,HollyFrontier,HF Sinclair
+001bV000017Gd7hQAC,Clayton Supply,Name,Clayton Supply,Clayton Homes
+001bV000015aKBMQA2,"Imperial Oil, Canada",ParentId,,001bV000015YHuiQAG
+001bV000018yJ4eQAE,Gillette,ParentId,,001bV000015a9XkQAI
+001bV000018y8ygQAA,Food Lion,ParentId,,001bV000015aKBpQAM
+001bV000017FitHQAS,Lexus,ParentId,001bV000015aODMQA2,001bV00001Dwt2MQAR
