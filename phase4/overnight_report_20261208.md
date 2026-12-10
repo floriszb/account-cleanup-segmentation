@@ -258,3 +258,4 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Group 1 field fixes on 51 accounts (industry/sub-industry 32, websites 6, countries 7 incl. Lilly APAC->NA, names 2, parents 6). Rollback: phase3/direct/rollback_20261210_jw_group1.csv. All read back.
 - Revenue on 26 accounts (batch A and C research; sources in phase10/). Rollback: phase3/direct/rollback_20261210_jw_revenue.csv. All read back.
 - Merge script for 21 pairs: phase3/merge/merge_jw.apex; backup phase3/merge/ROLLBACK_merge_jw_20261210.md. Waiting for Floris to run it.
+- Revenue batch B on 15 more accounts (ALDI USA ~$30B, Bosch North America $18.8B, Saint-Gobain NA ~$10.4B, Westinghouse ~$5.05B, Entergy Louisiana $5.73B, ITW Automotive $3.29B, Oldcastle $7.12B, SpartanNash $9.55B, WD $12.92B and others). Left: Safran Federal Systems, Lidl US, ADUSA, Retail Business Services (no figure).

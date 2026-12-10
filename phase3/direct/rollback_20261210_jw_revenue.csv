@@ -51,3 +51,33 @@ Id,Name,Field,OldValue,NewValue
 001bV000015aBgSQAU,Andersen Corporation,Revenue_Data_Source__c,,Estimate
 001bV000015aRBMQA2,Bobbie,AnnualRevenue,10000000000,100000000
 001bV000015aRBMQA2,Bobbie,Revenue_Data_Source__c,,Estimate
+001bV000015aNxlQAE,Discount Tire,AnnualRevenue,10100000000,10410000000
+001bV000015aNxlQAE,Discount Tire,Revenue_Data_Source__c,,Estimate
+001bV000015aKCcQAM,Westinghouse,AnnualRevenue,30150000000,5050000000
+001bV000015aKCcQAM,Westinghouse,Revenue_Data_Source__c,,Estimate
+001bV000018yJ8HQAU,Toshiba Innovation,AnnualRevenue,32322295400,1050000000
+001bV000018yJ8HQAU,Toshiba Innovation,Revenue_Data_Source__c,,Estimate
+001bV000015aO1JQAU,Yamaha Motor Corporation,AnnualRevenue,17000844073,3650000000
+001bV000015aO1JQAU,Yamaha Motor Corporation,Revenue_Data_Source__c,,Estimate
+001bV000018y8zjQAA,LORD,AnnualRevenue,19060000000,1000000000
+001bV000018y8zjQAA,LORD,Revenue_Data_Source__c,,Reported
+001bV000015aNvaQAE,ITW Automotive,AnnualRevenue,14100000000,3288000000
+001bV000015aNvaQAE,ITW Automotive,Revenue_Data_Source__c,,Reported
+001bV000018yJ5sQAE,Entergy Louisiana,AnnualRevenue,12946686000,5732000000
+001bV000018yJ5sQAE,Entergy Louisiana,Revenue_Data_Source__c,,Reported
+001bV000017FisRQAS,INEOS Aromatics,AnnualRevenue,50000000000,3700000000
+001bV000017FisRQAS,INEOS Aromatics,Revenue_Data_Source__c,,Estimate
+001bV000015aKBjQAM,ALDI USA,AnnualRevenue,121100000000,30000000000
+001bV000015aKBjQAM,ALDI USA,Revenue_Data_Source__c,,Estimate
+001bV000017FisOQAS,Saint-Gobain North America,AnnualRevenue,55446818590,10400000000
+001bV000017FisOQAS,Saint-Gobain North America,Revenue_Data_Source__c,,Estimate
+001bV000015aNzcQAE,Robert Bosch,AnnualRevenue,102885000000,18800000000
+001bV000015aNzcQAE,Robert Bosch,Revenue_Data_Source__c,Reported,Reported
+001bV000018yJ4qQAE,RRD,AnnualRevenue,10000000000,5000000000
+001bV000018yJ4qQAE,RRD,Revenue_Data_Source__c,,Estimate
+001bV000015aNxIQAU,SpartanNash,AnnualRevenue,10000000000,9549000000
+001bV000015aNxIQAU,SpartanNash,Revenue_Data_Source__c,Estimate,Reported
+001bV000015aNvUQAU,WD,AnnualRevenue,19200000000,12919000000
+001bV000015aNvUQAU,WD,Revenue_Data_Source__c,,Reported
+001bV000018yJ4kQAE,Oldcastle,AnnualRevenue,10000000000,7122000000
+001bV000018yJ4kQAE,Oldcastle,Revenue_Data_Source__c,,Reported
