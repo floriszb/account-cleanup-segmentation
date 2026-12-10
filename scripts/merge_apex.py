@@ -2,7 +2,7 @@
 
 Per pair, before merging:
 - empty survivor fields are filled from the loser (allowed fields only: Website, BillingCountry,
-  AnnualRevenue + Revenue_Data_Source__c (researched revenue wins), Lyric industry pair, ParentId);
+  AnnualRevenue + Revenue_Data_Source__c only when the survivor has no revenue (fixed 10 Dec: never overwrite), Lyric industry pair, ParentId);
 - redundant indirect AccountContactRelation rows that would block the merge ("same related contact")
   are deleted. Only indirect links are removed; contacts are kept and move to the survivor.
 Usage: python3 scripts/merge_apex.py <pairs.json> <lo> <hi>   (pairs: {loserId: survivorId})
@@ -15,8 +15,7 @@ Set<Id> ids=new Set<Id>(m.keySet());ids.addAll(m.values());
 Map<Id,Account> a=new Map<Id,Account>([SELECT Id,Website,BillingCountry,AnnualRevenue,Revenue_Data_Source__c,Lyric_Industry__c,Lyric_Sub_Industry__c,ParentId FROM Account WHERE Id IN :ids]);
 for(Id l:m.keySet()){Account s=a.get(m.get(l));Account x=a.get(l);if(s==null||x==null)continue;
 if(s.Website==null)s.Website=x.Website;if(s.BillingCountry==null)s.BillingCountry=x.BillingCountry;
-if((s.AnnualRevenue==null||s.Revenue_Data_Source__c==null)&&x.Revenue_Data_Source__c!=null&&x.AnnualRevenue!=null){s.AnnualRevenue=x.AnnualRevenue;s.Revenue_Data_Source__c=x.Revenue_Data_Source__c;}
-else if(s.AnnualRevenue==null&&x.AnnualRevenue!=null)s.AnnualRevenue=x.AnnualRevenue;
+if(s.AnnualRevenue==null&&x.AnnualRevenue!=null){s.AnnualRevenue=x.AnnualRevenue;s.Revenue_Data_Source__c=x.Revenue_Data_Source__c;}
 if(s.Lyric_Industry__c==null&&x.Lyric_Industry__c!=null){s.Lyric_Industry__c=x.Lyric_Industry__c;s.Lyric_Sub_Industry__c=x.Lyric_Sub_Industry__c;}
 if(s.ParentId==null&&x.ParentId!=null&&x.ParentId!=s.Id)s.ParentId=x.ParentId;
 List<AccountContactRelation> acrs=[SELECT Id,AccountId,ContactId,IsDirect FROM AccountContactRelation WHERE AccountId=:s.Id OR AccountId=:l];
