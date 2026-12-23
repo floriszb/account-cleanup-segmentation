@@ -1,0 +1,42 @@
+Build a Clay workbook called "Lyric – New ICP accounts (Loop 2)" with two tables. Goal: every month, find companies that match our ICP and are NOT already in our Salesforce, enrich and classify them, and export them for RevOps review. Never write to Salesforce from this workbook.
+
+TABLE A – "SFDC existing accounts" (de-dup lookup)
+- I will upload a CSV with columns: Salesforce Id, Account Name, Website, Parent Id, Parent Name, Type.
+- Add formula columns: "Domain" = Website lower-cased, without http(s)://, www. and any path. "Root domain" = Domain without its TLD (kobelco.co.jp -> kobelco, dsv.com -> dsv).
+
+TABLE B – "ICP discovery – Wave 1"
+1. Source: Find Companies search with:
+   - Industry in: Food and Beverage Manufacturing, Beverage Manufacturing, Food and Beverage Services, Dairy Product Manufacturing, Food Production, Personal Care Product Manufacturing, Cosmetics, Wholesale, Wholesale Food and Beverage, Retail Groceries, Retail Apparel and Fashion, Retail
+   - Annual revenue bracket in: 1B-10B, 10B-100B, 100B-1T
+   - Company size: 1,001-5,000 and above
+   - Exclude: Government Agency, Non Profit, Educational
+2. De-dup BEFORE any paid enrichment (lookup against Table A):
+   - "In Salesforce" = exact match on Domain -> if found, stop the row (no enrichment).
+   - "Possible duplicate" = match on Root domain OR company name similarity >= 0.9 -> show the matched Salesforce name + Id, keep the row.
+   - "Parent in Salesforce" = parent company name matches a Table A account -> show it, keep the row.
+3. Enrichments (only on rows where "In Salesforce" is empty), in this order:
+   - Domain, LinkedIn URL, HQ country
+   - Annual revenue: exact figure in USD, with fiscal year and source URL; mark "Reported" if from an annual report/filing, else "Estimate"
+   - Parent company and ownership type (Public, Privately held, Subsidiary, PE-backed, Cooperative, Other)
+   - Current supply-chain planning / APS tool if findable (Kinaxis, o9, Blue Yonder, SAP IBP, Anaplan, OMP, Oracle), with source
+4. AI classification column (one output per field):
+   - "Lyric industry" and "Lyric sub-industry": choose ONLY from these pairs:
+     Consumer Products: Consumer Electronics | Home & Personal Care & Beauty | Food & Beverages | Consumer Health | Home & Furnishings
+     Retail & Distribution: Food Distribution | Hardlines & Home Improvement | Restaurants/QSR | Grocery & Food Retail | Fashion, Apparel & Footwear | E-commerce & Marketplace | Distributors
+     Process Manufacturing: Packaging & Paper | Chemicals & Materials | Cement & Building Materials | Metals & Mining | Food & Ingredients
+     Pharma & Life Sciences: Vaccines | Pharmaceutical & Biotech | Medical Devices & Supply
+     Logistics & 3PL: Asset-Based Carriers | Parcel & Post | Freight Forwarding & 3PL
+     Discrete Manufacturing: Professional & Industrial Tools | Contract & Outsourced Manufacturing | Industrial & Heavy Equipment | Aerospace & Defense | Auto & Auto Suppliers
+     High-tech & Electronics: Data Center & AI Infrastructure | Technology & IT | Electronics Manufacturing | Semiconductors
+     Energy & Utilities: Conventional Power & Utilities | Oil & Gas | Renewables
+     Out of ICP: Out of ICP (government, defence, education, healthcare providers, financial/professional services, real estate, construction)
+   - "Tier" from revenue: Whale >= $10B, Orca $5–10B, Swordfish $1–5B, Plankton < $1B
+   - "Why it matches": one line, e.g. "Peer of Wayfair, home furnishings e-commerce, $6.2B"
+   - "Confidence": High / Medium / Low (Low if revenue has no source)
+5. Formula "Keep": TRUE only if revenue >= $1B, Lyric industry is not Out of ICP, and — for Retail & Distribution sub-industries other than Distributors and Food Distribution — revenue >= $5B.
+6. Credit guardrails: run enrichments only on rows where "In Salesforce" is empty; cap the first run at 1,000 enriched rows.
+7. Output view "For RevOps review" (Keep = TRUE), columns in this order:
+   Account Name, Website, HQ country, Annual revenue (USD), Revenue year, Revenue source URL, Revenue type, Parent, Ownership type, Lyric industry, Lyric sub-industry, Tier, Why it matches, Confidence, Possible duplicate, Parent in Salesforce, APS tool.
+   Export this view to Google Sheet 1axELnJomNqXtqBGp2Yb8mAlycsGbwyyiD_5t5Rq1P0I, new tab "New accounts <YYYY-MM>".
+
+First run: test on 50 rows and show me the de-dup results and 10 classified examples before running the full table.
