@@ -1612,7 +1612,7 @@ async function refreshLive(){
   finally{ busy=false; btn.disabled=false; }
 }
 async function initLive(){
-  try{ mcp = await claude.use("mcp"); }catch(e){ mcp=null; }
+  mcp=null; /* live Salesforce refresh removed; data comes from the daily snapshot */
   const btn=document.getElementById("refresh");
   if (!mcp){ btn.disabled=true; btn.title="Live Salesforce data is not available in this view"; return; }
   btn.disabled=false; btn.addEventListener("click",refreshLive);
