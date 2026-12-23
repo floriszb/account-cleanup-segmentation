@@ -1,0 +1,107 @@
+Id,Name,AnnualRevenue,Revenue_Data_Source__c,Account_Ownership_Type__c,ParentId,Website,Lyric_Industry__c,Lyric_Sub_Industry__c
+001bV000015YHwBQAW,LyondellBasell EMEA,30153000000,,Public,,lyondellbasell.com,Process Manufacturing,Chemicals & Materials
+001bV000015ZwEgQAK,FUJIFILM Business Innovation,21320397834,,Public,001bV000018y8zvQAA,fujifilm.com,Discrete Manufacturing,Industrial & Heavy Equipment
+001bV000015ZwFNQA0,Windstream Intellectual Property Services,6109779000,Estimate,To be enriched,001bV000018xiPmQAI,windstreamenterprise.com,Telecommunications,Wireless/Mobile Network
+001bV000015a1hsQAA,Coca-Cola Europacific Partners,574633000,,Public,,ccep.com,Discrete Manufacturing,Industrial & Heavy Equipment
+001bV000015a9YiQAI,C&S Wholesale Grocers,20000000000,,Privately held,,cswg.com,Retail & Distribution,Food Distribution
+001bV000015aBgBQAU,ALDI SÜD,10555555000,,Privately held,,karriere.aldi-sued.de,Retail & Distribution,Hardlines & Home Improvement
+001bV000015aBgNQAU,Intuitive,10064700000,,Public,,intuitive.com,Pharma & Life Sciences,Medical Devices & Supply
+001bV000015aBgiQAE,General Electric,45855000000,,Public,,ge.com,Discrete Manufacturing,Aerospace & Defense
+001bV000015aBgkQAE,CJ Logistics,10000000000,,Public,,cjlogisticsamerica.com,Logistics & 3PL,Freight Forwarding & 3PL
+001bV000015aBguQAE,Gucci,10000000000,,Public,001bV000015aNunQAE,gucci.com,Retail & Distribution,"Fashion, Apparel & Footwear"
+001bV000015aBgyQAE,"Shaw Industries Group,",5000000000,Estimate,Public,001bV00001VoZLXQA3,shawinc.com,Consumer Products,Home & Furnishings
+001bV000015aBh0QAE,Solar Coca-Cola,10000000000,,Privately held,,solarbr.com.br,Consumer Products,Food & Beverages
+001bV000015aBh1QAE,Coca-Cola CCI,10000000000,,Public,,cci.com.tr,Consumer Products,Food & Beverages
+001bV000015aBh2QAE,Coca-Cola Beverages Africa,10000000000,,Privately held,,ccbagroup.com,Consumer Products,Food & Beverages
+001bV000015aBh3QAE,DSV - Global Transport and Logistics,10000000000,,Public,,go2uti.com,Logistics & 3PL,Freight Forwarding & 3PL
+001bV000015aBh9QAE,Laing O'Rourke,10000000000,,,,laingorourke.com.au,Out of ICP,Out of ICP
+001bV000015aBhBQAU,Raízen,10000000000,,Public,,raizen.com,Process Manufacturing,Food & Ingredients
+001bV000015aBxJQAU,Diamondback Energy,15026000000,,Public,,diamondbackenergy.com,Energy & Utilities,Oil & Gas
+001bV000015aBxVQAU,Amentum,15026000000,,Public,,amentum.com,Out of ICP,Out of ICP
+001bV000015aFnKQAU,Aliaxis,3934393053,,To be enriched,,aliaxis.com,Retail & Distribution,Distributors
+001bV000015aFzlQAE,Blain's Farm & Fleet,1161112000,,To be enriched,,farmandfleet.com,Retail & Distribution,Hardlines & Home Improvement
+001bV000015aFzzQAE,Carhartt,1000000000,,Privately held,,carhartt.com,Retail & Distribution,"Fashion, Apparel & Footwear"
+001bV000015aG0iQAE,Deel,1000000000,,,,deel.com,Out of ICP,Out of ICP
+001bV000015aKCAQA2,Spectrum,55100000000,Estimate,Public,001bV000015aKCBQA2,spectrum.com,Telecommunications,Wireless/Mobile Network
+001bV000015aKCIQA2,GE Aerospace,45855000000,,Public,,geaerospace.com,Discrete Manufacturing,Aerospace & Defense
+001bV000015aNw1QAE,Evonik Industries,15815135961,,Public,,evonik.com,Process Manufacturing,Chemicals & Materials
+001bV000015aNw9QAE,Aon,12479000000,,,,aon.com,Out of ICP,Out of ICP
+001bV000015aNwBQAU,"Crown Holdings, Inc.",12365000000,,Public,,crowncork.com,Process Manufacturing,Packaging & Paper
+001bV000015aNwCQAU,Solvay,12365000000,,Public,,solvay.com,Process Manufacturing,Chemicals & Materials
+001bV000015aNzDQAU,Coyote Logistics,5742000000,,Public,001bV00001Vpwz9QAB,rxo.com,Logistics & 3PL,Freight Forwarding & 3PL
+001bV000015aO1LQAU,BayWa r.e.,6293875109,,Public,001bV000017Fit2QAC,baywa-re.com,Energy & Utilities,Renewables
+001bV000015aO3xQAE,BDR Thermea Group,2135813372,,To be enriched,,bdrthermeagroup.com,Consumer Products,Consumer Electronics
+001bV000015aO5NQAU,Arc'teryx Equipment,2000000000,,Privately held,001bV00001Vv5QgQAJ,arcteryx.com,Retail & Distribution,"Fashion, Apparel & Footwear"
+001bV000015aO5UQAU,Aditya Birla Group,2000000000,,,,adityabirla.com,Out of ICP,Out of ICP
+001bV000015aO7ZQAU,Conair Corporation,2000000000,,Bootstrapped,,https://conair.com,Consumer Products,Home & Personal Care & Beauty
+001bV000015aO8DQAU,BradyPLUS,1229630000,,To be enriched,,waxie.com,Retail & Distribution,Distributors
+001bV000015aO8fQAE,"Mattel, Inc.",5348000000,Reported,Public,,fisher-price.com,Discrete Manufacturing,Industrial & Heavy Equipment
+001bV000015aO8wQAE,Reebok,5000000000,,PE-backed,001bV00001VoZLnQAN,reebok.com,Retail & Distribution,"Fashion, Apparel & Footwear"
+001bV000015b3gKQAQ,Coca-Cola Deutschland,1624571000,,Privately held,001bV000015a1hsQAA,cocacola.de,Consumer Products,Food & Beverages
+001bV000017Fw5nQAC,Brock Canada,1700000000,Estimate,Privately held,001bV00001VoZLoQAN,brockgroup.com,Energy & Utilities,Oil & Gas
+001bV000017FyIuQAK,C.R. England,1000000000,,Privately held,,crengland.com,Logistics & 3PL,Asset-Based Carriers
+001bV000017FyIwQAK,"CTB, Inc.",1000000000,Estimate,Public,001bV00001VoZLXQA3,ctbinc.com,Discrete Manufacturing,Industrial & Heavy Equipment
+001bV000017G5rZQAS,CSP,1000000000,Estimate,Public,,thecsp.com,Discrete Manufacturing,Auto & Auto Suppliers
+001bV000017G5rqQAC,HELM AG,6293875109,,Public,,helmag.com,Process Manufacturing,Chemicals & Materials
+001bV000017GUC4QAO,Boardriders,2000000000,,Privately held,,boardriders.eu,Retail & Distribution,"Fashion, Apparel & Footwear"
+001bV000017Gd7WQAS,ZEISS Medical Technology,13372439932,,Public,001bV00001Vpxa2QAB,zeiss.com,Pharma & Life Sciences,Medical Devices & Supply
+001bV000017Gd7pQAC,TMK IPSCO,11981157000,Estimate,Public,001bV00001VpwzgQAB,tenaris.com,Process Manufacturing,Metals & Mining
+001bV000017Gd8cQAC,RESONAC - Graphite Business Unit,9037096496,Estimate,Privately held,001bV00001Vpwz4QAB,resonac.com,Process Manufacturing,Chemicals & Materials
+001bV000017Gd8uQAC,50Hertz Transmission GmbH,8384960857,,Privately held,001bV000018yGzEQAU,50hertz.com,Energy & Utilities,Conventional Power & Utilities
+001bV000017GdCLQA0,Bosch Power Tools,5620561505,,Privately held,001bV000015aNzcQAE,bosch-pt.com,Discrete Manufacturing,Professional & Industrial Tools
+001bV000017GdCMQA0,Hutchinson,5620561505,,Public,,hutchinson.com,Discrete Manufacturing,Auto & Auto Suppliers
+001bV000017GdDEQA0,Leprino,5000000000,,Privately held,,leprino.com,Process Manufacturing,Food & Ingredients
+001bV000017GdDGQA0,"Colonial Group, Inc.",5000000000,,Privately held,,colonialgroupinc.com,Energy & Utilities,Oil & Gas
+001bV000017GdDJQA0,WWEX Group,5000000000,,Privately held,,wwexgroup.com,Logistics & 3PL,Freight Forwarding & 3PL
+001bV000018xiRGQAY,Alkegen,2444139000,,To be enriched,,alkegen.com,Process Manufacturing,Chemicals & Materials
+001bV000018xo1GQAQ,Consum Cooperativa Valenciana,5348000000,,To be enriched,,consum.es,Retail & Distribution,Grocery & Food Retail
+001bV000018xv9ZQAQ,NorgesGruppen,8444444000,,Privately held,,norgesgruppen.no,Retail & Distribution,Grocery & Food Retail
+001bV000018xv9aQAA,OBI,8444444000,,Subsidiary,,obi.de,Retail & Distribution,Hardlines & Home Improvement
+001bV000018xv9pQAA,JBM Group,8883018000,,Privately held,,jbmgroup.com,Discrete Manufacturing,Auto & Auto Suppliers
+001bV000018xv9qQAA,Maxxis International–USA,8883018000,Estimate,Public,001bV00001VoZLbQAN,maxxis.com,Discrete Manufacturing,Auto & Auto Suppliers
+001bV000018y8zVQAQ,Kobe Steel,17669115000,,Public,,kobelco.com,Process Manufacturing,Metals & Mining
+001bV000018y8zsQAA,OXXO,20000000000,,Public,001bV00001VoZLiQAN,oxxo.com,Retail & Distribution,Grocery & Food Retail
+001bV000018y8zvQAA,FUJIFILM Holdings,20581920000,,Public,,holdings.fujifilm.com,Consumer Products,Consumer Electronics
+001bV000018y8zxQAA,Intermarché,21111110000,,Other,001bV000018yJ8WQAU,intermarche.com,Retail & Distribution,Grocery & Food Retail
+001bV000018y8zyQAA,Shahi,21111110000,,To be enriched,,shahi.co.in,Discrete Manufacturing,Contract & Outsourced Manufacturing
+001bV000018yEy1QAE,4imprint,1346800000,Reported,To be enriched,,4imprint.com,Retail & Distribution,Distributors
+001bV000018yHmXQAU,Camfil,1412169000,,To be enriched,,camfil.com,Discrete Manufacturing,Industrial & Heavy Equipment
+001bV000018yIdLQAU,Cardinal Logistics,1000000000,,Public,001bV000015a9ZAQAY,cardlog.com,Logistics & 3PL,Asset-Based Carriers
+001bV000018yIdMQAU,Cato Corp/The,1000000000,,To be enriched,,catocorp.com,Retail & Distribution,"Fashion, Apparel & Footwear"
+001bV000018yIfNQAU,AUTO1.com,1161112000,,To be enriched,,auto1.com,Retail & Distribution,E-commerce & Marketplace
+001bV000018yIfOQAU,Autodistribution,1161112000,,To be enriched,,autodistribution.fr,Retail & Distribution,Distributors
+001bV000018yIgnQAE,Cavagna Group,1246667000,,To be enriched,,cavagnagroup.com,Energy & Utilities,Oil & Gas
+001bV000018yIh3QAE,AGT Foods,1265590000,,To be enriched,,agtfoods.com,Process Manufacturing,Food & Ingredients
+001bV000018yIh4QAE,Conditorei Coppenrath & Wiese,1265590000,,To be enriched,001bV000015aFnAQAU,coppenrath-wiese.com,Consumer Products,Food & Beverages
+001bV000018yIihQAE,ArcelorMittal Dofasco,2199000000,Estimate,Public,001bV000018yJ8jQAE,dofasco.arcelormittal.com,Process Manufacturing,Metals & Mining
+001bV000018yIixQAE,Buffalo Rock,1358127000,,To be enriched,,buffalorock.com,Consumer Products,Food & Beverages
+001bV000018yIjCQAU,Charlotte Russe,1372223000,,To be enriched,,charlotterusse.com,Retail & Distribution,"Fashion, Apparel & Footwear"
+001bV000018yIjxQAE,BrightSpeed,1478180000,,To be enriched,,brightspeed.com,Telecommunications,Wireline/Cable & Broadband
+001bV000018yIn6QAE,ConMet,1776604000,,To be enriched,,conmet.com,Discrete Manufacturing,Auto & Auto Suppliers
+001bV000018yIsFQAU,AMPI,2000000000,,To be enriched,,ampi.com,Process Manufacturing,Food & Ingredients
+001bV000018yIsGQAU,AriZona Beverage Co.,2000000000,,To be enriched,,drinkarizona.com,Consumer Products,Food & Beverages
+001bV000018yIsHQAU,Beats by Dre,2000000000,,Public,001bV000015a1i5QAA,beatsbydre.com,Consumer Products,Consumer Electronics
+001bV000018yIsIQAU,Burger King,2000000000,,To be enriched,,bk.com,Retail & Distribution,Restaurants/QSR
+001bV000018yIsJQAU,Crane Worldwide Logistics,2000000000,,To be enriched,,craneww.com,Logistics & 3PL,Freight Forwarding & 3PL
+001bV000018yItRQAU,Cumberland Farms,2111080000,,To be enriched,,cumberlandfarms.com,Retail & Distribution,Grocery & Food Retail
+001bV000018yIvLQAU,C & W Communications,2586814000,,To be enriched,,cwc.com,Telecommunications,Wireline/Cable & Broadband
+001bV000018yIyXQAU,Asahi Breweries,2864887000,,Public,001bV00001Vptg9QAB,asahibeer.co.jp,Consumer Products,Food & Beverages
+001bV000018yIzAQAU,Asahi Kasei America,2987280000,Estimate,Public,001bV000018y8zPQAQ,ak-america.com,Process Manufacturing,Chemicals & Materials
+001bV000018yIztQAE,Colruyt Lowest Prices,3166667000,,To be enriched,,colruyt.be,Retail & Distribution,Grocery & Food Retail
+001bV000018yIzuQAE,Dunnes Stores,3166667000,,To be enriched,,dunnesstores.com,Retail & Distribution,Grocery & Food Retail
+001bV000018yJ2kQAE,Arvato,5878370000,,Privately held,001bV00001VoZLYQA3,arvato.com,Logistics & 3PL,Freight Forwarding & 3PL
+001bV000018yJ2lQAE,NNR Global Logistics,5878370000,,Subsidiary,,nnrglobal.com,Logistics & 3PL,Freight Forwarding & 3PL
+001bV000018yJ47QAE,Dr August Oetker Nahrungsmittel,6960743000,,To be enriched,001bV000015aFnAQAU,oetker.de,Consumer Products,Food & Beverages
+001bV000018yJ48QAE,MOM Brands,6991000000,,To be enriched,,mombrands.com,Consumer Products,Food & Beverages
+001bV000018yJ4XQAU,Ahold Nederland,10000000000,,Subsidiary,,ahold.com,Retail & Distribution,Grocery & Food Retail
+001bV000018yJ4ZQAU,BSN medical,10000000000,,To be enriched,,bsnmedical.com,Pharma & Life Sciences,Medical Devices & Supply
+001bV000018yJ4lQAE,Orica,10000000000,,Public,,orica.com,Process Manufacturing,Chemicals & Materials
+001bV000018yJ4wQAE,コカ・コーラ ボトラーズジャパン株式会社,10000000000,,Public,,ccbji.co.jp,Consumer Products,Food & Beverages
+001bV000018yJ8VQAU,Companhia Fluminense de Refrigerantes | Coca-Cola,43004000000,,To be enriched,,cocacola.com,Consumer Products,Food & Beverages
+001bV000018yJ8iQAE,John Deere Germany,61251000000,,Public,001bV000015YHvuQAG,deere.de,Discrete Manufacturing,Industrial & Heavy Equipment
+001bV000018yOpoQAE,Media-Saturn,27690000000,Reported,Public,001bV000017FisuQAC,media-saturn.com,Consumer Products,Consumer Electronics
+001bV000018yOwgQAE,Crumbl,2000000000,,To be enriched,,crumblcookies.com,Retail & Distribution,Restaurants/QSR
+001bV000019wES4QAM,Cava Group,1000000000,,Public,,https://cava.com/,Retail & Distribution,Restaurants/QSR
+001bV00001Dwt2HQAR,ARMADA Supply Chain Solutions,6000000000,Estimate,,001bV000018xo1uQAA,armada.net,Logistics & 3PL,Freight Forwarding & 3PL
+001bV00001VoZMYQA3,INEOS,50000000000,Estimate,Privately held,,ineos.com,Process Manufacturing,Chemicals & Materials
+001bV00001VptgKQAR,Colruyt Group,11963882619,Reported,Public,,colruytgroup.com,Retail & Distribution,Grocery & Food Retail

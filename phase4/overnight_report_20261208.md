@@ -270,3 +270,15 @@ Not applied yet (structural): AISIN GROUP record, Temu→PDD Holdings, Orkla Sna
 - Scheduled tasks: "Weekend account check - Saturday run" (Sat 05:47 Amsterdam, trig_01N7UcRBP7MFHA7UvUb9ApDz) and "Weekend account check - Sunday Slack summary" (Sun 18:37 Amsterdam to #revops_team, trig_01TajoeHbwiAxW1hWQM9CP1t). Created without connectors: Floris to add Salesforce, Google Sheets and Slack in the claude.ai routines settings.
 - BUG FOUND AND FIXED (10 Dec): scripts/merge_apex.py copied the loser's revenue over the survivor's when the survivor had no revenue source. In the JW merge this set Honeywell (37.44B) and Verizon (135.29B) to the losers' $10.0B estimates (Intermec, Terremark). Both restored (rollback_20261210_merge_revenue_fix.csv). Script now only fills revenue when the survivor has none. Checked all merge survivors' revenue history since 7 Dec: other changes were to comparable real figures (Pilot Company 19.6B -> 42.2B Reported kept).
 - Weekend check research target set to 150 accounts per run (test run 10 Dec: ~$20, web-search budget ran out after ~140 accounts).
+
+## 23 Dec 2026 - Weekend check 19 Dec: High/Medium proposals applied
+
+Approved by Floris: apply High and Medium rows from tab "Weekly 2026-12-19"; merge KOBELCO and UNIVEG only.
+
+- Written: 106 accounts, 200 proposal rows (revenue 61, revenue source 72, ownership type 54, parent 8, website 4, industry/sub 3, name 2). Composite PATCH, allOrNone false: 106/106 success; readback matches every field.
+- Rollback: phase3/direct/rollback_20261223_weekly19.csv. Payload: phase3/direct/payload_20261223_weekly19.json.
+- Parent revenue rows were applied to the parent accounts (ALDI SÜD, Colruyt Group, Evonik Industries, FUJIFILM Holdings, Coca-Cola Europacific Partners). KOBELCO's revenue went to Kobe Steel.
+- Not applied: 32 Low rows. General Electric merge (15 contacts incl. GE HealthCare people and a Nestlé email; sort with Ajay first). Spectrum merge (already a child of Charter). Parents not in Salesforce: Nishi-Nippon Railroad (NNR), Tengelmann (OBI), AURELIUS (CSP), YM Inc. (Charlotte Russe). RESONAC -> AURELIUS (deal pending). Renames needing a decision: The Roof Center (a Beacon account already exists under QXO, likely merge), Sumitomo Rubber USA (dissolved), BradyPLUS (merged with Imperial Dade).
+- Strategy moves after formula recalculation: Surround -> Replace 13 (Solvay, ZEISS Medical, Coca-Cola CCI, CC Beverages Africa, Solar Coca-Cola, Arvato, BayWa r.e., Coyote, Dr. Oetker, JBM, Leprino, NNR, Windstream IP); Surround -> No focus 1 (RESONAC Graphite); Replace -> No focus 1 (Crane Worldwide); No focus -> Surround 2 (Cumberland Farms, AUTO1).
+- Merge Apex prepared for Floris to run: phase3/merge/merge_weekly19.apex (KOBELCO -> Kobe Steel, UNIVEG -> Greenyard). Proof in ROLLBACK_merge_weekly19_20261223.md.
+- Seen while checking: Coca-Cola Europacific Partners is now a Whale but its industry is Discrete Manufacturing / Industrial & Heavy Equipment (should be Consumer Products / Food & Beverages). Companhia Fluminense (Coca-Cola) still carries $43.0B (The Coca-Cola Company's figure) and website cocacola.com while its new parent FEMSA is $13.0B.
