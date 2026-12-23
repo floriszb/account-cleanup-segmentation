@@ -1,4 +1,4 @@
-Map<Id,Id> m=new Map<Id,Id>{'001bV000015aO8DQAU'=>'001bV000017Fw66QAC','001bV000017G5qWQAS'=>'001bV00001VpwzYQAR'};
+Map<Id,Id> m=new Map<Id,Id>{'001bV000015aO8DQAU'=>'001bV000017Fw66QAC'};
 Set<Id> ids=new Set<Id>(m.keySet());ids.addAll(m.values());
 Map<Id,Account> a=new Map<Id,Account>([SELECT Id,Website,BillingCountry,AnnualRevenue,Revenue_Data_Source__c,Lyric_Industry__c,Lyric_Sub_Industry__c,ParentId FROM Account WHERE Id IN :ids]);
 for(Id l:m.keySet()){Account s=a.get(m.get(l));Account x=a.get(l);if(s==null||x==null)continue;
