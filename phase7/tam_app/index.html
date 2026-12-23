@@ -548,9 +548,6 @@ td.dt small{display:block;font-size:11px;color:var(--text-subtle)}
     </div>
     <div class="hdr-r">
       <span class="wf" id="fresh"><span class="dot"></span>Loading…</span>
-      <button class="fbtn" id="refresh" disabled title="Reload every account from Salesforce with your own Salesforce access">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
-        <span class="t">Refresh from Salesforce</span></button>
       <button class="act" id="dl" title="Download the filtered accounts as CSV">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
         <span class="t">Download CSV</span></button>
@@ -588,7 +585,7 @@ td.dt small{display:block;font-size:11px;color:var(--text-subtle)}
 
 <script>
 "use strict";
-const SNAPSHOT_AT = "2026-12-14T16:30:00Z";
+let SNAPSHOT_AT = "2026-12-14T16:30:00Z"; /* replaced at load by data/meta.json (weekly Sunday snapshot) */
 const LEFT = new Set(["Gunther Martin","Richie Estrella","Patrick Searles"]);
 const FIELDS = "Id, Name, Website, Type, BillingCountry, Account_Region__c, Lyric_Industry__c, Lyric_Sub_Industry__c, AnnualRevenue, Revenue_Data_Source__c, Account_Tier__c, Strategy__c, TAM_Bucket__c, ParentId, Parent.Name, Parent_Tier__c, Account_Ownership_Type__c, Target_List__c, Has_LlamaSoft__c, Has_Optilogic__c, Modeling_Use_Cases__c, Planning_Use_Cases__c, Owner.Name, Linkedn_URL__c, Account_Growth_Strategist__r.Name, Last_Email_Sent__c, Last_Reply__c, Last_Meeting__c, Open_Opportunity_Count__c";
 const SCOPE = "Type IN ('Prospect','Customer','Former Customer')";
@@ -1104,7 +1101,7 @@ function renderNurture(){
   const sw=h("div",{class:"modesw",role:"tablist"},[["insights","Insights"],["data","Data"]].map(([k,l])=>h("button",{class:"fbtn"+(NMODE===k?" on":""),role:"tab","aria-selected":String(NMODE===k),
     onclick:()=>{ NMODE=k; try{ localStorage.setItem("tam.nurture.mode",k); }catch(e){} renderNurture(); setHash(); }},l)));
   pg.append(h("div",{class:"modebar"},sw,h("span",{class:"w-sub"},NMODE==="insights"?"What the nurture data tells us":"All nurture accounts, dates and owners"),
-    NMODE==="insights"? h("span",{class:"asof",title:"The insights are a fixed snapshot. Refresh from Salesforce updates the Data view and the other pages, not these insights."},"Insights as of "+insightsAsOf()+" · fixed snapshot") : null));
+    NMODE==="insights"? h("span",{class:"asof",title:"The insights use the weekly Salesforce snapshot, refreshed every Sunday."},"Insights as of "+insightsAsOf()+" · weekly snapshot, refreshed every Sunday") : null));
   const box=h("div"); pg.append(box);
   if (NMODE==="insights") renderNurtureInsights(box); else renderNurtureData(box);
 }
@@ -1362,7 +1359,7 @@ function renderNotes(){
     h("h3",null,"What is in this page"),
     h("p",null,"Every Salesforce account whose Account Type is Prospect, Customer or Former Customer ("+fmtN(ALL.length)+" accounts in the data loaded now). The page carries firmographic fields only: name, website, country, region, Lyric industry and sub-industry, annual company revenue and its source, tier, strategy, TAM bucket, parent, ownership type, target list, owner, growth strategist and LinkedIn page."),
     h("h3",null,"Live data"),
-    h("p",null,"The page opens on a snapshot taken from Salesforce on "+new Date(SNAPSHOT_AT).toUTCString().replace(":00 GMT"," UTC")+". “Refresh from Salesforce” reloads every account with your own Salesforce connector in Claude, so you see what your Salesforce access allows. The header shows which data is on screen and when it was read. A small live check also compares the number of accounts in Salesforce with the number on screen."),
+    h("p",null,"The page shows a snapshot taken from Salesforce on "+new Date(SNAPSHOT_AT).toUTCString().replace(":00 GMT"," UTC")+". The snapshot is refreshed automatically every Sunday morning, so every viewer sees the same data: accounts, their nurture activity, opportunity stage dates and growth strategist activity. Changes made in Salesforce during the week show up after the next Sunday refresh."),
     h("h3",null,"Count groups once"),
     h("p",null,"Some accounts are business units of a group that is also in the list (for example a regional unit under its global parent). With “Count groups once” on, those units are hidden, so a group and its revenue are counted once. Turn it off to see and download every unit."),
     h("h3",null,"Tiers and strategy"),
@@ -1372,7 +1369,7 @@ function renderNotes(){
     h("h3",null,"Revenue source"),
     h("p",null,"Reported: taken from a filing or the company's own published figure ("+fmtN(src.get("Reported")||0)+"). Estimate: a researched estimate ("+fmtN(src.get("Estimate")||0)+"). Source not recorded: the account has a revenue figure, mostly from older bulk imports, but where it came from was never written down ("+fmtN(src.get("Source not recorded")||0)+"); treat these figures as indicative. No revenue figure: no revenue in Salesforce yet ("+fmtN(src.get("No revenue figure")||0)+")."),
     h("h3",null,"Territory plan"),
-    h("p",null,"A fixed snapshot of 22 Dec 2026; the filters and “Refresh from Salesforce” do not change it. It starts from every Surround and Replace account (4,989, business units counted separately) and takes out, in this order: accounts with an open opportunity in any stage except Nurture (renewals and services included), accounts in the proposed 2027 AE plan (Territory Review 2027, not yet approved), growth strategist accounts aligned to an AE, and growth strategist outbound accounts (Growth Strategist Account Mapping sheet). What is left is the marketing universe. Mark Harden holds the whole Coca-Cola ecosystem, bottlers included. House is Sean’s and Kendall’s accounts."),
+    h("p",null,"A fixed snapshot of 22 Dec 2026; the filters and the weekly refresh do not change it. It starts from every Surround and Replace account (4,989, business units counted separately) and takes out, in this order: accounts with an open opportunity in any stage except Nurture (renewals and services included), accounts in the proposed 2027 AE plan (Territory Review 2027, not yet approved), growth strategist accounts aligned to an AE, and growth strategist outbound accounts (Growth Strategist Account Mapping sheet). What is left is the marketing universe. Mark Harden holds the whole Coca-Cola ecosystem, bottlers included. House is Sean’s and Kendall’s accounts."),
     h("h3",null,"Coverage"),
     h("p",null,"Coverage is measured per account from the TAM bucket in Salesforce: an account counts as covered when its bucket shows a conversation (Active client, Qualified pipeline, Contacted & shaping, Contacted - Nurturing, or Contacted, no near-term intent) and as not covered when it is “No active conversation yet”. Only focus accounts count: Surround (Whale and Orca in the ICP) and Replace (Swordfish). No focus accounts (Plankton, retail under $5B, Out of ICP, no revenue) are left out. The target comes from Sean’s board memo (GTM Review and Plan Forward, August 2026, Bet 2): coverage of Whales and Orcas should sit close to 100%. The memo sets no coverage target for Replace. Contacts and activities are not counted separately."),
     h("h3",null,"Nurture"),
@@ -1444,7 +1441,7 @@ function setFresh(){
   const f=document.getElementById("fresh"); f.textContent="";
   const at = LIVE ? new Date(LIVE) : new Date(SNAPSHOT_AT);
   const s = at.toLocaleString(undefined,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
-  f.append(h("span",{class:"dot"+(LIVE?" live":"")}), LIVE?"Live from Salesforce · read ":"Snapshot · ", h("b",null,s));
+  f.append(h("span",{class:"dot"+(LIVE?" live":"")}), LIVE?"Live from Salesforce · read ":"Snapshot · ", h("b",null,s), LIVE?"":" · refreshed weekly on Sunday");
   if (sfCount!=null && sfCount!==ALL.length) f.append(" · Salesforce now has "+fmtN(sfCount)+" accounts");
 }
 
@@ -1627,12 +1624,12 @@ document.getElementById("clear").addEventListener("click",()=>{ DIMS.forEach(d=>
 document.getElementById("dl").addEventListener("click",downloadCsv);
 document.getElementById("fmore").addEventListener("click",e=>{ const o=document.getElementById("fbar").classList.toggle("open"); e.currentTarget.setAttribute("aria-expanded",String(o)); });
 drawNav();
-fetch("data/accounts.json").then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+fetch("data/meta.json").then(r=>r.ok?r.json():null).catch(()=>null).then(m=>{ if(m&&m.snapshot_at) SNAPSHOT_AT=m.snapshot_at; })
+  .then(()=>fetch("data/accounts.json")).then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
   .then(rows=>{ prep(rows); setFresh(); if (location.hash.length>1) applyHash(); else render(); })
-  .catch(e=>{ document.getElementById("pg-overview").textContent=""; document.getElementById("pg-overview").append(h("div",{class:"empty"},"The account snapshot could not be loaded ("+e.message+"). Try “Refresh from Salesforce”.")); });
+  .catch(e=>{ document.getElementById("pg-overview").textContent=""; document.getElementById("pg-overview").append(h("div",{class:"empty"},"The account snapshot could not be loaded ("+e.message+"). Reload the page.")); });
 window.addEventListener("hashchange",()=>{ if (location.hash.slice(1)!==pageHash()) applyHash(); });
-if (window.claude && typeof claude.use==="function") initLive();
-else { const b=document.getElementById("refresh"); b.title="Live Salesforce data is available when this page is opened in Claude"; }
+/* live refresh removed 23 Dec 2026: the snapshot is rebuilt weekly on Sunday (tam_snapshot/build.js) */
 </script>
 </body>
 </html>
