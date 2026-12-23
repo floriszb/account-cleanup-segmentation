@@ -1,42 +1,35 @@
 "use strict";
 /* Territory plan tab: fixed snapshot of 22 Dec 2026.
    Sources: Salesforce (accounts, open opportunities), Territory Review 2027 (AE accounts), Growth Strategist Account Mapping sheet (GS accounts). */
-const TP_STEPS=[["4,989","Focus accounts","Whale, Orca and Swordfish in our ICP"],["− 127","Open deals","Active deals and renewals. 9 of these also have a deal in Nurture"],
-  ["− 51","AE accounts","In the 2027 plan, no open deal yet"],["− 82","GS, AE-aligned","Worked alongside a buddy AE"],
-  ["− 78","GS outbound","About 20 open Swordfish per strategist"],["4,651","Marketing universe","27 of these have a deal in Nurture"]];
-/* a star after a name means the account has an open deal */
-const TP_AES=[
-['Mark Harden', 45, 'Suntory Global Spirits*|Suntory Holdings*|WestRock Company*|WESCO International*|Smurfit Westrock', true],
-['Ajay Naran', 10, 'Estee Lauder*|Baxter International*|GE Vernova*|Perdue Farms*|Constellation*|Anheuser-Busch*|ButcherBox*|Kroger*|Southern Glazer’s*|IFF*'],
-['Ash Laul', 10, 'Sysco|Land O’Lakes*|J.M. Smucker*|Califia Farms*|NVIDIA*|Breakthru Beverage*|Nutrien*|Amazon|McKesson|Intel'],
-['Brittany Elder', 10, 'Johnson & Johnson|J&J Innovative*|J&J Medtech*|J&J Depuy Synthes*|ACCO Brands*|Five Below*|Ulta Beauty*|Pfizer|Procter & Gamble|Cargill'],
-['Gerlach Mol', 10, 'GSK*|HEINEKEN*|Japan Tobacco International*|Ocado Group*|Air Products*|Ferrero*|Schneider Electric*|Mölnlycke Health Care*|Stellantis|Magnum Ice Cream'],
-['Harry Gill', 10, 'Petco*|Ross Stores*|PriceSmart*|Nordstrom*|PurposeBuilt Brands*|Kmart Australia*|Taylor Farms*|Dairy Farmers of America*|HP*|Metcash*'],
-['John Underwood', 10, 'Quaker Houghton|CertainTeed|Under Armour|The Hershey Company|AMETEK|Merck & Co. (AMER)|BD (AMER)|Regeneron|Ralph Lauren|Tapestry'],
-['Jonathan Treihaft', 10, 'Westwing*|Orveon Global*|AstraZeneca*|Avon*|Bavarian Nordic*|Beko*|JDE Peet’s*|L’Oréal*|Leidos UK and Europe*|CMA CGM'],
-['Kris Roggensack', 10, 'Ingredion*|Daimler Truck North America*|Scotts Miracle-Gro*|Dow Chemical*|Fortune Brands*|James Hardie*|Just Born*|Panduit*|Ashley Furniture|Capri Holdings'],
-['Moose Musciano', 10, 'ExxonMobil*|Krispy Kreme*|Kuehne+Nagel*|Niagara Bottling*|Wayfair*|Solventum*|Chevron Phillips Chemical*|International Paper*|Micron Technology*|Primo Brands*'],
-['Nancy Hur', 10, 'Georgia-Pacific*|e.l.f. Cosmetics*|Applied Materials*|Dell Technologies*|Wellverse*|Agilent Technologies*|Mars*|Google|First Solar|The Clorox Company'],
-['House', 15, 'Exol*|Lowe’s*|Owens & Minor*|Mondelēz International*|Beyond Better Foods*|Bob Evans Foods*|Target*|Medline*|Sika (USA)*|US Army*|PepsiCo*|Opella Health*|DHL|Boehringer Ingelheim|Syngenta']
-];
-const TP_COKE='The Coca-Cola Company*|TCCC - Customer Ops*|TCCC - National Product Supply Group (NPSG)*|TCCC - Global Logistics Services (GLS)|TCCC - Commercial Product Supply (CPS)|TCCC - Global Supply Chain|TCCC - North America Operating Unit|fairlife*|BODYARMOR*|Coca-Cola Consolidated*|Red Classic Transportation*|Reyes Coca-Cola Bottling*|Coca-Cola Beverages Florida*|Liberty Coca-Cola Beverages*|Coca-Cola FEMSA*|Arca Continental|Coca-Cola Southwest Beverages|Coca-Cola Bottling Company UNITED|Coca-Cola Beverages Northeast|Heartland Coca-Cola|Swire Coca-Cola, USA|Swire Coca-Cola, China|Coke Canada Bottling|Coca-Cola Europacific Partners|Coca-Cola Deutschland|Coca-Cola España|Coca-Cola Italia|Coca-Cola Drikker|Coca-Cola Nordic Services|Coca-Cola HBC|Coca-Cola CCI|Coca-Cola Beverages Africa|Equatorial Coca-Cola Bottling|Coca-Cola India & Southwest Asia OU|Hindustan Coca-Cola Beverages|Coca-Cola Bottlers Japan|Solar Coca-Cola|Companhia Fluminense de Refrigerantes|Coca-Cola CDF|Coca Cola (possible duplicate)';
-const TP_GS=[
-['Ashley Gonzales', 'Ajay, Kris and Nancy', 'Bacardi|Celsius Holdings|Duke Energy|Southwire Company|Stanley Black & Decker|Con Edison|The Hershey Company|Mammoth Brands|Reynolds Consumer Products|Conagra Brands|The Clorox Company|BellRing Brands (Premier Protein)|Athletic Brewing|Belcorp Cosmetics|Milo’s Tea Company|Nutrabolt / C4 Energy|Sol de Janeiro|Hain Celestial|Jamieson Wellness', 'L’Occitane|Richardson International|Mary Kay|Mountaire Farms|Lassonde|Revlon|Melaleuca|The Marzetti Company|Maker’s Pride|Sargento|Sensient Technologies|Primient|Seneca Foods|Voyant Beauty|Nu Skin|Winland Foods|Trulieve|Riceland Foods|Ruiz Foods|Rubbermaid Home Products'],
-['Madelyn Helson', 'Moose, Ash and Harry', 'Canadian Tire|McCain Foods|Saputo|Dot Foods|Edgewell Personal Care|PetSmart|Randa Apparel & Accessories|NBTY / Nature’s Bounty|SharkNinja|Maple Leaf Foods|Reser’s Fine Foods|Anko Retail', 'Fresh Del Monte|Cal-Maine Foods|DanoneWave|Great Lakes Cheese|HP Hood|Central Garden & Pet|Foster Farms|Driscoll’s|Ferrara|Shearer’s Foods|Darigold|Conair|AriZona Beverage Co.|Juul Labs|Griffith Foods|B&G|George’s|C.H. Guenther|J&J Snack Foods|American Foods Group'],
-['Senthil Kalairaja', 'Mark, Brittany and John', 'Cargill|Procter & Gamble|Utz Brands|Verizon|Ball Corporation|Ferguson|PPG|Monster Energy|Refresco|Better Being / NOW Foods|Native (P&G)|Noosa Yoghurt|Simply Good Foods|Spectrum Brands|SunOpta|The Ordinary / DECIEM|WK Kellogg Co|Cava Group|Chomps|Drunk Elephant|Farmhouse Fresh|Gaia Herbs|Harvest Snaps / Calbee|Helen of Troy|Sovos / Rao’s|Sun Bum|Swire Coca-Cola, USA|Coca-Cola Southwest Beverages|Sazerac Company|Tropicana Brands Group|Freshpet', 'Ardent Mills|Simmons Foods|Coca-Cola Beverages Northeast|Tito’s Handmade Vodka|Clemens Food Group|Boar’s Head Brand|Sofina Foods|Prairie Farms|Premium Waters|National Beverage|Permian Resources|Matador Resources|Antero Resources|Lactalis Canada|Blue Diamond Growers|Diamond Pet Foods|Rexall Pharmacy Group|Cascades|Foremost Farms USA|NFI Group'],
-['Anna Vaisanen', 'Jonathan and Gerlach', 'Beiersdorf|DACHSER|Morrisons|Novartis|Rhenus Automotive|Vitol|bp|AB InBev|Arla Foods|DSV|Novo Nordisk|Shell|Volvo Penta|Electrolux|Signify|Andros Food Global|Canyon|Cartier|Diebold Nixdorf|Hema|Huvepharma|Repsol|Rolls-Royce|Santen|Zoetis UK|Levi Strauss & Co.|ARDEX|Asahi Europe & International|ASOS|ASSA ABLOY Group|AUDI|Boots UK|Burberry|C&A|Campari Group|ConvaTec|Costa Coffee|Daimler Truck AG|Etex|Ferro|FMN Plc|Gstarr Europe|HUGO BOSS|Ivoclar|JLR|Johnson Matthey|Kerry Group|Lacoste|LIPTON Teas and Infusions|LKQ Europe|Matthew Clark|Nama Group|Natures Way Foods|OQ|Peek & Cloppenburg|Pets at Home|Porsche AG|Premier Foods|Reckitt|Rituals|SEPHORA|Teva Pharmaceuticals|The Quality Group|Tommy Hilfiger|Unilever Headquarter|Wehkamp Retail Group|Zeekr Europe', 'NWF Group|Clariant|Bridgestone EU|Perrigo Company|Perfetti Van Melle|Wella Company|TINE|Vion Food Group|Ontex|La Lorraine Bakery Group|Hero Group|Royal A-ware|DöhlerGroup|Groupe Bel|Haribo|Vallourec|Raffinerie Heide|Transocean|GRDF|NAM BV Assen']
-];
-const TP_MIX=[[["By industry",[["Discrete Manufacturing",975],["Process Manufacturing",842],["Retail & Distribution",624],["Energy & Utilities",598],["Consumer Products",588],["Logistics & 3PL",356],["Pharma & Life Sciences",313],["High-tech & Electronics",228],["Telecommunications",127]],975]],
-  [["By size",[["Whale ($10B+)",939],["Orca ($5–10B)",810],["Swordfish ($1–5B)",2902]],2902],["By region",[["North America",2050],["EMEA",1746],["APAC",792],["LATAM",63]],2902]]];
-/* marketing universe by deal history; each account sits in the first group that fits, in the order nurture, no intent, closed lost, dead, none */
-const TP_SEG=[["avail","4,528","Available to nurture","No deal in Nurture, no lost or dead deal, no “no intent” flag",null],
-  ["nur","27","In nurture now","A deal sits in the Nurture stage","APL Logistics|Cardinal Health|Caterpillar Inc.|Constellation Brands|Coty|Danaher Corporation|Dawn Foods Global|Everpure|Franke Group|Henkel|Inter Pipeline|Johnstone Supply|Kenvue|La Poste Groupe|lululemon|Nike|Novelis|Ocean Spray|Pernod Ricard|Rich Products Corporation|Suzano Packaging|Tata Consumer Products|The Home Depot|Unilever USA|Victoria’s Secret & Co.|Walgreens|Xylem"],
-  ["noint","26","No buying intent","Flagged “No Near-Term Buying Intent” in Salesforce","AGCO|Bio-Rad Laboratories|C.H. Robinson|Chemours|Cisco|Colgate-Palmolive|Coyote Logistics|Elanco|Flora Food Group|GE HealthCare|Gilead Sciences|Grainger|Hewlett Packard Enterprise|Hilti|Ingram Micro|KP Snacks|Lactalis|Louis Dreyfus Company Brasil|LyondellBasell EMEA|Medtronic|Mercedes-Benz Group|Pacific Gas & Electric|Reyes Holdings|Uber Freight|US Foods|Williams-Sonoma, Inc."],
-  ["lost","4","Closed lost","22 in total: 15 are also under no buying intent, 3 under nurture","A.P. Moller - Maersk|Heineken Brasil|IKEA|Qualcomm"],
-  ["dead","66","Dead deal","Went dead without a formal loss","ABF Freight|AkzoNobel|Amrize|Analog Devices|Asda|Barry Callebaut Group|Bimbo Bakeries USA|Bristol Myers Squibb|Cabot|Carlsberg Group|ChampionX|Church & Dwight|CoreWeave|Coupang, Inc.|Crowley|CVS Health|CWG|Danfoss|Deutsche Post|DHL Supply Chain|Ebara corporation|Essity|Foot Locker|GAF|Genentech|Generac|General Mills|Giant Eagle, Inc.|Godrej Consumer Products|H&M|Harley-Davidson Motor Company|Hitachi Energy|Holcim|Huntsman Corporation|Imperial Brands PLC|Juniper Networks|Kenco|Knauf|Koch|L3Harris Technologies|LAM RESEARCH|Lear|Macy’s|Mattel, Inc.|McLane Company, Inc.|Michael Foods|Molex|Nestlé|Octapharma|Office Depot|Onto Innovation|OXEA|Penguin Solutions|Post Holdings|PUMA Group|Roche|Sigma|Springs Window Fashions|Suave Brands|Symbotic|TE Connectivity|The AZEK Company|The TJX Companies|Truper|VF Corporation|Woolworths Group"]];
+/* The plan's data is NOT in this file. It is read from the page's database (doc plan/v1), whose rule lets only
+   the page's Editors and its owner read it (locked down 23 Dec 2026 at Floris Bakker's request). */
+let TP_STEPS=null,TP_AES=null,TP_COKE=null,TP_GS=null,TP_MIX=null,TP_SEG=null,TP_NOTE=null,TP_STATE="idle";
+async function tpLoad(){
+  if (TP_STATE==="loading"||TP_STATE==="ok") return; TP_STATE="loading";
+  const done=(st)=>{ TP_STATE=st; if (typeof PAGE!=="undefined" && PAGE==="plan") renderPlan(); if (typeof PAGE!=="undefined" && PAGE==="notes" && typeof renderNotes==="function") renderNotes(); };
+  const timer=setTimeout(()=>{ if (TP_STATE==="loading") done("timeout"); },15000);
+  try{
+    const db = (window.claude && typeof claude.use==="function") ? await claude.use("db") : null;
+    if (!db){ clearTimeout(timer); done("denied"); return; }
+    const snap = await db.doc("plan/v1").get();
+    clearTimeout(timer);
+    if (!snap.exists){ done("denied"); return; }
+    const d=JSON.parse(snap.data().json);
+    TP_STEPS=d.steps; TP_AES=d.aes; TP_COKE=d.coke; TP_GS=d.gs; TP_MIX=d.mix; TP_SEG=d.seg; TP_NOTE=d.note||null;
+    done("ok");
+  }catch(e){ clearTimeout(timer); done("denied"); }
+}
 const TP_OPEN={coke:false,gs:{},seg:null};
 function renderPlan(){
   const pg=document.getElementById("pg-plan"); pg.textContent="";
+  if (TP_STATE!=="ok"){
+    if (TP_STATE==="idle") setTimeout(tpLoad,0);
+    const msg = (TP_STATE==="loading"||TP_STATE==="idle") ? ["Loading the territory plan…",""]
+      : TP_STATE==="timeout" ? ["The territory plan did not load","Reload the page to try again."]
+      : ["The territory plan is restricted","It is visible to a small group of reviewers only. Ask Floris Bakker if you need access."];
+    pg.append(h("div",{class:"empty",style:"padding:48px 24px;text-align:center"},h("div",{style:"font-size:16px;font-weight:600;margin-bottom:6px"},msg[0]),msg[1]?h("div",null,msg[1]):null));
+    return;
+  }
   const names=s=>h("div",{class:"tp-names"},s.split("|").map(x=>{ const deal=x.endsWith("*"); return h("span",null,deal?h("i",{role:"img","aria-label":"Open deal",title:"Open deal"}):null,deal?x.slice(0,-1):x); }));
   const box=h("div",{class:"tp"});
   box.append(h("section",null,
