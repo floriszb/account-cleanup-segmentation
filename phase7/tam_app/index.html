@@ -154,6 +154,10 @@ button,input,select{font-family:var(--font)}
 .kpis .kpi{padding:10px 12px;gap:2px}
 .kpis .kpi-lbl{font-size:12px;font-weight:500}
 .kpis .kpi-val{font-size:20px}
+.kt.muted .kpi-val,.kt.muted .kpi-lbl{color:var(--text-subtle)}
+.kpis .focus{border-top:3px solid var(--primary)}
+.kpis--5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kt.focus .kpi-val{color:var(--primary)}
 .kpis .kpi-meta{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kpis .kpi-meta.wrap{white-space:normal}
 .gauge{position:relative;height:6px;border-radius:3px;background:var(--surface-active);margin-top:4px;overflow:hidden}
@@ -851,15 +855,18 @@ function renderOverview(){
   const hidden = TOP ? ALL.filter(r=>r._child && passes(Object.assign({},r,{_child:false}))).length : 0;
   const g=h("div",{class:"grid"});
   const stile=(name,meta)=>tile(name, fmtN(sc.get(name)||0), meta, ()=>toggle("strat",name,true), "st");
-  g.append(h("div",{class:"kpis"},
-    tile("Accounts", fmtN(n), TOP? fmtN(hidden)+" units folded into groups" : "groups and units"),
+  const nofocus=sc.get("No focus")||0;
+  g.append(h("div",{class:"kpis kpis--5"},
+    tile("All accounts", fmtN(n), "incl. "+fmtN(nofocus)+" No focus"+(TOP? " · "+fmtN(hidden)+" units folded" : ""), null, "muted"),
+    tile("Focus accounts", fmtN(focus), "Surround + Replace · "+pct(focus,n)+" of all", ()=>{ F.strat.clear(); F.strat.add("Surround"); F.strat.add("Replace"); pageNo=0; render(); }, "focus"),
+    stile("Surround","Whale + Orca"),
+    stile("Replace","Swordfish"),
+    tile("No focus", fmtN(nofocus), "Plankton, small retail, out of ICP", ()=>toggle("strat","No focus",true), "muted")
+  ), h("div",{class:"kpis kpis--5"},
     tile("Whale", fmtN(tc.get(TL.Whale)||0), "$10B+ · "+pct(tc.get(TL.Whale)||0,n), ()=>toggle("tier",TL.Whale,true)),
     tile("Orca", fmtN(tc.get(TL.Orca)||0), "$5–10B · "+pct(tc.get(TL.Orca)||0,n), ()=>toggle("tier",TL.Orca,true)),
     tile("Swordfish", fmtN(tc.get(TL.Swordfish)||0), "$1–5B · "+pct(tc.get(TL.Swordfish)||0,n), ()=>toggle("tier",TL.Swordfish,true)),
-    tile("Plankton", fmtN(tc.get(TL.Plankton)||0), "<$1B · "+pct(tc.get(TL.Plankton)||0,n), ()=>toggle("tier",TL.Plankton,true)),
-    stile("Surround","Whale + Orca"),
-    stile("Replace","Swordfish"),
-    stile("No focus","Plankton, small retail, out of ICP")
+    tile("Plankton", fmtN(tc.get(TL.Plankton)||0), "<$1B · "+pct(tc.get(TL.Plankton)||0,n), ()=>toggle("tier",TL.Plankton,true))
   ));
   g.append(
     widget("w--8","Tier by industry","accounts", matrix(R)),
