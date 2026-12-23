@@ -1366,7 +1366,7 @@ function renderNotes(){
     h("h3",null,"What is in this page"),
     h("p",null,"Every Salesforce account whose Account Type is Prospect, Customer or Former Customer ("+fmtN(ALL.length)+" accounts in the data loaded now). The page carries firmographic fields only: name, website, country, region, Lyric industry and sub-industry, annual company revenue and its source, tier, strategy, TAM bucket, parent, ownership type, target list, owner, growth strategist and LinkedIn page."),
     h("h3",null,"Live data"),
-    h("p",null,"The page shows a snapshot taken from Salesforce on "+new Date(SNAPSHOT_AT).toUTCString().replace(":00 GMT"," UTC")+". The snapshot is refreshed automatically every morning (07:23 Amsterdam time), so every viewer sees the same data: accounts, their nurture activity, opportunity stage dates and growth strategist activity. Changes made in Salesforce show up after the next morning’s refresh."),
+    h("p",null,"The page shows a snapshot taken from Salesforce on "+new Date(SNAPSHOT_AT).toUTCString().replace(":00 GMT"," UTC")+". The snapshot is refreshed automatically every day at "+zt(refreshAt())+" (US, EMEA and India time), so every viewer sees the same data: accounts, their nurture activity, opportunity stage dates and growth strategist activity. Changes made in Salesforce show up after the next morning’s refresh."),
     h("h3",null,"Count groups once"),
     h("p",null,"Some accounts are business units of a group that is also in the list (for example a regional unit under its global parent). With “Count groups once” on, those units are hidden, so a group and its revenue are counted once. Turn it off to see and download every unit."),
     h("h3",null,"Tiers and strategy"),
@@ -1444,11 +1444,18 @@ function drawNav(){
 
 /* ---------- messages & freshness ---------- */
 function say(text, kind){ const m=document.getElementById("msg"); m.textContent=text||""; m.className="msg"+(text?" show "+(kind||"info"):""); }
+const ZONES=[["en-US","America/New_York"],["en-GB","Europe/Amsterdam"],["en-IN","Asia/Kolkata"]];
+function zt(d){ return ZONES.map(([l,z])=>d.toLocaleString(l,{timeZone:z,hour:"2-digit",minute:"2-digit",hour12:false,timeZoneName:"short"})).join(" · "); }
+/* the daily refresh runs at 07:23 Amsterdam time; shown in US, EMEA and India time */
+function refreshAt(){ const now=new Date(); const y=now.getUTCFullYear(), m=now.getUTCMonth(), d=now.getUTCDate();
+  for (const off of [1,2]){ const t=new Date(Date.UTC(y,m,d,7-off,23)); if (t.toLocaleString("en-GB",{timeZone:"Europe/Amsterdam",hour:"2-digit",minute:"2-digit",hour12:false})==="07:23") return t; }
+  return new Date(Date.UTC(y,m,d,6,23)); }
 function setFresh(){
   const f=document.getElementById("fresh"); f.textContent="";
   const at = LIVE ? new Date(LIVE) : new Date(SNAPSHOT_AT);
-  const s = at.toLocaleString(undefined,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
-  f.append(h("span",{class:"dot"+(LIVE?" live":"")}), LIVE?"Live from Salesforce · read ":"Snapshot · ", h("b",null,s), LIVE?"":" · refreshed daily");
+  const day = at.toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"Europe/Amsterdam"});
+  f.title="Refreshed every day at "+zt(refreshAt());
+  f.append(h("span",{class:"dot"+(LIVE?" live":"")}), LIVE?"Live from Salesforce · read ":"Snapshot · ", h("b",null,day+" · "+zt(at)), LIVE?"":" · refreshed daily");
   if (sfCount!=null && sfCount!==ALL.length) f.append(" · Salesforce now has "+fmtN(sfCount)+" accounts");
 }
 
