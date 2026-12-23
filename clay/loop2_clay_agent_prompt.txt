@@ -1,7 +1,7 @@
 Build a Clay workbook called "Lyric – New ICP accounts (Loop 2)" with two tables. Goal: every month, find companies that match our ICP and are NOT already in our Salesforce, enrich and classify them, and export them for RevOps review. Never write to Salesforce from this workbook.
 
 TABLE A – "SFDC existing accounts" (de-dup lookup)
-- I will upload a CSV with columns: Salesforce Id, Account Name, Website, Parent Id, Parent Name, Type.
+- Source: Import from Salesforce (read-only connection), object Account, all records (every Type, incl. Partner, Competitor, Investor), fields: Id, Name, Website, ParentId, Parent.Name, Type. Re-import before every run.
 - Add formula columns: "Domain" = Website lower-cased, without http(s)://, www. and any path. "Root domain" = Domain without its TLD (kobelco.co.jp -> kobelco, dsv.com -> dsv).
 
 TABLE B – "ICP discovery – Wave 1"
