@@ -857,11 +857,11 @@ function renderOverview(){
   const stile=(name,meta)=>tile(name, fmtN(sc.get(name)||0), meta, ()=>toggle("strat",name,true), "st");
   const nofocus=sc.get("No focus")||0;
   g.append(h("div",{class:"kpis kpis--5"},
-    tile("All accounts", fmtN(n), "incl. "+fmtN(nofocus)+" No focus"+(TOP? " · "+fmtN(hidden)+" units folded" : ""), null, "muted"),
     tile("Focus accounts", fmtN(focus), "Surround + Replace · "+pct(focus,n)+" of all", ()=>{ F.strat.clear(); F.strat.add("Surround"); F.strat.add("Replace"); pageNo=0; render(); }, "focus"),
     stile("Surround","Whale + Orca"),
     stile("Replace","Swordfish"),
-    tile("No focus", fmtN(nofocus), "Plankton, small retail, out of ICP", ()=>toggle("strat","No focus",true), "muted")
+    tile("No focus", fmtN(nofocus), "Plankton, small retail, out of ICP", ()=>toggle("strat","No focus",true), "muted"),
+    tile("All accounts", fmtN(n), "incl. "+fmtN(nofocus)+" No focus"+(TOP? " · "+fmtN(hidden)+" units folded" : ""), null, "muted")
   ), h("div",{class:"kpis kpis--5"},
     tile("Whale", fmtN(tc.get(TL.Whale)||0), "$10B+ · "+pct(tc.get(TL.Whale)||0,n), ()=>toggle("tier",TL.Whale,true)),
     tile("Orca", fmtN(tc.get(TL.Orca)||0), "$5–10B · "+pct(tc.get(TL.Orca)||0,n), ()=>toggle("tier",TL.Orca,true)),
