@@ -25,6 +25,7 @@ Writes `flags.csv` (one row per account x rule, sorted by priority) and `summary
 
 ## Step 3: research (target 150 accounts per run, Whales first; the web-search budget runs out around there)
 - Take rows with `research = Y` and no open opp, group by account, order by priority (Whales, then Orcas, then Swordfish).
+- Skip accounts researched in the last 4 weeks: read the review sheet's tabs named `Weekly <date>` from the last 28 days (get_spreadsheet for the tab list, then column B "Salesforce Id" of each) and leave those Ids out of the research queue. Exception: still research them for A7 (revenue changed >50% this week) and D6 (new this week). Fill the 150 slots with the next accounts in priority order instead, and report in the summary how many were skipped for this reason.
 - Always include: every A1/A2/A3/A4/A7 row of any tier, then A6 rotation, then D4 ownership (Whale/Orca/Swordfish), then B1/C1/C3/C4/C5/D5/D6.
 - Spread the work over parallel research agents (about 25 accounts each). Each agent gets the account name, website, country, parent, current values and the rules flagged, and must return per account and field: current value, proposed value, source URL, confidence, note.
 - What to determine per rule:
