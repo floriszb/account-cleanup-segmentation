@@ -157,6 +157,17 @@ button,input,select{font-family:var(--font)}
 .kt.muted .kpi-val,.kt.muted .kpi-lbl{color:var(--text-subtle)}
 .kpis .focus{border-top:3px solid var(--primary)}
 .kpis--5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.tour-mask{position:fixed;inset:0;z-index:1000;background:transparent}
+.tour-hl{position:fixed;z-index:1001;border-radius:8px;box-shadow:0 0 0 9999px rgba(20,12,30,.55);outline:2px solid var(--primary);pointer-events:none;transition:top .2s,left .2s,width .2s,height .2s}
+.tour-hl.none{box-shadow:0 0 0 9999px rgba(20,12,30,.55);outline:none;width:0;height:0}
+.tour-card{position:fixed;z-index:1002;width:360px;max-width:calc(100vw - 24px);background:var(--surface-default);color:var(--text-default);border:1px solid var(--border-default);border-radius:10px;padding:14px 16px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:13px;line-height:1.5}
+.tour-card .tc-pg{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--primary);font-weight:600}
+.tour-card .tc-t{font-size:15px;font-weight:600;margin:2px 0 6px}
+.tour-card .tc-x{position:absolute;top:8px;right:10px;border:0;background:none;font-size:18px;line-height:1;color:var(--text-helper);cursor:pointer}
+.tour-card .tc-ft{display:flex;align-items:center;gap:8px;margin-top:12px}
+.tour-card .tc-n{flex:1;color:var(--text-helper);font-size:12px}
+.tour-card .tc-ft button{font:inherit;font-size:12px;padding:5px 12px;border-radius:6px;border:1px solid var(--border-default);background:var(--surface-default);color:var(--text-default);cursor:pointer}
+.tour-card .tc-ft button.pri{background:var(--primary);border-color:var(--primary);color:#fff}
 .kt.focus .kpi-val{color:var(--primary)}
 .kpis .kpi-meta{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kpis .kpi-meta.wrap{white-space:normal}
@@ -552,6 +563,9 @@ td.dt small{display:block;font-size:11px;color:var(--text-subtle)}
     </div>
     <div class="hdr-r">
       <span class="wf" id="fresh"><span class="dot"></span>Loading…</span>
+      <button class="fbtn" id="guide" title="A short tour of what you see on each page">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5v.01"/></svg>
+        <span class="t">Guide me</span></button>
       <button class="act" id="dl" title="Download the filtered accounts as CSV">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
         <span class="t">Download CSV</span></button>
@@ -1631,11 +1645,71 @@ async function initLive(){
   }catch(e){}
 }
 
+/* ---------- Guide me (overlay tour) ---------- */
+function tourFind(page, sel, text, tight){
+  const root=document.getElementById("pg-"+page)||document;
+  if (sel){ const el=(page?root:document).querySelector(sel); if (el) return el; }
+  if (text){ const els=[...root.querySelectorAll(".w-title,h2,h3,h4,b,strong,div,span")].filter(e=>e.children.length===0 && e.textContent.trim().startsWith(text));
+    const el=els[0]; if (el) return tight? (el.closest(".w-hdr")||el.parentElement) : (el.closest(".w")||el.closest("section,.card,.grid > div")||el.parentElement); }
+  return null;
+}
+const TOUR=[
+  {page:null, sel:".hdr-r #fresh", t:"When the data was read", d:"The page shows a snapshot of Salesforce. Here you see when it was taken, in US, EMEA and India time. It is refreshed automatically every day, so everyone looks at the same numbers."},
+  {page:null, sel:"#nav", t:"Pages", d:"Overview, Strategy, Territory plan, Coverage, Nurture, the full account list and About the data. The guide walks through each of them."},
+  {page:null, sel:"#fbar", t:"Filters", d:"Filter on tier, strategy, region, industry, owner, growth strategist and more. Filters apply to every page. “Count groups once” hides business units whose group is also in the list, so a company is not counted twice."},
+  {page:null, sel:"#dl", t:"Download", d:"Downloads the accounts that match your filters as a CSV file."},
+  {page:"overview", sel:".kpis", t:"Focus accounts first", d:"Our focus is the Surround (Whale and Orca) and Replace (Swordfish) accounts, about 4.5k. No focus and All accounts are greyed out: they include Plankton, small retail and out-of-ICP companies. Click a tile to filter."},
+  {page:"overview", sel:".kpis + .kpis, .kpis ~ .kpis", t:"Tiers", d:"Tier comes from the company’s own annual revenue: Whale $10B+, Orca $5–10B, Swordfish $1–5B, Plankton under $1B."},
+  {page:"overview", text:"Tier by industry", t:"Charts you can click", d:"Every chart and table filters the page when you click a bar, cell or number. Use Clear all in the filter bar to start over."},
+  {page:"strategy", text:"Account strategy", t:"Strategy", d:"The three entry motions from Sean’s board memo: Surround the incumbent at Whales and Orcas, Replace it at Swordfish, and No focus for the rest."},
+  {page:"plan", sel:"#pg-plan .tp-eq", text:"AE accounts for 2027", tight:true, t:"Territory plan", d:"Who works which focus accounts: AEs, growth strategists, and what is left for marketing. This page is a fixed snapshot of 22 Dec 2026 and does not change with the filters. Business units count separately here, so the focus total is higher than on the Overview."},
+  {page:"coverage", sel:".kpis", t:"Coverage", d:"How many focus accounts we are in a conversation with, based on the TAM bucket. The target for Whales and Orcas is 100%; the bar shows how far we are."},
+  {page:"coverage", text:"Coverage of focus accounts", t:"Coverage table", d:"Accounts per TAM bucket, coverage and how many are still to go. Click any number to open those accounts."},
+  {page:"coverage", text:"Largest Surround accounts with no conversation yet", t:"Where to start", d:"The biggest Surround accounts we have not reached yet, with their owner."},
+  {page:"nurture", text:"Are we getting through", t:"Nurture", d:"Accounts with a stalled deal (Nurture or lost): are we still reaching them, how, and who follows up. Switch between Insights and Data at the top of this page."},
+  {page:"accounts", text:"Accounts", tight:true, t:"Account list", d:"Every account that matches your filters. Click a column to sort; download exports every filtered row."},
+  {page:"notes", text:"About the data", tight:true, t:"About the data", d:"Definitions: where each number comes from, how tiers and strategy work, and when the data is refreshed."}
+];
+let TI=-1, TPREV=null, TEL=null;
+function tourClose(){ if (TEL){ TEL.mask.remove(); TEL.hl.remove(); TEL.card.remove(); TEL=null; } document.removeEventListener("keydown",tourKey,true); window.removeEventListener("resize",tourPlace); if (TPREV && TPREV!==PAGE) go(TPREV); TI=-1; }
+function tourKey(e){ if(!TEL) return; if(e.key==="Escape"){ e.preventDefault(); tourClose(); } else if(e.key==="ArrowRight"){ e.preventDefault(); tourGo(TI+1); } else if(e.key==="ArrowLeft"){ e.preventDefault(); tourGo(TI-1); } }
+function tourPlace(){
+  if (!TEL) return; const st=TOUR[TI]; const el=tourFind(st.page, st.sel, st.text, st.tight); const card=TEL.card, hl=TEL.hl;
+  const vw=window.innerWidth, vh=window.innerHeight, cw=card.offsetWidth, ch=card.offsetHeight, pad=6;
+  if (!el){ hl.className="tour-hl none"; Object.assign(hl.style,{left:vw/2+"px",top:vh/2+"px"}); Object.assign(card.style,{left:(vw-cw)/2+"px",top:(vh-ch)/2+"px"}); return; }
+  hl.className="tour-hl"; const r=el.getBoundingClientRect();
+  const top=Math.max(4,r.top-pad), left=Math.max(4,r.left-pad), w=Math.min(vw-8,r.width+2*pad), hh=Math.min(vh-8,r.height+2*pad);
+  Object.assign(hl.style,{top:top+"px",left:left+"px",width:w+"px",height:hh+"px"});
+  let ct = top+hh+10; if (ct+ch>vh-8) ct = top-ch-10; if (ct<8) ct = Math.min(vh-ch-8, Math.max(8, top+12));
+  let cl = Math.min(Math.max(8,left), vw-cw-8);
+  Object.assign(card.style,{top:ct+"px",left:cl+"px"});
+}
+function tourGo(i){
+  if (i<0 || i>=TOUR.length){ tourClose(); return; }
+  TI=i; const st=TOUR[i];
+  if (st.page && PAGE!==st.page) go(st.page);
+  const card=TEL.card; card.textContent="";
+  const pname = st.page ? ((PAGES.find(p=>p[0]===st.page)||[null,""])[1]) : "The page";
+  card.append(h("button",{class:"tc-x",title:"Close",onclick:tourClose},"×"), h("div",{class:"tc-pg"},pname), h("div",{class:"tc-t"},st.t), h("div",null,st.d),
+    h("div",{class:"tc-ft"}, h("span",{class:"tc-n"},(i+1)+" of "+TOUR.length),
+      i>0? h("button",{onclick:()=>tourGo(i-1)},"Back") : null,
+      h("button",{class:"pri",onclick:()=>tourGo(i+1)}, i===TOUR.length-1?"Done":"Next")));
+  setTimeout(()=>{ const el=tourFind(st.page, st.sel, st.text, st.tight); if (el && el.scrollIntoView) el.scrollIntoView({block: el.offsetHeight>window.innerHeight*0.6?"start":"center",behavior:"instant"}); requestAnimationFrame(tourPlace); }, 60);
+}
+function tourOpen(){
+  if (TEL) return; TPREV=PAGE;
+  TEL={mask:h("div",{class:"tour-mask"}), hl:h("div",{class:"tour-hl none"}), card:h("div",{class:"tour-card",role:"dialog","aria-label":"Guide"})};
+  document.body.append(TEL.mask, TEL.hl, TEL.card);
+  document.addEventListener("keydown",tourKey,true); window.addEventListener("resize",tourPlace);
+  tourGo(0);
+}
+
 /* ---------- boot ---------- */
 document.getElementById("q").addEventListener("input",e=>{ Q=e.target.value.trim().toLowerCase(); pageNo=0; clearTimeout(window._qt); window._qt=setTimeout(render,150); });
 document.getElementById("top").addEventListener("change",e=>{ TOP=e.target.checked; pageNo=0; render(); });
 document.getElementById("clear").addEventListener("click",()=>{ DIMS.forEach(d=>F[d.k].clear()); Q=""; document.getElementById("q").value=""; pageNo=0; render(); });
 document.getElementById("dl").addEventListener("click",downloadCsv);
+document.getElementById("guide").addEventListener("click",tourOpen);
 document.getElementById("fmore").addEventListener("click",e=>{ const o=document.getElementById("fbar").classList.toggle("open"); e.currentTarget.setAttribute("aria-expanded",String(o)); });
 drawNav();
 fetch("data/meta.json").then(r=>r.ok?r.json():null).catch(()=>null).then(m=>{ if(m&&m.snapshot_at) SNAPSHOT_AT=m.snapshot_at; })
